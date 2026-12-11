@@ -269,17 +269,31 @@ def html_blocks(raw: Path, work: Path) -> tuple[list, str, str]:
 
 
 def _is_data_table(grid: list[list]) -> bool:
-    """Phân biệt bảng dữ liệu thật (>= 2 cột, >= 2 hàng có nội dung) với bảng bố cục quốc hiệu / tiêu đề."""
+    """Phân biệt bảng dữ liệu thật với bảng bố cục quốc hiệu hoặc văn bản thuần chữ bị PyMuPDF chia cột ảo."""
     if not grid or len(grid) < 2:
         return False
-    ncols = max(len(r) for r in grid)
-    if ncols < 2:
+    # Đếm số cột thực sự có nội dung và số hàng có >= 2 ô chứa chữ
+    non_empty_rows = [r for r in grid if any(str(c or "").strip() for c in r)]
+    if len(non_empty_rows) < 2:
         return False
-    flat = " ".join(nfc(str(c or "")) for r in grid[:2] for c in r).upper()
+    ncols = max(len(r) for r in non_empty_rows)
+    active_cols = sum(
+        1 for ci in range(ncols)
+        if any(ci < len(r) and str(r[ci] or "").strip() for r in non_empty_rows)
+    )
+    if active_cols < 2:
+        return False
+    multi_col_rows = sum(
+        1 for r in non_empty_rows if sum(1 for c in r if str(c or "").strip()) >= 2
+    )
+    if multi_col_rows < 2 or (multi_col_rows / len(non_empty_rows)) < 0.35:
+        return False
+    flat = " ".join(nfc(str(c or "")) for r in non_empty_rows[:3] for c in r).upper()
     if "CỘNG HÒA XÃ HỘI CHỦ NGHĨA" in flat or "ĐỘC LẬP - TỰ DO" in flat:
         return False
-    non_empty_rows = sum(1 for r in grid if any(str(c or "").strip() for c in r))
-    return non_empty_rows >= 2
+    if any(re.match(r"^\s*Điều\s+\d+[a-z]?\.", nfc(str(r[0] or ""))) for r in non_empty_rows):
+        return False
+    return True
 
 
 def _clean_pdf_table_grid(grid: list[list]) -> list[list[str]]:
@@ -326,7 +340,10 @@ def _pdf_blocks_2d(raw: Path) -> tuple[list, str] | None:
 
     for pno, page in enumerate(doc, 1):
         pg_txt = nfc(page.get_text("text"))
-        pg_txt_clean = "\n".join(ln for ln in pg_txt.splitlines() if not re_sig_stamp.match(ln))
+        pg_txt_clean = "\n".join(
+            ln for ln in pg_txt.splitlines()
+            if not re_sig_stamp.match(ln) and not (lex2md and lex2md.RUNNING.match(ln.strip()))
+        )
         source_pages.append(pg_txt_clean)
         try:
             tabs_raw = page.find_tables().tables
@@ -414,8 +431,16 @@ def pdf_blocks(raw: Path, work: Path) -> tuple[list, str, str]:
         res_2d = _pdf_blocks_2d(raw)
         if res_2d is not None:
             return res_2d[0], "pdf-text-2d", res_2d[1]
-        blocks = lex2md._blocks_from_pages(pages) if lex2md else plain_blocks(pages)
-        return blocks, "pdf-text", txt
+        re_sig_stamp = re.compile(r"^\s*(?:Người ký|Ký bởi|Email|Cơ quan|Thời gian ký|Ngày ký)\s*:", re.M)
+        clean_pages = [
+            "\n".join(
+                ln for ln in p.splitlines()
+                if not re_sig_stamp.match(ln) and not (lex2md and lex2md.RUNNING.match(ln.strip()))
+            )
+            for p in pages
+        ]
+        blocks = lex2md._blocks_from_pages(clean_pages) if lex2md else plain_blocks(clean_pages)
+        return blocks, "pdf-text", "\f".join(clean_pages)
     # scanned PDF -> OCR (tesseract vie)
     import pymupdf as fitz  # noqa: PLC0415
 
@@ -719,8 +744,33 @@ def plain_md(body: str) -> str:
     return b.replace("|", " ").replace("**", " ").replace("__", " ")
 
 
-def words(s: str) -> collections.Counter:
-    return collections.Counter(w.lower() for w in WORD.findall(nfc(s)))
+def fold_vn(s: str) -> str:
+    s = unicodedata.normalize("NFD", s)
+    s = "".join(c for c in s if unicodedata.category(c) != "Mn")
+    return s.replace("đ", "d").replace("Đ", "D")
+
+
+def words(s: str, *, fold: bool = False) -> collections.Counter:
+    txt = fold_vn(nfc(s)) if fold else nfc(s)
+    return collections.Counter(w.lower() for w in WORD.findall(txt))
+
+
+def _ocr_signum_covered(m: str, s_text: str, note_sigs: set[str]) -> bool:
+    """Chấp nhận số liệu OCR đã được sửa lỗi định dạng/khoảng trắng có bằng chứng trong source.txt."""
+    m_fixed = m.replace("WĐ", "NĐ")
+    if m_fixed in note_sigs:
+        return True
+    m_num = re.sub(r"[.,]", "", m)
+    if re.fullmatch(r"\d+", m_num) and any(re.sub(r"[.,]", "", ns) == m_num for ns in note_sigs):
+        return True
+    if "/" in m or "-" in m:
+        for pat in (re.escape(m) + r"\s+([A-ZĐ0-9/\-]+)", r"([A-ZĐ0-9/\-]+)\s+" + re.escape(m)):
+            for hit in re.findall(pat, s_text):
+                cand1 = (m + hit).replace("WĐ", "NĐ")
+                cand2 = (hit + m).replace("WĐ", "NĐ")
+                if cand1 in note_sigs or cand2 in note_sigs:
+                    return True
+    return False
 
 
 def cmd_check(a) -> int:
@@ -826,19 +876,24 @@ def cmd_check(a) -> int:
     src = work / "source.txt"
     if src.exists():
         s_text = src.read_text(encoding="utf-8")
-        cs, cm = words(s_text), words(plain_md(body))
+        is_ocr = bool(fm and re.search(r'(?m)^phuong_phap:\s*"?ocr"?\s*$', fm))
+        cs, cm = words(s_text, fold=is_ocr), words(plain_md(body), fold=is_ocr)
         total_s, total_m = sum(cs.values()), sum(cm.values())
         common = sum((cs & cm).values())
         recall = common / total_s if total_s else 1.0
         precision = common / total_m if total_m else 1.0
         stats.update(source_words=total_s, note_words=total_m, recall=round(recall, 4), precision=round(precision, 4))
+        if is_ocr:
+            stats["word_match"] = "ocr-folded"
         if recall < 0.97:
             errors.append(f"thiếu nội dung: chỉ giữ {recall:.1%} số từ của bản nguồn (cần ≥ 97%)")
         elif recall < 0.99:
             warns.append(f"giữ {recall:.1%} số từ của bản nguồn – xem phần bị bỏ có phải rác không")
         if precision < 0.95:
             errors.append(f"có nội dung lạ: {1 - precision:.1%} số từ không có trong bản nguồn")
-        missing = sorted({n for n in SIGNUM.findall(s_text)} - {n for n in SIGNUM.findall(nfc(body))})
+        note_sigs = {n for n in SIGNUM.findall(nfc(body))}
+        raw_missing = sorted({n for n in SIGNUM.findall(s_text)} - note_sigs)
+        missing = [m for m in raw_missing if not _ocr_signum_covered(m, s_text, note_sigs)] if is_ocr else raw_missing
         if missing:
             errors.append(f"{len(missing)} số liệu/số hiệu có trong nguồn nhưng mất trong file: {missing[:20]}")
         lost = [w for w, n in (cs - cm).most_common(12)]
