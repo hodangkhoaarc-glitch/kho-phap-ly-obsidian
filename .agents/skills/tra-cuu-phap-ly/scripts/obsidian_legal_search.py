@@ -455,6 +455,7 @@ def extract_wikilinks(text: str):
 def collect_target_files(vault_path: str):
     targets = [
         ("legal_card", os.path.join(vault_path, "00_Obsidian", "02_Van_ban_phap_ly")),
+        ("tai_lieu_lam_sach", os.path.join(vault_path, "00_Obsidian", "03_Tai_lieu_lam_sach")),
         ("wiki_crosslink", os.path.join(vault_path, "wiki", "cross-links")),
         ("wiki_topic", os.path.join(vault_path, "wiki", "topics")),
         ("wiki_index", os.path.join(vault_path, "wiki", "indexes")),
@@ -573,11 +574,15 @@ def index_single_file(cur, vault_path: str, rel: str, group_name: str, md_path: 
 
     title = str(meta.get("title") or card)
     so_hieu = str(meta.get("so_hieu") or "")
-    loai_vb = str(meta.get("loai_van_ban") or "")
+    loai_vb = str(meta.get("loai_van_ban") or meta.get("loai_tai_lieu") or "")
     co_quan = str(meta.get("co_quan_ban_hanh") or "")
     ngay_bh = str(meta.get("ngay_ban_hanh") or "")
     trich_yeu = str(meta.get("trich_yeu_nguyen_van") or "")
-    cap_bac = str(meta.get("cap_bac") or ("0 - Wiki/Cross-Link" if group_name.startswith("wiki") else "0 - Cẩm nang"))
+    default_cap = (
+        "0 - Wiki/Cross-Link" if group_name.startswith("wiki")
+        else ("3 - Tài liệu làm sạch (/lamsach)" if group_name == "tai_lieu_lam_sach" else "0 - Cẩm nang")
+    )
+    cap_bac = str(meta.get("cap_bac") or default_cap)
     ma_lv = infer_ma_linh_vuc(rel, meta)
     linh_vuc = str(meta.get("linh_vuc") or "")
     trang_thai = str(meta.get("trang_thai") or "Đang áp dụng")
@@ -936,7 +941,7 @@ def detect_out_of_scope(cur, query: str, rows_full):
             continue
         if titles is None:
             titles = [strip_accents(f"{r[0]} {r[1]} {r[2]}".replace("-", " ").replace("_", " "))
-                      for r in cur.execute("SELECT card_name, title, trich_yeu_nguyen_van FROM cards_meta WHERE source_group = 'legal_card'")]
+                      for r in cur.execute("SELECT card_name, title, trich_yeu_nguyen_van FROM cards_meta WHERE source_group IN ('legal_card', 'tai_lieu_lam_sach')")]
         found = False
         for k in range(len(toks), 0, -1):
             name = "luat " + strip_accents(" ".join(toks[:k]))
@@ -1830,7 +1835,7 @@ def format_citation_nd30(vault_path: str, van_ban_query: str, db_path: str = DEF
     vb_sql, vb_params = build_van_ban_sql(van_ban_query)
     rows = conn.execute(
         f"""SELECT * FROM cards_meta
-           WHERE source_group = 'legal_card'
+           WHERE source_group IN ('legal_card', 'tai_lieu_lam_sach')
              AND (card_name = ? OR so_hieu = ? OR {vb_sql})
            ORDER BY
              CASE WHEN loai_van_ban LIKE 'Phụ lục%' OR cap_bac LIKE '5 -%' THEN 1 ELSE 0 END,
