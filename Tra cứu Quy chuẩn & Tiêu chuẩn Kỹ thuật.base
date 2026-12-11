@@ -1,0 +1,53 @@
+filters:
+  and:
+    - file.hasTag("phap-ly")
+    - loai_ghi_chu == "van-ban-phap-ly"
+formulas:
+  trang_thai_icon: if(trang_thai == "Đang áp dụng", "✅ Đang áp dụng", if(trang_thai == "Sắp có hiệu lực", "⏳ Sắp có hiệu lực", if(trang_thai == "Đã hợp nhất", "🔗 Đã hợp nhất", if(trang_thai == "Tham khảo", "📘 Tham khảo", if(trang_thai, "⚠️ " + trang_thai, "📘 Tài liệu")))))
+properties:
+  note.so_hieu:
+    displayName: Số hiệu
+  note.cap_bac:
+    displayName: Tầng
+  note.linh_vuc:
+    displayName: Lĩnh vực
+  note.van_ban_cap_tren:
+    displayName: Căn cứ cấp trên
+  note.nam:
+    displayName: Năm
+  note.qcvn_lien_quan:
+    displayName: QCVN liên quan
+  formula.trang_thai_icon:
+    displayName: Trạng thái
+views:
+  - type: table
+    name: Toàn bộ Quy chuẩn & Chuẩn mực (Tầng 4)
+    filters:
+      and:
+        - cap_bac == "4 - Quy chuẩn / Tiêu chuẩn"
+    groupBy:
+      property: linh_vuc
+      direction: ASC
+    order:
+      - file.name
+      - so_hieu
+      - van_ban_cap_tren
+      - nam
+      - formula.trang_thai_icon
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Văn bản có dẫn chiếu QCVN
+    filters:
+      and:
+        - qcvn_lien_quan != ""
+    order:
+      - file.name
+      - cap_bac
+      - so_hieu
+      - qcvn_lien_quan
+      - linh_vuc
+    sort:
+      - property: cap_bac
+        direction: ASC

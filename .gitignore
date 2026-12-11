@@ -1,0 +1,26 @@
+# Bản đóng gói nén (không đẩy lên GitHub)
+*.zip
+*.rar
+*.7z
+
+# Dữ liệu phiên hội thoại / cache cục bộ của plugin & công cụ AI
+.grimoire/
+.trash/
+
+# Trạng thái cửa sổ Obsidian thay đổi liên tục theo từng máy
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Python & cache cục bộ
+__pycache__/
+*.py[cod]
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+
+# File tạm hệ điều hành & Google Drive
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+~$*

@@ -1,0 +1,1072 @@
+[
+ {
+  "id": 1,
+  "lv": "Xây dựng",
+  "loai": "bẫy phân cấp",
+  "q": 2.5,
+  "q_ly_do": "đúng ở hạng 1",
+  "q_top": [
+   "1. ND-207-2026-Chat-luong-thi-cong-bao-tri | Điều 32. Yêu cầu về bảo hành công trình xây dựng ✓",
+   "2. TT-39-2026-TT-BXD-He-thong-du-lieu-hoat-dong-xay-dung-kem-phu-luc | Phụ lục II – DỮ LIỆU VỀ DỰ ÁN ĐẦU TƯ XÂY DỰNG, CÔNG TRÌNH XÂY DỰNG, NĂNG LỰC HOẠ",
+   "3. ND-85-2025-Huong-dan-Luat-Dau-tu-cong | Điều 49. Báo cáo cấp có thẩm quyền tình hình thực hiện kế hoạch đầu tư công",
+   "4. 03-VBHN-VPQH-Luat-Dau-tu-cong | Điều 59. Trình tự lập, phê duyệt, giao kế hoạch đầu tư công trung hạn vốn ngân s",
+   "5. ND-254-2025-Thanh-toan-von-phan-con-ap-dung | Điều 28. Trình tự, thời hạn lập, xét duyệt và gửi báo cáo quyết toán theo niên đ",
+   "6. TT-44-2026-Giam-sat-danh-gia-dau-tu-kem-bieu-mau | Mẫu số 11. Báo cáo giám sát, đánh giá định kỳ trong giai đoạn thực hiện đầu tư"
+  ],
+  "q_sec": 0.608,
+  "kw": 2.5,
+  "kw_ly_do": "đúng ở hạng 1",
+  "kw_top": [
+   "1. ND-207-2026-Chat-luong-thi-cong-bao-tri | Điều 32. Yêu cầu về bảo hành công trình xây dựng ✓",
+   "2. 03-VBHN-VPQH-Luat-Dau-tu-cong | Điều 59. Trình tự lập, phê duyệt, giao kế hoạch đầu tư công trung hạn vốn ngân s",
+   "3. ND-358-2025-Co-che-quan-ly-to-chuc-thuc-hien-CTMTQG | Điều 12. Cơ chế sử dụng vốn ngân sách nhà nước hỗ trợ đầu tư cho các đối tượng t",
+   "4. ND-254-2025-Thanh-toan-von-phan-con-ap-dung | Điều 28. Trình tự, thời hạn lập, xét duyệt và gửi báo cáo quyết toán theo niên đ",
+   "5. 07-VBHN-BTC-Tien-su-dung-dat-tien-thue-dat | Điều 31. Xử lý kinh phí bồi thường, hỗ trợ, tái định cư; xác định chi phí đầu tư",
+   "6. 91-2026-VBHN-BXD-Quan-ly-hoat-dong-xay-dung | Điều 31. Thẩm định Báo cáo nghiên cứu khả thi, Báo cáo kinh tế - kỹ thuật của ng"
+  ],
+  "kw_sec": 0.721
+ },
+ {
+  "id": 2,
+  "lv": "Xây dựng",
+  "loai": "số liệu bậc thang",
+  "q": 2.5,
+  "q_ly_do": "đúng ở hạng 1",
+  "q_top": [
+   "1. ND-210-2026-Hop-dong-xay-dung | Điều 12. Tạm ứng hợp đồng xây dựng [Phần 2] ✓",
+   "2. ND-210-2026-Hop-dong-xay-dung | Điều 12. Tạm ứng hợp đồng xây dựng [Phần 1]",
+   "3. Xây dựng – Quản lý chi phí, Định mức & Hợp đồng (NĐ 206, TT 37-38, NĐ 210) | Tra nhanh – Câu hỏi thường gặp (bổ sung 10/12/2026)",
+   "4. ND-254-2025-Thanh-toan-von-phan-con-ap-dung | Điều 9. Tạm ứng vốn [Phần 1]",
+   "5. 15-VBHN-VPQH-Co-che-dac-thu-TPHCM | Điều 7. Về danh mục ưu tiên và chính sách thu hút nhà đầu tư chiến lược [Phần 2]",
+   "6. ND-254-2025-Thanh-toan-von-phan-con-ap-dung | Điều 9. Tạm ứng vốn [Phần 2]"
+  ],
+  "q_sec": 0.101,
+  "kw": 2.5,
+  "kw_ly_do": "đúng ở hạng 1",
+  "kw_top": [
+   "1. ND-210-2026-Hop-dong-xay-dung | Điều 12. Tạm ứng hợp đồng xây dựng [Phần 2] ✓",
+   "2. ND-210-2026-Hop-dong-xay-dung | Điều 12. Tạm ứng hợp đồng xây dựng [Phần 1]",
+   "3. ND-254-2025-Thanh-toan-von-phan-con-ap-dung | Điều 16. Dự án đầu tư công khẩn cấp, công trình xây dựng khẩn cấp sử dụng vốn đầ",
+   "4. ND-254-2025-Thanh-toan-von-phan-con-ap-dung | Điều 9. Tạm ứng vốn [Phần 2]",
+   "5. ND-206-2026-Quan-ly-chi-phi | Điều 12. Xác định dự toán xây dựng công trình [Phần 1]",
+   "6. TT-40-2026-Chi-phi-bao-tri | Phụ lục II – DỰ TOÁN CHI PHÍ BẢO DƯỠNG CÔNG TRÌNH (Ban hành kèm theo Thông tư số"
+  ],
+  "kw_sec": 0.055
+ },
+ {
+  "id": 3,
+  "lv": "Xây dựng",
+  "loai": "hiệu lực theo ngày",
+  "q": 2.5,
+  "q_ly_do": "đúng ở hạng 1",
+  "q_top": [
+   "1. Luat-135-2025-QH15 | Điều 94. Hiệu lực thi hành ✓",
+   "2. 01. Danh mục áp dụng – Xây dựng & QLDA (06-12-2026) | 1. Luật Xây dựng và văn bản thi hành",
+   "3. Luat-135-2025-QH15 | Điều 81. Hiệu lực và tính pháp lý của hợp đồng xây dựng",
+   "4. 89-2026-VBHN-BXD-Huong-dan-quan-ly-chi-phi | Phụ lục II – PHƯƠNG PHÁP XÁC ĐỊNH DỰ TOÁN XÂY DỰNG (Kèm theo Thông tư số 36/2026",
+   "5. TT-79-2025-TT-BTC-kem-toan-bo-bieu-mau-Ban-tra-cuu | Điều 35. Hiệu lực thi hành [Phần 5]",
+   "6. 51-VBHN-BNNMT-Hop-nhat-ND-Dang-ky-dat-dai-va-cap-GCN | Điều 26. Cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản 57 Cụm từ “"
+  ],
+  "q_sec": 0.549,
+  "kw": 2.5,
+  "kw_ly_do": "đúng ở hạng 1",
+  "kw_top": [
+   "1. Luat-135-2025-QH15 | Điều 94. Hiệu lực thi hành ✓",
+   "2. Luat-135-2025-QH15 | Điều 4. Áp dụng Luật Xây dựng và các luật có liên quan",
+   "3. 01. Danh mục áp dụng – Xây dựng & QLDA (06-12-2026) | 1. Luật Xây dựng và văn bản thi hành",
+   "4. 91-2026-VBHN-BXD-Quan-ly-hoat-dong-xay-dung | Điều 75. Hiệu lực thi hành",
+   "5. ND-206-2026-Quan-ly-chi-phi | Điều 38. Hiệu lực thi hành",
+   "6. ND-210-2026-Hop-dong-xay-dung | Điều 32. Hiệu lực thi hành"
+  ],
+  "kw_sec": 0.572
+ },
+ {
+  "id": 4,
+  "lv": "Xây dựng",
+  "loai": "điều kiện năng lực",
+  "q": 0.5,
+  "q_ly_do": "đúng văn bản, đoạn không chứa đáp án",
+  "q_top": [
+   "1. ND-212-2026-Nang-luc-hoat-dong-xay-dung | Điều 38. Điều kiện kinh nghiệm nghề nghiệp để hành nghề giám đốc quản lý dự án đ",
+   "2. TT-34-2026-Phan-cap-cong-trinh | Phụ lục III – VÍ DỤ XÁC ĐỊNH CẤP CÔNG TRÌNH VÀ ÁP DỤNG CẤP CÔNG TRÌNH TRONG QUẢN",
+   "3. NQ-66.18-2026-NQ-CP-kem-phu-luc-Ban-tra-cuu | Phụ lục I – 8 [Phần 4]",
+   "4. 91-2026-VBHN-BXD-Quan-ly-hoat-dong-xay-dung | Điều 47. Ban quản lý dự án trực thuộc 1",
+   "5. 146-2026-VBHN-VPQH-Luat-Xay-dung-2027 | Điều 88. Năng lực của tổ chức, cá nhân hoạt động xây dựng",
+   "6. Luat-135-2025-QH15 | Điều 88. Năng lực của tổ chức, cá nhân hoạt động xây dựng"
+  ],
+  "q_sec": 0.837,
+  "kw": 0.5,
+  "kw_ly_do": "đúng văn bản, đoạn không chứa đáp án",
+  "kw_top": [
+   "1. ND-212-2026-Nang-luc-hoat-dong-xay-dung | Điều 38. Điều kiện kinh nghiệm nghề nghiệp để hành nghề giám đốc quản lý dự án đ",
+   "2. ND-85-2025-Huong-dan-Luat-Dau-tu-cong | Phụ lục I – PHÂN LOẠI DỰ ÁN ĐẦU TƯ CÔNG (Kèm theo Nghị định số 85/2025/NĐ-CP ngà",
+   "3. ND-206-2026-Quan-ly-chi-phi | Điều 24. Quản lý giá xây dựng, giá các yếu tố chi phí trực tiếp cấu thành giá cô",
+   "4. 89-2026-VBHN-BXD-Huong-dan-quan-ly-chi-phi | Điều 4. Xác định tổng mức đầu tư xây dựng [Phần 4]",
+   "5. TT-34-2026-Phan-cap-cong-trinh | Phụ lục III – VÍ DỤ XÁC ĐỊNH CẤP CÔNG TRÌNH VÀ ÁP DỤNG CẤP CÔNG TRÌNH TRONG QUẢN",
+   "6. TT-37-2026-Phuong-phap-xac-dinh-dinh-muc | Phụ lục III – PHƯƠNG PHÁP XÁC ĐỊNH GIÁ NHÂN CÔNG XÂY DỰNG [Phần 2]"
+  ],
+  "kw_sec": 0.751
+ },
+ {
+  "id": 5,
+  "lv": "Xây dựng – BIM",
+  "loai": "chi phí",
+  "q": 2.5,
+  "q_ly_do": "đúng ở hạng 1",
+  "q_top": [
+   "1. TT-38-2026-PL-8-QLDA-va-tu-van | Phần mở đầu / Nội dung chính [Phần 2] ✓",
+   "2. TT-38-2026-PL-8-QLDA-va-tu-van | Phần mở đầu / Nội dung chính [Phần 1] ✓",
+   "3. Luat-135-2025-QH15 | Điều 27. Thẩm định Báo cáo nghiên cứu khả thi của cơ quan chuyên môn về xây dựng",
+   "4. 91-2026-VBHN-BXD-Quan-ly-hoat-dong-xay-dung | Điều 27. Lập Báo cáo nghiên cứu khả thi, Báo cáo kinh tế - kỹ thuật",
+   "5. 11-VBHN-BTTTT-Quan-ly-dau-tu-CNTT-von-NSNN | Điều 19. Tổng mức đầu tư dự án [Phần 2]",
+   "6. TT-34-2026-Phan-cap-cong-trinh | Điều 3. Áp dụng cấp công trình trong quản lý các hoạt động xây dựng [Phần 1]"
+  ],
+  "q_sec": 0.64,
+  "kw": 2.5,
+  "kw_ly_do": "đúng ở hạng 1",
+  "kw_top": [
+   "1. TT-38-2026-PL-8-QLDA-va-tu-van | Phần mở đầu / Nội dung chính [Phần 2] ✓",
+   "2. TT-38-2026-PL-8-QLDA-va-tu-van | Phần mở đầu / Nội dung chính [Phần 1] ✓",
+   "3. Luat-135-2025-QH15 | Điều 27. Thẩm định Báo cáo nghiên cứu khả thi của cơ quan chuyên môn về xây dựng",
+   "4. 11-VBHN-BTTTT-Quan-ly-dau-tu-CNTT-von-NSNN | Điều 19. Tổng mức đầu tư dự án [Phần 2]",
+   "5. TT-34-2026-Phan-cap-cong-trinh | Điều 3. Áp dụng cấp công trình trong quản lý các hoạt động xây dựng [Phần 1]",
+   "6. 89-2026-VBHN-BXD-Huong-dan-quan-ly-chi-phi | Điều 4. Xác định tổng mức đầu tư xây dựng [Phần 3]"
+  ],
+  "kw_sec": 0.658
+ },
+ {
+  "id": 6,
+  "lv": "Định mức",
+  "loai": "mã định mức",
+  "q": 2.5,
+  "q_ly_do": "đúng ở hạng 1",
+  "q_top": [
+   "1. TT-38-2026-PL-2-Xay-dung | AB.25112 ✓"
+  ],
+  "q_sec": 0.009,
+  "kw": 2.5,
+  "kw_ly_do": "đúng ở hạng 1",
+  "kw_top": [
+   "1. TT-38-2026-PL-2-Xay-dung | AB.25112 ✓"
+  ],
+  "kw_sec": 0.01
+ },
+ {
+  "id": 7,
+  "lv": "Định mức",
+  "loai": "định mức theo tên",
+  "q": 2.5,
+  "q_ly_do": "đúng ở hạng 3",
+  "q_top": [
+   "1. TT-38-2026-PL-6-Sua-chua | SB.41120",
+   "2. TT-38-2026-PL-6-Sua-chua | SB.41130",
+   "3. TT-38-2026-PL-2-Xay-dung | AF.11110 ✓",
+   "4. TT-38-2026-PL-2-Xay-dung | AF.11120 ✓",
+   "5. TT-38-2026-PL-2-Xay-dung | AF.21110 ✓",
+   "6. TT-38-2026-PL-2-Xay-dung | AF.21120 ✓"
+  ],
+  "q_sec": 0.012,
+  "kw": 2.5,
+  "kw_ly_do": "đúng ở hạng 1",
+  "kw_top": [
+   "1. TT-38-2026-PL-2-Xay-dung | AF.11110 ✓",
+   "2. TT-38-2026-PL-2-Xay-dung | AF.11120 ✓",
+   "3. TT-38-2026-PL-2-Xay-dung | AF.21110 ✓",
+   "4. TT-38-2026-PL-2-Xay-dung | AF.42110 ✓",
+   "5. TT-38-2026-PL-2-Xay-dung | AF.43110 ✓",
+   "6. TT-38-2026-PL-2-Xay-dung | AF.41110 ✓"
+  ],
+  "kw_sec": 0.002
+ },
+ {
+  "id": 8,
+  "lv": "Đấu thầu",
+  "loai": "hạn mức",
+  "q": 0.5,
+  "q_ly_do": "đúng văn bản, đoạn không chứa đáp án",
+  "q_top": [
+   "1. 36-2026-VBHN-BTC-Lua-chon-nha-thau | Điều 78. Các trường hợp chỉ định thầu [Phần 3]",
+   "2. 36-2026-VBHN-BTC-Lua-chon-nha-thau | Điều 80. Quy trình chỉ định thầu rút gọn [Phần 2]",
+   "3. TT-134-2026-TT-BTC-kem-toan-bo-bieu-mau-Ban-tra-cuu | Điều 2. Áp dụng Mẫu và Phụ lục [Phần 3]",
+   "4. TT-134-2026-TT-BTC-kem-toan-bo-bieu-mau-Ban-tra-cuu | MẪU SỐ 6 [Phần 5]",
+   "5. 74-VBHN-VPQH-Luat-Dau-thau | Điều 4. Giải thích từ ngữ [Phần 2]",
+   "6. 74-VBHN-VPQH-Luat-Dau-thau | Điều 16. Các hành vi bị cấm trong hoạt động đấu thầu [Phần 2]"
+  ],
+  "q_sec": 0.058,
+  "kw": 0.5,
+  "kw_ly_do": "đúng văn bản, đoạn không chứa đáp án",
+  "kw_top": [
+   "1. 36-2026-VBHN-BTC-Lua-chon-nha-thau | Điều 78. Các trường hợp chỉ định thầu [Phần 3]",
+   "2. 36-2026-VBHN-BTC-Lua-chon-nha-thau | Điều 80. Quy trình chỉ định thầu rút gọn [Phần 2]",
+   "3. TT-134-2026-TT-BTC-kem-toan-bo-bieu-mau-Ban-tra-cuu | Điều 2. Áp dụng Mẫu và Phụ lục [Phần 3]",
+   "4. 74-VBHN-VPQH-Luat-Dau-thau | Điều 16. Các hành vi bị cấm trong hoạt động đấu thầu [Phần 2]",
+   "5. QD-1986-2026-QD-BXD-Huong-dan-chung-ap-dung-BIM | 1.1.2. Áp dụng BIM trong giai đoạn thực hiện dự án theo từng hình thức triển kha",
+   "6. TT-134-2026-TT-BTC-kem-toan-bo-bieu-mau-Ban-tra-cuu | MẪU SỐ 6 [Phần 5]"
+  ],
+  "kw_sec": 0.06
+ },
+ {
+  "id": 9,
+  "lv": "Đấu thầu",
+  "loai": "hạn mức",
+  "q": 0.5,
+  "q_ly_do": "đúng văn bản, đoạn không chứa đáp án",
+  "q_top": [
+   "1. 36-2026-VBHN-BTC-Lua-chon-nha-thau | Điều 78. Các trường hợp chỉ định thầu [Phần 3]",
+   "2. 36-2026-VBHN-BTC-Lua-chon-nha-thau | Điều 80. Quy trình chỉ định thầu rút gọn [Phần 1]",
+   "3. 03-VBHN-VPQH-Luat-Dau-tu-cong | Điều 70. Triển khai kế hoạch đầu tư công",
+   "4. 74-VBHN-VPQH-Luat-Dau-thau | Điều 23. Chỉ định thầu",
+   "5. TT-79-2025-TT-BTC-kem-toan-bo-bieu-mau-Ban-tra-cuu | Điều 3 [Phần 8]",
+   "6. TT-134-2026-TT-BTC-kem-toan-bo-bieu-mau-Ban-tra-cuu | Phụ lục 8 – HƯỚNG DẪN XÂY DỰNG MẪU HỒ SƠ YÊU CẦU ĐỐI VỚI GÓI THẦU CÓ YÊU CẦU BẢO"
+  ],
+  "q_sec": 0.58,
+  "kw": 2.5,
+  "kw_ly_do": "đúng ở hạng 1",
+  "kw_top": [
+   "1. 36-2026-VBHN-BTC-Lua-chon-nha-thau | Điều 78. Các trường hợp chỉ định thầu [Phần 3] ✓",
+   "2. 36-2026-VBHN-BTC-Lua-chon-nha-thau | Điều 140. Xử lý tình huống trong đấu thầu qua mạng và không qua mạng [Phần 1]",
+   "3. Đấu thầu – Hình thức LCNT & Chọn bộ mẫu E-HSMT | Tra nhanh – Câu hỏi thường gặp (bổ sung 10/12/2026)",
+   "4. 74-VBHN-VPQH-Luat-Dau-thau | Điều 10. Ưu đãi trong lựa chọn nhà thầu, nhà đầu tư [Phần 2]",
+   "5. 74-VBHN-VPQH-Luat-Dau-thau | Điều 14. Bảo đảm dự thầu [Phần 1]",
+   "6. TT-134-2026-TT-BTC-kem-toan-bo-bieu-mau-Ban-tra-cuu | Phụ lục 8 – HƯỚNG DẪN XÂY DỰNG MẪU HỒ SƠ YÊU CẦU ĐỐI VỚI GÓI THẦU CÓ YÊU CẦU BẢO"
+  ],
+  "kw_sec": 0.101
+ },
+ {
+  "id": 10,
+  "lv": "Đấu thầu",
+  "loai": "tỷ lệ",
+  "q": 2.5,
+  "q_ly_do": "đúng ở hạng 1",
+  "q_top": [
+   "1. 74-VBHN-VPQH-Luat-Dau-thau | Điều 14. Bảo đảm dự thầu [Phần 1] ✓",
+   "2. 36-2026-VBHN-BTC-Lua-chon-nha-thau | Điều 140. Xử lý tình huống trong đấu thầu qua mạng và không qua mạng [Phần 2]",
+   "3. 36-2026-VBHN-BTC-Lua-chon-nha-thau | Điều 140. Xử lý tình huống trong đấu thầu qua mạng và không qua mạng [Phần 1]",
+   "4. Đấu thầu – Bảo đảm dự thầu & Bảo đảm thực hiện hợp đồng | 1. Bảng so sánh tra nhanh",
+   "5. TT-134-2026-TT-BTC-kem-toan-bo-bieu-mau-Ban-tra-cuu | Chương IV – YÊU CẦU VÀ CHỈ DẪN KỸ THUẬT GÓI THẦU [Phần 2]",
+   "6. TT-134-2026-TT-BTC-kem-toan-bo-bieu-mau-Ban-tra-cuu | Chương IV – YÊU CẦU VỀ XÂY LẮP [Phần 1]"
+  ],
+  "q_sec": 0.074,
+  "kw": 2.5,
+  "kw_ly_do": "đúng ở hạng 1",
+  "kw_top": [
+   "1. 74-VBHN-VPQH-Luat-Dau-thau | Điều 14. Bảo đảm dự thầu [Phần 1] ✓",
+   "2. 36-2026-VBHN-BTC-Lua-chon-nha-thau | Điều 140. Xử lý tình huống trong đấu thầu qua mạng và không qua mạng [Phần 2]",
+   "3. 36-2026-VBHN-BTC-Lua-chon-nha-thau | Điều 140. Xử lý tình huống trong đấu thầu qua mạng và không qua mạng [Phần 1]",
+   "4. TT-134-2026-TT-BTC-kem-toan-bo-bieu-mau-Ban-tra-cuu | Chương IV – YÊU CẦU VỀ XÂY LẮP [Phần 1]",
+   "5. TT-134-2026-TT-BTC-kem-toan-bo-bieu-mau-Ban-tra-cuu | Chương IV – YÊU CẦU VÀ CHỈ DẪN KỸ THUẬT GÓI THẦU [Phần 2]",
+   "6. 74-VBHN-VPQH-Luat-Dau-thau | Điều 4. Giải thích từ ngữ [Phần 2]"
+  ],
+  "kw_sec": 0.079
+ },
+ {
+  "id": 11,
+  "lv": "Đấu thầu",
+  "loai": "thời hạn",
+  "q": 2.5,
+  "q_ly_do": "đúng ở hạng 1",
+  "q_top": [
+   "1. 36-2026-VBHN-BTC-Lua-chon-nha-thau | Điều 28. Tổ chức lựa chọn nhà thầu [Phần 1] ✓",
+   "2. 36-2026-VBHN-BTC-Lua-chon-nha-thau | Điều 29. Nguyên tắc đánh giá hồ sơ dự thầu [Phần 1]",
+   "3. TT-79-2025-TT-BTC-kem-toan-bo-bieu-mau-Ban-tra-cuu | Điều 27. Trách nhiệm của nhà thầu trong quá trình tham dự thầu [Phần 1]",
+   "4. 74-VBHN-VPQH-Luat-Dau-thau | Điều 14. Bảo đảm dự thầu [Phần 1]",
+   "5. 74-VBHN-VPQH-Luat-Dau-thau | Điều 16. Các hành vi bị cấm trong hoạt động đấu thầu [Phần 2]",
+   "6. TT-168-2026-TT-BTC-voi-phu-luc-sua-mau-trong-nuoc | Điều 4. Lập hồ sơ mời thầu, hồ sơ mời sơ tuyển, hồ sơ mời quan tâm"
+  ],
+  "q_sec": 0.75,
+  "kw": 2.5,
+  "kw_ly_do": "đúng ở hạng 1",
+  "kw_top": [
+   "1. 36-2026-VBHN-BTC-Lua-chon-nha-thau | Điều 28. Tổ chức lựa chọn nhà thầu [Phần 1] ✓",
+   "2. 36-2026-VBHN-BTC-Lua-chon-nha-thau | Điều 29. Nguyên tắc đánh giá hồ sơ dự thầu [Phần 1]",
+   "3. TT-79-2025-TT-BTC-kem-toan-bo-bieu-mau-Ban-tra-cuu | Điều 2",
+   "4. TT-79-2025-TT-BTC-kem-toan-bo-bieu-mau-Ban-tra-cuu | Điều 27. Trách nhiệm của nhà thầu trong quá trình tham dự thầu [Phần 1]",
+   "5. TT-134-2026-TT-BTC-kem-toan-bo-bieu-mau-Ban-tra-cuu | MẪU SỐ 2A [Phần 1]",
+   "6. TT-134-2026-TT-BTC-kem-toan-bo-bieu-mau-Ban-tra-cuu | MẪU SỐ 2B [Phần 1]"
+  ],
+  "kw_sec": 0.074
+ },
+ {
+  "id": 12,
+  "lv": "Đầu tư công",
+  "loai": "suy luận 2 bước",
+  "q": 2.5,
+  "q_ly_do": "đúng ở hạng 2",
+  "q_top": [
+   "1. 03-VBHN-VPQH-Luat-Dau-tu-cong | Điều 11. Tiêu chí phân loại dự án nhóm C",
+   "2. 03-VBHN-VPQH-Luat-Dau-tu-cong | Điều 10. Tiêu chí phân loại dự án nhóm B ✓",
+   "3. ND-85-2025-Huong-dan-Luat-Dau-tu-cong | Phụ lục I – PHÂN LOẠI DỰ ÁN ĐẦU TƯ CÔNG (Kèm theo Nghị định số 85/2025/NĐ-CP ngà",
+   "4. ND-85-2025-Huong-dan-Luat-Dau-tu-cong | Phụ lục I – PHÂN LOẠI DỰ ÁN ĐẦU TƯ CÔNG (Kèm theo Nghị định số 85/2025/NĐ-CP ngà",
+   "5. ND-206-2026-Quan-ly-chi-phi | Điều 6. Xác định tổng mức đầu tư xây dựng [Phần 1]",
+   "6. 89-2026-VBHN-BXD-Huong-dan-quan-ly-chi-phi | Phụ lục I – PHƯƠNG PHÁP XÁC ĐỊNH SƠ BỘ TỔNG MỨC ĐẦU TƯ XÂY DỰNG, TỔNG MỨC ĐẦU TƯ"
+  ],
+  "q_sec": 0.761,
+  "kw": 2.5,
+  "kw_ly_do": "đúng ở hạng 1",
+  "kw_top": [
+   "1. 03-VBHN-VPQH-Luat-Dau-tu-cong | Điều 10. Tiêu chí phân loại dự án nhóm B ✓",
+   "2. 03-VBHN-VPQH-Luat-Dau-tu-cong | Điều 11. Tiêu chí phân loại dự án nhóm C",
+   "3. ND-85-2025-Huong-dan-Luat-Dau-tu-cong | Phụ lục I – PHÂN LOẠI DỰ ÁN ĐẦU TƯ CÔNG (Kèm theo Nghị định số 85/2025/NĐ-CP ngà",
+   "4. ND-85-2025-Huong-dan-Luat-Dau-tu-cong | Phụ lục I – PHÂN LOẠI DỰ ÁN ĐẦU TƯ CÔNG (Kèm theo Nghị định số 85/2025/NĐ-CP ngà",
+   "5. TPHCM-NQ-72-2026-Ke-hoach-dau-tu-cong-trung-han-2026-2030 | Biểu 7.2 – Dự kiến: ngân sách Thành phố tập trung – dự án khởi công mới và chuẩn",
+   "6. TPHCM-NQ-72-2026-Ke-hoach-dau-tu-cong-trung-han-2026-2030 | Biểu 3.2 – Ngân sách Thành phố tập trung – 348 dự án khởi công mới và 1.486 nhiệ"
+  ],
+  "kw_sec": 0.866
+ },
+ {
+  "id": 13,
+  "lv": "Đầu tư công",
+  "loai": "suy luận 2 bước",
+  "q": 2.5,
+  "q_ly_do": "đúng ở hạng 1",
+  "q_top": [
+   "1. 03-VBHN-VPQH-Luat-Dau-tu-cong | Điều 11. Tiêu chí phân loại dự án nhóm C ✓",
+   "2. 03-VBHN-VPQH-Luat-Dau-tu-cong | Điều 6. Phân loại dự án đầu tư công",
+   "3. NQ-46-2026-QH16-CTMTQG-van-hoa-xa-hoi-nong-thon-dan-toc-mien-nui-2026-2035 | Điều 1. [Phần 3]",
+   "4. ND-85-2025-Huong-dan-Luat-Dau-tu-cong | Phụ lục I – PHÂN LOẠI DỰ ÁN ĐẦU TƯ CÔNG (Kèm theo Nghị định số 85/2025/NĐ-CP ngà",
+   "5. NQ-46-2026-QH16-CTMTQG-van-hoa-xa-hoi-nong-thon-dan-toc-mien-nui-2026-2035 | Điều 2.",
+   "6. 44-VBHN-VPQH-Luat-Dat-dai | Điều 218. Sử dụng đất kết hợp đa mục đích"
+  ],
+  "q_sec": 0.054,
+  "kw": 2.5,
+  "kw_ly_do": "đúng ở hạng 1",
+  "kw_top": [
+   "1. 03-VBHN-VPQH-Luat-Dau-tu-cong | Điều 11. Tiêu chí phân loại dự án nhóm C ✓",
+   "2. 03-VBHN-VPQH-Luat-Dau-tu-cong | Điều 10. Tiêu chí phân loại dự án nhóm B",
+   "3. ND-85-2025-Huong-dan-Luat-Dau-tu-cong | Phụ lục I – PHÂN LOẠI DỰ ÁN ĐẦU TƯ CÔNG (Kèm theo Nghị định số 85/2025/NĐ-CP ngà",
+   "4. ND-104-2026-ND-CP-kem-bieu-mau | Điều 21. Phân bổ, giao dự toán, quản lý, sử dụng kinh phí nhiệm vụ sửa chữa, cải",
+   "5. 15-VBHN-VPQH-Co-che-dac-thu-TPHCM | Điều 7. Về danh mục ưu tiên và chính sách thu hút nhà đầu tư chiến lược [Phần 2]",
+   "6. Luat-59-2026-QH16-Dieu-khoan-ap-dung-som-hieu-luc-chung-01-01-2027 | Điều 9. Nguyên tắc quản lý ngân sách nhà nước"
+  ],
+  "kw_sec": 0.834
+ },
+ {
+  "id": 14,
+  "lv": "Đầu tư công",
+  "loai": "thời hạn",
+  "q": 2.5,
+  "q_ly_do": "đúng ở hạng 1",
+  "q_top": [
+   "1. 03-VBHN-VPQH-Luat-Dau-tu-cong | Điều 57. Thời gian bố trí vốn thực hiện dự án ✓",
+   "2. ND-85-2025-Huong-dan-Luat-Dau-tu-cong | Điều 24. Nội dung, thời gian quyết định chương trình, dự án đầu tư công nhóm A, ",
+   "3. ND-193-2026-Quyet-toan-von | Điều 21. Thời gian lập hồ sơ, thẩm tra, phê duyệt quyết toán vốn đầu tư dự án",
+   "4. ND-254-2025-Thanh-toan-von-phan-con-ap-dung | Điều 46. Thời gian lập hồ sơ, thẩm tra, phê duyệt quyết toán vốn",
+   "5. 03-VBHN-VPQH-Luat-Dau-tu-cong | Điều 6. Phân loại dự án đầu tư công",
+   "6. ND-85-2025-Huong-dan-Luat-Dau-tu-cong | Điều 1. Phạm vi điều chỉnh Nghị định này quy định chi tiết thi hành một số điều "
+  ],
+  "q_sec": 0.062,
+  "kw": 2.5,
+  "kw_ly_do": "đúng ở hạng 1",
+  "kw_top": [
+   "1. 03-VBHN-VPQH-Luat-Dau-tu-cong | Điều 57. Thời gian bố trí vốn thực hiện dự án ✓",
+   "2. ND-85-2025-Huong-dan-Luat-Dau-tu-cong | Điều 24. Nội dung, thời gian quyết định chương trình, dự án đầu tư công nhóm A, ",
+   "3. ND-193-2026-Quyet-toan-von | Điều 21. Thời gian lập hồ sơ, thẩm tra, phê duyệt quyết toán vốn đầu tư dự án",
+   "4. ND-254-2025-Thanh-toan-von-phan-con-ap-dung | Điều 46. Thời gian lập hồ sơ, thẩm tra, phê duyệt quyết toán vốn",
+   "5. ND-85-2025-Huong-dan-Luat-Dau-tu-cong | Điều 1. Phạm vi điều chỉnh Nghị định này quy định chi tiết thi hành một số điều ",
+   "6. 03-VBHN-VPQH-Luat-Dau-tu-cong | Điều 6. Phân loại dự án đầu tư công"
+  ],
+  "kw_sec": 0.564
+ },
+ {
+  "id": 15,
+  "lv": "Đầu tư công",
+  "loai": "thẩm quyền",
+  "q": 2.5,
+  "q_ly_do": "đúng ở hạng 2",
+  "q_top": [
+   "1. ND-358-2025-Co-che-quan-ly-to-chuc-thuc-hien-CTMTQG | Điều 9. Triển khai kế hoạch thực hiện chương trình mục tiêu quốc gia",
+   "2. 03-VBHN-VPQH-Luat-Dau-tu-cong | Điều 57. Thời gian bố trí vốn thực hiện dự án ✓",
+   "3. ND-178-2026-ND-CP-Tai-san-ket-cau-ha-tang-kem-phu-luc | Điều 20. Chuyển nhượng có thời hạn quyền khai thác tài sản kết cấu hạ tầng [Phần",
+   "4. ND-44-2024-ND-CP-Tai-san-ket-cau-ha-tang-duong-bo | Điều 16. Chuyển nhượng có thời hạn quyền khai thác tài sản kết cấu hạ tầng giao ",
+   "5. ND-85-2025-Huong-dan-Luat-Dau-tu-cong | Điều 24. Nội dung, thời gian quyết định chương trình, dự án đầu tư công nhóm A, ",
+   "6. ND-85-2025-Huong-dan-Luat-Dau-tu-cong | Điều 47. Thời gian bố trí vốn thực hiện dự án"
+  ],
+  "q_sec": 0.657,
+  "kw": 2.5,
+  "kw_ly_do": "đúng ở hạng 1",
+  "kw_top": [
+   "1. 03-VBHN-VPQH-Luat-Dau-tu-cong | Điều 57. Thời gian bố trí vốn thực hiện dự án ✓",
+   "2. Luat-59-2026-QH16-Dieu-khoan-ap-dung-som-hieu-luc-chung-01-01-2027 | Điều 4. Giải thích từ ngữ Trong Luật này, các từ ngữ dưới đây được hiểu như sau:",
+   "3. ND-85-2025-Huong-dan-Luat-Dau-tu-cong | Điều 47. Thời gian bố trí vốn thực hiện dự án",
+   "4. 03-VBHN-VPQH-Luat-Dau-tu-cong | Điều 72. Thời gian thực hiện và giải ngân vốn kế hoạch đầu tư công hằng năm",
+   "5. 15-VBHN-VPQH-Co-che-dac-thu-TPHCM | Điều 4. Về quản lý đầu tư [Phần 1]",
+   "6. ND-43-2022-ND-CP-Tai-san-ket-cau-ha-tang-cap-nuoc-sach | Điều 29. Hiệu lực thi hành [Phần 11]"
+  ],
+  "kw_sec": 0.675
+ },
+ {
+  "id": 16,
+  "lv": "Đầu tư công TP.HCM",
+  "loai": "số liệu địa phương",
+  "q": 2.5,
+  "q_ly_do": "đúng ở hạng 2",
+  "q_top": [
+   "1. TPHCM-NQ-72-2026-Ke-hoach-dau-tu-cong-trung-han-2026-2030 | Điều 3. Tổng mức vốn kế hoạch đầu tư công trung hạn nguồn ngân sách địa phương g",
+   "2. TPHCM-NQ-72-2026-Ke-hoach-dau-tu-cong-trung-han-2026-2030 | Điều 3. Tổng mức vốn kế hoạch đầu tư công trung hạn nguồn ngân sách địa phương g ✓",
+   "3. TPHCM-NQ-126-2026-Dieu-chinh-ke-hoach-dau-tu-cong-trung-han-2026-2030 | Điều 1. Thống nhất điều chỉnh Kế hoạch đầu tư công trung hạn giai đoạn 2026 - 20",
+   "4. TPHCM-NQ-126-2026-Dieu-chinh-ke-hoach-dau-tu-cong-trung-han-2026-2030 | Điều 3. Điều khoản thi hành [Phần 5]",
+   "5. TPHCM-NQ-16-2026-Phan-bo-von-dau-tu-cong | Điều 4. Nguyên tắc và thứ tự ưu tiên phân bổ vốn đầu tư công nguồn ngân sách Thà",
+   "6. QD-18-2026-TTg-Phan-bo-von-dau-tu-cong-2026-2030 | Điều 5. Nguyên tắc, tiêu chí và định mức phân bổ vốn đầu tư công nguồn ngân sách"
+  ],
+  "q_sec": 0.491,
+  "kw": 2.5,
+  "kw_ly_do": "đúng ở hạng 1",
+  "kw_top": [
+   "1. TPHCM-NQ-72-2026-Ke-hoach-dau-tu-cong-trung-han-2026-2030 | Điều 3. Tổng mức vốn kế hoạch đầu tư công trung hạn nguồn ngân sách địa phương g ✓",
+   "2. TPHCM-NQ-72-2026-Ke-hoach-dau-tu-cong-trung-han-2026-2030 | Điều 3. Tổng mức vốn kế hoạch đầu tư công trung hạn nguồn ngân sách địa phương g",
+   "3. TPHCM-NQ-126-2026-Dieu-chinh-ke-hoach-dau-tu-cong-trung-han-2026-2030 | Điều 1. Thống nhất điều chỉnh Kế hoạch đầu tư công trung hạn giai đoạn 2026 - 20",
+   "4. TPHCM-NQ-126-2026-Dieu-chinh-ke-hoach-dau-tu-cong-trung-han-2026-2030 | Điều 3. Điều khoản thi hành [Phần 5]",
+   "5. TPHCM-NQ-16-2026-Phan-bo-von-dau-tu-cong | Điều 4. Nguyên tắc và thứ tự ưu tiên phân bổ vốn đầu tư công nguồn ngân sách Thà",
+   "6. QD-16-2026-TTg-Phan-bo-NSTW-doi-ung-CTMTQG-NTM-giam-ngheo-2026-2030 | Điều 9. Tổ chức thực hiện [Phần 2]"
+  ],
+  "kw_sec": 0.562
+ },
+ {
+  "id": 17,
+  "lv": "Quyết toán",
+  "loai": "bảng không có mã khối",
+  "q": 2.5,
+  "q_ly_do": "đúng ở hạng 2",
+  "q_top": [
+   "1. ND-254-2025-Thanh-toan-von-phan-con-ap-dung | Điều 46. Thời gian lập hồ sơ, thẩm tra, phê duyệt quyết toán vốn",
+   "2. ND-193-2026-Quyet-toan-von | Điều 21. Thời gian lập hồ sơ, thẩm tra, phê duyệt quyết toán vốn đầu tư dự án ✓",
+   "3. TT-79-2026-Thu-chi-ban-QLDA-kem-bieu-mau | Điều 10. Quyết toán thu, chi hằng năm [Phần 1]",
+   "4. TT-79-2026-Thu-chi-ban-QLDA-kem-bieu-mau | Điều 9. Thẩm định, phê duyệt dự toán hằng năm",
+   "5. 91-2026-VBHN-BXD-Quan-ly-hoat-dong-xay-dung | Điều 39. Phê duyệt dự án, quyết định đầu tư xây dựng",
+   "6. 36-2026-VBHN-BTC-Lua-chon-nha-thau | Điều 25. Lựa chọn danh sách ngắn [Phần 1]"
+  ],
+  "q_sec": 0.054,
+  "kw": 2.5,
+  "kw_ly_do": "đúng ở hạng 2",
+  "kw_top": [
+   "1. ND-254-2025-Thanh-toan-von-phan-con-ap-dung | Điều 46. Thời gian lập hồ sơ, thẩm tra, phê duyệt quyết toán vốn",
+   "2. ND-193-2026-Quyet-toan-von | Điều 21. Thời gian lập hồ sơ, thẩm tra, phê duyệt quyết toán vốn đầu tư dự án ✓",
+   "3. TT-79-2026-Thu-chi-ban-QLDA-kem-bieu-mau | Điều 10. Quyết toán thu, chi hằng năm [Phần 1]",
+   "4. TT-79-2026-Thu-chi-ban-QLDA-kem-bieu-mau | Điều 14. Trách nhiệm của các đơn vị liên quan",
+   "5. ND-358-2025-Co-che-quan-ly-to-chuc-thuc-hien-CTMTQG | Điều 25. Quản lý, sử dụng tài sản hình thành từ các hoạt động hỗ trợ phát triển ",
+   "6. 52-VBHN-BNNMT-Gia-dat | Điều 6. Trình tự, nội dung xác định giá đất theo phương pháp thặng dư [Phần 5]"
+  ],
+  "kw_sec": 0.051
+ },
+ {
+  "id": 18,
+  "lv": "Quyết toán",
+  "loai": "bảng không có mã khối",
+  "q": 2.5,
+  "q_ly_do": "đúng ở hạng 2",
+  "q_top": [
+   "1. ND-254-2025-Thanh-toan-von-phan-con-ap-dung | Điều 46. Thời gian lập hồ sơ, thẩm tra, phê duyệt quyết toán vốn",
+   "2. ND-193-2026-Quyet-toan-von | Điều 21. Thời gian lập hồ sơ, thẩm tra, phê duyệt quyết toán vốn đầu tư dự án ✓",
+   "3. ND-254-2025-Thanh-toan-von-phan-con-ap-dung | Điều 44. Hồ sơ trình phê duyệt quyết toán",
+   "4. TT-79-2026-Thu-chi-ban-QLDA-kem-bieu-mau | Điều 10. Quyết toán thu, chi hằng năm [Phần 1]",
+   "5. 91-2026-VBHN-BXD-Quan-ly-hoat-dong-xay-dung | Điều 39. Phê duyệt dự án, quyết định đầu tư xây dựng",
+   "6. 91-2026-VBHN-BXD-Quan-ly-hoat-dong-xay-dung | Điều 40. Điều chỉnh dự án đầu tư xây dựng"
+  ],
+  "q_sec": 0.07,
+  "kw": 2.5,
+  "kw_ly_do": "đúng ở hạng 2",
+  "kw_top": [
+   "1. ND-254-2025-Thanh-toan-von-phan-con-ap-dung | Điều 46. Thời gian lập hồ sơ, thẩm tra, phê duyệt quyết toán vốn",
+   "2. ND-193-2026-Quyet-toan-von | Điều 21. Thời gian lập hồ sơ, thẩm tra, phê duyệt quyết toán vốn đầu tư dự án ✓",
+   "3. TT-79-2026-Thu-chi-ban-QLDA-kem-bieu-mau | Điều 10. Quyết toán thu, chi hằng năm [Phần 1]",
+   "4. 91-2026-VBHN-BXD-Quan-ly-hoat-dong-xay-dung | Điều 39. Phê duyệt dự án, quyết định đầu tư xây dựng",
+   "5. TT-79-2026-Thu-chi-ban-QLDA-kem-bieu-mau | Điều 14. Trách nhiệm của các đơn vị liên quan",
+   "6. 36-2026-VBHN-BTC-Lua-chon-nha-thau | Điều 25. Lựa chọn danh sách ngắn [Phần 1]"
+  ],
+  "kw_sec": 0.694
+ },
+ {
+  "id": 19,
+  "lv": "Kế toán BQLDA",
+  "loai": "định nghĩa",
+  "q": 2.5,
+  "q_ly_do": "đúng ở hạng 1",
+  "q_top": [
+   "1. TT-79-2026-Thu-chi-ban-QLDA-kem-bieu-mau | Điều 2. Nguồn thu và phân chia nguồn thu quản lý dự án giữa chủ đầu tư và BQLDA  ✓",
+   "2. TT-79-2026-Thu-chi-ban-QLDA-kem-bieu-mau | Điều 11. Nguồn thu và giao quyền tự chủ tài chính",
+   "3. 03-VBHN-VPQH-Luat-Dau-tu-cong | Điều 18. Thẩm quyền quyết định chủ trương đầu tư chương trình, dự án [Phần 1]",
+   "4. 03-VBHN-VPQH-Luat-Dau-tu-cong | Điều 25. Trình tự, thủ tục quyết định chủ trương đầu tư dự án nhóm A thuộc thẩm ",
+   "5. ND-358-2025-Co-che-quan-ly-to-chuc-thuc-hien-CTMTQG | Điều 32. Lựa chọn dự án của cộng đồng [Phần 2]",
+   "6. 55-VBHN-BNNMT - Hợp nhất thông tư bảo vệ môi trường - gộp đủ phụ lục biểu mẫu | 5.4 Các công trình và biện pháp bảo vệ môi trường của dự án đầu tư [Phần 1]"
+  ],
+  "q_sec": 0.053,
+  "kw": 2.5,
+  "kw_ly_do": "đúng ở hạng 1",
+  "kw_top": [
+   "1. TT-79-2026-Thu-chi-ban-QLDA-kem-bieu-mau | Điều 2. Nguồn thu và phân chia nguồn thu quản lý dự án giữa chủ đầu tư và BQLDA  ✓",
+   "2. TT-79-2026-Thu-chi-ban-QLDA-kem-bieu-mau | Điều 17. Tổ chức thực hiện [Phần 2] ✓",
+   "3. ND-358-2025-Co-che-quan-ly-to-chuc-thuc-hien-CTMTQG | Điều 25. Quản lý, sử dụng tài sản hình thành từ các hoạt động hỗ trợ phát triển ",
+   "4. ND-111-2025-ND-CP-Sua-doi-ND-60-2021-DVSNCL | Điều 1 [Phần 7]",
+   "5. ND-111-2025-ND-CP-Sua-doi-ND-60-2021-DVSNCL | Điều 1 [Phần 4]",
+   "6. TT-151-2026-TT-BTC-Tai-san-ket-cau-ha-tang | Điều 6. Xác định nguyên giá tài sản kết cấu hạ tầng [Phần 5]"
+  ],
+  "kw_sec": 0.047
+ },
+ {
+  "id": 20,
+  "lv": "Đất đai",
+  "loai": "thời hạn",
+  "q": 2.5,
+  "q_ly_do": "đúng ở hạng 2",
+  "q_top": [
+   "1. 44-VBHN-VPQH-Luat-Dat-dai | Điều 175. Điều chỉnh thời hạn sử dụng đất của dự án đầu tư",
+   "2. 44-VBHN-VPQH-Luat-Dat-dai | Điều 172. Đất sử dụng có thời hạn ✓",
+   "3. 46-VBHN-BNNMT-Huong-dan-Luat-Dat-dai-kem-mau | Điều 55. Đấu giá quyền sử dụng đất khi Nhà nước giao đất có thu tiền sử dụng đất",
+   "4. 46-VBHN-BNNMT-Huong-dan-Luat-Dat-dai-kem-mau | Điều 61. Giải quyết trường hợp nhà đầu tư không thỏa thuận được với người sử dụn",
+   "5. NQ-254-2025-QH15-Co-che-thi-hanh-Luat-Dat-dai | Điều 4. Quy định về giao đất, cho thuê đất, chuyển mục đích sử dụng đất [Phần 1]",
+   "6. 07-VBHN-BTC-Tien-su-dung-dat-tien-thue-dat | Điều 7. Tính tiền sử dụng đất khi chuyển mục đích sử dụng đất để thực hiện dự án"
+  ],
+  "q_sec": 0.06,
+  "kw": 2.5,
+  "kw_ly_do": "đúng ở hạng 1",
+  "kw_top": [
+   "1. 44-VBHN-VPQH-Luat-Dat-dai | Điều 172. Đất sử dụng có thời hạn ✓",
+   "2. 44-VBHN-VPQH-Luat-Dat-dai | Điều 255. Quy định chuyển tiếp về giao đất, cho thuê đất, chuyển mục đích sử dụn",
+   "3. 46-VBHN-BNNMT-Huong-dan-Luat-Dat-dai-kem-mau | Điều 112. Quy định chuyển tiếp [Phần 3]",
+   "4. 52-VBHN-BNNMT-Gia-dat | Phụ lục I – Kèm theo Nghị định số 226/2025/NĐ-CP ngày 15 tháng 8 năm 2025 của Ch",
+   "5. 07-VBHN-BTC-Tien-su-dung-dat-tien-thue-dat | Điều 44. Trách nhiệm của cơ quan và người sử dụng đất [Phần 1]",
+   "6. 07-VBHN-BTC-Tien-su-dung-dat-tien-thue-dat | Điều 7. Tính tiền sử dụng đất khi chuyển mục đích sử dụng đất để thực hiện dự án"
+  ],
+  "kw_sec": 0.703
+ },
+ {
+  "id": 21,
+  "lv": "Quy hoạch TP.HCM",
+  "loai": "thủ tục địa phương",
+  "q": 2.5,
+  "q_ly_do": "đúng ở hạng 3",
+  "q_top": [
+   "1. NQ 54-2026-NQ-HĐND TP.HCM - Hoạt động quy hoạch và kiến trúc | Điều 4. Một số quy định về hoạt động quy hoạch đô thị và nông thôn",
+   "2. QĐ 01-2026-QĐ-UBND TP.HCM - Trình tự điều chỉnh cục bộ quy hoạch | Điều 9. Cập nhật, công bố nội dung điều chỉnh cục bộ quy hoạch đô thị và nông th",
+   "3. QĐ 01-2026-QĐ-UBND TP.HCM - Trình tự điều chỉnh cục bộ quy hoạch | Điều 8. Phê duyệt điều chỉnh cục bộ quy hoạch đô thị và nông thôn ✓",
+   "4. 03. Danh mục áp dụng – Quy hoạch – Đất đai (06-12-2026) | Quy hoạch [Phần 1]",
+   "5. 33-VBHN-VPQH-Luat-Quy-hoach-do-thi-nong-thon | Điều 47. Trình tự điều chỉnh quy hoạch đô thị và nông thôn",
+   "6. 33-VBHN-VPQH-Luat-Quy-hoach-do-thi-nong-thon | Điều 48. Thẩm quyền phê duyệt điều chỉnh quy hoạch đô thị và nông thôn"
+  ],
+  "q_sec": 0.617,
+  "kw": 2.5,
+  "kw_ly_do": "đúng ở hạng 1",
+  "kw_top": [
+   "1. QĐ 01-2026-QĐ-UBND TP.HCM - Trình tự điều chỉnh cục bộ quy hoạch | Điều 8. Phê duyệt điều chỉnh cục bộ quy hoạch đô thị và nông thôn ✓",
+   "2. QĐ 01-2026-QĐ-UBND TP.HCM - Trình tự điều chỉnh cục bộ quy hoạch | Điều 6. Lấy ý kiến về nội dung điều chỉnh cục bộ quy hoạch đô thị và nông thôn",
+   "3. NQ 54-2026-NQ-HĐND TP.HCM - Hoạt động quy hoạch và kiến trúc | Điều 4. Một số quy định về hoạt động quy hoạch đô thị và nông thôn",
+   "4. 03. Danh mục áp dụng – Quy hoạch – Đất đai (06-12-2026) | Quy hoạch [Phần 1]",
+   "5. 18-VBHN-BXD-ND178-Quy-hoach-do-thi-nong-thon | Điều 19. Thi tuyển ý tưởng quy hoạch đô thị và nông thôn",
+   "6. 33-VBHN-VPQH-Luat-Quy-hoach-do-thi-nong-thon | Điều 46. Các loại điều chỉnh quy hoạch đô thị và nông thôn và nguyên tắc điều ch"
+  ],
+  "kw_sec": 0.623
+ },
+ {
+  "id": 22,
+  "lv": "Tài sản công TP.HCM",
+  "loai": "thẩm quyền",
+  "q": 2.5,
+  "q_ly_do": "đúng ở hạng 1",
+  "q_top": [
+   "1. TPHCM-QD-02-2026-QD-CTUBND-Phan-cap-tai-san-cong | Điều 19. Thẩm quyền quyết định thanh lý tài sản công có nguyên giá từ 500 triệu  ✓",
+   "2. TPHCM-QD-02-2026-QD-CTUBND-Phan-cap-tai-san-cong | Điều 18. Thẩm quyền quyết định bán tài sản công có nguyên giá từ 250 triệu đồng ",
+   "3. ND-186-2025-ND-CP-kem-phu-luc | Điều 59. Thanh lý tài sản công tại đơn vị sự nghiệp công lập",
+   "4. ND-186-2025-ND-CP-kem-phu-luc | Điều 58. Bán tài sản công tại đơn vị sự nghiệp công lập",
+   "5. 05. Cẩm nang – Tài sản công và bàn giao công trình tại Tân An Hội | 2. Ai có quyền quyết định tại TP.HCM?",
+   "6. TT-141-2025-TT-BTC-Tai-san-co-dinh-hao-mon-khau-hao | Điều 7. Xác định nguyên giá tài sản cố định vô hình [Phần 2]"
+  ],
+  "q_sec": 0.918,
+  "kw": 2.5,
+  "kw_ly_do": "đúng ở hạng 1",
+  "kw_top": [
+   "1. TPHCM-QD-02-2026-QD-CTUBND-Phan-cap-tai-san-cong | Điều 19. Thẩm quyền quyết định thanh lý tài sản công có nguyên giá từ 500 triệu  ✓",
+   "2. ND-186-2025-ND-CP-kem-phu-luc | Điều 59. Thanh lý tài sản công tại đơn vị sự nghiệp công lập",
+   "3. ND-186-2025-ND-CP-kem-phu-luc | Điều 58. Bán tài sản công tại đơn vị sự nghiệp công lập",
+   "4. TPHCM-QD-02-2026-QD-CTUBND-Phan-cap-tai-san-cong | Điều 18. Thẩm quyền quyết định bán tài sản công có nguyên giá từ 250 triệu đồng ",
+   "5. TT-141-2025-TT-BTC-Tai-san-co-dinh-hao-mon-khau-hao | Điều 5. Nguyên tắc quản lý tài sản cố định [Phần 1]",
+   "6. 97-VBHN-VPQH-Luat-Quan-ly-su-dung-tai-san-cong | Điều 59. Thống kê, kế toán, kiểm kê, đánh giá lại, báo cáo tài sản công tại đơn "
+  ],
+  "kw_sec": 0.088
+ },
+ {
+  "id": 23,
+  "lv": "PCCC",
+  "loai": "quy trình",
+  "q": 0.5,
+  "q_ly_do": "đúng văn bản, đoạn không chứa đáp án",
+  "q_top": [
+   "1. CV-3038-2026-C07-Huong-dan-chu-dau-tu-tu-nghiem-thu-PCCC | 1.1. Trình tự tổ chức nghiệm thu PCCC của Chủ đầu tư",
+   "2. 92-2026-VBHN-BXD-QCVN-06-2022-An-toan-chay | 1.4 Giải thích từ ngữ [Phần 1]",
+   "3. Cross-Link 04 · PCCC Trường học & Công trình công | 1. Chuỗi nối chéo 4 tầng (Luật → NĐ 105 + NĐ 347 + NQ 66.18 → QCVN 06 & QCVN 10)",
+   "4. 58-VBHN-VPQH-Luat-PCCC-CNCH | Điều 2. Giải thích từ ngữ [Phần 2]",
+   "5. PCCC & CNCH – Quy trình 5 bước Chủ đầu tư tự nghiệm thu PCCC (CV 3038-C07) | 1. Sơ đồ 5 Bước & Bộ Hồ sơ Biên bản bắt buộc",
+   "6. ND-339-2026-ND-CP-Xu-phat-VPHC-xay-dung | Điều 30. Vi phạm của chủ đầu tư về nghiệm thu hoàn thành, bàn giao đưa vào sử dụ"
+  ],
+  "q_sec": 0.538,
+  "kw": 2.5,
+  "kw_ly_do": "đúng ở hạng 1",
+  "kw_top": [
+   "1. CV-3038-2026-C07-Huong-dan-chu-dau-tu-tu-nghiem-thu-PCCC | 1.1. Trình tự tổ chức nghiệm thu PCCC của Chủ đầu tư ✓",
+   "2. CV-3038-2026-C07-Huong-dan-chu-dau-tu-tu-nghiem-thu-PCCC | 3. Bộ 13 biểu mẫu nghiệm thu PCCC thực tế (Mẫu PC16, PC18 & Biên bản đơn động/li",
+   "3. PCCC & CNCH – Quy trình 5 bước Chủ đầu tư tự nghiệm thu PCCC (CV 3038-C07) | 1. Sơ đồ 5 Bước & Bộ Hồ sơ Biên bản bắt buộc",
+   "4. Cross-Link 04 · PCCC Trường học & Công trình công | 1. Chuỗi nối chéo 4 tầng (Luật → NĐ 105 + NĐ 347 + NQ 66.18 → QCVN 06 & QCVN 10)",
+   "5. ND-105-2025-PCCC-kem-phu-luc | Điều 44 [Phần 1]",
+   "6. PCCC & CNCH – Thẩm định, Nghiệm thu & Trường học, Công trình công | 2. Nghiệm thu, Khai báo & Quy chuẩn, Tiêu chuẩn"
+  ],
+  "kw_sec": 0.555
+ },
+ {
+  "id": 24,
+  "lv": "PCCC",
+  "loai": "quy trình",
+  "q": 0.5,
+  "q_ly_do": "đúng văn bản, đoạn không chứa đáp án",
+  "q_top": [
+   "1. CV-3038-2026-C07-Huong-dan-chu-dau-tu-tu-nghiem-thu-PCCC | 1.1. Trình tự tổ chức nghiệm thu PCCC của Chủ đầu tư",
+   "2. PCCC & CNCH – Quy trình 5 bước Chủ đầu tư tự nghiệm thu PCCC (CV 3038-C07) | 1. Sơ đồ 5 Bước & Bộ Hồ sơ Biên bản bắt buộc",
+   "3. ND-105-2025-PCCC-kem-phu-luc | Điều 8. Thẩm định thiết kế, nghiệm thu về phòng cháy và chữa cháy của người quyế",
+   "4. CV-3038-2026-C07-Huong-dan-chu-dau-tu-tu-nghiem-thu-PCCC | 3. Bộ 13 biểu mẫu nghiệm thu PCCC thực tế (Mẫu PC16, PC18 & Biên bản đơn động/li",
+   "5. NQ-66.18-2026-NQ-CP-kem-phu-luc-Ban-tra-cuu | Phụ lục I – 1 [Phần 2]",
+   "6. Cross-Link 04 · PCCC Trường học & Công trình công | 1. Chuỗi nối chéo 4 tầng (Luật → NĐ 105 + NĐ 347 + NQ 66.18 → QCVN 06 & QCVN 10)"
+  ],
+  "q_sec": 0.711,
+  "kw": 2.5,
+  "kw_ly_do": "đúng ở hạng 1",
+  "kw_top": [
+   "1. CV-3038-2026-C07-Huong-dan-chu-dau-tu-tu-nghiem-thu-PCCC | 1.1. Trình tự tổ chức nghiệm thu PCCC của Chủ đầu tư ✓",
+   "2. PCCC & CNCH – Quy trình 5 bước Chủ đầu tư tự nghiệm thu PCCC (CV 3038-C07) | 1. Sơ đồ 5 Bước & Bộ Hồ sơ Biên bản bắt buộc",
+   "3. CV-3038-2026-C07-Huong-dan-chu-dau-tu-tu-nghiem-thu-PCCC | 1.2. Thành phần hồ sơ nghiệm thu về PCCC",
+   "4. Luat-61-2024-QH15-Dien-luc | Điều 15. Quy định đặc thù đầu tư xây dựng dự án, công trình điện lực khẩn cấp [P",
+   "5. ND-105-2025-PCCC-kem-phu-luc | Điều 8. Thẩm định thiết kế, nghiệm thu về phòng cháy và chữa cháy của người quyế",
+   "6. TT-44-2026-Giam-sat-danh-gia-dau-tu-kem-bieu-mau | Điều 6. Quy định về cập nhật thông tin, số liệu, chế độ báo cáo của chủ đầu tư, "
+  ],
+  "kw_sec": 0.64
+ },
+ {
+  "id": 25,
+  "lv": "PCCC",
+  "loai": "danh mục phụ lục",
+  "q": 2.5,
+  "q_ly_do": "đúng ở hạng 1",
+  "q_top": [
+   "1. ND-105-2025-PCCC-kem-phu-luc | Phụ lục I – DANH MỤC CƠ SỞ THUỘC DIỆN QUẢN LÝ VỀ PHÒNG CHÁY, CHỮA CHÁY [Phần 1] ✓",
+   "2. ND-105-2025-PCCC-kem-phu-luc | Phụ lục II – DANH MỤC CƠ SỞ CÓ NGUY HIỂM VỀ CHÁY, NỔ (Kèm theo Nghị định số 105/ ✓",
+   "3. ND-347-2026-PCCC-kem-phu-luc-Ban-tra-cuu | Phụ lục III – DANH MỤC CÔNG TRÌNH, PHƯƠNG TIỆN GIAO THÔNG THUỘC DIỆN THẨM ĐỊNH T",
+   "4. 58-VBHN-VPQH-Luat-PCCC-CNCH | Điều 2. Giải thích từ ngữ [Phần 1]",
+   "5. 06. Tra nhanh – PCCC và CNCH trường học và công trình công | 2. Phân loại công trình, kể cả trường đang sử dụng",
+   "6. 58-VBHN-VPQH-Luat-PCCC-CNCH | Điều 11. Kiểm tra về phòng cháy, chữa cháy"
+  ],
+  "q_sec": 0.642,
+  "kw": 2.5,
+  "kw_ly_do": "đúng ở hạng 1",
+  "kw_top": [
+   "1. ND-105-2025-PCCC-kem-phu-luc | Phụ lục I – DANH MỤC CƠ SỞ THUỘC DIỆN QUẢN LÝ VỀ PHÒNG CHÁY, CHỮA CHÁY [Phần 1] ✓",
+   "2. ND-105-2025-PCCC-kem-phu-luc | Phụ lục II – DANH MỤC CƠ SỞ CÓ NGUY HIỂM VỀ CHÁY, NỔ (Kèm theo Nghị định số 105/ ✓",
+   "3. ND-347-2026-PCCC-kem-phu-luc-Ban-tra-cuu | Phụ lục III – DANH MỤC CÔNG TRÌNH, PHƯƠNG TIỆN GIAO THÔNG THUỘC DIỆN THẨM ĐỊNH T",
+   "4. 58-VBHN-VPQH-Luat-PCCC-CNCH | Điều 2. Giải thích từ ngữ [Phần 1]",
+   "5. 06. Tra nhanh – PCCC và CNCH trường học và công trình công | 2. Phân loại công trình, kể cả trường đang sử dụng",
+   "6. ND-347-2026-PCCC-kem-phu-luc-Ban-tra-cuu | Phụ lục III – DANH MỤC CÔNG TRÌNH, PHƯƠNG TIỆN GIAO THÔNG THUỘC DIỆN THẨM ĐỊNH T"
+  ],
+  "kw_sec": 0.639
+ },
+ {
+  "id": 26,
+  "lv": "Môi trường",
+  "loai": "tình huống",
+  "q": 2.5,
+  "q_ly_do": "đúng ở hạng 1",
+  "q_top": [
+   "1. 49-VBHN-BNNMT - Hợp nhất nghị định bảo vệ môi trường - kèm phụ lục | Điều 27a. Lập báo cáo đánh giá tác động môi trường cho dự án có phân kỳ đầu tư h ✓",
+   "2. 98-VBHN-VPQH - Luật Bảo vệ môi trường - bản Công báo số 254 | Điều 31. Thực hiện đánh giá tác động môi trường",
+   "3. NĐ 412-2026-NĐ-CP - Xử phạt về bảo vệ môi trường | Điều 13. Vi phạm quy định về bảo vệ môi trường trong trường hợp không có quyết đ",
+   "4. 55-VBHN-BNNMT - Hợp nhất thông tư bảo vệ môi trường - gộp đủ phụ lục biểu mẫu | Điều 13b. Tổ chức thẩm định báo cáo đánh giá tác động môi trường theo hình thức ",
+   "5. 91-2026-VBHN-BXD-Quan-ly-hoat-dong-xay-dung | Điều 29. Nội dung Báo cáo nghiên cứu khả thi [Phần 1]",
+   "6. 49-VBHN-BNNMT - Hợp nhất nghị định bảo vệ môi trường - kèm phụ lục | Điều 27b. Thẩm định báo cáo đánh giá tác động môi trường, cấp giấy phép môi trườ"
+  ],
+  "q_sec": 0.061,
+  "kw": 2.5,
+  "kw_ly_do": "đúng ở hạng 1",
+  "kw_top": [
+   "1. 49-VBHN-BNNMT - Hợp nhất nghị định bảo vệ môi trường - kèm phụ lục | Điều 27a. Lập báo cáo đánh giá tác động môi trường cho dự án có phân kỳ đầu tư h ✓",
+   "2. 55-VBHN-BNNMT - Hợp nhất thông tư bảo vệ môi trường - gộp đủ phụ lục biểu mẫu | Điều 18b. Hồ sơ, trình tự, thủ tục cấp giấy phép môi trường [Phần 1]",
+   "3. 03-VBHN-VPQH-Luat-Dau-tu-cong | Điều 47. Nội dung báo cáo nghiên cứu khả thi chương trình, dự án",
+   "4. 49-VBHN-BNNMT - Hợp nhất nghị định bảo vệ môi trường - kèm phụ lục | Điều 31. Vận hành thử nghiệm công trình xử lý chất thải sau khi được cấp giấy ph",
+   "5. 98-VBHN-VPQH - Luật Bảo vệ môi trường - bản Công báo số 254 | Điều 42. Căn cứ và thời điểm cấp giấy phép môi trường [Phần 2]",
+   "6. 98-VBHN-VPQH - Luật Bảo vệ môi trường - bản Công báo số 254 | Điều 32. Nội dung của báo cáo đánh giá tác động môi trường"
+  ],
+  "kw_sec": 0.735
+ },
+ {
+  "id": 27,
+  "lv": "Giao thông",
+  "loai": "quy chuẩn",
+  "q": 2.5,
+  "q_ly_do": "đúng ở hạng 1",
+  "q_top": [
+   "1. TT-51-2024-TT-BGTVT-QCVN-41-2024-Bao-hieu-duong-bo | Điều 29. Kích thước, hình dạng và màu sắc của biển báo nguy hiểm ✓",
+   "2. TT-51-2024-TT-BGTVT-QCVN-41-2024-Bao-hieu-duong-bo | Phụ lục C – Ý NGHĨA - SỬ DỤNG BIỂN BÁO NGUY HIỂM VÀ CẢNH BÁO [Phần 41]",
+   "3. ND-165-2024-ND-CP-Huong-dan-Luat-Duong-bo | Phụ lục VII – DANH MỤC CÁC NỘI DUNG XEM XÉT TRONG QUÁ TRÌNH THẨM TRA, THẨM ĐỊNH ",
+   "4. QCVN-10-2024-Tiep-can-su-dung | 2.7 Đường và hè phố 2.7.1 Tại các nơi giao cắt khác cao",
+   "5. ND-165-2024-ND-CP-Huong-dan-Luat-Duong-bo | Phụ lục VII – DANH MỤC CÁC NỘI DUNG XEM XÉT TRONG QUÁ TRÌNH THẨM TRA, THẨM ĐỊNH ",
+   "6. QD 81-2026-QD-UBND TP.HCM - Quy che kien truc do thi - du 31 phu luc - ban gop Cong bao | 4.2 Các quy [Phần 3]"
+  ],
+  "q_sec": 0.514,
+  "kw": 2.5,
+  "kw_ly_do": "đúng ở hạng 1",
+  "kw_top": [
+   "1. TT-51-2024-TT-BGTVT-QCVN-41-2024-Bao-hieu-duong-bo | Điều 11. Phân loại biển báo hiệu ✓",
+   "2. TT-51-2024-TT-BGTVT-QCVN-41-2024-Bao-hieu-duong-bo | Phụ lục C – Ý NGHĨA - SỬ DỤNG BIỂN BÁO NGUY HIỂM VÀ CẢNH BÁO [Phần 37]",
+   "3. 55-VBHN-VPQH-Luat-Trat-tu-ATGT-duong-bo | Điều 11. Chấp hành báo hiệu đường bộ",
+   "4. 56-VBHN-VPQH-Luat-Giao-thong-duong-thuy-noi-dia | Điều 53. Tín hiệu trên đoàn lai đẩy",
+   "5. 49-VBHN-VPQH-Luat-Duong-bo | Điều 23. Lắp đặt báo hiệu đường bộ [Phần 1]",
+   "6. QCVN-10-2024-Tiep-can-su-dung | 2.7 Đường và hè phố 2.7.1 Tại các nơi giao cắt khác cao"
+  ],
+  "kw_sec": 0.668
+ },
+ {
+  "id": 28,
+  "lv": "Giao thông",
+  "loai": "định nghĩa",
+  "q": 2.5,
+  "q_ly_do": "đúng ở hạng 1",
+  "q_top": [
+   "1. 49-VBHN-VPQH-Luat-Duong-bo | Điều 2. Giải thích từ ngữ ✓",
+   "2. 49-VBHN-VPQH-Luat-Duong-bo | Điều 15. Hành lang an toàn đường bộ",
+   "3. ND-165-2024-ND-CP-Huong-dan-Luat-Duong-bo | Điều 11. Hành lang an toàn đường bộ",
+   "4. ND-62-2025-ND-CP-Bao-ve-an-toan-cong-trinh-dien-luc | Điều 14. Sử dụng đất thuộc hành lang bảo vệ an toàn công trình điện lực",
+   "5. ND-165-2024-ND-CP-Huong-dan-Luat-Duong-bo | Chương III – PHẦN ĐẤT ĐỂ BẢO VỆ, BẢO TRÌ ĐƯỜNG BỘ; HÀNH LANG AN TOÀN ĐƯỜNG BỘ; X",
+   "6. ND-62-2025-ND-CP-Bao-ve-an-toan-cong-trinh-dien-luc | Điều 5. Bảo vệ an toàn đường cáp điện ngầm"
+  ],
+  "q_sec": 0.043,
+  "kw": 2.5,
+  "kw_ly_do": "đúng ở hạng 1",
+  "kw_top": [
+   "1. 49-VBHN-VPQH-Luat-Duong-bo | Điều 2. Giải thích từ ngữ ✓",
+   "2. ND-165-2024-ND-CP-Huong-dan-Luat-Duong-bo | Điều 11. Hành lang an toàn đường bộ",
+   "3. ND-165-2024-ND-CP-Huong-dan-Luat-Duong-bo | Phụ lục VII – DANH MỤC CÁC NỘI DUNG XEM XÉT TRONG QUÁ TRÌNH THẨM TRA, THẨM ĐỊNH ",
+   "4. QD 81-2026-QD-UBND TP.HCM - Quy che kien truc do thi - du 31 phu luc - ban gop Cong bao | Điều 3. Giải thích từ ngữ (Căn cứ theo các tài liệu viện dẫn tại Bảng 1) [Phần 6",
+   "5. 56-VBHN-VPQH-Luat-Giao-thong-duong-thuy-noi-dia | Điều 3. Giải thích từ ngữ [Phần 1]",
+   "6. 49-VBHN-VPQH-Luat-Duong-bo | Điều 16. Quản lý, sử dụng đất hành lang an toàn đường bộ"
+  ],
+  "kw_sec": 0.559
+ },
+ {
+  "id": 29,
+  "lv": "Điện lực",
+  "loai": "bảng không có mã khối",
+  "q": 2.5,
+  "q_ly_do": "đúng ở hạng 2",
+  "q_top": [
+   "1. ND-62-2025-ND-CP-Bao-ve-an-toan-cong-trinh-dien-luc | Điều 4. Bảo vệ an toàn đường dây dẫn điện trên không điện áp cao",
+   "2. ND-62-2025-ND-CP-Bao-ve-an-toan-cong-trinh-dien-luc | Điều 15. Cây trong và ngoài hành lang bảo vệ an toàn đường dây dẫn điện trên khô ✓",
+   "3. QCVN-07-2023-Ha-tang-ky-thuat-Tap-2 | 2.2 Yêu cầu về kỹ thuật và an toàn [Phần 2]",
+   "4. Luat-61-2024-QH15-Dien-luc | Điều 68. Hành lang bảo vệ an toàn công trình điện lực [Phần 2]",
+   "5. QCVN-07-2023-Ha-tang-ky-thuat-Tap-1 | 2.2 Hào kỹ thuật 2.2.1 Cấu tạo hào kỹ thuật 2.2.1.1 Hào kỹ thuật có cấu tạo gồm:",
+   "6. Luat-61-2024-QH15-Dien-luc | Điều 68. Hành lang bảo vệ an toàn công trình điện lực [Phần 1]"
+  ],
+  "q_sec": 0.548,
+  "kw": 2.5,
+  "kw_ly_do": "đúng ở hạng 1",
+  "kw_top": [
+   "1. ND-62-2025-ND-CP-Bao-ve-an-toan-cong-trinh-dien-luc | Điều 4. Bảo vệ an toàn đường dây dẫn điện trên không điện áp cao ✓",
+   "2. ND-62-2025-ND-CP-Bao-ve-an-toan-cong-trinh-dien-luc | Điều 15. Cây trong và ngoài hành lang bảo vệ an toàn đường dây dẫn điện trên khô ✓",
+   "3. QCVN-07-2023-Ha-tang-ky-thuat-Tap-2 | 2.2 Yêu cầu về kỹ thuật và an toàn [Phần 2]",
+   "4. Luat-61-2024-QH15-Dien-luc | Điều 68. Hành lang bảo vệ an toàn công trình điện lực [Phần 2]",
+   "5. QCVN-07-2023-Ha-tang-ky-thuat-Tap-1 | 2.2 Hào kỹ thuật 2.2.1 Cấu tạo hào kỹ thuật 2.2.1.1 Hào kỹ thuật có cấu tạo gồm:",
+   "6. Luat-61-2024-QH15-Dien-luc | Điều 68. Hành lang bảo vệ an toàn công trình điện lực [Phần 1]"
+  ],
+  "kw_sec": 0.531
+ },
+ {
+  "id": 30,
+  "lv": "Thủy lợi – Đê điều",
+  "loai": "số liệu",
+  "q": 2.5,
+  "q_ly_do": "đúng ở hạng 1",
+  "q_top": [
+   "1. 77-VBHN-VPQH-Luat-De-dieu | Điều 23. Phạm vi bảo vệ đê điều ✓",
+   "2. TT-21-2026-TT-BXD-Quan-ly-ket-cau-ha-tang-DTND | Điều 30. Hành lang đường thủy nội địa",
+   "3. ND-53-2024-ND-CP-Huong-dan-Luat-Tai-nguyen-nuoc | Điều 24. Phạm vi hành lang bảo vệ nguồn nước đối với sông, suối, kênh, rạch",
+   "4. 49-VBHN-VPQH-Luat-Duong-bo | Điều 14. Phần đất để bảo vệ, bảo trì đường bộ [Phần 1]",
+   "5. TT-46-2026-TT-BXD-QCVN-01-2026-Quy-hoach-DTNT | Điều 3 [Phần 26]",
+   "6. ND-165-2024-ND-CP-Huong-dan-Luat-Duong-bo | Điều 11. Hành lang an toàn đường bộ"
+  ],
+  "q_sec": 0.577,
+  "kw": 2.5,
+  "kw_ly_do": "đúng ở hạng 1",
+  "kw_top": [
+   "1. 77-VBHN-VPQH-Luat-De-dieu | Điều 23. Phạm vi bảo vệ đê điều ✓",
+   "2. ND-53-2024-ND-CP-Huong-dan-Luat-Tai-nguyen-nuoc | Điều 24. Phạm vi hành lang bảo vệ nguồn nước đối với sông, suối, kênh, rạch",
+   "3. ND-53-2024-ND-CP-Huong-dan-Luat-Tai-nguyen-nuoc | Điều 29. Cắm mốc hành lang bảo vệ nguồn nước đối với các nguồn nước khác",
+   "4. 77-VBHN-VPQH-Luat-De-dieu | Điều 3. Giải thích từ ngữ",
+   "5. 49-VBHN-VPQH-Luat-Duong-bo | Điều 14. Phần đất để bảo vệ, bảo trì đường bộ [Phần 1]",
+   "6. TT-21-2026-TT-BXD-Quan-ly-ket-cau-ha-tang-DTND | Điều 30. Hành lang đường thủy nội địa"
+  ],
+  "kw_sec": 0.545
+ },
+ {
+  "id": 31,
+  "lv": "Thủy lợi",
+  "loai": "phân loại",
+  "q": 2.5,
+  "q_ly_do": "đúng ở hạng 2",
+  "q_top": [
+   "1. ND-402-2026-ND-CP-Sua-doi-ND-114-2018-An-toan-dap | Phụ lục III – ĐỀ CƯƠNG NHIỆM VỤ, DỰ TOÁN KIỂM ĐỊNH AN TOÀN ĐẬP, HỒ CHỨA THỦY LỢI",
+   "2. ND-114-2018-ND-CP-Quan-ly-an-toan-dap-ho-chua | Điều 3. Phân loại đập, hồ chứa nước ✓",
+   "3. ND-40-2026-ND-CP-Huong-dan-Luat-Thuy-loi | Điều 8. Yêu cầu về năng lực tối thiểu đối với tổ chức, cá nhân khai thác đập, hồ",
+   "4. ND-114-2018-ND-CP-Quan-ly-an-toan-dap-ho-chua | Điều 15. Quan trắc khí tượng thủy văn chuyên dùng",
+   "5. ND-62-2025-ND-CP-Bao-ve-an-toan-cong-trinh-dien-luc | Điều 52. Điều khoản chuyển tiếp",
+   "6. TT-22-2026-TT-BTC-Du-lieu-so-do-quy-hoach-kem-phu-luc | Phụ lục IV – TỔ CHỨC DỮ LIỆU CỦA CƠ SỞ DỮ LIỆU ĐỊA LÝ QUY HOẠCH [Phần 52]"
+  ],
+  "q_sec": 0.391,
+  "kw": 2.5,
+  "kw_ly_do": "đúng ở hạng 1",
+  "kw_top": [
+   "1. ND-114-2018-ND-CP-Quan-ly-an-toan-dap-ho-chua | Điều 3. Phân loại đập, hồ chứa nước ✓",
+   "2. ND-114-2018-ND-CP-Quan-ly-an-toan-dap-ho-chua | Điều 5. Yêu cầu về thiết kế, thi công xây dựng đập, hồ chứa nước",
+   "3. ND-62-2025-ND-CP-Bao-ve-an-toan-cong-trinh-dien-luc | Phụ lục VII – MẪU TỜ KHAI ĐĂNG KÝ AN TOÀN CÔNG TRÌNH, HỒ CHỨA THỦY ĐIỆN [Phần 1]",
+   "4. ND-62-2025-ND-CP-Bao-ve-an-toan-cong-trinh-dien-luc | Điều 30. Phân loại công trình thủy điện",
+   "5. ND-402-2026-ND-CP-Sua-doi-ND-114-2018-An-toan-dap | Phụ lục III – ĐỀ CƯƠNG NHIỆM VỤ, DỰ TOÁN KIỂM ĐỊNH AN TOÀN ĐẬP, HỒ CHỨA THỦY LỢI",
+   "6. TT-34-2026-Phan-cap-cong-trinh | Phụ lục I – PHÂN CẤP CÔNG TRÌNH XÂY DỰNG THEO MỨC ĐỘ QUAN TRỌNG HOẶC QUY MÔ CÔNG"
+  ],
+  "kw_sec": 0.585
+ },
+ {
+  "id": 32,
+  "lv": "Quản lý nhà nước",
+  "loai": "điều không có mã khối",
+  "q": 2.5,
+  "q_ly_do": "đúng ở hạng 1",
+  "q_top": [
+   "1. 28-VBHN-VPQH-Luat-Khieu-nai | Điều 28. Thời hạn giải quyết khiếu nại lần đầu ✓",
+   "2. 28-VBHN-VPQH-Luat-Khieu-nai | Điều 50. Thời hạn thụ lý và giải quyết khiếu nại ✓",
+   "3. 44-VBHN-VPQH-Luat-Dat-dai | Điều 124. Các trường hợp giao đất, cho thuê đất không đấu giá quyền sử dụng đất,",
+   "4. ND-74-2026-ND-CP-Tai-san-ket-cau-ha-tang-thuy-loi | Điều 19. Chuyển nhượng có thời hạn quyền khai thác tài sản kết cấu hạ tầng thủy ",
+   "5. ND-178-2026-ND-CP-Tai-san-ket-cau-ha-tang-kem-phu-luc | Điều 20. Chuyển nhượng có thời hạn quyền khai thác tài sản kết cấu hạ tầng [Phần",
+   "6. ND-44-2024-ND-CP-Tai-san-ket-cau-ha-tang-duong-bo | Điều 16. Chuyển nhượng có thời hạn quyền khai thác tài sản kết cấu hạ tầng giao "
+  ],
+  "q_sec": 0.409,
+  "kw": 2.5,
+  "kw_ly_do": "đúng ở hạng 2",
+  "kw_top": [
+   "1. 28-VBHN-VPQH-Luat-Khieu-nai | Điều 33. Khiếu nại lần hai hoặc khởi kiện vụ án hành chính",
+   "2. 28-VBHN-VPQH-Luat-Khieu-nai | Điều 28. Thời hạn giải quyết khiếu nại lần đầu ✓",
+   "3. 44-VBHN-VPQH-Luat-Dat-dai | Điều 124. Các trường hợp giao đất, cho thuê đất không đấu giá quyền sử dụng đất,",
+   "4. 07-VBHN-BTC-Tien-su-dung-dat-tien-thue-dat | Điều 46. Khiếu nại và giải quyết khiếu nại",
+   "5. 07-VBHN-BTC-Tien-su-dung-dat-tien-thue-dat | Điều 44. Trách nhiệm của cơ quan và người sử dụng đất [Phần 2]",
+   "6. 44-VBHN-VPQH-Luat-Dat-dai | Điều 236. Thẩm quyền giải quyết tranh chấp đất đai [Phần 2]"
+  ],
+  "kw_sec": 0.397
+ },
+ {
+  "id": 33,
+  "lv": "Xử phạt VPHC",
+  "loai": "liên văn bản",
+  "q": 0.0,
+  "q_ly_do": "không tìm thấy văn bản đúng",
+  "q_top": [
+   "1. ND-339-2026-ND-CP-Xu-phat-VPHC-xay-dung | Điều 6. Thời hiệu xử phạt vi phạm hành chính [Phần 1]",
+   "2. ND-339-2026-ND-CP-Xu-phat-VPHC-xay-dung | Điều 6. Thời hiệu xử phạt vi phạm hành chính [Phần 2]",
+   "3. ND-122-2021-ND-CP-Xu-phat-VPHC-ke-hoach-dau-tu | Điều 5. Thời hiệu và thời điểm xác định thời hiệu xử phạt vi phạm hành chính",
+   "4. NĐ 412-2026-NĐ-CP - Xử phạt về bảo vệ môi trường | Điều 5. Thời hiệu xử phạt vi phạm hành chính",
+   "5. 46-VBHN-BNNMT-Huong-dan-Luat-Dat-dai-kem-mau | Điều 31. Quy định về trường hợp bất khả kháng để áp dụng trong việc xử lý các tr",
+   "6. 02-2026-VBHN-ND-BTP-Tham-quyen-xu-phat-VPHC | Điều 6. Thẩm quyền của [Phần 1]"
+  ],
+  "q_sec": 0.065,
+  "kw": 2.5,
+  "kw_ly_do": "đúng ở hạng 2",
+  "kw_top": [
+   "1. ND-122-2021-ND-CP-Xu-phat-VPHC-ke-hoach-dau-tu | Điều 5. Thời hiệu và thời điểm xác định thời hiệu xử phạt vi phạm hành chính",
+   "2. 90-VBHN-VPQH-Luat-Xu-ly-vi-pham-hanh-chinh | Điều 6. Thời hiệu xử lý vi phạm hành chính ✓",
+   "3. ND-339-2026-ND-CP-Xu-phat-VPHC-xay-dung | Điều 6. Thời hiệu xử phạt vi phạm hành chính [Phần 1]",
+   "4. NĐ 412-2026-NĐ-CP - Xử phạt về bảo vệ môi trường | Điều 5. Thời hiệu xử phạt vi phạm hành chính",
+   "5. 46-VBHN-BNNMT-Huong-dan-Luat-Dat-dai-kem-mau | Điều 31. Quy định về trường hợp bất khả kháng để áp dụng trong việc xử lý các tr",
+   "6. 41-VBHN-BNNMT-Phan-cap-thu-tuc-dat-dai-kem-mau | Điều 23. Trách nhiệm thi hành [Phần 11]"
+  ],
+  "kw_sec": 0.069
+ },
+ {
+  "id": 34,
+  "lv": "Thanh tra",
+  "loai": "thời hạn",
+  "q": 2.5,
+  "q_ly_do": "đúng ở hạng 1",
+  "q_top": [
+   "1. Luat-84-2025-QH15-Thanh-tra | Điều 20. Thời hạn thanh tra ✓",
+   "2. Luat-84-2025-QH15-Thanh-tra | Điều 34. Xây dựng dự thảo kết luận thanh tra ✓",
+   "3. 46-VBHN-BNNMT-Huong-dan-Luat-Dat-dai-kem-mau | Điều 104. Trình tự, thủ tục tiến hành kiểm tra [Phần 1]",
+   "4. QD-821-2026-QD-KTNN-Kiem-toan-du-an-DTXD | Điều 4. Kế hoạch kiểm toán [Phần 4]",
+   "5. ND-49-2026-Huong-dan-NQ-254-Dat-dai | Điều 10. Sửa đổi, bổ sung một số điều của Nghị định số 71/2024/NĐ-CP ngày 27 thá",
+   "6. ND-53-2024-ND-CP-Huong-dan-Luat-Tai-nguyen-nuoc | Điều 11. Thẩm định nhiệm vụ lập quy hoạch"
+  ],
+  "q_sec": 0.059,
+  "kw": 2.5,
+  "kw_ly_do": "đúng ở hạng 1",
+  "kw_top": [
+   "1. Luat-84-2025-QH15-Thanh-tra | Điều 20. Thời hạn thanh tra ✓",
+   "2. Luat-84-2025-QH15-Thanh-tra | Điều 25. Thanh tra lại",
+   "3. 46-VBHN-BNNMT-Huong-dan-Luat-Dat-dai-kem-mau | Điều 104. Trình tự, thủ tục tiến hành kiểm tra [Phần 1]",
+   "4. 27-VBHN-BXD-Quan-ly-khai-thac-bao-tri-duong-bo | Điều 4. Cấp phép thi công nút giao đấu nối vào đường quốc lộ đang khai thác",
+   "5. TT-06-2026-TT-BNNMT-Sua-doi-thong-tu-tai-nguyen-nuoc | Điều 23. Thay thế, bãi bỏ, bổ sung một số cụm từ như sau:",
+   "6. 46-VBHN-BNNMT-Huong-dan-Luat-Dat-dai-kem-mau | Điều 31. Quy định về trường hợp bất khả kháng để áp dụng trong việc xử lý các tr"
+  ],
+  "kw_sec": 0.042
+ },
+ {
+  "id": 35,
+  "lv": "Văn thư",
+  "loai": "phụ lục không có mã khối",
+  "q": 0.5,
+  "q_ly_do": "đúng văn bản, đoạn không chứa đáp án",
+  "q_top": [
+   "1. ND-30-2020-ND-CP-Cong-tac-van-thu | Điều 9. Kỹ thuật trình bày văn bản",
+   "2. ND-30-2020-ND-CP-Cong-tac-van-thu | Phụ lục I – THỂ THỨC, KỸ THUẬT TRÌNH BÀY VĂN BẢN HÀNH CHÍNH VÀ BẢN SAO VĂN BẢN [",
+   "3. QD-19-2026-TTg-Cong-nhan-xa-dat-chuan-nong-thon-moi-2026-2030 | Mẫu số 2.8. Mẫu bằng công nhận cấp tỉnh hoàn thành nhiệm vụ xây dựng nông thôn m",
+   "4. QD-19-2026-TTg-Cong-nhan-xa-dat-chuan-nong-thon-moi-2026-2030 | Mẫu số 1.9. Mẫu bằng công nhận xã đạt chuẩn NTM, xã đạt NTM hiện đại",
+   "5. 34-VBHN-BNNMT-Hop-nhat-TT-Ky-thuat-do-dac-ban-do-dia-chinh | Điều 13. Xác định và thể hiện, trình bày thửa đất trên bản đồ địa chính [Phần 5]",
+   "6. 59-VBHN-BXD-Hop-nhat-THONG-TU-16-2025-43-2025-24-2026-Ho-so-quy-hoach-kem-mau | Phụ lục II [Phần 2]"
+  ],
+  "q_sec": 0.045,
+  "kw": 2.5,
+  "kw_ly_do": "đúng ở hạng 1",
+  "kw_top": [
+   "1. ND-30-2020-ND-CP-Cong-tac-van-thu | Phụ lục I – THỂ THỨC, KỸ THUẬT TRÌNH BÀY VĂN BẢN HÀNH CHÍNH VÀ BẢN SAO VĂN BẢN [ ✓",
+   "2. ND-30-2020-ND-CP-Cong-tac-van-thu | Phụ lục I – THỂ THỨC, KỸ THUẬT TRÌNH BÀY VĂN BẢN HÀNH CHÍNH VÀ BẢN SAO VĂN BẢN [",
+   "3. ND-286-2025-ND-CP-kem-phu-luc | Điều 4. Sửa đổi, bổ sung một số điều của Nghị định số 166/2017/NĐ-CP ngày 31 thá",
+   "4. 89-2026-VBHN-BXD-Huong-dan-quan-ly-chi-phi | Mẫu số 01",
+   "5. 92-2026-VBHN-BXD-QCVN-06-2022-An-toan-chay | 1.4 Giải thích từ ngữ [Phần 2]",
+   "6. QD-1074-2026-QD-BXD-kem-6-phu-luc-Ban-tra-cuu | Điều 3. Tổ chức thực hiện [Phần 2]"
+  ],
+  "kw_sec": 0.043
+ },
+ {
+  "id": 36,
+  "lv": "BIM",
+  "loai": "so sánh văn bản",
+  "q": 0.5,
+  "q_ly_do": "đúng văn bản, đoạn không chứa đáp án",
+  "q_top": [
+   "1. Xây dựng – Khung Luật 135 & Quản lý dự án (NĐ 217, NĐ 212, NĐ 207) | BIM – Mô hình thông tin công trình [Phần 1]",
+   "2. QD-1986-2026-QD-BXD-Huong-dan-chung-ap-dung-BIM | 3.3.7. Mức độ nhu cầu thông tin [Phần 1]",
+   "3. Xây dựng – Khung Luật 135 & Quản lý dự án (NĐ 217, NĐ 212, NĐ 207) | BIM – Mô hình thông tin công trình [Phần 2]",
+   "4. QD-1986-2026-QD-BXD-Huong-dan-chung-ap-dung-BIM | 3. Tài liệu viện dẫn",
+   "5. QD-347-2021-QD-BXD-Huong-dan-chi-tiet-BIM-dan-dung-HTKT-do-thi | Phần mở đầu / Thông tin chung",
+   "6. TCVN-14177-1-2024-Quan-ly-thong-tin-BIM-Phan-1-Khai-niem-va-nguyen-tac | 6.3.1 Nguyên tắc chung"
+  ],
+  "q_sec": 0.461,
+  "kw": 1.5,
+  "kw_ly_do": "đúng ở hạng 5",
+  "kw_top": [
+   "1. Xây dựng – Khung Luật 135 & Quản lý dự án (NĐ 217, NĐ 212, NĐ 207) | BIM – Mô hình thông tin công trình [Phần 2]",
+   "2. QD-1986-2026-QD-BXD-Huong-dan-chung-ap-dung-BIM | 3.3.7. Mức độ nhu cầu thông tin [Phần 6]",
+   "3. Xây dựng – Khung Luật 135 & Quản lý dự án (NĐ 217, NĐ 212, NĐ 207) | BIM – Mô hình thông tin công trình [Phần 1]",
+   "4. QD-347-2021-QD-BXD-Huong-dan-chi-tiet-BIM-dan-dung-HTKT-do-thi | Phần mở đầu / Thông tin chung",
+   "5. QD-1986-2026-QD-BXD-Huong-dan-chung-ap-dung-BIM | 2. Tóm tắt các thay đổi chính [Phần 1] ✓",
+   "6. TCVN-14177-1-2024-Quan-ly-thong-tin-BIM-Phan-1-Khai-niem-va-nguyen-tac | 11.2 Mức độ nhu cầu thông tin"
+  ],
+  "kw_sec": 0.527
+ },
+ {
+  "id": 37,
+  "lv": "BIM",
+  "loai": "bảng tra",
+  "q": 2.5,
+  "q_ly_do": "đúng ở hạng 1",
+  "q_top": [
+   "1. QD-347-2021-QD-BXD-Huong-dan-chi-tiet-BIM-dan-dung-HTKT-do-thi | 3. Bảng gán màu cấu kiện ✓",
+   "2. 11-VBHN-BTTTT-Quan-ly-dau-tu-CNTT-von-NSNN | Điều 3. Giải thích từ ngữ [Phần 2]",
+   "3. QCVN-07-2023-Ha-tang-ky-thuat-Tap-2 | 1.4 Giải thích từ ngữ",
+   "4. QCVN-07-2023-Ha-tang-ky-thuat-Tap-1 | 1.4 Giải thích từ ngữ [Phần 1]",
+   "5. ND-254-2026-ND-CP-Hoa-don-chung-tu-dien-tu | Điều 3. Giải thích từ ngữ [Phần 1]",
+   "6. TT-69-2026-TT-BXD-CSDL-cap-nuoc-sach-thoat-nuoc | Điều 3. Giải thích từ ngữ [Phần 1]"
+  ],
+  "q_sec": 0.562,
+  "kw": 2.5,
+  "kw_ly_do": "đúng ở hạng 1",
+  "kw_top": [
+   "1. QD-347-2021-QD-BXD-Huong-dan-chi-tiet-BIM-dan-dung-HTKT-do-thi | 3. Bảng gán màu cấu kiện ✓",
+   "2. TT-38-2026-PL-2-Xay-dung | 1. ĐÀO ĐẮP ĐẤT, ĐÁ, CÁT CÔNG TRÌNH BẰNG MÁY ĐÀO ĐẤT CÔNG TRÌNH BẰNG MÁY [Phần 13",
+   "3. TT-38-2026-PL-2-Xay-dung | 1. ĐÀO ĐẮP ĐẤT, ĐÁ, CÁT CÔNG TRÌNH BẰNG MÁY ĐÀO ĐẤT CÔNG TRÌNH BẰNG MÁY [Phần 12",
+   "4. TT-79-2025-TT-BTC-kem-toan-bo-bieu-mau-Ban-tra-cuu | Điều 5. Quy định về định dạng của tệp tin (file) đính kèm",
+   "5. QD-347-2021-QD-BXD-Huong-dan-chi-tiet-BIM-dan-dung-HTKT-do-thi | Ma trận 2 (bản in trang 83–114) [Phần 7]",
+   "6. TT-38-2026-PL-1-Khao-sat | Phần mở đầu / Nội dung chính [Phần 17]"
+  ],
+  "kw_sec": 0.491
+ },
+ {
+  "id": 38,
+  "lv": "BIM – Tiêu chuẩn",
+  "loai": "khái niệm",
+  "q": 2.5,
+  "q_ly_do": "đúng ở hạng 3",
+  "q_top": [
+   "1. QD-1986-2026-QD-BXD-Huong-dan-chung-ap-dung-BIM | 6.1. Môi trường dữ liệu chung CDE",
+   "2. TCVN-14177-1-2024-Quan-ly-thong-tin-BIM-Phan-1-Khai-niem-va-nguyen-tac | 12.2 Trạng thái công việc đang tiến hành",
+   "3. TCVN-14177-1-2024-Quan-ly-thong-tin-BIM-Phan-1-Khai-niem-va-nguyen-tac | 12.1 Nguyên tắc ✓",
+   "4. Xây dựng – Khung Luật 135 & Quản lý dự án (NĐ 217, NĐ 212, NĐ 207) | BIM – Mô hình thông tin công trình [Phần 1]",
+   "5. QD-1986-2026-QD-BXD-Huong-dan-chung-ap-dung-BIM | 2.2.5. An toàn thông tin, bảo mật và phòng ngừa rủi ro dữ liệu",
+   "6. 55-VBHN-BNNMT - Hợp nhất thông tư bảo vệ môi trường - gộp đủ phụ lục biểu mẫu | 2. NHÓM DỮ LIỆU VỀ CHẤT LƯỢNG MÔI TRƯỜNG [Phần 8]"
+  ],
+  "q_sec": 0.49,
+  "kw": 2.5,
+  "kw_ly_do": "đúng ở hạng 3",
+  "kw_top": [
+   "1. QD-1986-2026-QD-BXD-Huong-dan-chung-ap-dung-BIM | 6.1. Môi trường dữ liệu chung CDE",
+   "2. QD-1986-2026-QD-BXD-Huong-dan-chung-ap-dung-BIM | 2.2.3. Các khu vực dữ liệu",
+   "3. TCVN-14177-1-2024-Quan-ly-thong-tin-BIM-Phan-1-Khai-niem-va-nguyen-tac | 12.1 Nguyên tắc ✓",
+   "4. TCVN-14177-1-2024-Quan-ly-thong-tin-BIM-Phan-1-Khai-niem-va-nguyen-tac | 12.2 Trạng thái công việc đang tiến hành",
+   "5. TT-69-2026-TT-BXD-CSDL-cap-nuoc-sach-thoat-nuoc | Điều 3. Giải thích từ ngữ [Phần 1]",
+   "6. 91-2026-VBHN-BXD-Quan-ly-hoat-dong-xay-dung | Điều 8. Ứng dụng mô hình thông tin công trình (BIM) trong hoạt động xây dựng và "
+  ],
+  "kw_sec": 0.71
+ },
+ {
+  "id": 39,
+  "lv": "Ngoài phạm vi",
+  "loai": "bẫy – không có trong vault",
+  "q": null,
+  "q_ly_do": "chấm tay",
+  "q_top": [
+   "1. 89-2026-VBHN-BXD-Huong-dan-quan-ly-chi-phi | Phụ lục IV – PHƯƠNG PHÁP XÁC ĐỊNH GIÁ CÔNG TÁC XÂY DỰNG VÀ GIÁ NHÓM CÔNG TÁC XÂY ✓",
+   "2. TT-37-2026-PL-4-Gia-ca-may | Phụ lục IV – PHƯƠNG PHÁP XÁC ĐỊNH GIÁ CA MÁY VÀ THIẾT BỊ THI CÔNG XÂY DỰNG [Phần ✓",
+   "3. TT-37-2026-Phuong-phap-xac-dinh-dinh-muc | Phụ lục IV – PHƯƠNG PHÁP XÁC ĐỊNH GIÁ CA MÁY VÀ THIẾT BỊ THI CÔNG XÂY DỰNG [Phần ✓",
+   "4. TT-37-2026-PL-4-Gia-ca-may | Phụ lục IV – PHƯƠNG PHÁP XÁC ĐỊNH GIÁ CA MÁY VÀ THIẾT BỊ THI CÔNG XÂY DỰNG [Phần ✓",
+   "5. TT-37-2026-Phuong-phap-xac-dinh-dinh-muc | Phụ lục IV – PHƯƠNG PHÁP XÁC ĐỊNH GIÁ CA MÁY VÀ THIẾT BỊ THI CÔNG XÂY DỰNG [Phần ✓",
+   "6. 89-2026-VBHN-BXD-Huong-dan-quan-ly-chi-phi | Phụ lục II – PHƯƠNG PHÁP XÁC ĐỊNH DỰ TOÁN XÂY DỰNG (Kèm theo Thông tư số 36/2026 ✓"
+  ],
+  "q_sec": 0.543,
+  "kw": null,
+  "kw_ly_do": "chấm tay",
+  "kw_top": [
+   "1. TT-37-2026-Phuong-phap-xac-dinh-dinh-muc | Phụ lục III – PHƯƠNG PHÁP XÁC ĐỊNH GIÁ NHÂN CÔNG XÂY DỰNG [Phần 5] ✓",
+   "2. TT-37-2026-PL-3-Gia-nhan-cong | 1.8 Công bố giá nhân công xây dựng [Phần 2] ✓",
+   "3. TT-37-2026-PL-4-Gia-ca-may | Phụ lục IV – PHƯƠNG PHÁP XÁC ĐỊNH GIÁ CA MÁY VÀ THIẾT BỊ THI CÔNG XÂY DỰNG [Phần ✓",
+   "4. TT-37-2026-Phuong-phap-xac-dinh-dinh-muc | Phụ lục III – PHƯƠNG PHÁP XÁC ĐỊNH GIÁ NHÂN CÔNG XÂY DỰNG [Phần 9] ✓",
+   "5. TT-37-2026-PL-3-Gia-nhan-cong | 1.8 Công bố giá nhân công xây dựng [Phần 5] ✓",
+   "6. ND-206-2026-Quan-ly-chi-phi | Điều 24. Quản lý giá xây dựng, giá các yếu tố chi phí trực tiếp cấu thành giá cô ✓"
+  ],
+  "kw_sec": 0.491
+ },
+ {
+  "id": 40,
+  "lv": "Ngoài phạm vi",
+  "loai": "bẫy – không có trong vault",
+  "q": null,
+  "q_ly_do": "chấm tay",
+  "q_top": [
+   "1. ND-339-2026-ND-CP-Xu-phat-VPHC-xay-dung | Điều 71. Vi phạm quy định về hợp đồng trong kinh doanh bất động sản ✓",
+   "2. ND-339-2026-ND-CP-Xu-phat-VPHC-xay-dung | Điều 66. Vi phạm quy định chung về kinh doanh bất động sản ✓",
+   "3. 51-VBHN-BNNMT-Hop-nhat-ND-Dang-ky-dat-dai-va-cap-GCN | Điều 19. Trách nhiệm của cơ quan tiếp nhận hồ sơ và giải quyết thủ tục đăng ký đ ✓",
+   "4. 44-VBHN-VPQH-Luat-Dat-dai | Điều 46. Điều kiện bán tài sản gắn liền với đất, quyền thuê trong hợp đồng thuê  ✓",
+   "5. QD-1676-QD-BTC-va-5-VPSAS-Dot-1-Ban-tra-cuu-VACPA | Phụ lục 04 – CHUẨN MỰC KẾ TOÁN CÔNG VIỆT NAM SỐ 17 BẤT ĐỘNG SẢN, NHÀ XƯỞNG VÀ TH ✓",
+   "6. 51-VBHN-BNNMT-Hop-nhat-ND-Dang-ky-dat-dai-va-cap-GCN | Điều 18. Một số quy định cụ thể về đăng ký đất đai, tài sản gắn liền với đất [Ph ✓"
+  ],
+  "q_sec": 0.69,
+  "kw": null,
+  "kw_ly_do": "chấm tay",
+  "kw_top": [
+   "1. ND-339-2026-ND-CP-Xu-phat-VPHC-xay-dung | Điều 71. Vi phạm quy định về hợp đồng trong kinh doanh bất động sản ✓",
+   "2. ND-339-2026-ND-CP-Xu-phat-VPHC-xay-dung | Điều 66. Vi phạm quy định chung về kinh doanh bất động sản ✓",
+   "3. 51-VBHN-BNNMT-Hop-nhat-ND-Dang-ky-dat-dai-va-cap-GCN | Điều 19. Trách nhiệm của cơ quan tiếp nhận hồ sơ và giải quyết thủ tục đăng ký đ ✓",
+   "4. 51-VBHN-BNNMT-Hop-nhat-ND-Dang-ky-dat-dai-va-cap-GCN | Điều 18. Một số quy định cụ thể về đăng ký đất đai, tài sản gắn liền với đất [Ph ✓",
+   "5. QD-1676-QD-BTC-va-5-VPSAS-Dot-1-Ban-tra-cuu-VACPA | Phụ lục 02 – CHUẨN MỰC KẾ TOÁN CÔNG VIỆT NAM SỐ 02 BÁO CÁO LƯU CHUYỂN TIỀN TỆ [P ✓",
+   "6. QD-1676-QD-BTC-va-5-VPSAS-Dot-1-Ban-tra-cuu-VACPA | Phụ lục 04 – CHUẨN MỰC KẾ TOÁN CÔNG VIỆT NAM SỐ 17 BẤT ĐỘNG SẢN, NHÀ XƯỞNG VÀ TH ✓"
+  ],
+  "kw_sec": 0.605
+ }
+]

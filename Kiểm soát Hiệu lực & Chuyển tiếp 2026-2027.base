@@ -1,0 +1,67 @@
+filters:
+  and:
+    - file.hasTag("phap-ly")
+    - loai_ghi_chu == "van-ban-phap-ly"
+formulas:
+  trang_thai_icon: if(trang_thai == "Đang áp dụng", "✅ Đang áp dụng", if(trang_thai == "Sắp có hiệu lực", "⏳ Sắp có hiệu lực", if(trang_thai == "Đã hợp nhất", "🔗 Đã hợp nhất", if(trang_thai == "Tham khảo", "📘 Tham khảo", if(trang_thai, "⚠️ " + trang_thai, "📘 Tài liệu")))))
+properties:
+  note.cap_bac:
+    displayName: Tầng pháp lý
+  note.so_hieu:
+    displayName: Số hiệu
+  note.linh_vuc:
+    displayName: Lĩnh vực
+  note.ngay_hieu_luc:
+    displayName: Ngày hiệu lực
+  note.dieu_chuyen_tiep:
+    displayName: Điều chuyển tiếp
+  note.thay_the:
+    displayName: Thay thế văn bản cũ
+  note.bi_sua_doi_boi:
+    displayName: Bị sửa đổi / Cập nhật bởi
+  note.ghi_chu_hieu_luc:
+    displayName: Ghi chú hiệu lực
+  formula.trang_thai_icon:
+    displayName: Trạng thái
+views:
+  - type: table
+    name: Ma trận Hiệu lực & Chuyển tiếp 2026–2027
+    filters:
+      or:
+        - ngay_hieu_luc != ""
+        - dieu_chuyen_tiep != ""
+        - bi_sua_doi_boi != ""
+        - thay_the != ""
+        - ghi_chu_hieu_luc != ""
+    groupBy:
+      property: linh_vuc
+      direction: ASC
+    order:
+      - file.name
+      - cap_bac
+      - so_hieu
+      - ngay_hieu_luc
+      - dieu_chuyen_tiep
+      - thay_the
+      - bi_sua_doi_boi
+      - formula.trang_thai_icon
+      - ghi_chu_hieu_luc
+    sort:
+      - property: cap_bac
+        direction: ASC
+      - property: ngay_hieu_luc
+        direction: DESC
+  - type: table
+    name: Văn bản bị sửa đổi / cần đọc kèm lớp đè
+    filters:
+      and:
+        - bi_sua_doi_boi != ""
+    order:
+      - file.name
+      - so_hieu
+      - linh_vuc
+      - bi_sua_doi_boi
+      - dieu_chuyen_tiep
+    sort:
+      - property: linh_vuc
+        direction: ASC

@@ -1,0 +1,79 @@
+{
+  "collapse-filter": false,
+  "search": "",
+  "showTags": true,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "tag:#home OR tag:#moc",
+      "color": {
+        "a": 1,
+        "rgb": 16774064
+      }
+    },
+    {
+      "query": "tag:#wiki",
+      "color": {
+        "a": 1,
+        "rgb": 16765286
+      }
+    },
+    {
+      "query": "tag:#cam-nang",
+      "color": {
+        "a": 1,
+        "rgb": 448160
+      }
+    },
+    {
+      "query": "tag:#cap/1-luat",
+      "color": {
+        "a": 1,
+        "rgb": 15681391
+      }
+    },
+    {
+      "query": "tag:#cap/2-nghi-dinh",
+      "color": {
+        "a": 1,
+        "rgb": 16219904
+      }
+    },
+    {
+      "query": "tag:#cap/3-thong-tu",
+      "color": {
+        "a": 1,
+        "rgb": 3835647
+      }
+    },
+    {
+      "query": "tag:#cap/4-phu-luc",
+      "color": {
+        "a": 1,
+        "rgb": 10182117
+      }
+    },
+    {
+      "query": "tag:#nam",
+      "color": {
+        "a": 1,
+        "rgb": 5032432
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": true,
+  "textFadeMultiplier": -1.5,
+  "nodeSizeMultiplier": 1.45,
+  "lineSizeMultiplier": 1.15,
+  "collapse-forces": true,
+  "centerStrength": 0.38,
+  "repelStrength": 11.5,
+  "linkStrength": 0.85,
+  "linkDistance": 170,
+  "scale": 0.11660891579457285,
+  "close": true
+}

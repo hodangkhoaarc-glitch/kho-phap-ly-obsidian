@@ -1,0 +1,141 @@
+#!/usr/bin/env python3
+"""
+Trình cài đặt tự động cho Kho Pháp lý Obsidian (Portable Edition).
+Hỗ trợ cả AI Agent gọi lệnh trực tiếp (--dest / --in-place) và người dùng chạy tương tác.
+"""
+
+import argparse
+import os
+import re
+import shutil
+import subprocess
+import sys
+from pathlib import Path
+
+try:
+    sys.stdout.reconfigure(encoding="utf-8")
+except Exception:
+    pass
+
+
+def resolve_cache_dir() -> Path:
+    if os.name == "nt":
+        base = os.environ.get("LOCALAPPDATA") or os.path.expanduser("~")
+    else:
+        base = os.environ.get("XDG_CACHE_HOME") or os.path.join(os.path.expanduser("~"), ".cache")
+    return Path(base) / "obsidian_legal_cache"
+
+
+def update_docs_vault_path(vault_root: Path):
+    """Cập nhật đường dẫn thực tế của người dùng vào SKILL.md và rules để AI gọi chuẩn 100%."""
+    vault_str = str(vault_root.resolve())
+    targets = [
+        vault_root / ".agents" / "skills" / "tra-cuu-phap-ly" / "SKILL.md",
+        vault_root / ".agents" / "skills" / "ban-do-thu-tuc-du-an" / "SKILL.md",
+        vault_root / ".agents" / "rules" / "01-phong-cach-tra-cuu.md",
+    ]
+    # Thay mọi đường dẫn cũ có dạng X:\...\2. Obsidian Vault hoặc đường dẫn trước đó của script
+    old_patterns = [
+        re.compile(r"[A-Za-z]:\\[^\"`\n\r]*?2\. Obsidian Vault"),
+        re.compile(r"[A-Za-z]:/[^\"`\n\r]*?2\. Obsidian Vault"),
+    ]
+    for p in targets:
+        if not p.is_file():
+            continue
+        text = p.read_text(encoding="utf-8")
+        new_text = text
+        for pat in old_patterns:
+            new_text = pat.sub(lambda _: vault_str, new_text)
+        if new_text != text:
+            p.write_text(new_text, encoding="utf-8")
+            print(f"  [OK] Đã cập nhật đường dẫn trong {p.relative_to(vault_root)}")
+
+
+def copy_vault_to_dest(src: Path, dest: Path):
+    if dest.exists() and (dest / "00_Home.md").is_file():
+        print(f"  [!] Thư mục đích đã tồn tại Kho Pháp lý: {dest}")
+    else:
+        print(f"  [..] Đang sao chép Kho Pháp lý sang: {dest} ...")
+        shutil.copytree(
+            src,
+            dest,
+            dirs_exist_ok=True,
+            ignore=shutil.ignore_patterns("*.zip", ".trash", ".git", "__pycache__"),
+        )
+        print(f"  [OK] Đã sao chép xong sang: {dest}")
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Cài đặt Kho Pháp lý Obsidian Portable")
+    parser.add_argument("--dest", default="", help="Đường dẫn thư mục đích muốn đặt Kho Pháp lý")
+    parser.add_argument("--in-place", action="store_true", help="Cài trực tiếp tại thư mục hiện tại (không hỏi)")
+    parser.add_argument("--skip-test", action="store_true", help="Bỏ qua bước chạy câu test mẫu")
+    args = parser.parse_args()
+
+    here = Path(__file__).resolve().parent
+    if not (here / "00_Home.md").is_file():
+        print(f"[LỖI] Không tìm thấy 00_Home.md tại {here}. Hãy chạy setup_vault.py từ thư mục gốc của Kho Pháp lý.")
+        sys.exit(1)
+
+    print("============================================================")
+    print("  CÀI ĐẶT KHO PHÁP LÝ OBSIDIAN (PORTABLE EDITION)")
+    print("============================================================")
+    print(f"Thư mục hiện tại: {here}")
+
+    target_vault = here
+    if args.dest:
+        dest_path = Path(args.dest).expanduser().resolve()
+        if dest_path != here:
+            copy_vault_to_dest(here, dest_path)
+            target_vault = dest_path
+    elif not args.in_place:
+        print("\nBạn muốn đặt Kho Pháp lý ở đâu?")
+        print(f"  - Nhấn [Enter] để cài ngay tại thư mục hiện tại: {here}")
+        print("  - Hoặc nhập đường dẫn mới (ví dụ: D:\\Kho-Phap-Ly-Obsidian):")
+        ans = input("> ").strip().strip('"').strip("'")
+        if ans:
+            dest_path = Path(ans).expanduser().resolve()
+            if dest_path != here:
+                copy_vault_to_dest(here, dest_path)
+                target_vault = dest_path
+
+    print(f"\n[Bước 1/4] Cập nhật cấu hình đường dẫn cho: {target_vault}")
+    update_docs_vault_path(target_vault)
+
+    print("\n[Bước 2/4] Cài đặt CSDL định mức TT 38/2026 (norms.sqlite) vào cache cục bộ...")
+    cache_dir = resolve_cache_dir()
+    cache_dir.mkdir(parents=True, exist_ok=True)
+    bundled_norms = target_vault / ".agents" / "skills" / "tra-cuu-phap-ly" / "data" / "norms.sqlite"
+    target_norms = cache_dir / "norms.sqlite"
+    if bundled_norms.is_file():
+        shutil.copy2(bundled_norms, target_norms)
+        size_mb = target_norms.stat().st_size / (1024 * 1024)
+        print(f"  [OK] Đã cài norms.sqlite ({size_mb:.2f} MB) tại: {target_norms}")
+    elif target_norms.is_file():
+        print(f"  [OK] Đã có sẵn norms.sqlite tại: {target_norms}")
+    else:
+        print("  [CẢNH BÁO] Không tìm thấy norms.sqlite đi kèm.")
+
+    print("\n[Bước 3/4] Dựng chỉ mục tìm kiếm FTS5/BM25 (legal_fts_v2.sqlite) từ file .md...")
+    search_script = target_vault / ".agents" / "skills" / "tra-cuu-phap-ly" / "scripts" / "obsidian_legal_search.py"
+    doctor_script = target_vault / ".agents" / "skills" / "tra-cuu-phap-ly" / "scripts" / "vault_doctor.py"
+    subprocess.run([sys.executable, str(search_script), "--vault", str(target_vault), "--rebuild"], check=True)
+
+    print("\n[Bước 4/4] Kiểm định sức khỏe Kho Pháp lý (vault_doctor.py)...")
+    subprocess.run([sys.executable, str(doctor_script)], check=True)
+
+    if not args.skip_test:
+        print("\n[Kiểm chứng nhanh] Thử tra mã định mức AD.12111 & Điều 2 TT 38/2026...")
+        subprocess.run([sys.executable, str(search_script), "--get-norm", "AD.12111"], check=True)
+        subprocess.run([sys.executable, str(search_script), "--get-article", "38/2026", "2"], check=True)
+
+    print("\n============================================================")
+    print("  CÀI ĐẶT HOÀN TẤT 100%!")
+    print(f"  Thư mục Kho Pháp lý : {target_vault}")
+    print(f"  Thư mục Cache cục bộ: {cache_dir}")
+    print("  Bạn có thể mở thư mục trên bằng Obsidian hoặc hỏi AI ngay.")
+    print("============================================================")
+
+
+if __name__ == "__main__":
+    main()

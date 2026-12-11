@@ -1,0 +1,192 @@
+filters:
+  and:
+    - file.hasTag("phap-ly")
+    - file.ext == "md"
+formulas:
+  trang_thai_icon: if(trang_thai == "Đang áp dụng", "✅ Đang áp dụng", if(trang_thai == "Sắp có hiệu lực", "⏳ Sắp có hiệu lực", if(trang_thai == "Đã hợp nhất", "🔗 Đã hợp nhất", if(trang_thai == "Tham khảo", "📘 Tham khảo", if(trang_thai, "⚠️ " + trang_thai, "📘 Tài liệu")))))
+  phu_luc_badge: if(co_phu_luc, "📎 Có PL/Mẫu", "")
+  nguon_badge: if(file.hasTag("nguon/cong-bao-docx"), "🟢 DOCX Công báo", if(file.hasTag("nguon/cong-bao-pdf"), "🟢 PDF Công báo", if(file.hasTag("nguon/soat-thu-cong"), "🟢 Bản scan đã soát tay", if(file.hasTag("nguon/pdf-ban-luu") || file.hasTag("nguon/pdf-lop-chu"), "🟢 PDF lớp chữ", if(file.hasTag("nguon/ocr"), "🟠 OCR – cần đối chiếu", if(file.hasTag("nguon/ocr-ben-thu-ba"), "🟠 OCR bên thứ ba", if(file.hasTag("nguon/xem-ban-chinh"), "↪️ Xem bản chính", "")))))))
+properties:
+  note.cap_bac:
+    displayName: Cấp bậc
+  note.so_hieu:
+    displayName: Số hiệu
+  note.loai_van_ban:
+    displayName: Loại văn bản
+  note.co_quan_ban_hanh:
+    displayName: Cơ quan ban hành
+  note.ngay_ban_hanh:
+    displayName: Ngày ban hành
+  note.van_ban_cap_tren:
+    displayName: Văn bản cấp trên
+  note.nam:
+    displayName: Năm
+  note.linh_vuc:
+    displayName: Lĩnh vực
+  note.ngay_hieu_luc:
+    displayName: Hiệu lực từ
+  note.dieu_chuyen_tiep:
+    displayName: Điều chuyển tiếp
+  note.thay_the:
+    displayName: Thay thế văn bản
+  note.bi_sua_doi_boi:
+    displayName: Sửa đổi / Cập nhật bởi
+  note.so_dieu:
+    displayName: Số Điều
+  note.do_tin_cay:
+    displayName: Độ tin cậy
+  note.ghi_chu_hieu_luc:
+    displayName: Ghi chú hiệu lực
+  formula.trang_thai_icon:
+    displayName: Trạng thái
+  formula.phu_luc_badge:
+    displayName: Phụ lục
+  formula.nguon_badge:
+    displayName: Nguồn toàn văn
+views:
+  - type: table
+    name: Toàn bộ văn bản pháp lý
+    filters:
+      and:
+        - loai_ghi_chu == "van-ban-phap-ly"
+    order:
+      - file.name
+      - so_hieu
+      - loai_van_ban
+      - co_quan_ban_hanh
+      - ngay_ban_hanh
+      - linh_vuc
+      - so_dieu
+      - formula.nguon_badge
+      - formula.phu_luc_badge
+    sort:
+      - property: cap_bac
+        direction: ASC
+      - property: linh_vuc
+        direction: ASC
+      - property: ngay_ban_hanh
+        direction: DESC
+  - type: table
+    name: Phân cấp Luật – NĐ – TT
+    filters:
+      and:
+        - loai_ghi_chu == "van-ban-phap-ly"
+    groupBy:
+      property: cap_bac
+      direction: ASC
+    order:
+      - file.name
+      - so_hieu
+      - loai_van_ban
+      - van_ban_cap_tren
+      - linh_vuc
+      - ngay_ban_hanh
+      - formula.trang_thai_icon
+    sort:
+      - property: linh_vuc
+        direction: ASC
+      - property: ngay_ban_hanh
+        direction: DESC
+  - type: table
+    name: Nhóm theo lĩnh vực
+    filters:
+      and:
+        - loai_ghi_chu == "van-ban-phap-ly"
+    groupBy:
+      property: linh_vuc
+      direction: ASC
+    order:
+      - file.name
+      - cap_bac
+      - so_hieu
+      - van_ban_cap_tren
+      - ngay_ban_hanh
+      - so_dieu
+      - formula.trang_thai_icon
+    sort:
+      - property: cap_bac
+        direction: ASC
+      - property: ngay_ban_hanh
+        direction: DESC
+  - type: table
+    name: Cần đối chiếu (OCR)
+    filters:
+      and:
+        - loai_ghi_chu == "van-ban-phap-ly"
+        - file.hasTag("can-doi-chieu")
+    order:
+      - file.name
+      - so_hieu
+      - linh_vuc
+      - so_dieu
+      - do_tin_cay
+    sort:
+      - property: linh_vuc
+        direction: ASC
+  - type: table
+    name: Văn bản lưu ý hiệu lực
+    filters:
+      and:
+        - loai_ghi_chu == "van-ban-phap-ly"
+        - trang_thai != "Đang áp dụng"
+    order:
+      - file.name
+      - cap_bac
+      - so_hieu
+      - van_ban_cap_tren
+      - linh_vuc
+      - formula.trang_thai_icon
+      - ngay_hieu_luc
+      - ghi_chu_hieu_luc
+    sort:
+      - property: cap_bac
+        direction: ASC
+  - type: table
+    name: Quy chuẩn & Tiêu chuẩn (Tầng 4)
+    filters:
+      and:
+        - loai_ghi_chu == "van-ban-phap-ly"
+        - cap_bac == "4 - Quy chuẩn / Tiêu chuẩn"
+    order:
+      - file.name
+      - so_hieu
+      - linh_vuc
+      - nam
+      - formula.trang_thai_icon
+    sort:
+      - property: linh_vuc
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Hiệu lực & Chuyển tiếp 2026–2027
+    filters:
+      and:
+        - loai_ghi_chu == "van-ban-phap-ly"
+        - or:
+            - ngay_hieu_luc != ""
+            - dieu_chuyen_tiep != ""
+            - bi_sua_doi_boi != ""
+    order:
+      - file.name
+      - cap_bac
+      - so_hieu
+      - ngay_hieu_luc
+      - dieu_chuyen_tiep
+      - thay_the
+      - bi_sua_doi_boi
+    sort:
+      - property: ngay_hieu_luc
+        direction: DESC
+  - type: table
+    name: Cẩm nang & Danh mục tra nhanh
+    filters:
+      and:
+        - loai_ghi_chu == "cam-nang"
+    order:
+      - file.name
+      - linh_vuc
+      - ngay_cap_nhat
+    sort:
+      - property: file.name
+        direction: ASC
