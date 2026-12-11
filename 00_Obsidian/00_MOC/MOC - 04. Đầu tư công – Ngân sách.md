@@ -20,6 +20,9 @@ tags:
 - [[04. Danh mục áp dụng – Đầu tư công – Ngân sách (06-12-2026)]]
 - [[04A. Cẩm nang tra nhanh – Công trình chi thường xuyên]]
 - [[04B. Cẩm nang tra nhanh – Kế toán, thanh toán và quyết toán vốn ĐTC]]
+- [[08. Sổ tay QLDA ĐTC 2026-2027 – Tổng quan & Giai đoạn Chuẩn bị dự án]]
+- [[09. Sổ tay QLDA ĐTC 2026-2027 – Giai đoạn Thực hiện & Kết thúc dự án]]
+- [[10. Sổ tay QLDA ĐTC 2026-2027 – 14 Quy trình LCNT & 49 Mẫu biểu chuẩn]]
 
 ## Tầng 1 · Luật / Văn bản hợp nhất Luật gốc
 

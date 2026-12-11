@@ -14,6 +14,11 @@ tags:
 
 # Sổ tay – Trình tự dự án ĐTC 2026 & 14 quy trình LCNT
 
+> [!tip] Đã có Bộ Sổ tay QLDA ĐTC Cập nhật 12/2026 – 2027 (giữ nguyên khung 3 giai đoạn + 14 quy trình + 49 mẫu)
+> - **Phần 1:** [[08. Sổ tay QLDA ĐTC 2026-2027 – Tổng quan & Giai đoạn Chuẩn bị dự án]]
+> - **Phần 2:** [[09. Sổ tay QLDA ĐTC 2026-2027 – Giai đoạn Thực hiện & Kết thúc dự án]]
+> - **Phần 3:** [[10. Sổ tay QLDA ĐTC 2026-2027 – 14 Quy trình LCNT & 49 Mẫu biểu chuẩn]] *(đã hiệu đính Mẫu 26 sang `06/TT` & `07/TT` và cập nhật Mẫu 37–48 sang `NĐ 193/2026` & `TT 73/2026/TT-BTC`)*
+
 > [!info] Nguồn gốc & Phạm vi ([[0.So tay hoat dong quan ly dau tu cong nam 2026_|Sổ tay QLDA ĐTC 2026]], 83 trang)
 > - **Áp dụng cho:** Chương trình, dự án đầu tư công vốn NSNN do địa phương quản lý (không áp cho dự án khẩn cấp, dự án TW quản lý, hoặc di tích lịch sử – văn hóa).
 > - **Nền tảng pháp lý năm 2026:** Cập nhật đến [[Luat-135-2025-QH15|Luật Xây dựng 135/2025]], các NĐ `206, 207, 210, 212, 217/2026`, `NĐ 347/2025`, `NĐ 85/2025`, `NĐ 254/2025`, `TT 79/2025`…

@@ -18,6 +18,8 @@ tags:
 ## Cẩm nang & Danh mục áp dụng
 
 - [[02. Danh mục áp dụng – Đấu thầu (06-12-2026)]]
+- [[10. Sổ tay QLDA ĐTC 2026-2027 – 14 Quy trình LCNT & 49 Mẫu biểu chuẩn]]
+- [[11. Cẩm nang 122 Tình huống Đấu thầu (Cập nhật 2026-2027) – Mục lục]] *(đủ 06 tập: [[11A. Tình huống Đấu thầu 2026-2027 (Câu 001 – 020)|11A]] · [[11B. Tình huống Đấu thầu 2026-2027 (Câu 021 – 040)|11B]] · [[11C. Tình huống Đấu thầu 2026-2027 (Câu 041 – 060)|11C]] · [[11D. Tình huống Đấu thầu 2026-2027 (Câu 061 – 080)|11D]] · [[11E. Tình huống Đấu thầu 2026-2027 (Câu 081 – 100)|11E]] · [[11F. Tình huống Đấu thầu 2026-2027 (Câu 101 – 122)|11F]])*
 
 ## Tầng 1 · Luật / Văn bản hợp nhất Luật gốc
 

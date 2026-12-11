@@ -64,12 +64,22 @@ def resolve_cache_dir() -> str:
 
 
 def resolve_norms_db(vault_path: str, cache_dir: str) -> str:
+    import shutil
     cached = os.path.join(cache_dir, "norms.sqlite")
-    if os.path.isfile(cached):
-        return cached
     bundled = os.path.join(vault_path, ".agents", "skills", "tra-cuu-phap-ly", "data", "norms.sqlite")
     if os.path.isfile(bundled):
-        return bundled
+        if (not os.path.isfile(cached)) or (
+            os.path.getsize(bundled) != os.path.getsize(cached)
+            and os.path.getmtime(bundled) > os.path.getmtime(cached)
+        ):
+            try:
+                os.makedirs(cache_dir, exist_ok=True)
+                shutil.copy2(bundled, cached)
+            except Exception:
+                return bundled
+        return cached
+    if os.path.isfile(cached):
+        return cached
     return cached
 
 

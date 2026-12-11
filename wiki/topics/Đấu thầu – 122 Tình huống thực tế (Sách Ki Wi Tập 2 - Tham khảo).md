@@ -16,6 +16,9 @@ tags:
 
 # Đấu thầu – 122 Tình huống thực tế (Sách Ki Wi Tập 2)
 
+> [!tip] Đã có Bộ Cẩm nang 122 Tình huống Cập nhật 2026–2027 (100% đối chiếu pháp lý hiện hành)
+> Mở trực tiếp **[[11. Cẩm nang 122 Tình huống Đấu thầu (Cập nhật 2026-2027) – Mục lục]]** để tra cứu trọn bộ 122 tình huống đã cập nhật theo `74/VBHN-VPQH`, `36/2026/VBHN-NĐ-BTC`, `TT 79/2025 + TT 134/2026 + TT 168/2026` (gồm 82/122 tình huống có thay đổi lớn/đảo chiều và cảnh báo mốc `01/03/2027`).
+
 > [!warning] Cảnh báo bắt buộc: Tài liệu biên soạn năm 2017 (`03/08/2017`)
 > Sách trích dẫn **Luật Đấu thầu 43/2013/QH13**, **NĐ 63/2014/NĐ-CP** và **TT 03/2015/TT-BKHĐT** (đều đã hết hiệu lực).
 > - **Cách dùng đúng:** Đọc để **tham khảo logic xử lý tình huống** và tra nhanh số Câu trong PDF, sau đó **kiểm chứng lại điều khoản tương ứng** tại [[74-VBHN-VPQH-Luat-Dau-thau|74/VBHN-VPQH]] và [[36-2026-VBHN-BTC-Lua-chon-nha-thau|36/2026/VBHN-BTC]].
