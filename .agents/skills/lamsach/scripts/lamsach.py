@@ -807,7 +807,7 @@ def _strip_ocr_page_chrome(s: str) -> str:
     lines = s.splitlines()
     norm_counts = collections.Counter()
     page_num_lines = 0
-    _noise_re = re.compile(r"/{3,}|([A-Za-z])\1{3,}|[A-Z]{8,}|§|⁄|¡|‡|\b\d+\.\d{4,}\.\d+\b|/\d{3,}/\d{3,}-/|mieieimimim|2{5,}|7AAWWZ2ZZ|7//22222Z|mimiml|mlm\]|XXVAAh|7/777|Ein Eh|sim 5s|Keupke|NHI NI XIN|MS XIN|xin bi TT")
+    _noise_re = re.compile(r"/{3,}|([A-Za-z])\1{3,}|[A-Z]{8,}|§|⁄|¡|‡|„|¬|ˆ|\{2\b|\d+/\d+MÝ|sxL—=|52Chd|Lo & HN|AM MÚT|tê cà Dị|R7 -Tn\.|Flxseszsme|\b\d+\.\d{4,}\.\d+\b|/\d{3,}/\d{3,}-/|mieieimimim|2{5,}|7AAWWZ2ZZ|7//22222Z|mimiml|mlm\]|XXVAAh|7/777|Ein Eh|sim 5s|Keupke|NHI NI XIN|MS XIN|xin bi TT")
     _keep_kw = re.compile(r"\b(?:Hình|Bảng|Điều|Phần|Mục|Chú|Ghi|Phụ|Tài|Thuật|Quy|Thiết|Tải|Độ|Kiểm|Trong|Và|Hoặc|Theo|Với|Nền|Lớp|Đất|Áo|Phạm|AASHTO|ASTM|TCĐBVN|MPa|http)\b", re.I)
     for ln in lines:
         st = ln.strip()
@@ -858,7 +858,7 @@ def _ocr_signum_covered(m: str, s_text: str, note_sigs: set[str]) -> bool:
     s_lines = s_text.splitlines()
     hits = [idx for idx, ln in enumerate(s_lines) if m in ln]
     if hits:
-        _noise_re = re.compile(r"/{2,}|[A-Z]{8,}|([A-Za-z0-9])\1{3,}|Ø|§|⁄|¡|‡|\b\d+\.\d{4,}\.\d+\b|/\d{3,}/\d{3,}-/|\b(\d)/\2{2,}\b")
+        _noise_re = re.compile(r"/{2,}|[A-Z]{8,}|([A-Za-z0-9])\1{3,}|Ø|§|⁄|¡|‡|„|¬|ˆ|\{2\b|\d+/\d+MÝ|\b\d+\.\d{4,}\.\d+\b|/\d{3,}/\d{3,}-/|\b(\d)/\2{2,}\b")
         _vn_re = re.compile(r"[àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđ]", re.I)
 
         def _is_ocr_noise(idx: int) -> bool:
