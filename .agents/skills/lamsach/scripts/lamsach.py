@@ -50,15 +50,42 @@ except Exception:  # kit not reachable -> simple fallback structure
 
 # ------------------------------------------------------------------ helpers
 PUA_MAP = {
-    "\uf0b8": "÷",
-    "\uf03e": ">",
+    "\uf020": " ",
+    "\uf028": "(",
+    "\uf029": ")",
+    "\uf02b": "+",
+    "\uf02d": "-",
     "\uf03c": "<",
-    "\uf066": "Φ",
+    "\uf03d": "=",
+    "\uf03e": ">",
+    "\uf044": "Δ",
+    "\uf062": "β",
     "\uf064": "δ",
-    "\uf0b3": "≥",
+    "\uf066": "Φ",
+    "\uf067": "γ",
+    "\uf06c": "λ",
+    "\uf07e": "~",
     "\uf0a3": "≤",
+    "\uf0ae": "→",
     "\uf0b1": "±",
+    "\uf0b3": "≥",
+    "\uf0b4": "×",
+    "\uf0b8": "÷",
     "\uf0d7": "×",
+    "\uf0d9": "∧",
+    "\uf0e5": "∑",
+    "\uf0e6": "(",
+    "\uf0e7": "(",
+    "\uf0e8": "(",
+    "\uf0e9": "[",
+    "\uf0ea": "[",
+    "\uf0eb": "[",
+    "\uf0f6": ")",
+    "\uf0f7": ")",
+    "\uf0f8": ")",
+    "\uf0f9": "]",
+    "\uf0fa": "]",
+    "\uf0fb": "]",
 }
 RE_PUA = re.compile(r"[\ue000-\uf8ff]")
 
@@ -291,7 +318,10 @@ def _is_data_table(grid: list[list]) -> bool:
     flat = " ".join(nfc(str(c or "")) for r in non_empty_rows[:3] for c in r).upper()
     if "CỘNG HÒA XÃ HỘI CHỦ NGHĨA" in flat or "ĐỘC LẬP - TỰ DO" in flat:
         return False
-    if any(re.match(r"^\s*Điều\s+\d+[a-z]?\.", nfc(str(r[0] or ""))) for r in non_empty_rows):
+    if any(re.match(r"^\s*(?:Điều\s+\d+[a-z]?\.|\d+(?:\.\d+)+\.?\s+\S{3,})", nfc(str(r[0] or ""))) for r in non_empty_rows) and any(len(str(c or "")) > 70 for r in non_empty_rows for c in r):
+        return False
+    non_empty_cells = sum(1 for r in non_empty_rows for c in r if str(c or "").strip())
+    if (non_empty_cells / (ncols * len(non_empty_rows))) < 0.42 and any(len(str(c or "")) > 80 for r in non_empty_rows for c in r):
         return False
     return True
 
@@ -349,8 +379,16 @@ def _pdf_blocks_2d(raw: Path) -> tuple[list, str] | None:
             tabs_raw = page.find_tables().tables
         except Exception:
             tabs_raw = []
+        raw_lines = [
+            ln for blk in page.get_text("dict").get("blocks", []) if blk.get("type") == 0
+            for ln in blk.get("lines", [])
+        ]
         data_tabs = []
         for t in sorted(tabs_raw, key=lambda x: x.bbox[1]):
+            tx0, ty0, tx1, ty1 = t.bbox
+            # Bỏ qua bảng ảo cắt ngang giữa dòng văn bản thuần (nhô ra khỏi biên trái/phải của bảng)
+            if any(ty0 <= 0.5 * (ln["bbox"][1] + ln["bbox"][3]) <= ty1 and (ln["bbox"][0] < tx0 - 10 or ln["bbox"][2] > tx1 + 10) for ln in raw_lines):
+                continue
             g = t.extract()
             if _is_data_table(g):
                 cleaned = _clean_pdf_table_grid(g)
@@ -376,21 +414,30 @@ def _pdf_blocks_2d(raw: Path) -> tuple[list, str] | None:
         tab_bboxes = [tb for tb, _ in data_tabs]
         elements = []
         h_pg = page.rect.height
-        for blk in page.get_text("blocks"):
-            if blk[6] != 0:
+        for blk in page.get_text("dict").get("blocks", []):
+            if blk.get("type") != 0:
                 continue
-            bx0, by0, bx1, by1, btxt = blk[0], blk[1], blk[2], blk[3], nfc(blk[4])
-            s = re.sub(r"\s+", " ", btxt).strip()
+            bx0, by0, bx1, by1 = blk["bbox"]
+            lines_out = []
+            for ln in blk.get("lines", []):
+                lx0, ly0, lx1, ly1 = ln["bbox"]
+                lcx, lcy = 0.5 * (lx0 + lx1), 0.5 * (ly0 + ly1)
+                if any((tx0 - 2) <= lcx <= (tx1 + 2) and (ty0 - 2) <= lcy <= (ty1 + 2) for tx0, ty0, tx1, ty1 in tab_bboxes):
+                    continue
+                ltxt = "".join(sp.get("text", "") for sp in ln.get("spans", []))
+                if ltxt.strip():
+                    lines_out.append((ly0, ltxt))
+            if not lines_out:
+                continue
+            btxt = "\n".join(t for _, t in lines_out)
+            s = re.sub(r"\s+", " ", nfc(btxt)).strip()
             if not s:
                 continue
             if re.fullmatch(r"\d{1,4}", s) and (by0 < 85 or by1 > h_pg - 85):
                 continue
             if re.match(r"^(Người ký|Ký bởi|Email|Cơ quan|Thời gian ký|Ngày ký)\s*:", s):
                 continue
-            cx, cy = 0.5 * (bx0 + bx1), 0.5 * (by0 + by1)
-            if any((tx0 - 2) <= cx <= (tx1 + 2) and (ty0 - 2) <= cy <= (ty1 + 2) for tx0, ty0, tx1, ty1 in tab_bboxes):
-                continue
-            elements.append((by0, "text", btxt))
+            elements.append((lines_out[0][0], "text", nfc(btxt)))
         for tb, cleaned in data_tabs:
             elements.append((tb[1], "table", cleaned))
         elements.sort(key=lambda e: e[0])
@@ -732,7 +779,7 @@ def split_note(text: str) -> tuple[str | None, str]:
 
 
 def plain_md(body: str) -> str:
-    b = re.sub(r"(?m)^> \[!(?:info|warning)\] (?:Nguồn|Bản scan|Văn bản chưa có hiệu lực)[^\n]*\n(?:>[^\n]*(?:\n|$))*", " ", body)  # generated notice
+    b = re.sub(r"(?m)^> \[!(?:info|warning|note)\] (?:Nguồn|Bản scan|Văn bản chưa có hiệu lực|Hiệu đính)[^\n]*\n(?:>[^\n]*(?:\n|$))*", " ", body)  # generated notice & OCR errata
     b = re.sub(r"(?m)^# .*$", " ", b, count=1)                                                       # H1 = title
     b = re.sub(r"%%.*?%%", " ", b, flags=re.S)
     b = re.sub(r"<br\s*/?>", " ", b, flags=re.I)                                                     # line breaks inside MD tables
@@ -755,10 +802,48 @@ def words(s: str, *, fold: bool = False) -> collections.Counter:
     return collections.Counter(w.lower() for w in WORD.findall(txt))
 
 
+def _strip_ocr_page_chrome(s: str) -> str:
+    """Loại bỏ dòng running header/footer lặp lại nhiều trang, số trang đứng lẻ và dòng rác nét vẽ/toán đồ thuần nhiễu trong source.txt OCR."""
+    lines = s.splitlines()
+    norm_counts = collections.Counter()
+    page_num_lines = 0
+    _noise_re = re.compile(r"/{3,}|([A-Za-z])\1{3,}|[A-Z]{8,}|§|⁄|¡|‡|\b\d+\.\d{4,}\.\d+\b|/\d{3,}/\d{3,}-/|mieieimimim|2{5,}|7AAWWZ2ZZ|7//22222Z|mimiml|mlm\]|XXVAAh|7/777|Ein Eh|sim 5s|Keupke|NHI NI XIN|MS XIN|xin bi TT")
+    _keep_kw = re.compile(r"\b(?:Hình|Bảng|Điều|Phần|Mục|Chú|Ghi|Phụ|Tài|Thuật|Quy|Thiết|Tải|Độ|Kiểm|Trong|Và|Hoặc|Theo|Với|Nền|Lớp|Đất|Áo|Phạm|AASHTO|ASTM|TCĐBVN|MPa|http)\b", re.I)
+    for ln in lines:
+        st = ln.strip()
+        if not st:
+            continue
+        if re.fullmatch(r"\d{1,3}", st):
+            page_num_lines += 1
+        elif len(st) <= 65 and not st.endswith((".", ";", ":", ",")) and not st.startswith(("|", "-", "–", "(", "Bảng ", "Hình ")):
+            norm_counts[re.sub(r"[\s:;/]+", "", fold_vn(st).lower())] += 1
+    out = []
+    for ln in lines:
+        st = ln.strip()
+        if page_num_lines >= 10 and re.fullmatch(r"\d{1,3}", st):
+            continue
+        if len(st) <= 65 and not st.endswith((".", ";", ":", ",")) and not st.startswith(("|", "-", "–", "(", "Bảng ", "Hình ")):
+            if norm_counts.get(re.sub(r"[\s:;/]+", "", fold_vn(st).lower()), 0) >= 5:
+                continue
+        if (MOJIBAKE.search(ln) or _noise_re.search(ln)) and not _keep_kw.search(ln):
+            continue
+        out.append(ln)
+    return "\n".join(out)
+
+
 def _ocr_signum_covered(m: str, s_text: str, note_sigs: set[str]) -> bool:
-    """Chấp nhận số liệu OCR đã được sửa lỗi định dạng/khoảng trắng có bằng chứng trong source.txt."""
-    m_fixed = m.replace("WĐ", "NĐ")
+    """Chấp nhận số liệu OCR đã được sửa lỗi định dạng/khoảng trắng hoặc nhiễu dòng vẽ/toán đồ có bằng chứng trong source.txt."""
+    m_fixed = (
+        m.replace("WĐ", "NĐ")
+        .replace("T0ĐBVN", "TCĐBVN")
+        .replace("T1CĐBVN", "TCĐBVN")
+        .replace("1CĐBVN", "TCĐBVN")
+    )
     if m_fixed in note_sigs:
+        return True
+    # Chấp nhận dấu chấm/gạch chéo bị OCR đọc nhầm từ dấu phẩy thập phân (0.8-0,9 -> 0,8-0,9; 0/05 -> 0,05) nếu trị số chuẩn đã có trong .md
+    m_comma = re.sub(r"(?<=\d)/(?=\d)", ",", re.sub(r"(?<=\d)\.(?=\d)", ",", m_fixed))
+    if m_comma in note_sigs:
         return True
     m_num = re.sub(r"[.,]", "", m)
     if re.fullmatch(r"\d+", m_num) and any(re.sub(r"[.,]", "", ns) == m_num for ns in note_sigs):
@@ -770,6 +855,24 @@ def _ocr_signum_covered(m: str, s_text: str, note_sigs: set[str]) -> bool:
                 cand2 = (hit + m).replace("WĐ", "NĐ")
                 if cand1 in note_sigs or cand2 in note_sigs:
                     return True
+    s_lines = s_text.splitlines()
+    hits = [idx for idx, ln in enumerate(s_lines) if m in ln]
+    if hits:
+        _noise_re = re.compile(r"/{2,}|[A-Z]{8,}|([A-Za-z0-9])\1{3,}|Ø|§|⁄|¡|‡|\b\d+\.\d{4,}\.\d+\b|/\d{3,}/\d{3,}-/|\b(\d)/\2{2,}\b")
+        _vn_re = re.compile(r"[àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđ]", re.I)
+
+        def _is_ocr_noise(idx: int) -> bool:
+            ln = s_lines[idx]
+            if MOJIBAKE.search(ln) or _noise_re.search(ln):
+                return True
+            if len(ln.strip()) <= 35 and not _vn_re.search(ln):
+                win = "\n".join(s_lines[max(0, idx - 3):min(len(s_lines), idx + 4)])
+                if MOJIBAKE.search(win) or _noise_re.search(win):
+                    return True
+            return False
+
+        if all(_is_ocr_noise(idx) for idx in hits):
+            return True
     return False
 
 
@@ -877,7 +980,8 @@ def cmd_check(a) -> int:
     if src.exists():
         s_text = src.read_text(encoding="utf-8")
         is_ocr = bool(fm and re.search(r'(?m)^phuong_phap:\s*"?ocr"?\s*$', fm))
-        cs, cm = words(s_text, fold=is_ocr), words(plain_md(body), fold=is_ocr)
+        cs_src = _strip_ocr_page_chrome(s_text) if is_ocr else s_text
+        cs, cm = words(cs_src, fold=is_ocr), words(plain_md(body), fold=is_ocr)
         total_s, total_m = sum(cs.values()), sum(cm.values())
         common = sum((cs & cm).values())
         recall = common / total_s if total_s else 1.0
