@@ -16,15 +16,15 @@ Yêu cầu: Python 3.10+ (không cần cài thêm thư viện ngoài để tra c
 ```bash
 git clone <URL_REPO_CUA_BAN>
 cd <ten-thu-muc-repo>
-python setup_vault.py --in-place
+python .agents/bo-cai/setup_vault.py --in-place
 ```
 
-Lệnh `setup_vault.py --in-place` sẽ tự động:
+Lệnh `.agents/bo-cai/setup_vault.py --in-place` sẽ tự động:
 1. Cập nhật đường dẫn Vault thực tế trên máy vào `SKILL.md` và rules.
 2. Sao chép `norms.sqlite` vào thư mục cache cục bộ.
 3. Dựng chỉ mục tìm kiếm FTS5 (`legal_fts_v2.sqlite`) và chạy kiểm thử mẫu.
 
-Để cập nhật về sau trên máy đã clone (Windows): nhấp đúp **`cap-nhat-vault.bat`** (hoặc chạy `git pull`).
+Để cập nhật về sau trên máy đã clone (Windows): nhấp đúp **`.agents\bo-cai\cap-nhat-vault.bat`** (hoặc chạy `git pull`).
 
 ## Tra cứu nhanh bằng dòng lệnh
 

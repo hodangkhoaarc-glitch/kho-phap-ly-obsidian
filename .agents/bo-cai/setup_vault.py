@@ -72,9 +72,13 @@ def main():
     parser.add_argument("--skip-test", action="store_true", help="Bỏ qua bước chạy câu test mẫu")
     args = parser.parse_args()
 
-    here = Path(__file__).resolve().parent
-    if not (here / "00_Home.md").is_file():
-        print(f"[LỖI] Không tìm thấy 00_Home.md tại {here}. Hãy chạy setup_vault.py từ thư mục gốc của Kho Pháp lý.")
+    script_dir = Path(__file__).resolve().parent
+    if (script_dir / "00_Home.md").is_file():
+        here = script_dir
+    elif len(script_dir.parents) >= 2 and (script_dir.parents[1] / "00_Home.md").is_file():
+        here = script_dir.parents[1]
+    else:
+        print(f"[LỖI] Không tìm thấy 00_Home.md từ {script_dir}. Hãy chạy setup_vault.py trong Kho Pháp lý.")
         sys.exit(1)
 
     print("============================================================")
