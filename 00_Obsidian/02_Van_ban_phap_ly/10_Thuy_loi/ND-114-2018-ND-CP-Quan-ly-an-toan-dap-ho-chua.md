@@ -21,7 +21,7 @@ nguon_url: "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-114-2018-nd-cp-2722
 do_tin_cay: "Văn bản gốc – DOC Công báo Chính phủ"
 so_dieu: 35
 ten_file_goc: "ND-114-2018-ND-CP-Quan-ly-an-toan-dap-ho-chua.doc"
-duong_dan_goc: "10. Thủy lợi\ND-114-2018-ND-CP-Quan-ly-an-toan-dap-ho-chua.doc"
+duong_dan_goc: "10. Thủy lợi\\ND-114-2018-ND-CP-Quan-ly-an-toan-dap-ho-chua.doc"
 ngay_cap_nhat: 2026-12-10
 tags:
   - phap-ly

@@ -30,6 +30,8 @@ def update_docs_vault_path(vault_root: Path):
     """Cập nhật đường dẫn thực tế của người dùng vào SKILL.md và rules để AI gọi chuẩn 100%."""
     vault_str = str(vault_root.resolve())
     targets = [
+        vault_root / "AGENTS.md",
+        vault_root / "CLAUDE.md",
         vault_root / ".agents" / "skills" / "tra-cuu-phap-ly" / "SKILL.md",
         vault_root / ".agents" / "skills" / "ban-do-thu-tuc-du-an" / "SKILL.md",
         vault_root / ".agents" / "rules" / "01-phong-cach-tra-cuu.md",
@@ -49,6 +51,57 @@ def update_docs_vault_path(vault_root: Path):
         if new_text != text:
             p.write_text(new_text, encoding="utf-8")
             print(f"  [OK] Đã cập nhật đường dẫn trong {p.relative_to(vault_root)}")
+
+
+def _link_or_copy_dir(src: Path, dst: Path) -> str:
+    """Tạo liên kết thư mục (junction/symlink) để luôn tự cập nhật sau git pull; fallback sang copy nếu cần."""
+    if dst.is_symlink() or (os.name == "nt" and dst.exists() and dst.is_dir() and hasattr(os.path, "isjunction") and os.path.isjunction(dst)):
+        try:
+            if dst.resolve() == src.resolve():
+                return "linked (existing)"
+        except Exception:
+            pass
+    if not dst.exists():
+        dst.parent.mkdir(parents=True, exist_ok=True)
+        try:
+            if os.name == "nt":
+                res = subprocess.run(["cmd", "/c", "mklink", "/J", str(dst), str(src)], capture_output=True, text=True)
+                if res.returncode == 0:
+                    return "linked (junction)"
+            else:
+                os.symlink(src, dst, target_is_directory=True)
+                return "linked (symlink)"
+        except Exception:
+            pass
+    shutil.copytree(src, dst, dirs_exist_ok=True, ignore=shutil.ignore_patterns("__pycache__", "*.pyc"))
+    return "copied"
+
+
+def sync_skills_for_codex_and_claude(vault_root: Path):
+    """Đồng bộ skill sang ~/.codex/skills/ và ~/.claude/skills/ nếu máy có cài Codex hoặc Claude Code."""
+    skill_names = ["tra-cuu-phap-ly", "ban-do-thu-tuc-du-an", "lamsach"]
+    home = Path.home()
+    clients = [("Codex", home / ".codex"), ("Claude Code", home / ".claude")]
+    any_client = False
+    for label, client_dir in clients:
+        if not client_dir.is_dir():
+            continue
+        any_client = True
+        skills_dir = client_dir / "skills"
+        for name in skill_names:
+            src = vault_root / ".agents" / "skills" / name
+            if src.is_dir():
+                mode = _link_or_copy_dir(src, skills_dir / name)
+                print(f"  [OK] {label}: {skills_dir / name} ({mode})")
+        if label == "Claude Code":
+            reviewer_src = vault_root / ".agents" / "agents" / "lamsach-reviewer.md"
+            if reviewer_src.is_file():
+                agents_dir = client_dir / "agents"
+                agents_dir.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(reviewer_src, agents_dir / "lamsach-reviewer.md")
+                print(f"  [OK] Claude Code: {agents_dir / 'lamsach-reviewer.md'} (copied)")
+    if not any_client:
+        print("  [INFO] Máy chưa có ~/.codex hoặc ~/.claude — bỏ qua bước đồng bộ skill toàn cục.")
 
 
 def copy_vault_to_dest(src: Path, dest: Path):
@@ -103,10 +156,13 @@ def main():
                 copy_vault_to_dest(here, dest_path)
                 target_vault = dest_path
 
-    print(f"\n[Bước 1/4] Cập nhật cấu hình đường dẫn cho: {target_vault}")
+    print(f"\n[Bước 1/5] Cập nhật cấu hình đường dẫn cho: {target_vault}")
     update_docs_vault_path(target_vault)
 
-    print("\n[Bước 2/4] Cài đặt CSDL định mức TT 38/2026 (norms.sqlite) vào cache cục bộ...")
+    print("\n[Bước 2/5] Đồng bộ skill cho Codex (~/.codex/skills) và Claude Code (~/.claude/skills)...")
+    sync_skills_for_codex_and_claude(target_vault)
+
+    print("\n[Bước 3/5] Cài đặt CSDL định mức TT 38/2026 (norms.sqlite) vào cache cục bộ...")
     cache_dir = resolve_cache_dir()
     cache_dir.mkdir(parents=True, exist_ok=True)
     bundled_norms = target_vault / ".agents" / "skills" / "tra-cuu-phap-ly" / "data" / "norms.sqlite"
@@ -120,12 +176,12 @@ def main():
     else:
         print("  [CẢNH BÁO] Không tìm thấy norms.sqlite đi kèm.")
 
-    print("\n[Bước 3/4] Dựng chỉ mục tìm kiếm FTS5/BM25 (legal_fts_v2.sqlite) từ file .md...")
+    print("\n[Bước 4/5] Dựng chỉ mục tìm kiếm FTS5/BM25 (legal_fts_v2.sqlite) từ file .md...")
     search_script = target_vault / ".agents" / "skills" / "tra-cuu-phap-ly" / "scripts" / "obsidian_legal_search.py"
     doctor_script = target_vault / ".agents" / "skills" / "tra-cuu-phap-ly" / "scripts" / "vault_doctor.py"
     subprocess.run([sys.executable, str(search_script), "--vault", str(target_vault), "--rebuild"], check=True)
 
-    print("\n[Bước 4/4] Kiểm định sức khỏe Kho Pháp lý (vault_doctor.py)...")
+    print("\n[Bước 5/5] Kiểm định sức khỏe Kho Pháp lý (vault_doctor.py)...")
     subprocess.run([sys.executable, str(doctor_script)], check=True)
 
     if not args.skip_test:

@@ -2,7 +2,7 @@
 title: "MOC - 05. Tài sản công và bàn giao công trình"
 loai_ghi_chu: moc
 linh_vuc: "Tài sản công và bàn giao công trình"
-so_luong_van_ban: 9
+so_luong_van_ban: 10
 tags:
   - phap-ly
   - moc
@@ -13,7 +13,7 @@ tags:
 
 > [!abstract] Điều hướng theo cây phân cấp
 > - **Trang chủ:** [[00_Home|Thư viện pháp lý]]
-> - **Tổng số văn bản PDF:** 9 văn bản (phân cấp 4 tầng: Luật → Nghị định → Thông tư/QCVN/QĐ → Phụ lục/Sửa đổi)
+> - **Tổng số văn bản PDF:** 10 văn bản (phân cấp 4 tầng: Luật → Nghị định → Thông tư/QCVN/QĐ → Phụ lục/Sửa đổi)
 
 ## Cẩm nang & Danh mục áp dụng
 
@@ -26,6 +26,7 @@ tags:
 ## Bổ sung 12/2026 · Phân cấp, phân quyền chính quyền 2 cấp
 
 - [[ND-127-2025-Phan-cap-quan-ly-su-dung-tai-san-cong|NĐ 127/2025/NĐ-CP]] – phân cấp quản lý, sử dụng tài sản công · *áp dụng một phần, hiệu lực đến hết 28/02/2027*
+- [[ND-108-2024-Nha-dat-tai-san-cong-giao-to-chuc-kinh-doanh-nha-kem-mau|NĐ 108/2024/NĐ-CP]] – nhà, đất tài sản công giao tổ chức quản lý, kinh doanh nhà khai thác (đã sửa bởi NĐ 286/2025)
 
 ## Toàn bộ văn bản phân cấp trong lĩnh vực (Bảng lọc tự động)
 

@@ -19,7 +19,7 @@ nguon_url: "https://congbao.chinhphu.vn/van-ban/luat-so-28-2023-qh15-40862.htm"
 do_tin_cay: "Văn bản gốc – DOC Công báo Chính phủ"
 so_dieu: 86
 ten_file_goc: "Luat-28-2023-QH15-Tai-nguyen-nuoc.doc"
-duong_dan_goc: "10. Thủy lợi\Luat-28-2023-QH15-Tai-nguyen-nuoc.doc"
+duong_dan_goc: "10. Thủy lợi\\Luat-28-2023-QH15-Tai-nguyen-nuoc.doc"
 ngay_cap_nhat: 2026-12-10
 tags:
   - phap-ly

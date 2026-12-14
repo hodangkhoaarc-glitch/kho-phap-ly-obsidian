@@ -20,7 +20,7 @@ nguon_url: "https://congbao.chinhphu.vn/van-ban/luat-so-61-2024-qh15-43586.htm"
 do_tin_cay: "Văn bản gốc – DOC Công báo Chính phủ"
 so_dieu: 81
 ten_file_goc: "Luat-61-2024-QH15-Dien-luc.doc"
-duong_dan_goc: "09. Hạ tầng kỹ thuật\Luat-61-2024-QH15-Dien-luc.doc"
+duong_dan_goc: "09. Hạ tầng kỹ thuật\\Luat-61-2024-QH15-Dien-luc.doc"
 ngay_cap_nhat: 2026-12-10
 tags:
   - phap-ly

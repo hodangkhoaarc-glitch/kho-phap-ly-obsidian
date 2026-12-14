@@ -20,7 +20,7 @@ nguon_url: "https://congbao.chinhphu.vn/van-ban/luat-so-33-2024-qh15-42548.htm"
 do_tin_cay: "Văn bản gốc – DOC Công báo Chính phủ"
 so_dieu: 65
 ten_file_goc: "Luat-33-2024-QH15-Luu-tru.doc"
-duong_dan_goc: "11. Quản lý nhà nước – Công vụ – Thanh tra\Luat-33-2024-QH15-Luu-tru.doc"
+duong_dan_goc: "11. Quản lý nhà nước – Công vụ – Thanh tra\\Luat-33-2024-QH15-Luu-tru.doc"
 ngay_cap_nhat: 2026-12-10
 tags:
   - phap-ly

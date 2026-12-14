@@ -19,7 +19,7 @@ nguon_url: "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-72-2025-qh15-45148
 do_tin_cay: "Văn bản gốc – DOC Công báo Chính phủ"
 so_dieu: 44
 ten_file_goc: "Luat-72-2025-QH15-To-chuc-chinh-quyen-dia-phuong.doc"
-duong_dan_goc: "11. Quản lý nhà nước – Công vụ – Thanh tra\Luat-72-2025-QH15-To-chuc-chinh-quyen-dia-phuong.doc"
+duong_dan_goc: "11. Quản lý nhà nước – Công vụ – Thanh tra\\Luat-72-2025-QH15-To-chuc-chinh-quyen-dia-phuong.doc"
 ngay_cap_nhat: 2026-12-10
 tags:
   - phap-ly

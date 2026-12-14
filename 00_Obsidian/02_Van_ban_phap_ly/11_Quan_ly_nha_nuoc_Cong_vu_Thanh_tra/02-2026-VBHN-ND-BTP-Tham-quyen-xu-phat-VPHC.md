@@ -19,7 +19,7 @@ nguon_url: "https://chinhphu.vn/?pageid=27160&docid=219251"
 do_tin_cay: "Văn bản gốc – PDF Cổng TTĐT Chính phủ"
 so_dieu: 23
 ten_file_goc: "02-2026-VBHN-ND-BTP-Tham-quyen-xu-phat-VPHC.pdf"
-duong_dan_goc: "11. Quản lý nhà nước – Công vụ – Thanh tra\02-2026-VBHN-ND-BTP-Tham-quyen-xu-phat-VPHC.pdf"
+duong_dan_goc: "11. Quản lý nhà nước – Công vụ – Thanh tra\\02-2026-VBHN-ND-BTP-Tham-quyen-xu-phat-VPHC.pdf"
 ngay_cap_nhat: 2026-12-10
 tags:
   - phap-ly

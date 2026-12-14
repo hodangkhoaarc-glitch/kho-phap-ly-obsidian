@@ -20,7 +20,7 @@ nguon_url: "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-73-2023-nd-cp-40305
 do_tin_cay: "Văn bản gốc – DOC Công báo Chính phủ"
 so_dieu: 24
 ten_file_goc: "ND-73-2023-ND-CP-Bao-ve-can-bo-nang-dong-sang-tao.doc"
-duong_dan_goc: "11. Quản lý nhà nước – Công vụ – Thanh tra\ND-73-2023-ND-CP-Bao-ve-can-bo-nang-dong-sang-tao.doc"
+duong_dan_goc: "11. Quản lý nhà nước – Công vụ – Thanh tra\\ND-73-2023-ND-CP-Bao-ve-can-bo-nang-dong-sang-tao.doc"
 ngay_cap_nhat: 2026-12-10
 tags:
   - phap-ly

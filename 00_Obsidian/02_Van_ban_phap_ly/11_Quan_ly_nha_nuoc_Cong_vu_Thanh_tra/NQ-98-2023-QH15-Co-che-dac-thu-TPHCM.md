@@ -20,7 +20,7 @@ nguon_url: "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-98-2023-qh15-39889
 do_tin_cay: "Văn bản gốc – DOC Công báo Chính phủ"
 so_dieu: 12
 ten_file_goc: "NQ-98-2023-QH15-Co-che-dac-thu-TPHCM.doc"
-duong_dan_goc: "11. Quản lý nhà nước – Công vụ – Thanh tra\NQ-98-2023-QH15-Co-che-dac-thu-TPHCM.doc"
+duong_dan_goc: "11. Quản lý nhà nước – Công vụ – Thanh tra\\NQ-98-2023-QH15-Co-che-dac-thu-TPHCM.doc"
 ngay_cap_nhat: 2026-12-10
 tags:
   - phap-ly

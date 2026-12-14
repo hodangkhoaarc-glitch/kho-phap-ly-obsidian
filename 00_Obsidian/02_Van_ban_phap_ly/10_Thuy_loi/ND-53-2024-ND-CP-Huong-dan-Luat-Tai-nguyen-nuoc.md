@@ -20,7 +20,7 @@ nguon_url: "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-53-2024-nd-cp-41920
 do_tin_cay: "Văn bản gốc – DOC Công báo Chính phủ"
 so_dieu: 97
 ten_file_goc: "ND-53-2024-ND-CP-Huong-dan-Luat-Tai-nguyen-nuoc_Phan1.doc"
-duong_dan_goc: "10. Thủy lợi\ND-53-2024-ND-CP-Huong-dan-Luat-Tai-nguyen-nuoc_Phan1.doc"
+duong_dan_goc: "10. Thủy lợi\\ND-53-2024-ND-CP-Huong-dan-Luat-Tai-nguyen-nuoc_Phan1.doc"
 ngay_cap_nhat: 2026-12-10
 tags:
   - phap-ly

@@ -21,7 +21,7 @@ nguon_url: "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-40-2026-nd-cp-46886
 do_tin_cay: "Văn bản gốc – DOCX Công báo Chính phủ"
 so_dieu: 35
 ten_file_goc: "ND-40-2026-ND-CP-Huong-dan-Luat-Thuy-loi.docx"
-duong_dan_goc: "10. Thủy lợi\ND-40-2026-ND-CP-Huong-dan-Luat-Thuy-loi.docx"
+duong_dan_goc: "10. Thủy lợi\\ND-40-2026-ND-CP-Huong-dan-Luat-Thuy-loi.docx"
 ngay_cap_nhat: 2026-12-10
 tags:
   - phap-ly

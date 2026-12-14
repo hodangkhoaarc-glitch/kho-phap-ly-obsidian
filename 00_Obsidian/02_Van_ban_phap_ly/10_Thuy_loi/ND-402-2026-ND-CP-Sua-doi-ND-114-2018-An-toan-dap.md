@@ -21,7 +21,7 @@ nguon_url: "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-402-2026-nd-cp-4709
 do_tin_cay: "Văn bản gốc – DOCX Công báo Chính phủ"
 so_dieu: 18
 ten_file_goc: "ND-402-2026-ND-CP-Sua-doi-ND-114-2018-An-toan-dap.docx"
-duong_dan_goc: "10. Thủy lợi\ND-402-2026-ND-CP-Sua-doi-ND-114-2018-An-toan-dap.docx"
+duong_dan_goc: "10. Thủy lợi\\ND-402-2026-ND-CP-Sua-doi-ND-114-2018-An-toan-dap.docx"
 ngay_cap_nhat: 2026-12-10
 tags:
   - phap-ly

@@ -21,7 +21,7 @@ nguon_url: "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-74-2026-nd-cp-46909
 do_tin_cay: "Văn bản gốc – DOCX Công báo Chính phủ"
 so_dieu: 33
 ten_file_goc: "ND-74-2026-ND-CP-Tai-san-ket-cau-ha-tang-thuy-loi.docx"
-duong_dan_goc: "10. Thủy lợi\ND-74-2026-ND-CP-Tai-san-ket-cau-ha-tang-thuy-loi.docx"
+duong_dan_goc: "10. Thủy lợi\\ND-74-2026-ND-CP-Tai-san-ket-cau-ha-tang-thuy-loi.docx"
 ngay_cap_nhat: 2026-12-10
 tags:
   - phap-ly

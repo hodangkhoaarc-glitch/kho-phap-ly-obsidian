@@ -20,7 +20,7 @@ nguon_url: "https://congbao.chinhphu.vn/van-ban/luat-so-129-2025-qh15-468689.htm
 do_tin_cay: "Văn bản gốc – DOCX Công báo Chính phủ"
 so_dieu: 43
 ten_file_goc: "Luat-129-2025-QH15-Vien-chuc.docx"
-duong_dan_goc: "11. Quản lý nhà nước – Công vụ – Thanh tra\Luat-129-2025-QH15-Vien-chuc.docx"
+duong_dan_goc: "11. Quản lý nhà nước – Công vụ – Thanh tra\\Luat-129-2025-QH15-Vien-chuc.docx"
 ngay_cap_nhat: 2026-12-10
 tags:
   - phap-ly

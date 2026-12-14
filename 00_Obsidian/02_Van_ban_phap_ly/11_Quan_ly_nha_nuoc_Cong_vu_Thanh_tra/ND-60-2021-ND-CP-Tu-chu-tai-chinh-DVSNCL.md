@@ -21,7 +21,7 @@ nguon_url: "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-60-2021-nd-cp-33931
 do_tin_cay: "Văn bản gốc – DOC Công báo Chính phủ"
 so_dieu: 41
 ten_file_goc: "ND-60-2021-ND-CP-Tu-chu-tai-chinh-DVSNCL.doc"
-duong_dan_goc: "11. Quản lý nhà nước – Công vụ – Thanh tra\ND-60-2021-ND-CP-Tu-chu-tai-chinh-DVSNCL.doc"
+duong_dan_goc: "11. Quản lý nhà nước – Công vụ – Thanh tra\\ND-60-2021-ND-CP-Tu-chu-tai-chinh-DVSNCL.doc"
 ngay_cap_nhat: 2026-12-10
 tags:
   - phap-ly

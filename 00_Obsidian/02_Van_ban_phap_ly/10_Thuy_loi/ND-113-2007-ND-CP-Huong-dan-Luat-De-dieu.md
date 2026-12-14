@@ -20,7 +20,7 @@ nguon_url: "https://chinhphu.vn/default.aspx?pageid=27160&docid=29321"
 do_tin_cay: "Văn bản gốc – DOC Cổng TTĐT Chính phủ"
 so_dieu: 11
 ten_file_goc: "ND-113-2007-ND-CP-Huong-dan-Luat-De-dieu.doc"
-duong_dan_goc: "10. Thủy lợi\ND-113-2007-ND-CP-Huong-dan-Luat-De-dieu.doc"
+duong_dan_goc: "10. Thủy lợi\\ND-113-2007-ND-CP-Huong-dan-Luat-De-dieu.doc"
 ngay_cap_nhat: 2026-12-10
 tags:
   - phap-ly

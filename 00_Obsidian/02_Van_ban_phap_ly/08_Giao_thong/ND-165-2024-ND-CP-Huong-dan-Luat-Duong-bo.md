@@ -20,7 +20,7 @@ nguon_url: "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-165-2024-nd-cp-4372
 do_tin_cay: "Văn bản gốc – DOC Công báo Chính phủ"
 so_dieu: 70
 ten_file_goc: "ND-165-2024-ND-CP-Huong-dan-Luat-Duong-bo_Phan1.doc"
-duong_dan_goc: "08. Giao thông\ND-165-2024-ND-CP-Huong-dan-Luat-Duong-bo_Phan1.doc"
+duong_dan_goc: "08. Giao thông\\ND-165-2024-ND-CP-Huong-dan-Luat-Duong-bo_Phan1.doc"
 ngay_cap_nhat: 2026-12-10
 tags:
   - phap-ly

@@ -21,7 +21,7 @@ nguon_url: "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-339-2026-nd-cp-4703
 do_tin_cay: "Văn bản gốc – DOCX Công báo Chính phủ"
 so_dieu: 91
 ten_file_goc: "ND-339-2026-ND-CP-Xu-phat-VPHC-xay-dung.docx"
-duong_dan_goc: "11. Quản lý nhà nước – Công vụ – Thanh tra\ND-339-2026-ND-CP-Xu-phat-VPHC-xay-dung.docx"
+duong_dan_goc: "11. Quản lý nhà nước – Công vụ – Thanh tra\\ND-339-2026-ND-CP-Xu-phat-VPHC-xay-dung.docx"
 ngay_cap_nhat: 2026-12-10
 tags:
   - phap-ly

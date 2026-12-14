@@ -20,7 +20,7 @@ nguon_url: "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-30-2020-nd-cp-30858
 do_tin_cay: "Văn bản gốc – DOC Công báo Chính phủ"
 so_dieu: 38
 ten_file_goc: "ND-30-2020-ND-CP-Cong-tac-van-thu.doc"
-duong_dan_goc: "11. Quản lý nhà nước – Công vụ – Thanh tra\ND-30-2020-ND-CP-Cong-tac-van-thu.doc"
+duong_dan_goc: "11. Quản lý nhà nước – Công vụ – Thanh tra\\ND-30-2020-ND-CP-Cong-tac-van-thu.doc"
 ngay_cap_nhat: 2026-12-10
 tags:
   - phap-ly

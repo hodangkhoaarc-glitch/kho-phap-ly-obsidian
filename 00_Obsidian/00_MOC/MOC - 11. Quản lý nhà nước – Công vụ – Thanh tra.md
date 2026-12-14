@@ -2,7 +2,7 @@
 title: "MOC - 11. Quản lý nhà nước – Công vụ – Thanh tra"
 loai_ghi_chu: moc
 linh_vuc: "Quản lý nhà nước – Công vụ – Thanh tra"
-so_luong_van_ban: 24
+so_luong_van_ban: 25
 tags:
   - phap-ly
   - moc
@@ -13,11 +13,12 @@ tags:
 
 > [!abstract] Điều hướng theo cây phân cấp
 > - **Trang chủ:** [[00_Home|Thư viện pháp lý]]
-> - **Tổng số văn bản:** 24 văn bản (Tổ chức bộ máy chính quyền 2 cấp, Công vụ – Viên chức – ĐVSNCL, Văn thư – Lưu trữ, Dân chủ cơ sở, Cơ chế đặc thù TP.HCM, Thanh tra – Kiểm toán – Chống lãng phí – PCTN, Khiếu nại – Tố cáo – Tiếp công dân, Xử lý vi phạm hành chính).
+> - **Tổng số văn bản:** 25 văn bản (Tổ chức bộ máy chính quyền 2 cấp, Công vụ – Viên chức – ĐVSNCL, Văn thư – Lưu trữ, Dân chủ cơ sở, Cơ chế đặc thù TP.HCM, Thanh tra – Kiểm toán – Chống lãng phí – PCTN, Khiếu nại – Tố cáo – Tiếp công dân, Xử lý vi phạm hành chính).
 
 ## 1. Tổ chức bộ máy chính quyền 2 cấp & Ban hành VBQPPL
 
 - [[Luat-72-2025-QH15-To-chuc-chinh-quyen-dia-phuong|Luật Tổ chức chính quyền địa phương 72/2025/QH15]] *(mô hình 2 cấp từ 01/07/2025)*
+- [[NQ-190-2025-QH15-Xu-ly-van-de-sap-xep-to-chuc-bo-may|Nghị quyết 190/2025/QH15 — Xử lý vấn đề khi sắp xếp tổ chức bộ máy]] *(thực hiện đến hết 28/02/2027)*
 - [[Luat-64-2025-QH15-Ban-hanh-van-ban-QPPL|Luật Ban hành văn bản quy phạm pháp luật 64/2025/QH15]]
 
 ## 2. Công vụ – Viên chức – Đơn vị sự nghiệp công lập (Ban QLDA) & Dân chủ cơ sở

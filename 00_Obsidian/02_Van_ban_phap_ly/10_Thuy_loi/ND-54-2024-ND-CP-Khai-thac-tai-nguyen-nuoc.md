@@ -20,7 +20,7 @@ nguon_url: "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-54-2024-nd-cp-41928
 do_tin_cay: "Văn bản gốc – DOC Công báo Chính phủ"
 so_dieu: 59
 ten_file_goc: "ND-54-2024-ND-CP-Khai-thac-tai-nguyen-nuoc_Phan1.doc"
-duong_dan_goc: "10. Thủy lợi\ND-54-2024-ND-CP-Khai-thac-tai-nguyen-nuoc_Phan1.doc"
+duong_dan_goc: "10. Thủy lợi\\ND-54-2024-ND-CP-Khai-thac-tai-nguyen-nuoc_Phan1.doc"
 ngay_cap_nhat: 2026-12-10
 tags:
   - phap-ly

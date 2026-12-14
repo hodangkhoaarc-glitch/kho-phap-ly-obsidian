@@ -20,7 +20,7 @@ nguon_url: "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-62-2025-nd-cp-44564
 do_tin_cay: "Văn bản gốc – DOC Công báo Chính phủ"
 so_dieu: 54
 ten_file_goc: "ND-62-2025-ND-CP-Bao-ve-an-toan-cong-trinh-dien-luc.doc"
-duong_dan_goc: "09. Hạ tầng kỹ thuật\ND-62-2025-ND-CP-Bao-ve-an-toan-cong-trinh-dien-luc.doc"
+duong_dan_goc: "09. Hạ tầng kỹ thuật\\ND-62-2025-ND-CP-Bao-ve-an-toan-cong-trinh-dien-luc.doc"
 ngay_cap_nhat: 2026-12-10
 tags:
   - phap-ly

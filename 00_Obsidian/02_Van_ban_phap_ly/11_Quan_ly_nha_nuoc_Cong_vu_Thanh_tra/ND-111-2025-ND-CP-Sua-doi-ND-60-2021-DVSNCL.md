@@ -21,7 +21,7 @@ nguon_url: "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-111-2025-nd-cp-4494
 do_tin_cay: "Văn bản gốc – DOC Công báo Chính phủ"
 so_dieu: 3
 ten_file_goc: "ND-111-2025-ND-CP-Sua-doi-ND-60-2021-DVSNCL.doc"
-duong_dan_goc: "11. Quản lý nhà nước – Công vụ – Thanh tra\ND-111-2025-ND-CP-Sua-doi-ND-60-2021-DVSNCL.doc"
+duong_dan_goc: "11. Quản lý nhà nước – Công vụ – Thanh tra\\ND-111-2025-ND-CP-Sua-doi-ND-60-2021-DVSNCL.doc"
 ngay_cap_nhat: 2026-12-10
 tags:
   - phap-ly

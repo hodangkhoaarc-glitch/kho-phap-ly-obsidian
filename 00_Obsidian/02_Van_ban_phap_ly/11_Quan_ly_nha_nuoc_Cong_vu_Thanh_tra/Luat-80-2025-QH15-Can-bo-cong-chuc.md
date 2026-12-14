@@ -20,7 +20,7 @@ nguon_url: "https://congbao.chinhphu.vn/van-ban/luat-so-80-2025-qh15-45511.htm"
 do_tin_cay: "Văn bản gốc – DOC Công báo Chính phủ"
 so_dieu: 45
 ten_file_goc: "Luat-80-2025-QH15-Can-bo-cong-chuc.doc"
-duong_dan_goc: "11. Quản lý nhà nước – Công vụ – Thanh tra\Luat-80-2025-QH15-Can-bo-cong-chuc.doc"
+duong_dan_goc: "11. Quản lý nhà nước – Công vụ – Thanh tra\\Luat-80-2025-QH15-Can-bo-cong-chuc.doc"
 ngay_cap_nhat: 2026-12-10
 tags:
   - phap-ly

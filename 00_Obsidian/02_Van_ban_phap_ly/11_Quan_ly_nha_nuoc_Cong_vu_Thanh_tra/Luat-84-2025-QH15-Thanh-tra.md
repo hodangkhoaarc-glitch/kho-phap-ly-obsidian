@@ -20,7 +20,7 @@ nguon_url: "https://congbao.chinhphu.vn/van-ban/luat-so-84-2025-qh15-45518.htm"
 do_tin_cay: "Văn bản gốc – DOC Công báo Chính phủ"
 so_dieu: 64
 ten_file_goc: "Luat-84-2025-QH15-Thanh-tra.doc"
-duong_dan_goc: "11. Quản lý nhà nước – Công vụ – Thanh tra\Luat-84-2025-QH15-Thanh-tra.doc"
+duong_dan_goc: "11. Quản lý nhà nước – Công vụ – Thanh tra\\Luat-84-2025-QH15-Thanh-tra.doc"
 ngay_cap_nhat: 2026-12-10
 tags:
   - phap-ly

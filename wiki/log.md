@@ -22,6 +22,8 @@ tags:
 - **Chuẩn hóa Unicode NFC** cho 52 thẻ (trước đó lưu dạng tổ hợp NFD, tìm kiếm dễ bỏ sót).
 - **Sửa OCR:** NĐ 122/2021 (569 chỗ “Điêu/đôi với/đâu tư…”), QĐ 50/2026/QĐ-UBND thủy lợi (37 chỗ).
 - PDF gốc lưu tại `Thư viện pháp lý` theo nhánh 01/04/05.
+- **Bổ sung thêm:** [[NQ-190-2025-QH15-Xu-ly-van-de-sap-xep-to-chuc-bo-may|NQ 190/2025/QH15]] (xử lý vấn đề khi sắp xếp bộ máy, thực hiện đến hết 28/02/2027) và [[ND-108-2024-Nha-dat-tai-san-cong-giao-to-chuc-kinh-doanh-nha-kem-mau|NĐ 108/2024/NĐ-CP]] (nhà, đất tài sản công; ghi chú 14 điều đã sửa bởi NĐ 286/2025).
+- **Sửa YAML:** nhân đôi dấu `\` trong `duong_dan_goc` của 31 thẻ (nhánh 08–11) – trước đó bị hiểu sai thành ký tự điều khiển.
 
 ## 2026-12-14 – Bổ sung 4 văn bản, đối chiếu NQ 16 với Công báo, sửa OCR & tiêu đề Điều
 

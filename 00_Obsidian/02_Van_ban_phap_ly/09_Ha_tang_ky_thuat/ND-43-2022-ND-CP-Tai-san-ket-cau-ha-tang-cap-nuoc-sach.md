@@ -20,7 +20,7 @@ nguon_url: "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-43-2022-nd-cp-37466
 do_tin_cay: "Văn bản gốc – DOC Công báo Chính phủ"
 so_dieu: 28
 ten_file_goc: "ND-43-2022-ND-CP-Tai-san-ket-cau-ha-tang-cap-nuoc-sach.doc"
-duong_dan_goc: "09. Hạ tầng kỹ thuật\ND-43-2022-ND-CP-Tai-san-ket-cau-ha-tang-cap-nuoc-sach.doc"
+duong_dan_goc: "09. Hạ tầng kỹ thuật\\ND-43-2022-ND-CP-Tai-san-ket-cau-ha-tang-cap-nuoc-sach.doc"
 ngay_cap_nhat: 2026-12-10
 tags:
   - phap-ly

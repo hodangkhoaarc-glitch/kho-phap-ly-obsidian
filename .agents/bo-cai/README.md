@@ -20,9 +20,10 @@ python .agents/bo-cai/setup_vault.py --in-place
 ```
 
 Lệnh `.agents/bo-cai/setup_vault.py --in-place` sẽ tự động:
-1. Cập nhật đường dẫn Vault thực tế trên máy vào `SKILL.md` và rules.
-2. Sao chép `norms.sqlite` vào thư mục cache cục bộ.
-3. Dựng chỉ mục tìm kiếm FTS5 (`legal_fts_v2.sqlite`) và chạy kiểm thử mẫu.
+1. Cập nhật đường dẫn Vault thực tế trên máy vào `AGENTS.md`, `CLAUDE.md`, `SKILL.md` và rules.
+2. Tự động liên kết/cài bộ skill (`tra-cuu-phap-ly`, `ban-do-thu-tuc-du-an`, `lamsach`) sang `~/.codex/skills/` (nếu máy dùng Codex) và `~/.claude/skills/` (nếu máy dùng Claude Code).
+3. Sao chép `norms.sqlite` vào thư mục cache cục bộ.
+4. Dựng chỉ mục tìm kiếm FTS5 (`legal_fts_v2.sqlite`) và chạy kiểm định sức khỏe Vault (`vault_doctor.py`).
 
 Để cập nhật về sau trên máy đã clone (Windows): nhấp đúp **`.agents\bo-cai\cap-nhat-vault.bat`** (hoặc chạy `git pull`).
 

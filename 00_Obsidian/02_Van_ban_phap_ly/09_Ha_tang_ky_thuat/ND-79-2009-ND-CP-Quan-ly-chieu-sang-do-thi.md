@@ -20,7 +20,7 @@ nguon_url: "https://vanban.chinhphu.vn/?pageid=27160&docid=90807"
 do_tin_cay: "Toàn văn từ Cổng TTĐT Chính phủ (docid=90807)"
 so_dieu: 26
 ten_file_goc: "ND-79-2009-ND-CP-Quan-ly-chieu-sang-do-thi.docx"
-duong_dan_goc: "09. Hạ tầng kỹ thuật\ND-79-2009-ND-CP-Quan-ly-chieu-sang-do-thi.docx"
+duong_dan_goc: "09. Hạ tầng kỹ thuật\\ND-79-2009-ND-CP-Quan-ly-chieu-sang-do-thi.docx"
 ngay_cap_nhat: 2026-12-10
 tags:
   - phap-ly

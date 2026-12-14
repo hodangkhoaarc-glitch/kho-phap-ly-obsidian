@@ -20,7 +20,7 @@ nguon_url: "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-136-2025-nd-cp-4509
 do_tin_cay: "Văn bản gốc – DOC Công báo Chính phủ"
 so_dieu: 64
 ten_file_goc: "ND-136-2025-ND-CP-Phan-quyen-phan-cap-BNNMT.doc"
-duong_dan_goc: "10. Thủy lợi\ND-136-2025-ND-CP-Phan-quyen-phan-cap-BNNMT.doc"
+duong_dan_goc: "10. Thủy lợi\\ND-136-2025-ND-CP-Phan-quyen-phan-cap-BNNMT.doc"
 ngay_cap_nhat: 2026-12-10
 tags:
   - phap-ly

@@ -22,7 +22,7 @@ nguon_url: "https://chinhphu.vn/?pageid=27160&docid=204874&classid=1&orggroupid=
 do_tin_cay: "OCR từ PDF ký số Chính phủ – cần đối chiếu bản gốc khi trích dẫn"
 so_dieu: 82
 ten_file_goc: "ND-122-2021-ND-CP-Xu-phat-VPHC-ke-hoach-dau-tu.pdf"
-duong_dan_goc: "11. Quản lý nhà nước – Công vụ – Thanh tra\ND-122-2021-ND-CP-Xu-phat-VPHC-ke-hoach-dau-tu.pdf"
+duong_dan_goc: "11. Quản lý nhà nước – Công vụ – Thanh tra\\ND-122-2021-ND-CP-Xu-phat-VPHC-ke-hoach-dau-tu.pdf"
 ngay_cap_nhat: 2026-12-10
 tags:
   - phap-ly

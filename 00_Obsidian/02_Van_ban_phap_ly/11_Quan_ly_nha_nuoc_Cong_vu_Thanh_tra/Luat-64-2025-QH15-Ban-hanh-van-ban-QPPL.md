@@ -19,7 +19,7 @@ nguon_url: "https://congbao.chinhphu.vn/van-ban/luat-so-64-2025-qh15-44584.htm"
 do_tin_cay: "Văn bản gốc – DOC Công báo Chính phủ"
 so_dieu: 72
 ten_file_goc: "Luat-64-2025-QH15-Ban-hanh-van-ban-QPPL.doc"
-duong_dan_goc: "11. Quản lý nhà nước – Công vụ – Thanh tra\Luat-64-2025-QH15-Ban-hanh-van-ban-QPPL.doc"
+duong_dan_goc: "11. Quản lý nhà nước – Công vụ – Thanh tra\\Luat-64-2025-QH15-Ban-hanh-van-ban-QPPL.doc"
 ngay_cap_nhat: 2026-12-10
 tags:
   - phap-ly
