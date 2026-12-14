@@ -17,7 +17,7 @@ do_tin_cay: "Văn bản gốc – PDF Công báo (lớp chữ gốc)"
 so_dieu: 64
 ten_file_pdf: "ND-186-2025-ND-CP-kem-phu-luc.pdf"
 duong_dan_goc: "05. Tài sản công và bàn giao công trình\\ND-186-2025-ND-CP-kem-phu-luc.pdf"
-ngay_cap_nhat: 2026-12-08
+ngay_cap_nhat: 2026-12-14
 bi_sua_doi_boi: "[[ND-52-2026-ND-CP-Dieu-44-sua-ND-186]]"
 co_quan_ban_hanh: "Chính phủ"
 trich_yeu_nguyen_van: "Quy định chi tiết một số điều của Luật Quản lý, sử dụng tài sản công"
@@ -179,7 +179,7 @@ Việc tổ chức thực hiện mua sắm tài sản công theo phương thức
 
 Căn cứ nhu cầu sử dụng, phạm vi dự toán ngân sách được giao và nguồn kinh phí được phép sử dụng, cơ quan nhà nước tổ chức thực hiện mua sắm vật tiêu hao theo quy định của pháp luật về đấu thầu, không phải ban hành Quyết định mua sắm.
 
-3. Đối với vật tiêu hao bị mất đi trong quá trình sử dụng, cơ quan nhà nước quản lý, sử dụng vật tiêu hao không phải thực hiện việc xử lý; trường hợp sử dụng chưa hết nhưng hết hạn sử dụng hoặc hết giá trị sử dụng, cơ quan nhà nước quản lý, sử dụng vật tiêu hao thực hiện hủy bỏ. Đối với vật tiêu hao không bị mất đi trong quá trình sử dụng, cơ quan nhà nước quản lý, sử dụng vật tiêu hao thực hiện hủy bỏ sau khi hết hạn sử dụng hoặc hết giá trị sử dụng, không phải trình cơ quan, người có thẩm quyền quyết định việc hủy bỏ. Trường hợp cần điều chuyển vật tiêu hao cho cơ quan, tổ chức, đơn vị khác quản lý, sử dụng thì thẩm quyền, trình tự, thủ tục điều chuyển thực hiện theo quy định tại [[#Điều 20. Thẩm quyền quyết định điều chuyển tài sản công Thẩm quyền quyết định điều chuyển tài sản công trong các trường hợp quy định tại khoản 1 Điều 42 của|Điều 20]], [[#Điều 21. Trình tự, thủ tục điều chuyển tài sản công|Điều 21]] Nghị định này. ^d4-k3
+3. Đối với vật tiêu hao bị mất đi trong quá trình sử dụng, cơ quan nhà nước quản lý, sử dụng vật tiêu hao không phải thực hiện việc xử lý; trường hợp sử dụng chưa hết nhưng hết hạn sử dụng hoặc hết giá trị sử dụng, cơ quan nhà nước quản lý, sử dụng vật tiêu hao thực hiện hủy bỏ. Đối với vật tiêu hao không bị mất đi trong quá trình sử dụng, cơ quan nhà nước quản lý, sử dụng vật tiêu hao thực hiện hủy bỏ sau khi hết hạn sử dụng hoặc hết giá trị sử dụng, không phải trình cơ quan, người có thẩm quyền quyết định việc hủy bỏ. Trường hợp cần điều chuyển vật tiêu hao cho cơ quan, tổ chức, đơn vị khác quản lý, sử dụng thì thẩm quyền, trình tự, thủ tục điều chuyển thực hiện theo quy định tại [[#Điều 20. Thẩm quyền quyết định điều chuyển tài sản công|Điều 20]], [[#Điều 21. Trình tự, thủ tục điều chuyển tài sản công|Điều 21]] Nghị định này. ^d4-k3
 
 #### Điều 5. Thuê, thuê mua tài sản phục vụ hoạt động của cơ quan nhà nước 1
 
@@ -360,7 +360,7 @@ Cơ quan có tài sản công cho sử dụng chung có trách nhiệm xuất ph
 
 Trường hợp cơ quan có tài sản công tiếp tục sử dụng vật tư, vật liệu thu hồi hoặc áp dụng hình thức điều chuyển mà cơ quan có tài sản công, cơ quan, tổ chức, đơn vị tiếp nhận điều chuyển sử dụng vật tư, vật liệu thu hồi đó để lắp đặt thêm hoặc thay thế bộ phận của tài sản hiện có thì không phải thực hiện xác định giá trị, không phải thực hiện theo dõi, hạch toán riêng đối với vật tư, vật liệu đó. Trường hợp cơ quan có tài sản công tiếp tục sử dụng vật tư, vật liệu thu hồi hoặc áp dụng hình thức điều chuyển mà cơ quan có tài sản công, cơ quan, tổ chức, đơn vị tiếp nhận điều chuyển sử dụng vật tư, vật liệu thu hồi đó một cách độc lập thì cơ quan có tài sản công (trong trường hợp tiếp tục sử dụng), cơ quan, tổ chức, đơn vị tiếp nhận điều chuyển (trong trường hợp điều chuyển) có trách nhiệm xác định giá trị vật tư, vật liệu thu hồi đó để quản lý, theo dõi, hạch toán theo quy định của Bộ trưởng Bộ Tài chính về chế độ quản lý, tính hao mòn tài sản cố định tại cơ quan, tổ chức, đơn vị.
 
-3. Thẩm quyền, trình tự, thủ tục quyết định và tổ chức thực hiện điều chuyển vật tư, vật liệu thu hồi trong quá trình bảo dưỡng, sửa chữa tài sản công được thực hiện theo quy định tại [[#Điều 20. Thẩm quyền quyết định điều chuyển tài sản công Thẩm quyền quyết định điều chuyển tài sản công trong các trường hợp quy định tại khoản 1 Điều 42 của|Điều 20]], [[#Điều 21. Trình tự, thủ tục điều chuyển tài sản công|Điều 21]] Nghị định này; trong văn bản đề nghị tiếp nhận tài sản không phải thuyết minh về sự phù hợp với tiêu chuẩn, định mức. ^d13-k3
+3. Thẩm quyền, trình tự, thủ tục quyết định và tổ chức thực hiện điều chuyển vật tư, vật liệu thu hồi trong quá trình bảo dưỡng, sửa chữa tài sản công được thực hiện theo quy định tại [[#Điều 20. Thẩm quyền quyết định điều chuyển tài sản công|Điều 20]], [[#Điều 21. Trình tự, thủ tục điều chuyển tài sản công|Điều 21]] Nghị định này; trong văn bản đề nghị tiếp nhận tài sản không phải thuyết minh về sự phù hợp với tiêu chuẩn, định mức. ^d13-k3
 
 4. Thẩm quyền, trình tự, thủ tục quyết định và tổ chức thực hiện bán vật tư, vật liệu thu hồi trong quá trình bảo dưỡng, sửa chữa tài sản công được thực hiện theo quy định tại các [[#Điều 22. Thẩm quyền quyết định bán tài sản công|Điều 22]], 23, 24, 25, 26 và 27 Nghị định này và quy định sau: ^d13-k4
 
@@ -550,7 +550,9 @@ c) Căn cứ quyết định chuyển đổi công năng sử dụng tài sản 
 
 ### Mục 4 – XỬ LÝ TÀI SẢN CÔNG TẠI CƠ QUAN NHÀ NƯỚC
 
-#### Điều 17. Thẩm quyền quyết định thu hồi tài sản công Thẩm quyền quyết định thu hồi tài sản công trong các trường hợp quy định tại khoản 1 Điều 41 của
+#### Điều 17. Thẩm quyền quyết định thu hồi tài sản công
+
+Thẩm quyền quyết định thu hồi tài sản công trong các trường hợp quy định tại khoản 1 Điều 41 của
 
 Luật được quy định như sau:
 
@@ -577,7 +579,7 @@ Văn bản đề nghị thu hồi tài sản của cơ quan quản lý cấp tr�
 
 Các hồ sơ khác có liên quan đến đề nghị trả lại tài sản (nếu có): 01 bản sao.
 
-b) Trong thời hạn 20 ngày, kể từ ngày nhận được đầy đủ hồ sơ hợp lệ, cơ quan, người có thẩm quyền quy định tại [[#Điều 17. Thẩm quyền quyết định thu hồi tài sản công Thẩm quyền quyết định thu hồi tài sản công trong các trường hợp quy định tại khoản 1 Điều 41 của|Điều 17]] Nghị định này quyết định thu hồi tài sản hoặc có văn bản hồi đáp trong trường hợp đề nghị trả lại tài sản không phù hợp. ^d18-k1-b
+b) Trong thời hạn 20 ngày, kể từ ngày nhận được đầy đủ hồ sơ hợp lệ, cơ quan, người có thẩm quyền quy định tại [[#Điều 17. Thẩm quyền quyết định thu hồi tài sản công|Điều 17]] Nghị định này quyết định thu hồi tài sản hoặc có văn bản hồi đáp trong trường hợp đề nghị trả lại tài sản không phù hợp. ^d18-k1-b
 
 Nội dung chủ yếu của Quyết định thu hồi tài sản công gồm:
 
@@ -604,13 +606,13 @@ Cơ quan được giao tiếp nhận tài sản có trách nhiệm tiếp nhận
 
 2. Trường hợp thu hồi tài sản công theo quy định tại các điểm a, b, c, d, đ và e khoản 1 Điều 41 của Luật: ^d18-k2
 
-a) Cơ quan có chức năng thanh tra, kiểm tra, kiểm toán, xử phạt vi phạm hành chính và các cơ quan quản lý nhà nước khác khi phát hiện tài sản công thuộc các trường hợp quy định tại các điểm a, b, c, d, đ và e khoản 1 Điều 41 của Luật có văn bản kiến nghị và chuyển hồ sơ (nếu có) đến cơ quan, người có thẩm quyền thu hồi tài sản quy định tại [[#Điều 17. Thẩm quyền quyết định thu hồi tài sản công Thẩm quyền quyết định thu hồi tài sản công trong các trường hợp quy định tại khoản 1 Điều 41 của|Điều 17]] Nghị định này để xem xét, quyết định thu hồi theo quy định của pháp luật. ^d18-k2-a
+a) Cơ quan có chức năng thanh tra, kiểm tra, kiểm toán, xử phạt vi phạm hành chính và các cơ quan quản lý nhà nước khác khi phát hiện tài sản công thuộc các trường hợp quy định tại các điểm a, b, c, d, đ và e khoản 1 Điều 41 của Luật có văn bản kiến nghị và chuyển hồ sơ (nếu có) đến cơ quan, người có thẩm quyền thu hồi tài sản quy định tại [[#Điều 17. Thẩm quyền quyết định thu hồi tài sản công|Điều 17]] Nghị định này để xem xét, quyết định thu hồi theo quy định của pháp luật. ^d18-k2-a
 
-b) Trong thời hạn 30 ngày, kể từ ngày nhận được kiến nghị và hồ sơ (nếu có) do các cơ quan quy định tại điểm a khoản này chuyển đến, cơ quan, người có thẩm quyền thu hồi tài sản quy định tại [[#Điều 17. Thẩm quyền quyết định thu hồi tài sản công Thẩm quyền quyết định thu hồi tài sản công trong các trường hợp quy định tại khoản 1 Điều 41 của|Điều 17]] Nghị định này có trách nhiệm kiểm tra, xác minh việc quản lý, sử dụng tài sản công theo kiến nghị. ^d18-k2-b
+b) Trong thời hạn 30 ngày, kể từ ngày nhận được kiến nghị và hồ sơ (nếu có) do các cơ quan quy định tại điểm a khoản này chuyển đến, cơ quan, người có thẩm quyền thu hồi tài sản quy định tại [[#Điều 17. Thẩm quyền quyết định thu hồi tài sản công|Điều 17]] Nghị định này có trách nhiệm kiểm tra, xác minh việc quản lý, sử dụng tài sản công theo kiến nghị. ^d18-k2-b
 
-c) Trong thời hạn 15 ngày, kể từ ngày hoàn thành việc kiểm tra, xác minh, cơ quan, người có thẩm quyền quy định tại [[#Điều 17. Thẩm quyền quyết định thu hồi tài sản công Thẩm quyền quyết định thu hồi tài sản công trong các trường hợp quy định tại khoản 1 Điều 41 của|Điều 17]] Nghị định này ra quyết định thu hồi tài sản nếu tài sản thuộc trường hợp phải thu hồi theo quy định. Nội dung chủ yếu của Quyết định thu hồi tài sản công thực hiện theo quy định tại [[#^d18-k1-b|điểm b khoản 1 Điều này]]. ^d18-k2-c
+c) Trong thời hạn 15 ngày, kể từ ngày hoàn thành việc kiểm tra, xác minh, cơ quan, người có thẩm quyền quy định tại [[#Điều 17. Thẩm quyền quyết định thu hồi tài sản công|Điều 17]] Nghị định này ra quyết định thu hồi tài sản nếu tài sản thuộc trường hợp phải thu hồi theo quy định. Nội dung chủ yếu của Quyết định thu hồi tài sản công thực hiện theo quy định tại [[#^d18-k1-b|điểm b khoản 1 Điều này]]. ^d18-k2-c
 
-Trường hợp qua kiểm tra, xác minh, tài sản không thuộc trường hợp phải thu hồi theo quy định của pháp luật, cơ quan, người có thẩm quyền quy định tại [[#Điều 17. Thẩm quyền quyết định thu hồi tài sản công Thẩm quyền quyết định thu hồi tài sản công trong các trường hợp quy định tại khoản 1 Điều 41 của|Điều 17]] Nghị định này có văn bản thông báo đến cơ quan đã kiến nghị được biết.
+Trường hợp qua kiểm tra, xác minh, tài sản không thuộc trường hợp phải thu hồi theo quy định của pháp luật, cơ quan, người có thẩm quyền quy định tại [[#Điều 17. Thẩm quyền quyết định thu hồi tài sản công|Điều 17]] Nghị định này có văn bản thông báo đến cơ quan đã kiến nghị được biết.
 
 d) Việc bàn giao tài sản sau khi có quyết định thu hồi được thực hiện theo quy định tại điểm c, [[#^d18-k1-d|điểm d khoản 1 Điều này]]. Việc khai thác, xử lý tài sản sau khi có ^d18-k2-d
 
@@ -693,7 +695,9 @@ Cơ quan được giao thực hiện nhiệm vụ quản lý tài sản công qu
 %% trang 27 %%
 37
 
-#### Điều 20. Thẩm quyền quyết định điều chuyển tài sản công Thẩm quyền quyết định điều chuyển tài sản công trong các trường hợp quy định tại khoản 1 Điều 42 của
+#### Điều 20. Thẩm quyền quyết định điều chuyển tài sản công
+
+Thẩm quyền quyết định điều chuyển tài sản công trong các trường hợp quy định tại khoản 1 Điều 42 của
 
 Luật được quy định như sau:
 
@@ -718,7 +722,7 @@ b) Bộ trưởng, Thủ trưởng cơ quan trung ương, Chủ tịch Ủy ban 
 
 #### Điều 21. Trình tự, thủ tục điều chuyển tài sản công
 
-1. Khi có tài sản cần điều chuyển, cơ quan có tài sản công lập 01 bộ hồ sơ gửi cơ quan quản lý cấp trên (nếu có cơ quan quản lý cấp trên) xem xét, đề nghị cơ quan, người có thẩm quyền điều chuyển tài sản theo quy định tại [[#Điều 20. Thẩm quyền quyết định điều chuyển tài sản công Thẩm quyền quyết định điều chuyển tài sản công trong các trường hợp quy định tại khoản 1 Điều 42 của|Điều 20]] Nghị định này xem xét, quyết định. ^d21-k1
+1. Khi có tài sản cần điều chuyển, cơ quan có tài sản công lập 01 bộ hồ sơ gửi cơ quan quản lý cấp trên (nếu có cơ quan quản lý cấp trên) xem xét, đề nghị cơ quan, người có thẩm quyền điều chuyển tài sản theo quy định tại [[#Điều 20. Thẩm quyền quyết định điều chuyển tài sản công|Điều 20]] Nghị định này xem xét, quyết định. ^d21-k1
 
 Hồ sơ đề nghị điều chuyển tài sản gồm:
 
@@ -741,7 +745,7 @@ e) Các hồ sơ khác có liên quan đến đề nghị điều chuyển tài 
 
 Trong trường hợp điều chuyển tài sản do có sự thay đổi về cơ quan quản lý, cơ cấu tổ chức, phân cấp quản lý thì hồ sơ đề nghị điều chuyển tài sản gồm hồ sơ tại các điểm a, điểm e khoản này và văn bản đề nghị điều chuyển tài sản của cơ quan quản lý cấp trên (nếu có cơ quan quản lý cấp trên) của cơ quan có tài sản công. Sau khi hoàn thành bàn giao, tiếp nhận, cơ quan, tổ chức, đơn vị tiếp nhận tài sản điều chuyển có trách nhiệm bố trí sử dụng tài sản theo tiêu chuẩn, định mức sử dụng tài sản công được cơ quan, người có thẩm quyền ban hành; đối với tài sản dôi dư hoặc thuộc trường hợp phải xử lý theo quy định của Luật và Nghị định này, cơ quan, tổ chức, đơn vị tiếp nhận tài sản điều chuyển có trách nhiệm lập hồ sơ, báo cáo cơ quan, người có thẩm quyền xem xét, quyết định xử lý theo quy định.
 
-2. Trong thời hạn 20 ngày, kể từ ngày nhận được đầy đủ hồ sơ hợp lệ, cơ quan, người có thẩm quyền quy định tại [[#Điều 20. Thẩm quyền quyết định điều chuyển tài sản công Thẩm quyền quyết định điều chuyển tài sản công trong các trường hợp quy định tại khoản 1 Điều 42 của|Điều 20]] Nghị định này quyết định điều chuyển tài sản công hoặc có văn bản hồi đáp trong trường hợp đề nghị điều chuyển không phù hợp. ^d21-k2
+2. Trong thời hạn 20 ngày, kể từ ngày nhận được đầy đủ hồ sơ hợp lệ, cơ quan, người có thẩm quyền quy định tại [[#Điều 20. Thẩm quyền quyết định điều chuyển tài sản công|Điều 20]] Nghị định này quyết định điều chuyển tài sản công hoặc có văn bản hồi đáp trong trường hợp đề nghị điều chuyển không phù hợp. ^d21-k2
 
 3. Nội dung chủ yếu của Quyết định điều chuyển tài sản công gồm: ^d21-k3
 
@@ -783,7 +787,7 @@ Trường hợp sau khi tiếp nhận tài sản điều chuyển, doanh nghiệ
 
 #### Điều 22. Thẩm quyền quyết định bán tài sản công
 
-1. Thẩm quyền quyết định thanh lý tài sản công theo hình thức bán được thực hiện theo quy định tại [[#Điều 28. Thẩm quyền quyết định thanh lý tài sản công Thẩm quyền quyết định thanh lý tài sản công trong các trường hợp quy định tại khoản 1 Điều 45 của|Điều 28]] Nghị định này. ^d22-k1
+1. Thẩm quyền quyết định thanh lý tài sản công theo hình thức bán được thực hiện theo quy định tại [[#Điều 28. Thẩm quyền quyết định thanh lý tài sản công|Điều 28]] Nghị định này. ^d22-k1
 
 2. Thẩm quyền quyết định bán tài sản công trong các trường hợp quy định tại các điểm a, b và c khoản 1 Điều 43 của Luật được quy định như sau: ^d22-k2
 
@@ -979,7 +983,9 @@ Việc thanh toán tiền mua tài sản được thực hiện theo quy định
 %% trang 39 %%
 49
 
-#### Điều 28. Thẩm quyền quyết định thanh lý tài sản công Thẩm quyền quyết định thanh lý tài sản công trong các trường hợp quy định tại khoản 1 Điều 45 của
+#### Điều 28. Thẩm quyền quyết định thanh lý tài sản công
+
+Thẩm quyền quyết định thanh lý tài sản công trong các trường hợp quy định tại khoản 1 Điều 45 của
 
 Luật được quy định như sau:
 
@@ -997,7 +1003,7 @@ b) Tài sản công không phải là tài sản cố định. ^d28-k4-b
 
 #### Điều 29. Trình tự, thủ tục thanh lý tài sản công
 
-1. Khi có tài sản công hết hạn sử dụng (hết thời gian sử dụng để tính hao mòn tài sản theo quy định về chế độ quản lý, tính hao mòn tài sản cố định tại cơ quan, tổ chức, đơn vị hoặc hết niên hạn, tần suất sử dụng theo quy định của pháp luật) mà cơ quan được giao quản lý, sử dụng tài sản có nhu cầuthanh lý; tài sản công chưa hết hạn sử dụng nhưng bị hư hỏng mà không thể sửa chữa được hoặc việc sửa chữa không hiệu quả (dự kiến chi phí sửa chữa lớn hơn 30% nguyên giá trong trường hợp xác định được nguyên giá hoặc lớn hơn 30%giá trị đầu tư xây dựng, mua sắm mới tài sản cùng loại hoặc có tiêu chuẩn kỹ thuật, chất lượng, xuất xứ tương đương tại thời điểm thanh lý trong trường hợp không xác định được nguyên giá), nhà làm việc hoặc tài sản khác gắn liền với đất phải phá dỡ theo quyết định của cơ quan, người có thẩm quyền, cơ quan có tài sản lập 01 bộ hồ sơ đề nghị thanh lý tài sản công, gửi cơ quan quản lý cấp trên (nếu có cơ quan quản lý cấp trên) xem xét, đề nghị cơ quan, người có thẩm quyền quy định tại [[#Điều 28. Thẩm quyền quyết định thanh lý tài sản công Thẩm quyền quyết định thanh lý tài sản công trong các trường hợp quy định tại khoản 1 Điều 45 của|Điều 28]] Nghị định này xem xét, quyết định. ^d29-k1
+1. Khi có tài sản công hết hạn sử dụng (hết thời gian sử dụng để tính hao mòn tài sản theo quy định về chế độ quản lý, tính hao mòn tài sản cố định tại cơ quan, tổ chức, đơn vị hoặc hết niên hạn, tần suất sử dụng theo quy định của pháp luật) mà cơ quan được giao quản lý, sử dụng tài sản có nhu cầuthanh lý; tài sản công chưa hết hạn sử dụng nhưng bị hư hỏng mà không thể sửa chữa được hoặc việc sửa chữa không hiệu quả (dự kiến chi phí sửa chữa lớn hơn 30% nguyên giá trong trường hợp xác định được nguyên giá hoặc lớn hơn 30%giá trị đầu tư xây dựng, mua sắm mới tài sản cùng loại hoặc có tiêu chuẩn kỹ thuật, chất lượng, xuất xứ tương đương tại thời điểm thanh lý trong trường hợp không xác định được nguyên giá), nhà làm việc hoặc tài sản khác gắn liền với đất phải phá dỡ theo quyết định của cơ quan, người có thẩm quyền, cơ quan có tài sản lập 01 bộ hồ sơ đề nghị thanh lý tài sản công, gửi cơ quan quản lý cấp trên (nếu có cơ quan quản lý cấp trên) xem xét, đề nghị cơ quan, người có thẩm quyền quy định tại [[#Điều 28. Thẩm quyền quyết định thanh lý tài sản công|Điều 28]] Nghị định này xem xét, quyết định. ^d29-k1
 
 Hồ sơ đề nghị thanh lý tài sản gồm:
 
@@ -1010,7 +1016,7 @@ c) Ý kiến bằng văn bản của cơ quan chuyên môn về xây dựng thu�
 
 d) Các hồ sơ khác có liên quan đến đề nghị thanh lý tài sản (nếu có): 01 bản sao. ^d29-k1-d
 
-2. Trong thời hạn 20 ngày, kể từ ngày nhận được đầy đủ hồ sơ hợp lệ, cơ quan, người có thẩm quyền quy định tại [[#Điều 28. Thẩm quyền quyết định thanh lý tài sản công Thẩm quyền quyết định thanh lý tài sản công trong các trường hợp quy định tại khoản 1 Điều 45 của|Điều 28]] Nghị định này quyết định thanh lý tài sản hoặc có văn bản hồi đáp trong trường hợp đề nghị thanh lý không phù hợp. ^d29-k2
+2. Trong thời hạn 20 ngày, kể từ ngày nhận được đầy đủ hồ sơ hợp lệ, cơ quan, người có thẩm quyền quy định tại [[#Điều 28. Thẩm quyền quyết định thanh lý tài sản công|Điều 28]] Nghị định này quyết định thanh lý tài sản hoặc có văn bản hồi đáp trong trường hợp đề nghị thanh lý không phù hợp. ^d29-k2
 
 Nội dung chủ yếu của Quyết định thanh lý tài sản công gồm:
 
@@ -1164,7 +1170,7 @@ b) Tài sản công không phải là tài sản cố định. ^d34-k4-b
 
 a) Trường hợp tài sản có thể tiếp tục sử dụng hoặc sửa chữa để tiếp tục sử dụng, trên cơ sở kết quả xác định nguyên nhân, trách nhiệm, cơ quan được giao quản lý, sử dụng tài sản thực hiện điều chỉnh nguyên giá tài sản cố định để thực hiện hạch toán theo hướng dẫn của Bộ Tài chính. ^d34-k5-a
 
-b) Trường hợp tài sản công bị mất một phần, bị hủy hoại một phần mà không thể sử dụng được hoặc việc sửa chữa không hiệu quả thì cơ quan có tài sản công thực hiện trình tự, thủ tục thanh lý đối với tài sản đó theo quy định tại các [[#Điều 28. Thẩm quyền quyết định thanh lý tài sản công Thẩm quyền quyết định thanh lý tài sản công trong các trường hợp quy định tại khoản 1 Điều 45 của|Điều 28]], 29, 30 và 31 Nghị định này. ^d34-k5-b
+b) Trường hợp tài sản công bị mất một phần, bị hủy hoại một phần mà không thể sử dụng được hoặc việc sửa chữa không hiệu quả thì cơ quan có tài sản công thực hiện trình tự, thủ tục thanh lý đối với tài sản đó theo quy định tại các [[#Điều 28. Thẩm quyền quyết định thanh lý tài sản công|Điều 28]], 29, 30 và 31 Nghị định này. ^d34-k5-b
 
 #### Điều 35. Trình tự, thủ tục xử lý tài sản công trong trường hợp bị mất, bị hủy hoại
 
@@ -1935,7 +1941,7 @@ d) Chi phí hợp lý khác có liên quan. ^d55-k8-d
 
 1. Việc thu hồi tài sản công tại đơn vị sự nghiệp công lập thực hiện theo quy định tại Điều 41 của Luật. ^d56-k1
 
-2. Thẩm quyền quyết định thu hồi tài sản công tại đơn vị sự nghiệp công lập thực hiện theo quy định tại [[#Điều 17. Thẩm quyền quyết định thu hồi tài sản công Thẩm quyền quyết định thu hồi tài sản công trong các trường hợp quy định tại khoản 1 Điều 41 của|Điều 17]] Nghị định này. ^d56-k2
+2. Thẩm quyền quyết định thu hồi tài sản công tại đơn vị sự nghiệp công lập thực hiện theo quy định tại [[#Điều 17. Thẩm quyền quyết định thu hồi tài sản công|Điều 17]] Nghị định này. ^d56-k2
 
 3. Trình tự, thủ tục thu hồi tài sản công tại đơn vị sự nghiệp công lập thực hiện theo quy định tại [[#Điều 18. Trình tự, thủ tục thu hồi tài sản công|Điều 18]] Nghị định này. ^d56-k3
 
@@ -1950,7 +1956,7 @@ d) Chi phí hợp lý khác có liên quan. ^d55-k8-d
 
 đang trong thời hạn thực hiện cho thuê, liên doanh, liên kết đúng quy định của pháp luật.
 
-2. Thẩm quyền quyết định điều chuyển tài sản công tại đơn vị sự nghiệp công lập được thực hiện theo quy định tại [[#Điều 20. Thẩm quyền quyết định điều chuyển tài sản công Thẩm quyền quyết định điều chuyển tài sản công trong các trường hợp quy định tại khoản 1 Điều 42 của|Điều 20]] Nghị định này. ^d57-k2
+2. Thẩm quyền quyết định điều chuyển tài sản công tại đơn vị sự nghiệp công lập được thực hiện theo quy định tại [[#Điều 20. Thẩm quyền quyết định điều chuyển tài sản công|Điều 20]] Nghị định này. ^d57-k2
 
 3. Trình tự, thủ tục điều chuyển tài sản công tại đơn vị sự nghiệp công lập thực hiện theo quy định tại [[#Điều 21. Trình tự, thủ tục điều chuyển tài sản công|Điều 21]] Nghị định này. ^d57-k3
 

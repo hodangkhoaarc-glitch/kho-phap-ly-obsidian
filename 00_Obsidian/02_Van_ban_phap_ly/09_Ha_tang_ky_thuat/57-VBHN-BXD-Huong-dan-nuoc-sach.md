@@ -30,6 +30,7 @@ tags:
   - nam/y2026
   - nguon/cong-bao-docx
 aliases:
+  - "01/2008/TT-BXD"
   - "57/VBHN-BXD"
   - "57-VBHN-BXD-Huong-dan-nuoc-sach"
 ---

@@ -77,26 +77,26 @@ Phần 1
 
 THUYẾT MINH ĐỊNH MỨC DỰ TOÁN LẮP ĐẶT MÁY VÀ THIẾT BỊ CÔNG NGHỆ
 
-1\. Nội dung định mức dự toán lắp đặt máy và thiết bị công nghệ a. Định mức dự toán lắp đặt máy và thiết bị công nghệ qui định mức hao phí về vật liệu, lao động và máy thi công để hoàn thành một đơn vị khối lượng công tác lắp đặt từ khi chuẩn bị, kiểm tra các chi tiết, phụ tùng lắp đặt của máy và thiết bị đến khi lắp đặt hoàn thành, kết thúc việc chạy thử kiểm tra chất lượng công tác lắp đặt máy và thiết bị công nghệ (nếu có) theo yêu cầu kỹ thuật. b. Công tác lắp đặt máy và thiết bị công nghệ trong định mức bao gồm các công việc lắp ráp tổ hợp, lắp đặt, điều chỉnh cân bằng phần chính của máy và thiết bị, các phụ tùng, các cụm chi tiết của máy, thiết bị và các vật liệu khác đi theo máy, thiết bị (sau đây gọi chung là lắp đặt máy). c. Định mức dự toán lắp đặt máy và thiết bị công nghệ bao gồm: mã hiệu, tên công tác, đơn vị tính, thành phần công việc, qui định áp dụng (nếu có) và bảng các hao phí định mức; trong đó:
+1\. Nội dung định mức dự toán lắp đặt máy và thiết bị công nghệ a. Định mức dự toán lắp đặt máy và thiết bị công nghệ qui định mức hao phí về vật liệu, lao động và máy thi công để hoàn thành một đơn vị khối lượng công tác lắp đặt từ khi chuẩn bị, kiểm tra các chi tiết, phụ tùng lắp đặt của máy và thiết bị đến khi lắp đặt hoàn thành, kết thúc việc chạy thử kiểm tra chất lượng công tác lắp đặt máy và thiết bị công nghệ (nếu có) theo yêu cầu kỹ thuật. b. Công tác lắp đặt máy và thiết bị công nghệ trong định mức bao gồm các công việc lắp ráp tổ hợp, lắp đặt, điều chỉnh cân bằng phần chính của máy và thiết bị, các phụ tùng, các cụm chi tiết của máy, thiết bị và các vật liệu khác đi theo máy, thiết bị (sau đây gọi chung là lắp đặt máy). c. Định mức dự toán lắp đặt máy và thiết bị công nghệ bao gồm: mã hiệu, tên công tác, đơn vị tính, thành phần công việc, qui định áp dụng (nếu có) và bảng các hao phí định mức; trong đó:
 
 - Thành phần công việc qui định nội dung các bước công việc từ khi chuẩn bị đến khi hoàn thành công tác lắp đặt, kết thúc việc chạy thử kiểm tra chất lượng công tác lắp đặt của máy và thiết bị công nghệ (nếu có).
 
-- Bảng các hao phí định mức gồm:
+- Bảng các hao phí định mức gồm:
 
 \+ Mức hao phí vật liệu: Là số lượng vật liệu chính, vật liệu phụ, các cấu kiện hoặc các bộ phận rời lẻ, vật liệu luân chuyển (không kể vật liệu cần dùng cho máy thi công và những vật liệu tính trong chi phí chung) cần thiết cho việc thực hiện và hoàn thành một đơn vị khối lượng công tác lắp đặt, kết thúc việc chạy thử kiểm tra chất lượng công tác lắp đặt của máy và thiết bị công nghệ (nếu có). Mức hao phí vật liệu chính được tính bằng số lượng phù hợp với đơn vị tính của vật liệu, mức hao phí vật liệu phụ được tính bằng tỉ lệ % trên chi phí vật liệu chính.
 
-Mức hao phí vật liệu đã được định mức chưa bao gồm vật liệu cần dùng cho công tác chạy thử toàn bộ hệ thống như hao phí vật liệu bôi trơn, năng lượng phục vụ vận hành khi chạy thử (không tải và có tải theo quy định), hiệu chỉnh phần điện của thiết bị, thử máy để bàn giao và vật liệu liên kết các thành phần của thiết bị hoặc các công việc có yêu cầu kỹ thuật riêng như thông rửa thiết bị bằng hoá chất... trong quá trình lắp đặt máy và thiết bị.
+Mức hao phí vật liệu đã được định mức chưa bao gồm vật liệu cần dùng cho công tác chạy thử toàn bộ hệ thống như hao phí vật liệu bôi trơn, năng lượng phục vụ vận hành khi chạy thử (không tải và có tải theo quy định), hiệu chỉnh phần điện của thiết bị, thử máy để bàn giao và vật liệu liên kết các thành phần của thiết bị hoặc các công việc có yêu cầu kỹ thuật riêng như thông rửa thiết bị bằng hoá chất... trong quá trình lắp đặt máy và thiết bị.
 
 \+ Mức hao phí lao động: Là số ngày công lao động của công nhân cần thiết để hoàn thành một đơn vị khối lượng công tác lắp đặt từ khi chuẩn bị đến khi hoàn thành, kết thúc việc chạy thử kiểm tra chất lượng công tác lắp đặt của máy và thiết bị công nghệ (nếu có). Mức hao phí lao động được tính bằng số ngày công của công nhân.
 
 \+ Mức hao phí máy thi công: Là số ca sử dụng máy thi công trực tiếp thi công, máy phục vụ cần thiết (nếu có) để hoàn thành một đơn vị khối lượng công tác lắp đặt từ khi chuẩn bị đến khi hoàn thành công tác lắp đặt, kết thúc việc chạy thử kiểm tra chất lượng công tác lắp đặt của máy và thiết bị công nghệ (nếu có). Mức hao phí máy thi công trực tiếp thi công được tính bằng số lượng ca máy sử dụng. Mức hao phí máy phục vụ được tính bằng tỷ lệ % trên chi phí máy thi công trực tiếp thi công.
 
 %% trang 3 %%
-2\. Kết cấu tập định mức dự toán lắp đặt máy và thiết bị công nghệ Tập định mức dự toán lắp đặt máy và thiết bị công nghệ bao gồm 18 chương được mã hóa thống nhất theo nhóm, loại công tác hoặc kết cấu lắp đặt; cụ thể như sau:
+2\. Kết cấu tập định mức dự toán lắp đặt máy và thiết bị công nghệ Tập định mức dự toán lắp đặt máy và thiết bị công nghệ bao gồm 18 chương được mã hóa thống nhất theo nhóm, loại công tác hoặc kết cấu lắp đặt; cụ thể như sau:
 
-Chương I : Lắp đặt máy công cụ và máy gia công kim loại khác Chương II : Lắp đặt máy và thiết bị nâng chuyển Chương III : Lắp đặt máy nghiền, sàng, cấp liệu Chương IV : Lắp đặt lò và thiết bị trao đổi nhiệt Chương V : Lắp đặt máy bơm, quạt, trạm máy nén khí Chương VI : Lắp đặt thiết bị lọc bụi và ống khói Chương VII : Lắp đặt thiết bị cân, đóng bao và xếp bao Chương VIII : Lắp đặt thiết bị trộn, khuấy, đùn ép liệu & gạt, đảo, đánh đống Chương IX : Lắp đặt thiết bị bunke, bình bể và thiết bị sản xuất khí Chương X : Lắp đặt Tuabin Chương XI : Lắp đặt máy phát điện và thiết bị điện Chương XII : Lắp đặt thiết bị van Chương XIII : Lắp đặt thiết bị phân ly, ly tâm và tạo hình Chương XIV : Lắp đặt hệ thống đường ống công nghệ Chương XV : Lắp đặt thiết bị đo lường và điều khiển Chương XVI : Lắp đặt máy và thiết bị chế biến Chương XVII : Gia công & lắp đặt thiết bị phi tiêu chuẩn Chương XVIII : Công tác khác
+Chương I : Lắp đặt máy công cụ và máy gia công kim loại khác Chương II : Lắp đặt máy và thiết bị nâng chuyển Chương III : Lắp đặt máy nghiền, sàng, cấp liệu Chương IV : Lắp đặt lò và thiết bị trao đổi nhiệt Chương V : Lắp đặt máy bơm, quạt, trạm máy nén khí Chương VI : Lắp đặt thiết bị lọc bụi và ống khói Chương VII : Lắp đặt thiết bị cân, đóng bao và xếp bao Chương VIII : Lắp đặt thiết bị trộn, khuấy, đùn ép liệu & gạt, đảo, đánh đống Chương IX : Lắp đặt thiết bị bunke, bình bể và thiết bị sản xuất khí Chương X : Lắp đặt Tuabin Chương XI : Lắp đặt máy phát điện và thiết bị điện Chương XII : Lắp đặt thiết bị van Chương XIII : Lắp đặt thiết bị phân ly, ly tâm và tạo hình Chương XIV : Lắp đặt hệ thống đường ống công nghệ Chương XV : Lắp đặt thiết bị đo lường và điều khiển Chương XVI : Lắp đặt máy và thiết bị chế biến Chương XVII : Gia công & lắp đặt thiết bị phi tiêu chuẩn Chương XVIII : Công tác khác
 
-3\. Hướng dẫn áp dụng - Định mức dự toán lắp đặt máy và thiết bị công nghệ được xác định trong điều kiện lắp đặt bình thường (ở độ cao và độ sâu  1m). Trong những điều kiện khác với quy định này thì mức hao phí nhân công, máy thi công được điều chỉnh theo hệ số quy định trong phụ lục kèm theo. - Mức hao phí nhân công và máy thi công tính cho một đơn vị khối lượng công tác lắp đặt bằng biện pháp thi công thủ công kết hợp cơ giới. Trường hợp lắp đặt hoàn toàn bằng thủ công thì định mức nhân công được nhân với hệ số 1,5 và không tính hao phí máy thi công lắp đặt. - Máy và thiết bị gồm nhiều khối, nhiều bộ phận có trọng lượng như nhau, có các chi tiết yêu cầu kỹ thuật lắp đặt giống nhau, thì định mức lắp đặt cho từng khối, từng bộ phận, từng cụm chi tiết sẽ được làm cơ sở để tính định mức cho lắp đặt từng khối, từng bộ phận, từng cụm chi tiết tương tự. Nhưng mức hao phí nhân công, máy thi công lắp đặt mỗi khối, mỗi bộ phận, từng cụm chi tiết sau khi được tính bình quân không nhỏ hơn 80% mức hao phí nhân công, máy thi công lắp đặt của khối, của bộ phận đầu tiên. - Trong định mức lắp đặt máy và thiết bị công nghệ đã bao gồm công việc sơn vá, sơn dặm. Công tác sơn phủ thiết bị (nếu có yêu cầu) được tính riêng.
+3\. Hướng dẫn áp dụng - Định mức dự toán lắp đặt máy và thiết bị công nghệ được xác định trong điều kiện lắp đặt bình thường (ở độ cao và độ sâu  1m). Trong những điều kiện khác với quy định này thì mức hao phí nhân công, máy thi công được điều chỉnh theo hệ số quy định trong phụ lục kèm theo. - Mức hao phí nhân công và máy thi công tính cho một đơn vị khối lượng công tác lắp đặt bằng biện pháp thi công thủ công kết hợp cơ giới. Trường hợp lắp đặt hoàn toàn bằng thủ công thì định mức nhân công được nhân với hệ số 1,5 và không tính hao phí máy thi công lắp đặt. - Máy và thiết bị gồm nhiều khối, nhiều bộ phận có trọng lượng như nhau, có các chi tiết yêu cầu kỹ thuật lắp đặt giống nhau, thì định mức lắp đặt cho từng khối, từng bộ phận, từng cụm chi tiết sẽ được làm cơ sở để tính định mức cho lắp đặt từng khối, từng bộ phận, từng cụm chi tiết tương tự. Nhưng mức hao phí nhân công, máy thi công lắp đặt mỗi khối, mỗi bộ phận, từng cụm chi tiết sau khi được tính bình quân không nhỏ hơn 80% mức hao phí nhân công, máy thi công lắp đặt của khối, của bộ phận đầu tiên. - Trong định mức lắp đặt máy và thiết bị công nghệ đã bao gồm công việc sơn vá, sơn dặm. Công tác sơn phủ thiết bị (nếu có yêu cầu) được tính riêng.
 
 %% trang 4 %%
 
@@ -324,9 +324,9 @@ MB.04000 LẮP ĐẶT THIẾT BỊ GẦU NÂNG, VÍT TẢI, MÁNG KHÍ ĐỘNG T
 
 Quy định áp dụng và phạm vi định mức:
 
-- Định mức đã bao gồm lắp đặt thiết bị băng tải ngoài phạm vi kết cấu băng chuyền, thiết bị phần cơ đầu và cuối băng tải, bao gồm cả kết cấu khung giá bệ đỡ, trục đỡ, hệ thống che (nếu có).
+- Định mức đã bao gồm lắp đặt thiết bị băng tải ngoài phạm vi kết cấu băng chuyền, thiết bị phần cơ đầu và cuối băng tải, bao gồm cả kết cấu khung giá bệ đỡ, trục đỡ, hệ thống che (nếu có).
 
-- Trường hợp băng tải được lắp đặt ở địa hình qua đồi núi thì định mức nhân công và máy thi công lắp đặt được nhân với hệ số điều chỉnh là 1,2; trường hợp băng tải được lắp đặt từ cầu cảng qua biển vào đất liền thì định mức nhân công và máy thi công lắp đặt được nhân với hệ số điều chỉnh là 1,5.
+- Trường hợp băng tải được lắp đặt ở địa hình qua đồi núi thì định mức nhân công và máy thi công lắp đặt được nhân với hệ số điều chỉnh là 1,2; trường hợp băng tải được lắp đặt từ cầu cảng qua biển vào đất liền thì định mức nhân công và máy thi công lắp đặt được nhân với hệ số điều chỉnh là 1,5.
 
 %% trang 13 %%
 
@@ -1234,7 +1234,7 @@ Thành phần công việc:
 
 Quy định áp dụng và phạm vi định mức:
 
-- Lắp đặt nhóm máy bơm khác, máy quạt bao gồm cả giá đỡ, động cơ, khớp nối và các thiết bị phụ kiện kèm theo khác như hệ thống làm mát các gối trục (nếu có).
+- Lắp đặt nhóm máy bơm khác, máy quạt bao gồm cả giá đỡ, động cơ, khớp nối và các thiết bị phụ kiện kèm theo khác như hệ thống làm mát các gối trục (nếu có).
 
 - Đối với công tác lắp đặt máy quạt, định mức được tính bằng định mức tương ứng của máy bơm nhân với hệ số 0,9.
 
@@ -2139,7 +2139,7 @@ Thành phần công việc:
 
 Quy định áp dụng định mức:
 
-- Các loại tua bin có khối lượng > 50 tấn mức độ tổ hợp nhiều, buồng xoắn, ống hút phải tổ hợp từ các tấm phôi.
+- Các loại tua bin có khối lượng > 50 tấn mức độ tổ hợp nhiều, buồng xoắn, ống hút phải tổ hợp từ các tấm phôi.
 
 - Đối với tua bin cánh quay có cơ cấu điều chỉnh kép thì định mức nhân công được nhân với hệ số 1,1
 
@@ -2329,7 +2329,7 @@ Thành phần công việc:
 | Máy thi công | Máy hàn hơi 1000 l/h | ca | 0,242 | 0,230 | 0,218 |
 | Máy thi công | Máy khác | % | 2 | 2 | 2 |
 
-Quy định áp dụng định mức: Các loại máy phát điện thủy lực có khối lượng > 50 tấn mức độ tổ hợp nhiều, được chế tạo thành các cụm roto, stato không liền khối phải tổ hợp từ các mảnh thép từ và ghép thanh dẫn.
+Quy định áp dụng định mức: Các loại máy phát điện thủy lực có khối lượng > 50 tấn mức độ tổ hợp nhiều, được chế tạo thành các cụm roto, stato không liền khối phải tổ hợp từ các mảnh thép từ và ghép thanh dẫn.
 
 %% trang 89 %%
 
@@ -2962,7 +2962,7 @@ MO.05000 LẮP ĐẶT ĐƯỜNG TRƯỢT ĐỂ LẮP ỐNG Thành phần công v
 | Vật liệu | Vật liệu khác | % | 2 | 2 |
 | Nhân công | Nhân công nhóm 4 | công | 0,57 | 0,57 |
 
-Quy định áp dụng định mức: Định mức được tính cho cả hai bên đường trượt.
+Quy định áp dụng định mức: Định mức được tính cho cả hai bên đường trượt.
 
 %% trang 113 %%
 
@@ -3275,9 +3275,9 @@ MO.07100 LẮP ĐẶT CÚT DẪN XĂNG DẦU NỐI BẰNG PHƯƠNG PHÁP HÀN Th
 
 CHƯƠNG XV LẮP ĐẶT THIẾT BỊ ĐO LƯỜNG VÀ ĐIỀU KHIỂN
 
-MP.01000 LẮP ĐẶT CÁC LOẠI THIẾT BỊ CẢM BIẾN Thành phần công việc: Chuẩn bị, nghiên cứu tài liệu kỹ thuật và bản vẽ, kiểm tra giao nhận thiết bị; lắp đặt thiết bị theo đúng yêu cầu kỹ thuật, thử nghiệm. Vận chuyển thiết bị trong phạm vi 30m. Đơn vị tính: 1bộ
+MP.01000 LẮP ĐẶT CÁC LOẠI THIẾT BỊ CẢM BIẾN Thành phần công việc: Chuẩn bị, nghiên cứu tài liệu kỹ thuật và bản vẽ, kiểm tra giao nhận thiết bị; lắp đặt thiết bị theo đúng yêu cầu kỹ thuật, thử nghiệm. Vận chuyển thiết bị trong phạm vi 30m. Đơn vị tính: 1bộ
 
-MP.02000 LẮP ĐẶT CÁC LOẠI THIẾT BỊ BIẾN ĐỔI, PHÂN TÍCH, ĐỒNG HỒ HIỂN THỊ Thành phần công việc: Chuẩn bị, nghiên cứu tài liệu kỹ thuật và bản vẽ, kiểm tra giao nhận thiết bị; lắp đặt thiết bị theo đúng yêu cầu kỹ thuật, thử nghiệm. Vận chuyển thiết bị trong phạm vi 30m. Đơn vị tính: 1bộ
+MP.02000 LẮP ĐẶT CÁC LOẠI THIẾT BỊ BIẾN ĐỔI, PHÂN TÍCH, ĐỒNG HỒ HIỂN THỊ Thành phần công việc: Chuẩn bị, nghiên cứu tài liệu kỹ thuật và bản vẽ, kiểm tra giao nhận thiết bị; lắp đặt thiết bị theo đúng yêu cầu kỹ thuật, thử nghiệm. Vận chuyển thiết bị trong phạm vi 30m. Đơn vị tính: 1bộ
 
 #### MP.010 — Lắp đặt các loại thiết bị cam̉ biến
 > **Nhóm:** MP.01000 LẮP ĐẶT CÁC LOẠI THIẾT BỊ CẢM BIẾN · **ĐVT:** `1bộ` · **Mã hiệu:** `MP.01001`
@@ -3306,7 +3306,7 @@ MP.02000 LẮP ĐẶT CÁC LOẠI THIẾT BỊ BIẾN ĐỔI, PHÂN TÍCH, ĐỒ
 
 %% trang 127 %%
 
-MP.03000 LẮP ĐẶT TỦ DCS, PLC, RTU VÀ CÁC BẢNG ĐIỀU KHIỂN Thành phần công việc: Chuẩn bị, nghiên cứu tài liệu kỹ thuật và bản vẽ, kiểm tra giao nhận thiết bị; lắp đặt thiết bị theo đúng yêu cầu kỹ thuật, thử nghiệm. Vận chuyển thiết bị trong phạm vi 30m. Đơn vị tính: 1cái
+MP.03000 LẮP ĐẶT TỦ DCS, PLC, RTU VÀ CÁC BẢNG ĐIỀU KHIỂN Thành phần công việc: Chuẩn bị, nghiên cứu tài liệu kỹ thuật và bản vẽ, kiểm tra giao nhận thiết bị; lắp đặt thiết bị theo đúng yêu cầu kỹ thuật, thử nghiệm. Vận chuyển thiết bị trong phạm vi 30m. Đơn vị tính: 1cái
 
 #### MP.130 — Lắp đặt tủ DCS, PLC, RTU và các ban̉ g điều khiển
 > **Nhóm:** MP.03000 LẮP ĐẶT TỦ DCS, PLC, RTU VÀ CÁC BẢNG ĐIỀU KHIỂN · **ĐVT:** `1cái` · **Mã hiệu:** `MP.13001`
@@ -3337,13 +3337,13 @@ MP.03000 LẮP ĐẶT TỦ DCS, PLC, RTU VÀ CÁC BẢNG ĐIỀU KHIỂN Thành 
 | Vật liệu | Xăng | kg | 0,500 |
 | Nhân công | Nhân công nhóm 4 | công | 2,25 |
 
-Thành phần công việc: Chuẩn bị, nghiên cứu tài liệu kỹ thuật và bản vẽ, kiểm tra giao nhận thiết bị; lắp đặt thiết bị theo đúng yêu cầu kỹ thuật, thử nghiệm. Vận chuyển thiết bị trong phạm vi 30m. Đơn vị tính: 1cái
+Thành phần công việc: Chuẩn bị, nghiên cứu tài liệu kỹ thuật và bản vẽ, kiểm tra giao nhận thiết bị; lắp đặt thiết bị theo đúng yêu cầu kỹ thuật, thử nghiệm. Vận chuyển thiết bị trong phạm vi 30m. Đơn vị tính: 1cái
 
-Mã hiệu
+Mã hiệu
 
 %% trang 128 %%
 
-MP.05000 LẮP ĐẶT MÀN HÌNH GIÁM SÁT Thành phần công việc: Chuẩn bị, nghiên cứu tài liệu kỹ thuật và bản vẽ, kiểm tra giao nhận thiết bị; lắp đặt thiết bị theo đúng yêu cầu kỹ thuật, thử nghiệm. Vận chuyển thiết bị trong phạm vi 30m. Đơn vị tính: 1cái
+MP.05000 LẮP ĐẶT MÀN HÌNH GIÁM SÁT Thành phần công việc: Chuẩn bị, nghiên cứu tài liệu kỹ thuật và bản vẽ, kiểm tra giao nhận thiết bị; lắp đặt thiết bị theo đúng yêu cầu kỹ thuật, thử nghiệm. Vận chuyển thiết bị trong phạm vi 30m. Đơn vị tính: 1cái
 
 #### MP.050 — Lắp đặt màn hình giám sát
 > **Nhóm:** MP.05000 LẮP ĐẶT MÀN HÌNH GIÁM SÁT · **ĐVT:** `1cái` · **Mã hiệu:** `MP.05001`, `MP.05002`
@@ -3369,13 +3369,13 @@ MP.05000 LẮP ĐẶT MÀN HÌNH GIÁM SÁT Thành phần công việc: Chuẩn 
 
 Thành phần công việc:
 
-Chuẩn bị, nghiên cứu tài liệu kỹ thuật và bản vẽ, kiểm tra giao nhận thiết bị; lắp đặt thiết bị theo đúng yêu cầu kỹ thuật, thử nghiệm. Vận chuyển thiết bị trong phạm vi 30m.
+Chuẩn bị, nghiên cứu tài liệu kỹ thuật và bản vẽ, kiểm tra giao nhận thiết bị; lắp đặt thiết bị theo đúng yêu cầu kỹ thuật, thử nghiệm. Vận chuyển thiết bị trong phạm vi 30m.
 
 %% trang 129 %%
 
-MP.07000 LẮP ĐẶT ỐNG ĐO LƯỜNG Thành phần công việc: Chuẩn bị, nghiên cứu tài liệu kỹ thuật và bản vẽ, kiểm tra giao nhận thiết bị; lắp đặt thiết bị theo đúng yêu cầu kỹ thuật, thử nghiệm. Vận chuyển thiết bị trong phạm vi 30m. Đơn vị tính: 1kg
+MP.07000 LẮP ĐẶT ỐNG ĐO LƯỜNG Thành phần công việc: Chuẩn bị, nghiên cứu tài liệu kỹ thuật và bản vẽ, kiểm tra giao nhận thiết bị; lắp đặt thiết bị theo đúng yêu cầu kỹ thuật, thử nghiệm. Vận chuyển thiết bị trong phạm vi 30m. Đơn vị tính: 1kg
 
-MP.08100 LẮP ĐẶT THIẾT BỊ ĐO ỨNG SUẤT CỐT THÉP TRONG BÊ TÔNG Thành phần công việc: Chuẩn bị, nghiên cứu tài liệu kỹ thuật và bản vẽ, kiểm tra giao nhận thiết bị; lắp đặt thiết bị theo đúng yêu cầu kỹ thuật, thử nghiệm. Vận chuyển thiết bị trong phạm vi 30m. Đơn vị tính: 1cái
+MP.08100 LẮP ĐẶT THIẾT BỊ ĐO ỨNG SUẤT CỐT THÉP TRONG BÊ TÔNG Thành phần công việc: Chuẩn bị, nghiên cứu tài liệu kỹ thuật và bản vẽ, kiểm tra giao nhận thiết bị; lắp đặt thiết bị theo đúng yêu cầu kỹ thuật, thử nghiệm. Vận chuyển thiết bị trong phạm vi 30m. Đơn vị tính: 1cái
 
 #### MP.070 — Lắp đặt ống đo lường
 > **Nhóm:** MP.07000 LẮP ĐẶT ỐNG ĐO LƯỜNG · **ĐVT:** `1kg` · **Mã hiệu:** `MP.07001`
@@ -3408,7 +3408,7 @@ MP.08100 LẮP ĐẶT THIẾT BỊ ĐO ỨNG SUẤT CỐT THÉP TRONG BÊ TÔNG 
 
 %% trang 130 %%
 
-Thành phần công việc Chuẩn bị mặt bằng, dụng cụ thi công, vận chuyển thiết bị trong phạm vi 30m, định vị thiết bị đo bằng hàn, buộc, kéo rải cáp dẫn tín hiệu, lắp đặt thiết bị theo đúng yêu cầu kỹ thuật, thử nghiệm, thu dọn mặt bằng. Đơn vị tính: 1cái
+Thành phần công việc Chuẩn bị mặt bằng, dụng cụ thi công, vận chuyển thiết bị trong phạm vi 30m, định vị thiết bị đo bằng hàn, buộc, kéo rải cáp dẫn tín hiệu, lắp đặt thiết bị theo đúng yêu cầu kỹ thuật, thử nghiệm, thu dọn mặt bằng. Đơn vị tính: 1cái
 
 #### MP.082 — Lắp đặt thiết bị đo nhiệt độ trong bê tông
 > **Nhóm:** MP.08200 LẮP ĐẶT THIẾT BỊ ĐO NHIỆT ĐỘ TRONG BÊ TÔNG · **ĐVT:** `1cái` · **Mã hiệu:** `MP.08201`
@@ -3429,9 +3429,9 @@ Thành phần công việc Chuẩn bị mặt bằng, dụng cụ thi công, v�
 | Vật liệu | Vật liệu khác | % | 5,000 |
 | Nhân công | Nhân công nhóm 4 | công | 1,80 |
 
-Thành phần công việc Chuẩn bị mặt bằng, dụng cụ thi công, vận chuyển thiết bị trong phạm vi 30m, định vị thiết bị đo bằng hàn, buộc, kéo rải cáp dẫn tín hiệu, lắp đặt thiết bị theo đúng yêu cầu kỹ thuật, thử nghiệm, thu dọn mặt bằng. Đơn vị tính: 1cái
+Thành phần công việc Chuẩn bị mặt bằng, dụng cụ thi công, vận chuyển thiết bị trong phạm vi 30m, định vị thiết bị đo bằng hàn, buộc, kéo rải cáp dẫn tín hiệu, lắp đặt thiết bị theo đúng yêu cầu kỹ thuật, thử nghiệm, thu dọn mặt bằng. Đơn vị tính: 1cái
 
-Mã hiệu
+Mã hiệu
 
 MP.083 Lắp đặt thiết bị đo độ tách nền, đo thấm
 
@@ -4502,9 +4502,9 @@ Thành phần công việc:
 
 Thành phần công việc:
 
-Chuẩn bị vật liệu, dụng cụ thi công, vận chuyển vật liệu phạm vi 30m, đo lấy dấu, cắt, uốn, ghép mí và bọc tôn lớp bảo ôn theo đúng yêu cầu kỹ thuật, vệ sinh, thu dọn mặt bằng. Đơn vị tính: 1m2
+Chuẩn bị vật liệu, dụng cụ thi công, vận chuyển vật liệu phạm vi 30m, đo lấy dấu, cắt, uốn, ghép mí và bọc tôn lớp bảo ôn theo đúng yêu cầu kỹ thuật, vệ sinh, thu dọn mặt bằng. Đơn vị tính: 1m2
 
-Mã hiệu
+Mã hiệu
 
 %% trang 175 %%
 
@@ -4526,7 +4526,7 @@ Thành phần công việc:
 
 %% trang 176 %%
 
-PHỤ LỤC Bảng số 1: Hệ số điều chỉnh định mức nhân công và máy thi công lắp đặt ở độ cao, độ sâu > 1m
+PHỤ LỤC Bảng số 1: Hệ số điều chỉnh định mức nhân công và máy thi công lắp đặt ở độ cao, độ sâu > 1m
 
 #### MS.08000 GIA CÔNG VÀ BỌC NHÔM ĐƯỜNG ỐNG
 
@@ -4544,9 +4544,9 @@ PHỤ LỤC Bảng số 1: Hệ số điều chỉnh định mức nhân công v
 |  | 10 mét khởi điểm | 10 mét tiếp theo |
 | 1tấn các loại máy, thiết bị | 0,050 | 0,015 |
 
-Quy định áp dụng định mức: 1 - Trường hợp vận chuyển máy trên các địa hình gồ ghề phức tạp khác, định mức vận chuyển trên được điều chỉnh theo các hệ số ở bảng số 3 (chỉ áp dụng cho trường hợp vận chuyển bằng thủ công). 2 - Trường hợp vận chuyển bằng phương tiện thô sơ thì định mức nhân công vận chuyển trong bảng 2 được nhân với hệ số bằng 0,7.
+Quy định áp dụng định mức: 1 - Trường hợp vận chuyển máy trên các địa hình gồ ghề phức tạp khác, định mức vận chuyển trên được điều chỉnh theo các hệ số ở bảng số 3 (chỉ áp dụng cho trường hợp vận chuyển bằng thủ công). 2 - Trường hợp vận chuyển bằng phương tiện thô sơ thì định mức nhân công vận chuyển trong bảng 2 được nhân với hệ số bằng 0,7.
 
-Bảng số 3: Hệ số điều chỉnh định mức nhân công vận chuyển máy trên các loại đường
+Bảng số 3: Hệ số điều chỉnh định mức nhân công vận chuyển máy trên các loại đường
 
 Loại đường vận chuyển ngoài cự ly 30m tính theo từng đoạn đường có khó khăn) Đường bằng phẳng Đường gồ ghề Đường có độ dốc từ 150 đến 450 Đường lầy, lún, trơn Đường vừa gồ ghề, khúc khuỷu, vừa có độ dốc từ 150 đến 450 Đường vừa gồ ghề, khúc khuỷu, vừa có độ dốc từ 150 đến 450, vừa lún, lầy
 
@@ -4555,46 +4555,46 @@ Hệ số điều chỉnh 1,00 1,15 1,25 1,80 1,35 2,00
 %% trang 178 %%
 177 MỤC LỤC
 
-Mã hiệu
+Mã hiệu
 
 Nội dung
 
 MA.01000 MB.01000 MB.02000 MB.03000 MB.04000 MB.05000 MB.06000 MB.07000 MC.01000 MC.02000 MC.03000 MC.04000 MC.05000 MD.01000 MD.02000 MD.03000 MD.04000 MD.05000 MD.06000 MD.07000 MD.08000 MD.09000 MD.10000 MD.10100 MD.10200 MD.11000 MD.12000
 
-Thuyết minh Chương I: Lắp đặt máy công cụ và máy gia công kim loại khác Lắp đặt máy công cụ và máy gia công kim loại Chương II: Lắp đặt máy và thiết bị nâng chuyển Lắp đặt thiết bị tời điện và palăng điện Lắp đặt máy và thiết bị cần trục, cầu trục Lắp đặt đường ray của máy nâng chuyển Lắp đặt thiết bị gầu nâng, vít tải, máng khí động Lắp đặt thiết bị băng tải Công tác dán băng tải Lắp đặt thang máy Chương III: Lắp đặt máy nghiền, sàng, cấp liệu Lắp đặt máy nghiền búa, nghiền hàm, nghiền lồng Lắp đặt máy nghiền bi, nghiền đứng Lắp đặt máy sàng Lắp đặt thiết bị cấp liệu Lắp đặt thiết bị cấp liệu khác (kiểu lật toa) Chương IV: Lắp đặt lò và thiết bị trao đổi nhiệt Lắp đặt lò hơi Lắp đặt bộ xử lý và bộ phân phối khí Lắp đặt thiết bị mồi khí propan Lắp đặt thiết bị đo đếm khí, dầu Lắp đặt hệ thống phao chống tràn dầu sự cố Lắp đặt thiết bị cảng dầu Lắp đặt bao hơi Lắp đặt lò thu hồi nhiệt Lắp đặt thiết bị làm mát và trao đổi nhiệt kiểu giàn Lắp đặt khung sườn lò và kết cấu đỡ thiết bị Lắp đặt khung sườn lò Lắp đặt kết cấu thép đỡ thiết bị Lắp đặt lò nung Lắp đặt thiết bị tháp trao đổi nhiệt và tháp điều hoà khí thải
+Thuyết minh Chương I: Lắp đặt máy công cụ và máy gia công kim loại khác Lắp đặt máy công cụ và máy gia công kim loại Chương II: Lắp đặt máy và thiết bị nâng chuyển Lắp đặt thiết bị tời điện và palăng điện Lắp đặt máy và thiết bị cần trục, cầu trục Lắp đặt đường ray của máy nâng chuyển Lắp đặt thiết bị gầu nâng, vít tải, máng khí động Lắp đặt thiết bị băng tải Công tác dán băng tải Lắp đặt thang máy Chương III: Lắp đặt máy nghiền, sàng, cấp liệu Lắp đặt máy nghiền búa, nghiền hàm, nghiền lồng Lắp đặt máy nghiền bi, nghiền đứng Lắp đặt máy sàng Lắp đặt thiết bị cấp liệu Lắp đặt thiết bị cấp liệu khác (kiểu lật toa) Chương IV: Lắp đặt lò và thiết bị trao đổi nhiệt Lắp đặt lò hơi Lắp đặt bộ xử lý và bộ phân phối khí Lắp đặt thiết bị mồi khí propan Lắp đặt thiết bị đo đếm khí, dầu Lắp đặt hệ thống phao chống tràn dầu sự cố Lắp đặt thiết bị cảng dầu Lắp đặt bao hơi Lắp đặt lò thu hồi nhiệt Lắp đặt thiết bị làm mát và trao đổi nhiệt kiểu giàn Lắp đặt khung sườn lò và kết cấu đỡ thiết bị Lắp đặt khung sườn lò Lắp đặt kết cấu thép đỡ thiết bị Lắp đặt lò nung Lắp đặt thiết bị tháp trao đổi nhiệt và tháp điều hoà khí thải
 
 Trang 1 3 3 5 5 6 8 9 11 12 13 14 14 16 18 20 22 23 23 24 25 26 27 28 29 30 31 32 32 33 34 36
 
 %% trang 179 %%
-Mã hiệu
+Mã hiệu
 
 Nội dung
 
 MD.13000 MD.14000 ME.01000 ME.02000 ME.03000 ME.04000 ME.05000 MF.01000 MF.02000 MF.03000 MF.04000 MF.05000 MF.06000 MG.01000 MG.02000 MG.03000 MH.01000 MH.02000 MH.03000 MI.01000 MI.02000 MI.03000 MI.04000 MI.05000 MI.06000 MK.01100 MK.01200
 
-Lắp đặt thiết bị nấu, sấy, hấp Lắp đặt thiết bị nhiệt luyện và nấu chảy kim loại Chương V: Lắp đặt máy bơm, quạt, trạm máy nén khí Lắp đặt bơm nước cấp cho lò hơi Lắp đặt bơm nước tuần hoàn Lắp đặt bơm nước ngưng, bơm thải xỉ Lắp đặt các loại máy bơm khác, máy quạt Lắp đặt trạm máy nén khí Chương VI: Lắp đặt thiết bị lọc bụi và ống khói Lắp đặt thiết bị lọc bụi tĩnh điện Lắp đặt thiết bị lọc bụi khác (kiểu túi, tay áo) Lắp đặt bộ khử lưu huỳnh Lắp đặt đường khói, gió Lắp đặt bộ chuyển đổi dòng khói Lắp đặt ống khói Chương VII: Lắp đặt thiết bị cân, đóng bao và xếp bao Lắp đặt thiết bị cân đường sắt, cân đường bộ và cân băng tải Lắp đặt thiết bị các loại cân khác Lắp đặt thiết bị đóng bao, xếp bao Chương VIII: Lắp đặt thiết bị trộn, khuấy, đùn ép liệu & gạt, đảo, đánh đống Lắp đặt thiết bị trộn, khuấy Lắp đặt thiết bị gạt, đảo, đánh đống Lắp đặt thiết bị đùn, ép Chương IX: Lắp đặt thiết bị bunke, bình bể và thiết bị sản xuất khí Lắp đặt thiết bị bunke Lắp đặt bình ngưng Lắp đặt bình khử khí Lắp đặt thiết bị sản xuất khí nitơ (n2), cácbonníc (co2) và hydro (h2) Lắp đặt thiết bị bình gia nhiệt cao áp, hạ áp Lắp đặt bồn chứa (bình bể) Chương X: Lắp đặt Tuabin Lắp đặt tuabin hơi và phụ kiện bằng kích rút Lắp đặt tuabin hơi và phụ kiện bằng cần trục
+Lắp đặt thiết bị nấu, sấy, hấp Lắp đặt thiết bị nhiệt luyện và nấu chảy kim loại Chương V: Lắp đặt máy bơm, quạt, trạm máy nén khí Lắp đặt bơm nước cấp cho lò hơi Lắp đặt bơm nước tuần hoàn Lắp đặt bơm nước ngưng, bơm thải xỉ Lắp đặt các loại máy bơm khác, máy quạt Lắp đặt trạm máy nén khí Chương VI: Lắp đặt thiết bị lọc bụi và ống khói Lắp đặt thiết bị lọc bụi tĩnh điện Lắp đặt thiết bị lọc bụi khác (kiểu túi, tay áo) Lắp đặt bộ khử lưu huỳnh Lắp đặt đường khói, gió Lắp đặt bộ chuyển đổi dòng khói Lắp đặt ống khói Chương VII: Lắp đặt thiết bị cân, đóng bao và xếp bao Lắp đặt thiết bị cân đường sắt, cân đường bộ và cân băng tải Lắp đặt thiết bị các loại cân khác Lắp đặt thiết bị đóng bao, xếp bao Chương VIII: Lắp đặt thiết bị trộn, khuấy, đùn ép liệu & gạt, đảo, đánh đống Lắp đặt thiết bị trộn, khuấy Lắp đặt thiết bị gạt, đảo, đánh đống Lắp đặt thiết bị đùn, ép Chương IX: Lắp đặt thiết bị bunke, bình bể và thiết bị sản xuất khí Lắp đặt thiết bị bunke Lắp đặt bình ngưng Lắp đặt bình khử khí Lắp đặt thiết bị sản xuất khí nitơ (n2), cácbonníc (co2) và hydro (h2) Lắp đặt thiết bị bình gia nhiệt cao áp, hạ áp Lắp đặt bồn chứa (bình bể) Chương X: Lắp đặt Tuabin Lắp đặt tuabin hơi và phụ kiện bằng kích rút Lắp đặt tuabin hơi và phụ kiện bằng cần trục
 
 Trang 38 40 42 42 43 44 45 47 49 49 51 53 54 55 56 57 57 58 60 62 62 64 66 68 68 69 70 71 72 73 74 74 75
 
 %% trang 180 %%
-Mã hiệu
+Mã hiệu
 
 Nội dung
 
 MK.02100 MK.02200 MK.03100 MK.03200 ML.01100 ML.01200 ML.02100 ML.02200 ML.03100 ML.03200 ML.04000 ML.05000 MM.01000 MM.02000 MM.03000 MM.04000 MM.05000 MM.06000 MM.07000 MN.01000 MN.02000 MN.03000 MO.01000 MO.01100 MO.01200 MO.01300 MO.01400 MO.01500 MO.01600 MO.02000
 
-Lắp đặt tuabin khí và phụ kiện bằng kích rút Lắp đặt tuabin khí và phụ kiện bằng cần trục Lắp đặt tuabin thuỷ lực và phụ kiện ≤ 50 tấn Lắp đặt tuabin thuỷ lực và phụ kiện  50 tấn Chương XI: Lắp đặt máy phát điện và thiết bị điện Lắp đặt máy phát tuabin hơi bằng kích rút Lắp đặt máy phát tuabin hơi bằng cần trục Lắp đặt máy phát tuabin khí bằng kích rút Lắp đặt máy phát tuabin khí bằng cần trục Lắp đặt máy phát tuabin thủy lực ≤ 50 tấn Lắp đặt máy phát tuabin thủy lực  50 tấn Lắp đặt hệ thống bảo vệ chống ăn mòn (dạng catốt hy sinh) Lắp đặt tổ máy phát điện Chương XII: Lắp đặt thiết bị van Lắp đặt van phẳng Lắp đặt van cung Lắp đặt van bướm (van đĩa), van cầu Lăp đặt đầu hút nước Lắp khe van, khe lưới chắn rác Lăp đặt lưới chắn rác Lắp đặt thiết bị đóng, mở kiểu vít và tời Chương XIII: Lắp đặt thiết bị phân ly, ly tâm và tạo hình Lắp đặt máy, thiết bị ly tâm, phân ly Lắp đặt máy, thiết bị tạo hình Lắp đặt thiết bị tách kim loại Chương XIV: Lắp đặt hệ thống đường ống công nghệ Lắp đặt hệ thống đường ống thép Lắp đặt hệ thống đường ống thép bằng phương pháp hàn Lắp đặt đường ống thép áp suất cao bằng phương pháp hàn Lắp đặt đường ống nước tuần hoàn thép bằng phương pháp hàn Lắp đặt ống thép bọc tháp điều áp nhà máy thủy điện Lắp đặt đường ống thép áp lực trong hầm nhà máy thủy điện Lắp đặt đường ống thép áp lực ngoài hở nhà máy thủy điện Lắp đặt đường ống thép không rỉ bằng phương pháp hàn
+Lắp đặt tuabin khí và phụ kiện bằng kích rút Lắp đặt tuabin khí và phụ kiện bằng cần trục Lắp đặt tuabin thuỷ lực và phụ kiện ≤ 50 tấn Lắp đặt tuabin thuỷ lực và phụ kiện  50 tấn Chương XI: Lắp đặt máy phát điện và thiết bị điện Lắp đặt máy phát tuabin hơi bằng kích rút Lắp đặt máy phát tuabin hơi bằng cần trục Lắp đặt máy phát tuabin khí bằng kích rút Lắp đặt máy phát tuabin khí bằng cần trục Lắp đặt máy phát tuabin thủy lực ≤ 50 tấn Lắp đặt máy phát tuabin thủy lực  50 tấn Lắp đặt hệ thống bảo vệ chống ăn mòn (dạng catốt hy sinh) Lắp đặt tổ máy phát điện Chương XII: Lắp đặt thiết bị van Lắp đặt van phẳng Lắp đặt van cung Lắp đặt van bướm (van đĩa), van cầu Lăp đặt đầu hút nước Lắp khe van, khe lưới chắn rác Lăp đặt lưới chắn rác Lắp đặt thiết bị đóng, mở kiểu vít và tời Chương XIII: Lắp đặt thiết bị phân ly, ly tâm và tạo hình Lắp đặt máy, thiết bị ly tâm, phân ly Lắp đặt máy, thiết bị tạo hình Lắp đặt thiết bị tách kim loại Chương XIV: Lắp đặt hệ thống đường ống công nghệ Lắp đặt hệ thống đường ống thép Lắp đặt hệ thống đường ống thép bằng phương pháp hàn Lắp đặt đường ống thép áp suất cao bằng phương pháp hàn Lắp đặt đường ống nước tuần hoàn thép bằng phương pháp hàn Lắp đặt ống thép bọc tháp điều áp nhà máy thủy điện Lắp đặt đường ống thép áp lực trong hầm nhà máy thủy điện Lắp đặt đường ống thép áp lực ngoài hở nhà máy thủy điện Lắp đặt đường ống thép không rỉ bằng phương pháp hàn
 
 Trang 76 77 78 79 81 81 82 83 84 85 86 88 89 91 91 92 93 94 95 96 97 98 98 100 102 103 103 103 104 105 106 107 108 109
 
 %% trang 181 %%
-Mã hiệu
+Mã hiệu
 
 Nội dung
 
 Trang
 
-MO.03000 Lắp đặt côn thép, khuỷu thép, ống xả tuabin từ các phân đoạn
+MO.03000 Lắp đặt côn thép, khuỷu thép, ống xả tuabin từ các phân đoạn
 
 110
 
@@ -4606,11 +4606,11 @@ MO.05000 Lắp đặt đường trượt để lắp ống
 
 111
 
-lắp đặt đường ống thép dẫn xăng dầu tuyến chính bọc 1 lớp vải thuỷ tinh MO.06100 d= 3  0,5 mm - đoạn ống dài 8m 112
+lắp đặt đường ống thép dẫn xăng dầu tuyến chính bọc 1 lớp vải thuỷ tinh MO.06100 d= 3  0,5 mm - đoạn ống dài 8m 112
 
-MO.06200 lắp đặt đường ống thép dẫn xăng dầu tuyến chính bọc 2 lớp vải thuỷ tinh 113 d= 3  0,5 mm - đoạn ống dài 8m MO.06300 lắp đặt đường ống thép dẫn xăng dầu tuyến chính bọc 3 lớp vải thuỷ tinh 114 d= 3  0,5 mm - đoạn ống dài 8m MO.06400 Lắp đặt đường ống thép dẫn xăng dầu trong kho bọc quét 2 lớp sơn chống rỉ 115 1 lớp sơn lót - đoạn ống dài 6m MO.06500 Lắp đặt đường ống thép dẫn xăng dầu trong kho bọc 1 lớp vải thuỷ tinh 116 d = 3  0,5 mm - đoạn ống dài 6m MO.06600 Lắp đặt đường ống thép dẫn xăng dầu trong kho bọc 2 lớp vải thuỷ tinh 117 d = 3  0,5 mm - đoạn ống dài 6m MO.06700 Lắp đặt đường ống thép dẫn xăng dầu trong kho bọc 3 lớp vải thuỷ tinh 118 d = 3  0,5 mm - đoạn ống dài 6m MO.06800 Lắp đặt đường ống thép dẫn xăng dầu qua sông, hồ, bọc ba lớp vải thuỷ tinh 119 S=9  0,5mm, đoạn ống dài 6m MO.06900 Lắp đặt đường ống thép dẫn xăng dầu qua đường bộ, đường sắt bọc ba lớp 121 vải thuỷ tinh S=9  0,5mm, đoạn ống dài 6m
+MO.06200 lắp đặt đường ống thép dẫn xăng dầu tuyến chính bọc 2 lớp vải thuỷ tinh 113 d= 3  0,5 mm - đoạn ống dài 8m MO.06300 lắp đặt đường ống thép dẫn xăng dầu tuyến chính bọc 3 lớp vải thuỷ tinh 114 d= 3  0,5 mm - đoạn ống dài 8m MO.06400 Lắp đặt đường ống thép dẫn xăng dầu trong kho bọc quét 2 lớp sơn chống rỉ 115 1 lớp sơn lót - đoạn ống dài 6m MO.06500 Lắp đặt đường ống thép dẫn xăng dầu trong kho bọc 1 lớp vải thuỷ tinh 116 d = 3  0,5 mm - đoạn ống dài 6m MO.06600 Lắp đặt đường ống thép dẫn xăng dầu trong kho bọc 2 lớp vải thuỷ tinh 117 d = 3  0,5 mm - đoạn ống dài 6m MO.06700 Lắp đặt đường ống thép dẫn xăng dầu trong kho bọc 3 lớp vải thuỷ tinh 118 d = 3  0,5 mm - đoạn ống dài 6m MO.06800 Lắp đặt đường ống thép dẫn xăng dầu qua sông, hồ, bọc ba lớp vải thuỷ tinh 119 S=9  0,5mm, đoạn ống dài 6m MO.06900 Lắp đặt đường ống thép dẫn xăng dầu qua đường bộ, đường sắt bọc ba lớp 121 vải thuỷ tinh S=9  0,5mm, đoạn ống dài 6m
 
-MO.07000 Lắp đặt ống thép lồng dẫn xăng dầu bọc một lớp vải thuỷ tinh S=3  0,5mm 122
+MO.07000 Lắp đặt ống thép lồng dẫn xăng dầu bọc một lớp vải thuỷ tinh S=3  0,5mm 122
 
 MO.07100 Lắp đặt cút dẫn xăng dầu nối bằng phương pháp hàn
 
@@ -4620,7 +4620,7 @@ MO.07100 Lắp đặt cút dẫn xăng dầu nối bằng phương pháp hàn
 
 125
 
-MP.01000 Lắp đặt các loại thiết bị cảm biến
+MP.01000 Lắp đặt các loại thiết bị cảm biến
 
 125
 
@@ -4628,7 +4628,7 @@ MP.02000 Lắp đặt các loại thiết bị biến đổi, phân tích, đồ
 
 125
 
-MP.03000 Lắp đặt tủ DCS, PLC, RTU và các bảng điều khiển
+MP.03000 Lắp đặt tủ DCS, PLC, RTU và các bảng điều khiển
 
 126
 
@@ -4664,7 +4664,7 @@ MP.08300 Lắp đặt thiết bị đo độ tách nền, đo thấm
 
 130
 
-MQ.01000 Lắp đặt máy trong công đoạn sản xuất dăm mảnh và cấp liệu
+MQ.01000 Lắp đặt máy trong công đoạn sản xuất dăm mảnh và cấp liệu
 
 130
 
@@ -4675,7 +4675,7 @@ MQ.02000 Lắp đặt nồi nấu, bể phóng bột và hệ thống trao đổ
 MQ.03000 Lắp đặt máy nghiền xé, đánh tơi (nghiền thuỷ lực)
 
 %% trang 182 %%
-Mã hiệu
+Mã hiệu
 
 Nội dung
 
@@ -4693,7 +4693,7 @@ MQ.06000 Lắp đặt thiết bị chưng bốc, cô đặc dịch và phụ tr�
 
 135
 
-MQ.07000 Lắp đặt lò hơi thu hồi (đốt dịch đã cô đặc) và xút hoá
+MQ.07000 Lắp đặt lò hơi thu hồi (đốt dịch đã cô đặc) và xút hoá
 
 136
 
@@ -4721,17 +4721,17 @@ MR.10000 Gia công thiết bị phi tiêu chuẩn
 
 141
 
-MR.10100 Gia công thiết bị vỏ lọc bụi túi (bao gồm cả máng khí động, vít tải, các loại 141 gầu tải) MR.10200 Gia công ống các loại (bao gồm cả máng tháo liệu, ống sục khí, ống hút khí 142 sạch, ống thu bụi, ống khói)
+MR.10100 Gia công thiết bị vỏ lọc bụi túi (bao gồm cả máng khí động, vít tải, các loại 141 gầu tải) MR.10200 Gia công ống các loại (bao gồm cả máng tháo liệu, ống sục khí, ống hút khí 142 sạch, ống thu bụi, ống khói)
 
-MR.10300 Gia công thiết bị băng tải các loại, xích cào, cấp liệu tấm
+MR.10300 Gia công thiết bị băng tải các loại, xích cào, cấp liệu tấm
 
 143
 
-MR.10400 Gia công thiết bị dạng phễu két (cửa chia liệu, cửa tháo liệu, cấp liệu rung, 144 cửa rút clinker, cấp liệu tấm, phần thép cho cấp liệu tấm) MR.10500 Gia công thiết bị dạng giá đỡ, bệ đỡ, tấm lót, giá truyền động, sàn thao tác, 145 tấm chắn bảo vệ MR.10600 Gia công thiết bị vỏ hộp bao che các thiết bị băng tải, vít tải, gầu nâng và 146 các loại thân, vỏ, chụp thiết bị khác
+MR.10400 Gia công thiết bị dạng phễu két (cửa chia liệu, cửa tháo liệu, cấp liệu rung, 144 cửa rút clinker, cấp liệu tấm, phần thép cho cấp liệu tấm) MR.10500 Gia công thiết bị dạng giá đỡ, bệ đỡ, tấm lót, giá truyền động, sàn thao tác, 145 tấm chắn bảo vệ MR.10600 Gia công thiết bị vỏ hộp bao che các thiết bị băng tải, vít tải, gầu nâng và 146 các loại thân, vỏ, chụp thiết bị khác
 
 Gia công thiết bị dạng xyclon (bao gồm các loại bồn bể, thùng chứa, két
 
-MR.10700 chứa, cyclon, máy đánh đống, máy cào và các thiết bị dỡ tải và xếp bao
+MR.10700 chứa, cyclon, máy đánh đống, máy cào và các thiết bị dỡ tải và xếp bao
 
 147
 
@@ -4745,21 +4745,21 @@ MR.10900 Gia công đoạn vỏ lò
 
 149
 
-MR.11000 Gia công thiết bị chất bao xuống tầu, cần trục dỡ tải
+MR.11000 Gia công thiết bị chất bao xuống tầu, cần trục dỡ tải
 
 150
 
-MR.11100 Gia công vỏ đầu ra và vào máy nghiền bi, vỏ phân ly máy nghiền, các thiết 151 bị bảo vệ, hộp các thiết bị chỉ báo, chụp phân phối, giải âm cho quạt MR.11200 Gia công các thiết bị yêu cầu độ chính xác cơ khí cao, sử dụng các loại máy 152 công cụ đặc biệt, cần nhiều biện pháp chống biến dạng hàn
+MR.11100 Gia công vỏ đầu ra và vào máy nghiền bi, vỏ phân ly máy nghiền, các thiết 151 bị bảo vệ, hộp các thiết bị chỉ báo, chụp phân phối, giải âm cho quạt MR.11200 Gia công các thiết bị yêu cầu độ chính xác cơ khí cao, sử dụng các loại máy 152 công cụ đặc biệt, cần nhiều biện pháp chống biến dạng hàn
 
 Gia công các thiết bị yêu cầu độ chính xác cơ khí cao, dung sai chế tạo nhỏ,
 
-MR.11300 phải gia nhiệt khử ứng suất hàn trước khi gia công cơ khí các bệ liên kết
+MR.11300 phải gia nhiệt khử ứng suất hàn trước khi gia công cơ khí các bệ liên kết
 
 153
 
 vòng
 
-MR.11400 Gia công thiết bị khác (bao gồm cả bu lông, bu lông neo, thanh ren các loại) 154
+MR.11400 Gia công thiết bị khác (bao gồm cả bu lông, bu lông neo, thanh ren các loại) 154
 
 MR.11500 Gia công cửa van
 
@@ -4772,7 +4772,7 @@ MR.20000 Lắp đặt thiết bị phi tiêu chuẩn
 MR.20100 Lắp đặt thiết bị dạng phễu, két các loại
 
 %% trang 183 %%
-Mã hiệu
+Mã hiệu
 
 Nội dung
 
@@ -4798,7 +4798,7 @@ MR.20600 Lắp đặt thiết bị dạng giá đỡ
 
 159
 
-MR.20700 Lắp đặt vỏ hộp bao che các thiết bị băng tải, vít tải, gầu nâng
+MR.20700 Lắp đặt vỏ hộp bao che các thiết bị băng tải, vít tải, gầu nâng
 
 160
 
@@ -4868,19 +4868,19 @@ MS.05200 Sơn thiết bị và kết cấu kim loại công nghệ bằng hệ s
 
 168
 
-MS.06100 Bảo ôn cách nhiệt bằng bông khoáng
+MS.06100 Bảo ôn cách nhiệt bằng bông khoáng
 
 169
 
-MS.06200 Bảo ôn cách nhiệt bằng bông khoáng và trát
+MS.06200 Bảo ôn cách nhiệt bằng bông khoáng và trát
 
 170
 
-MS.06300 Bảo ôn bằng tấm cách nhiệt định hình
+MS.06300 Bảo ôn bằng tấm cách nhiệt định hình
 
 171
 
-MS.06400 Bảo ôn bằng vữa cách nhiệt đổ tại chỗ
+MS.06400 Bảo ôn bằng vữa cách nhiệt đổ tại chỗ
 
 172
 

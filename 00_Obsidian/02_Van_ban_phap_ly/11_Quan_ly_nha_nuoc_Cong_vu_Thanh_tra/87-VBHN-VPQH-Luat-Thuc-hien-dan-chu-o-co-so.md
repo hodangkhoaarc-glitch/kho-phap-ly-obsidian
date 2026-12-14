@@ -29,6 +29,7 @@ tags:
   - nam/y2025
   - nguon/cong-bao-docx
 aliases:
+  - "10/2022/QH15"
   - "87/VBHN-VPQH"
   - "87-VBHN-VPQH-Luat-Thuc-hien-dan-chu-o-co-so"
 ---

@@ -187,7 +187,7 @@ a) Mỗi định mức công tác xây dựng phải thể hiện rõ tên, lo�
 
 b) Thành phần công việc thể hiện các bước thực hiện công tác theo quy trình tổ chức thi công xây dựng từ khi chuẩn bị đến khi hoàn thành, phù hợp với điều kiện, biện pháp thi công và phạm vi thực hiện công việc của công tác xây dựng.
 
-4.2. Bước 2: Xác định hao phí vật liệu, nhân công và máy thi công.
+4.2. Bước 2: Xác định hao phí vật liệu, nhân công và máy thi công.
 
 Việc xác định hao phí vật liệu, nhân công và máy thi công được thực hiện theo hướng dẫn tại khoản 5 Mục I Phụ lục này.
 
@@ -235,11 +235,11 @@ Hao phí những loại vật liệu không luân chuyển (VL1) được xác �
 |  |  | (1.2) |
 | --- | --- | --- |
 
-Trong đó:
+Trong đó:
 
 QVL: lượng hao phí của vật liệu cần thiết theo yêu cầu thiết kế hoặc yêu cầu thực hiện công việc tính trên đơn vị tính của định mức;
 
-HVL : định mức hao hụt vật liệu trong thi công theo quy định (tính bằng tỷ lệ phần trăm (%)). Đối với những vật liệu mới, định mức hao hụt vật liệu trong thi công có thể vận dụng theo định mức sử dụng vật liệu đã được quy định hoặc theo tiêu chuẩn, chỉ dẫn của nhà sản xuất hoặc theo hao hụt thực tế.
+HVL : định mức hao hụt vật liệu trong thi công theo quy định (tính bằng tỷ lệ phần trăm (%)). Đối với những vật liệu mới, định mức hao hụt vật liệu trong thi công có thể vận dụng theo định mức sử dụng vật liệu đã được quy định hoặc theo tiêu chuẩn, chỉ dẫn của nhà sản xuất hoặc theo hao hụt thực tế.
 
 b) Đối với vật liệu luân chuyển
 
@@ -248,13 +248,13 @@ Hao phí những loại vật liệu luân chuyển (VL2) phục vụ thi công 
 |  |  | (1.3) |
 | --- | --- | --- |
 
-Trong đó:
+Trong đó:
 
 : lượng hao phí vật liệu luân chuyển (ván khuôn, giàn giáo, cầu công tác…);
 
-Ht/c: tỷ lệ bù hao hụt trong thi công được quy định như tại công thức (1.2);
+Ht/c: tỷ lệ bù hao hụt trong thi công được quy định như tại công thức (1.2);
 
-KLC: hệ số luân chuyển của loại vật liệu, được xác định theo định mức sử dụng vật liệu được ban hành. Đối với vật liệu có số lần luân chuyển, tỷ lệ bù hao hụt khác với quy định đã được ban hành, hệ số luân chuyển được xác định theo công thức sau:
+KLC: hệ số luân chuyển của loại vật liệu, được xác định theo định mức sử dụng vật liệu được ban hành. Đối với vật liệu có số lần luân chuyển, tỷ lệ bù hao hụt khác với quy định đã được ban hành, hệ số luân chuyển được xác định theo công thức sau:
 
 |  |  | (1.4) |
 | --- | --- | --- |
@@ -267,14 +267,14 @@ n: số lần sử dụng vật liệu luân chuyển.
 
 5.2. Xác định hao phí nhân công
 
-Hao phí nhân công (NC) được xác định trên số lượng công nhân cần thiết để hoàn thành đơn vị khối lượng công tác hoặc kết cấu xây dựng theo một chu kỳ hoặc theo nhiều chu kỳ. Hao phí nhân công được tính toán, xác định theo công thức sau:
+Hao phí nhân công (NC) được xác định trên số lượng công nhân cần thiết để hoàn thành đơn vị khối lượng công tác hoặc kết cấu xây dựng theo một chu kỳ hoặc theo nhiều chu kỳ. Hao phí nhân công được tính toán, xác định theo công thức sau:
 
 |  |  | (1.5) |
 | --- | --- | --- |
 
 Trong đó:
 
-: mức hao phí nhân công cần thiết của bước công việc thứ i (i=1÷n) để hoàn thành công tác xây dựng từ khi chuẩn bị đến khi kết thúc tính cho một đơn vị khối lượng công tác hoặc kết cấu xây dựng cụ thể (được quy đổi ra ngày công, 1 ngày công = 8 giờ công);
+: mức hao phí nhân công cần thiết của bước công việc thứ i (i=1÷n) để hoàn thành công tác xây dựng từ khi chuẩn bị đến khi kết thúc tính cho một đơn vị khối lượng công tác hoặc kết cấu xây dựng cụ thể (được quy đổi ra ngày công, 1 ngày công = 8 giờ công);
 
 Kcđ: hệ số chuyển đổi định mức, tham khảo theo hướng dẫn tại khoản 5.4 Phụ lục này.
 
@@ -294,16 +294,16 @@ Mức hao phí nhân công được tính toán trên cơ sở số lượng cô
 
 Hao phí máy thi công (M) được xác định theo dây chuyền công nghệ tổ chức thi công để hoàn thành một đơn vị khối lượng công tác hoặc kết cấu xây dựng. Hao phí máy thi công bao gồm hao phí máy thi công chính và hao phí máy khác:
 
-Hao phí máy thi công chính là hao phí những loại máy thi công chủ yếu, chiếm tỷ trọng chi phí lớn trong chi phí máy thi công, được xác định theo hướng dẫn tại điểm a, b, c dưới đây;
+Hao phí máy thi công chính là hao phí những loại máy thi công chủ yếu, chiếm tỷ trọng chi phí lớn trong chi phí máy thi công, được xác định theo hướng dẫn tại điểm a, b, c dưới đây;
 
 Hao phí máy khác là những loại máy thi công chiếm tỷ trọng chi phí nhỏ trong chi phí máy thi công, được xác định bằng tỷ lệ phần trăm (%) và được tính toán, xác định phù hợp với từng loại công tác theo điều kiện cụ thể hoặc tham khảo định mức dự toán của công trình có điều kiện, biện pháp thi công tương tự đã thực hiện.
 
-Hao phí máy thi công được tính toán, xác định theo công thức sau:
+Hao phí máy thi công được tính toán, xác định theo công thức sau:
 
 |  |  | (1.6) |
 | --- | --- | --- |
 
-Trong đó: Mi là mức hao phí cho công đoạn, bước công việc thứ i (i=1÷n) để hoàn thành công tác xây dựng từ khi chuẩn bị đến khi kết thúc tính cho một đơn vị khối lượng công tác hoặc kết cấu xây dựng cụ thể (được quy đổi ra ca máy, 1 ca máy = 8 giờ máy); được xác định như sau:
+Trong đó: Mi là mức hao phí cho công đoạn, bước công việc thứ i (i=1÷n) để hoàn thành công tác xây dựng từ khi chuẩn bị đến khi kết thúc tính cho một đơn vị khối lượng công tác hoặc kết cấu xây dựng cụ thể (được quy đổi ra ca máy, 1 ca máy = 8 giờ máy); được xác định như sau:
 
 a) Trường hợp xác định theo hồ sơ thiết kế, quy chuẩn, tiêu chuẩn xây dựng, yêu cầu kỹ thuật, điều kiện thi công, biện pháp thi công
 
@@ -314,14 +314,14 @@ Hao phí máy thi công chính được xác định theo công thức sau:
 
 Trong đó:
 
-QCM: định mức năng suất máy thi công trong một ca, được xác định theo thông số kỹ thuật của từng máy trong dây chuyền công nghệ tổ chức thi công dự kiến theo công thức (1.8) dưới đây hoặc tham khảo năng suất máy thi công trong các tài liệu về sử dụng máy.
+QCM: định mức năng suất máy thi công trong một ca, được xác định theo thông số kỹ thuật của từng máy trong dây chuyền công nghệ tổ chức thi công dự kiến theo công thức (1.8) dưới đây hoặc tham khảo năng suất máy thi công trong các tài liệu về sử dụng máy.
 
 |  |  | (1.8) |
 | --- | --- | --- |
 
 Trong đó:
 
-QKT: năng suất kỹ thuật của máy thi công trong một ca;
+QKT: năng suất kỹ thuật của máy thi công trong một ca;
 
 Kt: hệ số sử dụng thời gian trong một ca làm việc của máy thi công;
 
@@ -333,24 +333,24 @@ b) Trường hợp xác định theo số liệu của công trình có điều 
 
 Hao phí máy được vận dụng từ định mức dự toán mới của công trình có biện pháp thi công, điều kiện thi công tương tự đã thực hiện hoặc tính toán, điều chỉnh theo công thức (1.9) tại điểm c dưới đây trên cơ sở phân tích các số liệu tổng hợp, thống kê của công trình có biện pháp thi công, điều kiện thi công tương tự đã thực hiện hoặc từ Hệ thống thông tin, Cơ sở dữ liệu quốc gia về hoạt động xây dựng.
 
-Tổng khối lượng công tác hoặc kết cấu xây dựng (m) và thời gian sử dụng từng loại máy (tM) được xác định theo số liệu thống kê, tổng hợp.
+Tổng khối lượng công tác hoặc kết cấu xây dựng (m) và thời gian sử dụng từng loại máy (tM) được xác định theo số liệu thống kê, tổng hợp.
 
 c) Trường hợp xác định theo số liệu khảo sát từ thực tế thi công
 
-Hao phí máy thi công chính được tính toán theo công thức sau:
+Hao phí máy thi công chính được tính toán theo công thức sau:
 
 |  |  | (1.9) |
 | --- | --- | --- |
 
 Trong đó:
 
-tM: thời gian sử dụng từng loại máy để hoàn thành khối lượng công tác hoặc kết cấu xây dựng theo số liệu khảo sát trực tiếp hoặc nhật ký thi công thực tế của công trình.
+tM: thời gian sử dụng từng loại máy để hoàn thành khối lượng công tác hoặc kết cấu xây dựng theo số liệu khảo sát trực tiếp hoặc nhật ký thi công thực tế của công trình.
 
-m: tổng khối lượng công tác hoặc kết cấu xây dựng.
+m: tổng khối lượng công tác hoặc kết cấu xây dựng.
 
 Kcđ: hệ số chuyển đổi định mức, tham khảo theo hướng dẫn tại khoản 5.4 Phụ lục này.
 
-Trong đó tổng khối lượng công tác hoặc kết cấu xây dựng (m) và thời gian sử dụng từng loại máy (tM) được xác định theo số liệu khảo sát thực tế của công trình (theo thời gian, địa điểm, khối lượng thực hiện trong một hoặc nhiều chu kỳ…).
+Trong đó tổng khối lượng công tác hoặc kết cấu xây dựng (m) và thời gian sử dụng từng loại máy (tM) được xác định theo số liệu khảo sát thực tế của công trình (theo thời gian, địa điểm, khối lượng thực hiện trong một hoặc nhiều chu kỳ…).
 
 5.4. Hệ số chuyển đổi định mức
 
@@ -397,23 +397,23 @@ VẬN DỤNG, ĐIỀU CHỈNH ĐỊNH MỨC DỰ TOÁN CỦA CÔNG TRÌNH
 
 Chủ đầu tư và tổ chức tư vấn căn cứ vào yêu cầu kỹ thuật, điều kiện thi công, biện pháp thi công của công trình để rà soát, lựa chọn định mức tương tự trong hệ thống định mức đã ban hành để vận dụng. Trường hợp có sự khác biệt về thành phần công việc, điều kiện thi công, hao phí thì thực hiện điều chỉnh theo các bước dưới đây.
 
-2.1. Bước 1: Phân tích, so sánh về yêu cầu kỹ thuật, điều kiện thi công, biện pháp thi công cụ thể, thành phần công việc của công tác so với nội dung trong định mức dự toán được ban hành.
+2.1. Bước 1: Phân tích, so sánh về yêu cầu kỹ thuật, điều kiện thi công, biện pháp thi công cụ thể, thành phần công việc của công tác so với nội dung trong định mức dự toán được ban hành.
 
-2.2. Bước 2: Căn cứ vào yêu cầu kỹ thuật, điều chỉnh thành phần hao phí định mức.
+2.2. Bước 2: Căn cứ vào yêu cầu kỹ thuật, điều chỉnh thành phần hao phí định mức.
 
 Điều chỉnh hao phí vật liệu
 
-\+ Đối với những loại vật liệu cấu thành nên sản phẩm theo yêu cầu thiết kế thì căn cứ quy định, tiêu chuẩn thiết kế của công trình để tính toán điều chỉnh.
+\+ Đối với những loại vật liệu cấu thành nên sản phẩm theo yêu cầu thiết kế thì căn cứ quy định, tiêu chuẩn thiết kế của công trình để tính toán điều chỉnh.
 
-\+ Đối với vật liệu phục vụ thi công thì điều chỉnh các yếu tố thành phần trong định mức dự toán ban hành, định mức dự toán công trình tương tự thì tính toán điều chỉnh hao phí vật liệu theo biện pháp thi công dự kiến.
+\+ Đối với vật liệu phục vụ thi công thì điều chỉnh các yếu tố thành phần trong định mức dự toán ban hành, định mức dự toán công trình tương tự thì tính toán điều chỉnh hao phí vật liệu theo biện pháp thi công dự kiến.
 
 Điều chỉnh hao phí nhân công
 
-Thành phần, hao phí nhân công được điều chỉnh căn cứ theo điều kiện tổ chức biện pháp thi công của công trình hoặc trên cơ sở định mức dự toán công trình tương tự đã thực hiện.
+Thành phần, hao phí nhân công được điều chỉnh căn cứ theo điều kiện tổ chức biện pháp thi công của công trình hoặc trên cơ sở định mức dự toán công trình tương tự đã thực hiện.
 
 Điều chỉnh hao phí máy thi công
 
-Trường hợp thay đổi dây chuyền máy, thiết bị thi công theo điều kiện tổ chức của công trình khác với quy định trong định mức dự toán đã ban hành, định mức dự toán công trình tương tự thì tính toán điều chỉnh mức hao phí theo điều kiện tổ chức thi công của công trình.
+Trường hợp thay đổi dây chuyền máy, thiết bị thi công theo điều kiện tổ chức của công trình khác với quy định trong định mức dự toán đã ban hành, định mức dự toán công trình tương tự thì tính toán điều chỉnh mức hao phí theo điều kiện tổ chức thi công của công trình.
 
 3\. Hồ sơ báo cáo kết quả điều chỉnh định mức: như quy định tại khoản 3.1, 3.2, 3.3 Mục I Phụ lục này.
 
@@ -489,27 +489,27 @@ d) Tổng hợp các bảng tính toán chi tiết xác định định mức.
 
 e) Kết quả định mức được hoàn thiện, cập nhật sau khi rà soát.
 
-IV. HƯỚNG DẪN KHẢO SÁT, BIỂU MẪU KHẢO SÁT THU THẬP DỮ LIỆU
+IV. HƯỚNG DẪN KHẢO SÁT, BIỂU MẪU KHẢO SÁT THU THẬP DỮ LIỆU
 
-1\. Khảo sát xác định định mức dự toán công trình
+1\. Khảo sát xác định định mức dự toán công trình
 
-1.1. Việc tổ chức khảo sát thu thập dữ liệu trực tiếp tại công trình trong quá trình thi công thực hiện trên cơ sở đề cương khảo sát với một số nội dung chính như sau: Tên công tác/định mức cần khảo sát; yêu cầu kỹ thuật, biện pháp tổ chức thi công, điều kiện thi công tại công trình; thành phần công việc (công đoạn/bước công việc) được xác định định mức; dự kiến các phương án khảo sát (phạm vi, cách thức thu thập dữ liệu…) tương ứng với từng nội dung thành phần hao phí; thành phần tham gia thực hiện khảo sát…
+1.1. Việc tổ chức khảo sát thu thập dữ liệu trực tiếp tại công trình trong quá trình thi công thực hiện trên cơ sở đề cương khảo sát với một số nội dung chính như sau: Tên công tác/định mức cần khảo sát; yêu cầu kỹ thuật, biện pháp tổ chức thi công, điều kiện thi công tại công trình; thành phần công việc (công đoạn/bước công việc) được xác định định mức; dự kiến các phương án khảo sát (phạm vi, cách thức thu thập dữ liệu…) tương ứng với từng nội dung thành phần hao phí; thành phần tham gia thực hiện khảo sát…
 
 Việc theo dõi, thu thập số liệu từ thực tế thi công của công trình được thực hiện thông qua phương pháp khảo sát truyền thống (theo dõi, kiểm đếm, bấm giờ và ghi chép trực tiếp vào biểu mẫu) hoặc áp dụng các công nghệ số và công nghệ hiện trường, bao gồm mô hình thông tin công trình, bản sao số, cảm biến nhận dạng tự động, định vị, xử lý dữ liệu và mô phỏng; dữ liệu hình ảnh từ camera giám sát công trường, video ghi hình quá trình thi công và số liệu trích xuất từ hệ thống quản lý hoạt động của máy móc, thiết bị thi công tham gia vào dây chuyền công nghệ.
 
-1.2. Số lần khảo sát và mức độ chênh lệch giữa các lần khảo sát trực tiếp tại công trình
+1.2. Số lần khảo sát và mức độ chênh lệch giữa các lần khảo sát trực tiếp tại công trình
 
-a) Thực hiện khảo sát ít nhất 5 lần/định mức tương ứng với phạm vi khảo sát (vị trí, thời điểm thi công…) khác nhau nhưng đảm bảo tương đồng về yêu cầu kỹ thuật, biện pháp tổ chức thi công, điều kiện thi công. Mức độ chênh lệch số liệu thu thập được của các lần khảo sát đối với vật liệu chính; năng suất nhân công; năng suất các máy và thiết bị thi công chính, đảm bảo không quá 20% (giữa số liệu nhỏ nhất và lớn nhất của các lần khảo sát). Trường hợp số liệu khảo sát không đảm bảo yêu cầu thì tiếp tục khảo sát.
+a) Thực hiện khảo sát ít nhất 5 lần/định mức tương ứng với phạm vi khảo sát (vị trí, thời điểm thi công…) khác nhau nhưng đảm bảo tương đồng về yêu cầu kỹ thuật, biện pháp tổ chức thi công, điều kiện thi công. Mức độ chênh lệch số liệu thu thập được của các lần khảo sát đối với vật liệu chính; năng suất nhân công; năng suất các máy và thiết bị thi công chính, đảm bảo không quá 20% (giữa số liệu nhỏ nhất và lớn nhất của các lần khảo sát). Trường hợp số liệu khảo sát không đảm bảo yêu cầu thì tiếp tục khảo sát.
 
-b) Trường hợp công tác xây dựng mang tính chất đặc thù, có khối lượng thi công không đảm bảo đủ số lần khảo sát tối thiểu quy định tại điểm a nêu trên thì số lần khảo sát do chủ đầu tư quyết định.
+b) Trường hợp công tác xây dựng mang tính chất đặc thù, có khối lượng thi công không đảm bảo đủ số lần khảo sát tối thiểu quy định tại điểm a nêu trên thì số lần khảo sát do chủ đầu tư quyết định.
 
-1.3. Biểu mẫu khảo sát thu thập số liệu trực tiếp tại công trình tham khảo theo hướng dẫn tại Mục 3 Phần IV Phụ lục này.
+1.3. Biểu mẫu khảo sát thu thập số liệu trực tiếp tại công trình tham khảo theo hướng dẫn tại Mục 3 Phần IV Phụ lục này.
 
-2\. Khảo sát phục vụ công tác rà soát, cập nhật định mức
+2\. Khảo sát phục vụ công tác rà soát, cập nhật định mức
 
-Việc khảo sát, thu thập dữ liệu phục vụ công tác rà soát, cập nhật định mức thực hiện trên cơ sở danh mục, kế hoạch rà soát định mức, đề cương, biểu mẫu khảo sát phù hợp với từng nội dung, yêu cầu rà soát, cập nhật định mức. Tham khảo biểu mẫu theo hướng dẫn tại Mục 3 Phần IV Phụ lục này để tổ chức thực hiện khảo sát trực tiếp hoặc thiết lập các nội dung khảo sát gián tiếp trên cơ sở nội dung, yêu cầu rà soát, cập nhật định mức.
+Việc khảo sát, thu thập dữ liệu phục vụ công tác rà soát, cập nhật định mức thực hiện trên cơ sở danh mục, kế hoạch rà soát định mức, đề cương, biểu mẫu khảo sát phù hợp với từng nội dung, yêu cầu rà soát, cập nhật định mức. Tham khảo biểu mẫu theo hướng dẫn tại Mục 3 Phần IV Phụ lục này để tổ chức thực hiện khảo sát trực tiếp hoặc thiết lập các nội dung khảo sát gián tiếp trên cơ sở nội dung, yêu cầu rà soát, cập nhật định mức.
 
-3\. Biểu mẫu khảo sát thu thập số liệu trực tiếp tại công trình (để tham khảo).
+3\. Biểu mẫu khảo sát thu thập số liệu trực tiếp tại công trình (để tham khảo).
 
 PHIẾU KHẢO SÁT VẬT LIỆU TẠI CÔNG TRÌNH
 
@@ -1390,7 +1390,7 @@ V. BẢNG ĐỊNH MỨC CÁC HAO PHÍ, CÁC DỮ LIỆU CƠ BẢN VÀ NGUYÊN GI
 
 CHƯƠNG I: MÁY VÀ THIẾT BỊ THI CÔNG XÂY DỰNG
 
-| Mã hiệu | Loại máy và thiết bị | Số ca năm | Định mức (%) |  |  | Định mức tiêu hao nhiên liệu, năng lượng (1ca) |  | Nhân công vận hành, điều khiển máy | Nguyên giá tham khảo (1.000 VND) |
+| Mã hiệu | Loại máy và thiết bị | Số ca năm | Định mức (%) |  |  | Định mức tiêu hao nhiên liệu, năng lượng (1ca) |  | Nhân công vận hành, điều khiển máy | Nguyên giá tham khảo (1.000 VND) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 〃 | 〃 | 〃 | Khấu hao | Sửa chữa | Chi phí khác | 〃 |  | 〃 | 〃 |
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |  | 8 | 9 |
@@ -1441,10 +1441,10 @@ CHƯƠNG I: MÁY VÀ THIẾT BỊ THI CÔNG XÂY DỰNG
 | M101.0702 | 140 cv | 230 | 14,0 | 3,08 | 5 | 44 | lít diezel | 1 nhân công vận hành | 1.370.764 |
 | M101.0703 | 180 cv | 250 | 14,0 | 3,10 | 5 | 54 | lít diezel | 1 nhân công vận hành | 1.713.454 |
 | M101.0800 | Máy đầm đất cầm tay - trọng lượng: |  |  |  |  |  |  |  |  |
-| M101.0801 | 50 kg | 200 | 20,0 | 5,40 | 4 | 3 | lít xăng | 1 nhân công vận hành | 26.484 |
-| M101.0802 | 60 kg | 200 | 20,0 | 5,40 | 4 | 3,5 | lít xăng | 1 nhân công vận hành | 33.134 |
-| M101.0803 | 70 kg | 200 | 20,0 | 5,40 | 4 | 4 | lít xăng | 1 nhân công vận hành | 35.771 |
-| M101.0804 | 80 kg | 200 | 20,0 | 5,40 | 4 | 5 | lít xăng | 1 nhân công vận hành | 37.663 |
+| M101.0801 | 50 kg | 200 | 20,0 | 5,40 | 4 | 3 | lít xăng | 1 nhân công vận hành | 26.484 |
+| M101.0802 | 60 kg | 200 | 20,0 | 5,40 | 4 | 3,5 | lít xăng | 1 nhân công vận hành | 33.134 |
+| M101.0803 | 70 kg | 200 | 20,0 | 5,40 | 4 | 4 | lít xăng | 1 nhân công vận hành | 35.771 |
+| M101.0804 | 80 kg | 200 | 20,0 | 5,40 | 4 | 5 | lít xăng | 1 nhân công vận hành | 37.663 |
 | M101.0900 | Máy lu bánh hơi tự hành - trọng lượng tĩnh: |  |  |  |  |  |  |  |  |
 | M101.0901 | 9 t | 270 | 15,0 | 4,30 | 5 | 34 | lít diezel | 1 nhân công vận hành | 611.661 |
 | M101.0902 | 16 t | 270 | 15,0 | 4,30 | 5 | 38 | lít diezel | 1 nhân công vận hành | 695.012 |
@@ -1575,7 +1575,7 @@ CHƯƠNG I: MÁY VÀ THIẾT BỊ THI CÔNG XÂY DỰNG
 | M102.1307 | 250 t | 190 | 13,0 | 2,20 | 5 |  |  | 1 nhân công vận hành | 44.000 |
 | M102.1308 | 500 t | 190 | 13,0 | 2,20 | 5 |  |  | 1 nhân công vận hành | 95.500 |
 | M102.1309 | Hệ kích nâng 25t (máy bơm dầu thủy lực 3 kW) | 190 | 13,0 | 2,00 | 5 | 6 | kWh | 1 nhân công vận hành | 118.182 |
-| M102.1400 | Kích thông tâm |  |  |  |  |  |  |  |  |
+| M102.1400 | Kích thông tâm |  |  |  |  |  |  |  |  |
 | M102.1401 | RRH - 100 t | 190 | 13,0 | 2,20 | 5 |  |  | 1 nhân công vận hành | 84.383 |
 | M102.1402 | YCW - 150 t | 190 | 13,0 | 2,20 | 5 |  |  | 1 nhân công vận hành | 11.694 |
 | M102.1403 | YCW - 250 t | 190 | 13,0 | 2,20 | 5 |  |  | 1 nhân công vận hành | 18.000 |
@@ -1603,12 +1603,12 @@ CHƯƠNG I: MÁY VÀ THIẾT BỊ THI CÔNG XÂY DỰNG
 | M103.0104 | 4,5 t | 260 | 13,0 | 3,90 | 5 | 65 | lít diezel | 1 nhân công vận hành | 2.751.960 |
 | M103.0105 | 8,0 t | 260 | 13,0 | 3,90 | 5 | 146 | lít diezel | 1 nhân công vận hành | 12.825.610 |
 | M103.0200 | Máy đóng cọc chạy trên ray - trọng lượng đầu búa: |  |  |  |  |  |  |  |  |
-| M103.0201 | 1,2 t | 260 | 14,0 | 3,90 | 5 | 24 lít diezel + 14 kWh |  | 1 nhân công vận hành | 579.674 |
-| M103.0202 | 1,8 t | 260 | 14,0 | 3,90 | 5 | 30 lít diezel + 14 kWh |  | 1 nhân công vận hành | 852.657 |
-| M103.0203 | 2,5 t | 260 | 12,0 | 3,50 | 5 | 36 lít diezel  + 25 kWh |  | 1 nhân công vận hành | 1.129.080 |
-| M103.0204 | 3,5 t | 260 | 12,0 | 3,50 | 5 | 48 lít diezel  + 25 kWh |  | 1 nhân công vận hành | 1.271.935 |
-| M103.0205 | 4,5 t | 260 | 12,0 | 3,50 | 5 | 63 lít diezel <br> + 34 kWh |  | 1 nhân công vận hành | 1.570.829 |
-| M103.0206 | 5,5 t | 260 | 12,0 | 3,50 | 5 | 78 lít diezel  + 34 kWh |  | 1 nhân công vận hành | 1.872.934 |
+| M103.0201 | 1,2 t | 260 | 14,0 | 3,90 | 5 | 24 lít diezel + 14 kWh |  | 1 nhân công vận hành | 579.674 |
+| M103.0202 | 1,8 t | 260 | 14,0 | 3,90 | 5 | 30 lít diezel + 14 kWh |  | 1 nhân công vận hành | 852.657 |
+| M103.0203 | 2,5 t | 260 | 12,0 | 3,50 | 5 | 36 lít diezel  + 25 kWh |  | 1 nhân công vận hành | 1.129.080 |
+| M103.0204 | 3,5 t | 260 | 12,0 | 3,50 | 5 | 48 lít diezel  + 25 kWh |  | 1 nhân công vận hành | 1.271.935 |
+| M103.0205 | 4,5 t | 260 | 12,0 | 3,50 | 5 | 63 lít diezel <br> + 34 kWh |  | 1 nhân công vận hành | 1.570.829 |
+| M103.0206 | 5,5 t | 260 | 12,0 | 3,50 | 5 | 78 lít diezel  + 34 kWh |  | 1 nhân công vận hành | 1.872.934 |
 | M103.0300 | Máy búa rung tự hành, bánh xích - công suất: |  |  |  |  |  |  |  |  |
 | M103.0301 | 60 kW | 220 | 13,0 | 4,80 | 5 | 40 lít diezel <br> + 159 kWh |  | 1 nhân công vận hành | 3.047.619 |
 | M103.0302 | 90 kW | 220 | 13,0 | 4,80 | 5 | 51 lít diezel <br> + 240 kWh |  | 1 nhân công vận hành | 4.585.650 |
@@ -1630,7 +1630,7 @@ CHƯƠNG I: MÁY VÀ THIẾT BỊ THI CÔNG XÂY DỰNG
 | M103.0702 | 100 t | 210 | 17,0 | 4,00 | 5 | 53 | kWh | 1 nhân công vận hành | 188.256 |
 | M103.0703 | 150 t | 210 | 17,0 | 4,00 | 5 | 75 | kWh | 1 nhân công vận hành | 213.021 |
 | M103.0704 | 200 t | 210 | 17,0 | 4,00 | 5 | 84 | kWh | 1 nhân công vận hành | 237.786 |
-| M103.0801 | Máy ép cọc Robot thủy lực tự hành 860t | 180 | 22,0 | 3,96 | 5 | 756 | kWh | 2 nhân công vận hành | 6.642.900 |
+| M103.0801 | Máy ép cọc Robot thủy lực tự hành 860t | 180 | 22,0 | 3,96 | 5 | 756 | kWh | 2 nhân công vận hành | 6.642.900 |
 | M103.0901 | Máy ép thuỷ lực (KGK-130C4), lực ép 130 t | 240 | 15,0 | 2,60 | 5 | 138 | kWh | 1 nhân công vận hành | 671.738 |
 | M103.0902 | Máy ép cọc thủy lực 45 Hp | 240 | 15,0 | 2,60 | 5 | 25 | kWh | 1 nhân công vận hành | 132.000 |
 | M103.1001 | Máy cấy bấc thấm | 230 | 12,0 | 3,10 | 5 | 48 | lít diezel | 1 nhân công vận hành | 1.099.500 |
@@ -1644,7 +1644,7 @@ CHƯƠNG I: MÁY VÀ THIẾT BỊ THI CÔNG XÂY DỰNG
 | M103.1300 | Máy khoan cọc đất |  |  |  |  |  |  |  |  |
 | M103.1301 | Máy khoan cọc đất (1 cần) | 260 | 13,0 | 6,50 | 5 | 36 lít diezel + 167 kWh |  | 1 nhân công vận hành | 5.354.545 |
 | M103.1302 | Máy khoan cọc đất (2 cần) | 260 | 13,0 | 6,50 | 5 | 36 lít diezel + 232 kWh |  | 1 nhân công vận hành | 6.109.091 |
-| M103.1311 | Máy khoan cọc xi măng đất 120 tấn, đầu khoan RAS 180kW | 260 | 13,0 | 6,50 | 5 | 36 lít diezel + 768 kWh |  | 2 nhân công vận hành | 26.590.503 |
+| M103.1311 | Máy khoan cọc xi măng đất 120 tấn, đầu khoan RAS 180kW | 260 | 13,0 | 6,50 | 5 | 36 lít diezel + 768 kWh |  | 2 nhân công vận hành | 26.590.503 |
 | M103.1312 | Hệ thống kiểm soát khoan RAS | 260 | 13,0 | 6,50 | 5 |  |  | 1 nhân công vận hành | 2.659.423 |
 | M103.1401 | Máy cấp xi măng | 260 | 13,0 | 6,50 | 5 |  |  |  | 14.800 |
 | M103.1500 | Máy trộn dung dịch - dung tích: |  |  |  |  |  |  |  |  |
@@ -1703,7 +1703,7 @@ CHƯƠNG I: MÁY VÀ THIẾT BỊ THI CÔNG XÂY DỰNG
 | M105.0201 | 65 t/h | 180 | 14,0 | 6,40 | 5 | 34 | lít diezel | 2 nhân công vận hành | 1.284.890 |
 | M105.0202 | 100 t/h | 180 | 14,0 | 6,40 | 5 | 50 | lít diezel | 2 nhân công vận hành | 1.520.612 |
 | M105.0203 | 130 cv - 140 cv | 180 | 14,0 | 3,80 | 5 | 63 | lít diezel | 2 nhân công vận hành | 2.991.351 |
-| M105.0204 | Máy rải nhựa đường Micro-Asphalt tự hành | 180 | 14,0 | 3,80 | 5 | 75,6 | lít diezel | 2 nhân công vận hành | 11.150.596 |
+| M105.0204 | Máy rải nhựa đường Micro-Asphalt tự hành | 180 | 14,0 | 3,80 | 5 | 75,6 | lít diezel | 2 nhân công vận hành | 11.150.596 |
 | M105.0301 | Máy rải Novachip 170 cv | 180 | 14,0 | 3,80 | 5 | 79 | lít diezel | 2 nhân công vận hành | 13.200.000 |
 | M105.0401 | Máy rải cấp phối đá dăm, năng suất 50 m3/h - 60 m3/h | 180 | 14,0 | 4,20 | 5 | 30 | lít diezel | 2 nhân công vận hành | 2.043.419 |
 | M105.0402 | Máy rải xi măng SW16TC (16m3) | 180 | 14,0 | 5,60 | 6 | 57 | lít diezel | 2 nhân công vận hành | 6.500.000 |
@@ -1713,7 +1713,7 @@ CHƯƠNG I: MÁY VÀ THIẾT BỊ THI CÔNG XÂY DỰNG
 | M105.0503 | Máy cào bóc tái sinh, công suất > 450 HP | 180 | 16,0 | 5,80 | 5 | 523 | lít diezel | 2 nhân công vận hành | 17.000.000 |
 | M105.0601 | Thiết bị sơn kẻ vạch YHK 10A | 200 | 20,0 | 3,50 | 5 |  |  | 1 nhân công vận hành | 57.211 |
 | M105.0701 | Lò nấu sơn YHK 3A, lò nung keo | 200 | 17,0 | 3,60 | 5 | 11 | lít diezel | 1 nhân công vận hành | 324.920 |
-| M105.0801 | Máy rót mastic | 200 | 17,0 | 4,50 | 5 | 4 | lít xăng | 1 nhân công vận hành | 34.166 |
+| M105.0801 | Máy rót mastic | 200 | 17,0 | 4,50 | 5 | 4 | lít xăng | 1 nhân công vận hành | 34.166 |
 | M105.0901 | Thiết bị nấu nhựa 500 lít | 200 | 25,0 | 10,0 | 5 |  |  | 1 nhân công vận hành | 45.516 |
 | M105.1001 | Máy rải bê tông SP500 | 200 | 14,0 | 4,20 | 5 | 73 | lít diezel | 2 nhân công vận hành | 7.369.287 |
 | M106.0000 | PHƯƠNG TIỆN VẬN TẢI ĐƯỜNG BỘ |  |  |  |  |  |  |  |  |
@@ -1827,7 +1827,7 @@ CHƯƠNG I: MÁY VÀ THIẾT BỊ THI CÔNG XÂY DỰNG
 | M108.0402 | 300 m3/h | 180 | 11,0 | 3,80 | 5 | 86 | kWh | 1 nhân công vận hành | 143.199 |
 | M108.0403 | 600 m3/h | 180 | 11,0 | 3,40 | 5 | 125 | kWh | 1 nhân công vận hành | 309.098 |
 | M109.0000 | MÁY VÀ THIẾT BỊ THI CÔNG CÔNG TRÌNH THỦY |  |  |  |  |  |  |  |  |
-| M109.0110 | Sà lan tự hành (không mở đáy) - trọng tải: |  |  |  |  |  |  |  |  |
+| M109.0110 | Sà lan tự hành (không mở đáy) - trọng tải: |  |  |  |  |  |  |  |  |
 | M109.0111 | 200 t | 270 | 9,5 | 5,00 | 6 | 120 | lít diezel | 1 thuyền trưởng + <br> 1 thuyền phó + 1 máy I + 1 thợ máy + 2 thuỷ thủ | 2.252.000 |
 | M109.0112 | 400 t | 270 | 9,5 | 5,00 | 6 | 202 | lít diezel | 1 thuyền trưởng + <br> 1 thuyền phó + 1 máy I + 1 thợ máy + 2 thuỷ thủ | 3.500.000 |
 | M109.0113 | 800 t | 270 | 9,5 | 4,20 | 6 | 540 | lít diezel | 1 thuyền trưởng + 1 thuyền phó + 1 máy I + 2 thợ máy + 3 thuỷ thủ | 5.750.000 |
@@ -2051,14 +2051,14 @@ CHƯƠNG I: MÁY VÀ THIẾT BỊ THI CÔNG XÂY DỰNG
 | M112.4702 | Bộ kích lắp dựng, tháo dỡ ván khuôn 50-60 t | 200 | 13,0 | 2,20 | 5 | 14 | kWh | 1 nhân công vận hành | 91.300 |
 | M112.4800 | Một số máy và thiết bị chuyên dùng |  |  |  |  |  |  |  |  |
 | M112.4801 | Máy xiết bu lông | 230 | 14 | 4,90 | 4 | 3 | kWh |  | 37.900 |
-| M112.4802 | Máy xóa vạch sơn, công suất 13HP | 200 | 20 | 3,50 | 5 | 4 | lít xăng |  | 34.166 |
+| M112.4802 | Máy xóa vạch sơn, công suất 13HP | 200 | 20 | 3,50 | 5 | 4 | lít xăng |  | 34.166 |
 | M112.4803 | Máy hiện sóng 2 tia (Oscilograf) | 220 | 10 | 3,50 | 5 |  |  |  | 93.480 |
 | M112.4804 | Vôn mét điện tử | 200 | 10 | 2,20 | 4 |  |  |  | 3.400 |
 | M112.4805 | Đồng hồ vạn năng | 200 | 10 | 2,20 | 4 |  |  |  | 1.500 |
 
 CHƯƠNG II: MÁY VÀ THIẾT BỊ CHUYÊN DÙNG KHẢO SÁT, THÍ NGHIỆM
 
-| Mã hiệu | Loại máy và thiết bị | Số ca năm | Định mức (%) |  |  | Nguyên giá tham khảo (1000 VND) |
+| Mã hiệu | Loại máy và thiết bị | Số ca năm | Định mức (%) |  |  | Nguyên giá tham khảo (1000 VND) |
 | --- | --- | --- | --- | --- | --- | --- |
 | 〃 | 〃 | 〃 | Khấu hao | Sửa chữa | Chi phí khác | 〃 |
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |

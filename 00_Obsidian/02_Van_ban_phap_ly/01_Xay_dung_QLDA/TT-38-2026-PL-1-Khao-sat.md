@@ -88,12 +88,12 @@ Phần 1
 
 THUYẾT MINH ĐỊNH MỨC DỰ TOÁN KHẢO SÁT XÂY DỰNG CÔNG TRÌNH
 
-1\. Nội dung định mức dự toán khảo sát xây dựng công trình a. Định mức dự toán khảo sát xây dựng công trình quy định mức hao phí về vật liệu, lao động và máy thi công để hoàn thành một đơn vị khối lượng công tác khảo sát xây dựng từ khi chuẩn bị đến khi kết thúc công tác khảo sát theo đúng yêu cầu kỹ thuật, quy trình, quy phạm quy định. b. Định mức dự toán khảo sát xây dựng công trình được lập trên cơ sở quy chuẩn, tiêu chuẩn khảo sát xây dựng; yêu cầu quản lý kỹ thuật, thi công, nghiệm thu; mức độ trang bị máy thi công; biện pháp thi công và tiến bộ khoa học kỹ thuật trong khảo sát xây dựng. c. Định mức dự toán khảo sát xây dựng công trình bao gồm: mã hiệu, tên công tác, đơn vị tính, thành phần công việc, quy định áp dụng (nếu có) và bảng các hao phí định mức; trong đó: - Thành phần công việc quy định nội dung các bước công việc từ khi chuẩn bị đến khi hoàn thành công tác khảo sát theo điều kiện kỹ thuật, biện pháp thi công và phạm vi thực hiện công việc. - Bảng các hao phí định mức gồm: + Mức hao phí vật liệu: Là số lượng vật liệu chính, vật liệu khác cần thiết cho việc hoàn thành một đơn vị khối lượng công tác khảo sát xây dựng. Mức hao phí vật liệu chính được tính bằng số lượng phù hợp với đơn vị tính của vật liệu. Mức hao phí vật liệu khác được tính bằng tỷ lệ % trên chi phí vật liệu chính. + Mức hao phí lao động: Là số ngày công lao động của kỹ sư, công nhân cần thiết (gồm cả nhân công điều khiển, sử dụng máy và thiết bị khảo sát) để hoàn thành một đơn vị khối lượng công tác khảo sát xây dựng từ khi chuẩn bị đến khi kết thúc công tác khảo sát xây dựng. Mức hao phí lao động được tính bằng số ngày công của kỹ sư, nhân công. + Mức hao phí máy thi công: Là số ca sử dụng máy thi công trực tiếp thi công, máy phục vụ cần thiết (nếu có) để hoàn thành một đơn vị khối lượng công tác khảo sát xây dựng. Mức hao phí máy thi công trực tiếp thi công được tính bằng số lượng ca máy sử dụng. Mức hao phí máy phục vụ được tính bằng tỷ lệ % trên chi phí máy thi công trực tiếp thi công.
+1\. Nội dung định mức dự toán khảo sát xây dựng công trình a. Định mức dự toán khảo sát xây dựng công trình quy định mức hao phí về vật liệu, lao động và máy thi công để hoàn thành một đơn vị khối lượng công tác khảo sát xây dựng từ khi chuẩn bị đến khi kết thúc công tác khảo sát theo đúng yêu cầu kỹ thuật, quy trình, quy phạm quy định. b. Định mức dự toán khảo sát xây dựng công trình được lập trên cơ sở quy chuẩn, tiêu chuẩn khảo sát xây dựng; yêu cầu quản lý kỹ thuật, thi công, nghiệm thu; mức độ trang bị máy thi công; biện pháp thi công và tiến bộ khoa học kỹ thuật trong khảo sát xây dựng. c. Định mức dự toán khảo sát xây dựng công trình bao gồm: mã hiệu, tên công tác, đơn vị tính, thành phần công việc, quy định áp dụng (nếu có) và bảng các hao phí định mức; trong đó: - Thành phần công việc quy định nội dung các bước công việc từ khi chuẩn bị đến khi hoàn thành công tác khảo sát theo điều kiện kỹ thuật, biện pháp thi công và phạm vi thực hiện công việc. - Bảng các hao phí định mức gồm: + Mức hao phí vật liệu: Là số lượng vật liệu chính, vật liệu khác cần thiết cho việc hoàn thành một đơn vị khối lượng công tác khảo sát xây dựng. Mức hao phí vật liệu chính được tính bằng số lượng phù hợp với đơn vị tính của vật liệu. Mức hao phí vật liệu khác được tính bằng tỷ lệ % trên chi phí vật liệu chính. + Mức hao phí lao động: Là số ngày công lao động của kỹ sư, công nhân cần thiết (gồm cả nhân công điều khiển, sử dụng máy và thiết bị khảo sát) để hoàn thành một đơn vị khối lượng công tác khảo sát xây dựng từ khi chuẩn bị đến khi kết thúc công tác khảo sát xây dựng. Mức hao phí lao động được tính bằng số ngày công của kỹ sư, nhân công. + Mức hao phí máy thi công: Là số ca sử dụng máy thi công trực tiếp thi công, máy phục vụ cần thiết (nếu có) để hoàn thành một đơn vị khối lượng công tác khảo sát xây dựng. Mức hao phí máy thi công trực tiếp thi công được tính bằng số lượng ca máy sử dụng. Mức hao phí máy phục vụ được tính bằng tỷ lệ % trên chi phí máy thi công trực tiếp thi công.
 
 %% trang 3 %%
-2\. Kết cấu định mức dự toán khảo sát xây dựng công trình Tập định mức dự toán khảo sát xây dựng công trình bao gồm 10 chương được mã hóa thống nhất theo nhóm, loại công tác và các phụ lục kèm theo; cụ thể như sau:
+2\. Kết cấu định mức dự toán khảo sát xây dựng công trình Tập định mức dự toán khảo sát xây dựng công trình bao gồm 10 chương được mã hóa thống nhất theo nhóm, loại công tác và các phụ lục kèm theo; cụ thể như sau:
 
-Chương I : Công tác đào đất, đá bằng thủ công để lấy mẫu thí nghiệm Chương II : Công tác thăm dò địa vật lý Chương III : Công tác khoan Chương IV : Công tác đặt ống quan trắc mực nước ngầm trong hố khoan Chương V : Công tác thí nghiệm tại hiện trường Chương VI : Công tác đo vẽ lập lưới khống chế mặt bằng Chương VII : Công tác đo khống chế cao Chương VIII : Công tác đo vẽ mặt cắt địa hình Chương IX : Công tác số hóa bản đồ Chương X : Công tác đo vẽ bản đồ 3. Hướng dẫn áp dụng định mức dự toán khảo sát xây dựng công trình - Ngoài thuyết minh áp dụng chung, trong các chương của định mức dự toán khảo sát xây dựng công trình còn có phần thuyết minh và hướng dẫn áp dụng cụ thể đối với từng nhóm, loại công tác khảo sát phù hợp với yêu cầu kỹ thuật, điều kiện thi công và biện pháp thi công. - Căn cứ vào yêu cầu kỹ thuật, điều kiện thi công và phương án khảo sát, tổ chức tư vấn thiết kế có trách nhiệm lựa chọn định mức dự toán cho phù hợp với yêu cầu kỹ thuật, điều kiện thi công và phương án khảo sát.
+Chương I : Công tác đào đất, đá bằng thủ công để lấy mẫu thí nghiệm Chương II : Công tác thăm dò địa vật lý Chương III : Công tác khoan Chương IV : Công tác đặt ống quan trắc mực nước ngầm trong hố khoan Chương V : Công tác thí nghiệm tại hiện trường Chương VI : Công tác đo vẽ lập lưới khống chế mặt bằng Chương VII : Công tác đo khống chế cao Chương VIII : Công tác đo vẽ mặt cắt địa hình Chương IX : Công tác số hóa bản đồ Chương X : Công tác đo vẽ bản đồ 3. Hướng dẫn áp dụng định mức dự toán khảo sát xây dựng công trình - Ngoài thuyết minh áp dụng chung, trong các chương của định mức dự toán khảo sát xây dựng công trình còn có phần thuyết minh và hướng dẫn áp dụng cụ thể đối với từng nhóm, loại công tác khảo sát phù hợp với yêu cầu kỹ thuật, điều kiện thi công và biện pháp thi công. - Căn cứ vào yêu cầu kỹ thuật, điều kiện thi công và phương án khảo sát, tổ chức tư vấn thiết kế có trách nhiệm lựa chọn định mức dự toán cho phù hợp với yêu cầu kỹ thuật, điều kiện thi công và phương án khảo sát.
 
 %% trang 4 %%
 Phần 2 ĐỊNH MỨC DỰ TOÁN KHẢO SÁT XÂY DỰNG CÔNG TRÌNH
@@ -104,15 +104,15 @@ CA.10000 ĐÀO ĐẤT ĐÁ BẰNG THỦ CÔNG
 
 1\. Thành phần công việc:
 
-- Chuẩn bị dụng cụ, vật liệu và khảo sát thực địa, xác định vị trí hố đào, rãnh đào.
+- Chuẩn bị dụng cụ, vật liệu và khảo sát thực địa, xác định vị trí hố đào, rãnh đào.
 
-- Đào, xúc, vận chuyển đất đá lên miệng hố đào, rãnh đào bằng thủ công;
+- Đào, xúc, vận chuyển đất đá lên miệng hố đào, rãnh đào bằng thủ công;
 
-- Tiến hành lấy mẫu thí nghiệm trong hố đào, rãnh đào. Mẫu đất, đá sau khi lấy được bảo quản trong hộp đựng mẫu.
+- Tiến hành lấy mẫu thí nghiệm trong hố đào, rãnh đào. Mẫu đất, đá sau khi lấy được bảo quản trong hộp đựng mẫu.
 
-- Lấp hố đào, rãnh đào và đánh dấu vị trí hố đào, rãnh đào;
+- Lấp hố đào, rãnh đào và đánh dấu vị trí hố đào, rãnh đào;
 
-- Lập hình trụ - hình trụ triển khai hố đào, rãnh đào.
+- Lập hình trụ - hình trụ triển khai hố đào, rãnh đào.
 
 - Kiểm tra chất lượng sản phẩm, hoàn chỉnh hồ sơ.
 
@@ -120,13 +120,13 @@ CA.10000 ĐÀO ĐẤT ĐÁ BẰNG THỦ CÔNG
 
 2\. Điều kiện áp dụng:
 
-- Cấp đất đá: Theo phụ lục số 1.
+- Cấp đất đá: Theo phụ lục số 1.
 
-- Địa hình hố, rãnh đào khô ráo.
+- Địa hình hố, rãnh đào khô ráo.
 
 3\. Khi thực hiện công tác đào khác với điều kiện áp dụng trên thì định mức nhân công được nhân với các hệ số sau:
 
-- Trường hợp địa hình hố đào, rãnh đào lầy lội, khó khăn trong việc thi công:
+- Trường hợp địa hình hố đào, rãnh đào lầy lội, khó khăn trong việc thi công:
 
 k = 1,2
 
@@ -211,15 +211,15 @@ k = 1,15
 | Nhân công | Nhân công nhóm 3 | công | 4,1 | 6,2 |
 
 %% trang 8 %%
-CA.21100 ĐÀO GIẾNG ĐỨNG 1. Thành phần công việc: - Chuẩn bị dụng cụ, vật liệu, khảo sát thực địa, xác định vị trí giếng đào. - Lắp đặt thiết bị, tiến hành thi công. - Khoan, nạp, nổ mìn vi sai, dùng năng lượng bằng máy nổ mìn chuyên dùng hoặc nguồn pin. - Thông gió, phá đá quá cỡ, căn vách, thành. Kiểm tra chống tạm, thang, làm sạch đất đá văng trên sàn, trên vì chống và thiết bị. - Tiến hành xúc và vận chuyển đất, đá ra ngoài bằng thùng trục. Rửa vách, thu thập mô tả, lập tài liệu gốc. - Chống giếng: Chống liền vì hoặc chống thưa. - Lắp sàn và thang đi lại. Sàn cách đáy giếng 6m, mỗi sàn cách nhau từ 4-5m. - Lắp đường ống dẫn hơi, nước, thông gió, điện. - Nghiệm thu, bàn giao.
+CA.21100 ĐÀO GIẾNG ĐỨNG 1. Thành phần công việc: - Chuẩn bị dụng cụ, vật liệu, khảo sát thực địa, xác định vị trí giếng đào. - Lắp đặt thiết bị, tiến hành thi công. - Khoan, nạp, nổ mìn vi sai, dùng năng lượng bằng máy nổ mìn chuyên dùng hoặc nguồn pin. - Thông gió, phá đá quá cỡ, căn vách, thành. Kiểm tra chống tạm, thang, làm sạch đất đá văng trên sàn, trên vì chống và thiết bị. - Tiến hành xúc và vận chuyển đất, đá ra ngoài bằng thùng trục. Rửa vách, thu thập mô tả, lập tài liệu gốc. - Chống giếng: Chống liền vì hoặc chống thưa. - Lắp sàn và thang đi lại. Sàn cách đáy giếng 6m, mỗi sàn cách nhau từ 4-5m. - Lắp đường ống dẫn hơi, nước, thông gió, điện. - Nghiệm thu, bàn giao.
 
-2\. Điều kiện áp dụng: - Phân cấp đất đá: Theo phụ lục số 2. - Tiết diện giếng: 3,3m x 1,7m = 5,61m2. - Đào trong đất đá không có nước ngầm. Nếu có nước ngầm thì định mức nhân công và máy thi công được nhân với hệ số sau: Q  0,5m3/h: k = 1,1. Nếu Q > 0,5 m3/h: k = 1,2.
+2\. Điều kiện áp dụng: - Phân cấp đất đá: Theo phụ lục số 2. - Tiết diện giếng: 3,3m x 1,7m = 5,61m2. - Đào trong đất đá không có nước ngầm. Nếu có nước ngầm thì định mức nhân công và máy thi công được nhân với hệ số sau: Q  0,5m3/h: k = 1,1. Nếu Q > 0,5 m3/h: k = 1,2.
 
-- Độ sâu đào chia theo khoảng cách: 0-10m, đến 20m, đến 30m. Định mức này tính cho 10m đầu, 10m sâu kế tiếp nhân với hệ số k = 1,2 của 10m liền trước đó.
+- Độ sâu đào chia theo khoảng cách: 0-10m, đến 20m, đến 30m. Định mức này tính cho 10m đầu, 10m sâu kế tiếp nhân với hệ số k = 1,2 của 10m liền trước đó.
 
-- Đất đá phân theo: Cấp IV-V; VI-VII, VIII-IX. Định mức tính cho cấp IV-V. Các cấp tiếp theo k = 1,2 cấp liền kề trước đó.
+- Đất đá phân theo: Cấp IV-V; VI-VII, VIII-IX. Định mức tính cho cấp IV-V. Các cấp tiếp theo k = 1,2 cấp liền kề trước đó.
 
-- Đào giếng ở vùng rừng núi, khí hậu khắc nghiệt, đi lại khó khăn thì định mức nhân công được nhân với hệ số k = 1,2.
+- Đào giếng ở vùng rừng núi, khí hậu khắc nghiệt, đi lại khó khăn thì định mức nhân công được nhân với hệ số k = 1,2.
 
 3\. Các công việc chưa tính vào mức: - Lấy mẫu thí nghiệm.
 
@@ -256,11 +256,11 @@ CHƯƠNG II CÔNG TÁC THĂM DÒ ĐỊA VẬT LÝ CB.11000 THĂM DÒ ĐỊA VẬ
 
 1\. Thành phần công việc: a) Ngoại nghiệp:
 
-- Nhận nhiệm vụ, đề cương công tác, phương án địa vật lý bao gồm các văn bản cho phép và thỏa thuận.
+- Nhận nhiệm vụ, đề cương công tác, phương án địa vật lý bao gồm các văn bản cho phép và thỏa thuận.
 
-- Nhận vị trí điểm đo. + Chuẩn bị máy móc thiết bị vật tư cho máy ES-125 (một mạch). + Triển khai các hệ thống đo. + Tiến hành đo vẽ. - Kiểm tra tình trạng máy. - Ra khẩu lệnh đập búa. - Ghi thời gian sóng khúc xạ đối với máy thu vẽ lên hình biểu đồ thời khoảng. + Thu thập phân tích kiểm tra tài liệu thực địa. + Thu dọn khi kết thúc một quá trình hoặc một ca công tác. b) Nội nghiệp - Nghiên cứu nhiệm vụ, phương án thi công và thông qua phương án. - Hướng dẫn, kiểm tra, giám sát kỹ thuật địa vật lý, thu thập tài liệu hiện trường, nghiệm thu, chỉnh lý số liệu. - Phân tích tài liệu thực địa, lập các bảng kê, bản vẽ, tính toán các thông số. - Nghiệm thu chất lượng sản phẩm và bàn giao tài liệu.
+- Nhận vị trí điểm đo. + Chuẩn bị máy móc thiết bị vật tư cho máy ES-125 (một mạch). + Triển khai các hệ thống đo. + Tiến hành đo vẽ. - Kiểm tra tình trạng máy. - Ra khẩu lệnh đập búa. - Ghi thời gian sóng khúc xạ đối với máy thu vẽ lên hình biểu đồ thời khoảng. + Thu thập phân tích kiểm tra tài liệu thực địa. + Thu dọn khi kết thúc một quá trình hoặc một ca công tác. b) Nội nghiệp - Nghiên cứu nhiệm vụ, phương án thi công và thông qua phương án. - Hướng dẫn, kiểm tra, giám sát kỹ thuật địa vật lý, thu thập tài liệu hiện trường, nghiệm thu, chỉnh lý số liệu. - Phân tích tài liệu thực địa, lập các bảng kê, bản vẽ, tính toán các thông số. - Nghiệm thu chất lượng sản phẩm và bàn giao tài liệu.
 
-2\. Điều kiện áp dụng: - Bảng phân cấp địa hình: Theo phụ lục số 3. - Khoảng cách giữa các cực thu 2m. - Dùng phương pháp sóng khúc xạ và liên kết sóng khúc xạ khi gây dao động bằng phương pháp đập búa. Ghi thời gian lên màn hiện sóng. - Quan sát địa vật lý với một biểu đồ thời khoảng. - Vùng thăm dò không bị nhiễu bởi các dao động nhân tạo khác như giao thông (gần đường quốc lộ, đường sắt), công nghiệp (gần hầm mỏ, khu công nghiệp), thiên nhiên (gần thác nước), đường điện cao thế. - Khoảng cách giữa các tuyến bằng 100m. - Độ sâu trung bình từ 5-10m.
+2\. Điều kiện áp dụng: - Bảng phân cấp địa hình: Theo phụ lục số 3. - Khoảng cách giữa các cực thu 2m. - Dùng phương pháp sóng khúc xạ và liên kết sóng khúc xạ khi gây dao động bằng phương pháp đập búa. Ghi thời gian lên màn hiện sóng. - Quan sát địa vật lý với một biểu đồ thời khoảng. - Vùng thăm dò không bị nhiễu bởi các dao động nhân tạo khác như giao thông (gần đường quốc lộ, đường sắt), công nghiệp (gần hầm mỏ, khu công nghiệp), thiên nhiên (gần thác nước), đường điện cao thế. - Khoảng cách giữa các tuyến bằng 100m. - Độ sâu trung bình từ 5-10m.
 
 %% trang 11 %%
 
@@ -304,13 +304,13 @@ CHƯƠNG II CÔNG TÁC THĂM DÒ ĐỊA VẬT LÝ CB.11000 THĂM DÒ ĐỊA VẬ
 %% trang 12 %%
 CB.11200 THĂM DÒ ĐỊA CHẤN BẰNG MÁY TRIOSX-12 1. Thành phần công việc:
 
-a) Ngoại nghiệp - Nhận nhiệm vụ, đề cương công tác, phương án địa vật lý bao gồm các văn bản cho phép và thỏa thuận. - Nhận vị trí điểm đo. - Chuẩn bị máy móc thiết bị vật tư cho máy TRIOSX-12 (12 mạch). - Triển khai các hệ thống đo. - Tiến hành đo vẽ: + Kiểm tra tình trạng máy, an toàn lao động khi bắn súng, nổ mìn. + Ra khẩu lệnh bắn súng, nổ mìn. + Đóng mạch cụm máy ghi các dao động địa chấn. + Tắt máy sau khi bắn súng, nổ mìn, ghi báo cáo, đánh giá chất lượng băng, ghi số vào băng. + Kiểm tra lại máy ghi các dao động vào băng. - Thu thập, phân tích kiểm tra tài liệu thực địa. - Thu dọn khi kết thúc một quá trình hoặc một ca công tác.
+a) Ngoại nghiệp - Nhận nhiệm vụ, đề cương công tác, phương án địa vật lý bao gồm các văn bản cho phép và thỏa thuận. - Nhận vị trí điểm đo. - Chuẩn bị máy móc thiết bị vật tư cho máy TRIOSX-12 (12 mạch). - Triển khai các hệ thống đo. - Tiến hành đo vẽ: + Kiểm tra tình trạng máy, an toàn lao động khi bắn súng, nổ mìn. + Ra khẩu lệnh bắn súng, nổ mìn. + Đóng mạch cụm máy ghi các dao động địa chấn. + Tắt máy sau khi bắn súng, nổ mìn, ghi báo cáo, đánh giá chất lượng băng, ghi số vào băng. + Kiểm tra lại máy ghi các dao động vào băng. - Thu thập, phân tích kiểm tra tài liệu thực địa. - Thu dọn khi kết thúc một quá trình hoặc một ca công tác.
 
-b) Nội nghiệp - Nghiên cứu nhiệm vụ, phương án thi công địa vật lý và thông qua phương án. - Hướng dẫn, kiểm tra, giám sát kỹ thuật địa vật lý, thu thập tài liệu hiện trường, nghiệm thu, chỉnh lý số liệu. - Phân tích tài liệu thực địa, lập các bảng kê, bản vẽ, tính toán các thông số. - Nghiệm thu chất lượng sản phẩm và bàn giao tài liệu.
+b) Nội nghiệp - Nghiên cứu nhiệm vụ, phương án thi công địa vật lý và thông qua phương án. - Hướng dẫn, kiểm tra, giám sát kỹ thuật địa vật lý, thu thập tài liệu hiện trường, nghiệm thu, chỉnh lý số liệu. - Phân tích tài liệu thực địa, lập các bảng kê, bản vẽ, tính toán các thông số. - Nghiệm thu chất lượng sản phẩm và bàn giao tài liệu.
 
-2\. Điều kiện áp dụng: - Bảng phân cấp địa hình: Theo phụ lục số 3. - Khoảng cách giữa các cực thu 5m. - Dùng phương pháp sóng khúc xạ và liên kết sóng khúc xạ khi gây dao động bằng phương pháp bắn súng. Phương pháp ghi sóng bằng giấy cảm quang khoảng quan sát với 1 băng ghi địa chấn.
+2\. Điều kiện áp dụng: - Bảng phân cấp địa hình: Theo phụ lục số 3. - Khoảng cách giữa các cực thu 5m. - Dùng phương pháp sóng khúc xạ và liên kết sóng khúc xạ khi gây dao động bằng phương pháp bắn súng. Phương pháp ghi sóng bằng giấy cảm quang khoảng quan sát với 1 băng ghi địa chấn.
 
-- Quan sát địa vật lý với một băng ghi địa chấn. - Vùng thăm dò không bị nhiễm bởi các dao động nhân tạo khác như giao thông (gần đường quốc lộ, đường sắt), công nghiệp (gần hầm mỏ và khu công nghiệp), thiên nhiên (gần thác nước). - Dùng trong các tháng thuận lợi cho công tác ngoài trời quy định trong vùng lãnh thổ. - Số lần bắn là 1-3 lần.
+- Quan sát địa vật lý với một băng ghi địa chấn. - Vùng thăm dò không bị nhiễm bởi các dao động nhân tạo khác như giao thông (gần đường quốc lộ, đường sắt), công nghiệp (gần hầm mỏ và khu công nghiệp), thiên nhiên (gần thác nước). - Dùng trong các tháng thuận lợi cho công tác ngoài trời quy định trong vùng lãnh thổ. - Số lần bắn là 1-3 lần.
 
 %% trang 13 %%
 
@@ -362,13 +362,13 @@ b) Nội nghiệp - Nghiên cứu nhiệm vụ, phương án thi công địa v�
 %% trang 14 %%
 CB.11300 THĂM DÒ ĐỊA CHẤN BẰNG MÁY TRIOSX-24 1. Thành phần công việc:
 
-a) Ngoại nghiệp + Nhận nhiệm vụ, đề cương công tác, phương án địa vật lý bao gồm các văn bản cho phép và thỏa thuận. + Nhận vị trí điểm đo. + Chuẩn bị máy móc thiết bị vật tư cho máy TRIOSX-24 (24 mạch). + Triển khai các hệ thống đo. + Tiến hành đo vẽ: - Kiểm tra tình trạng máy, an toàn lao động khi bắn súng, nổ mìn. - Ra khẩu lệnh bắn súng, nổ mìn. - Đóng mạch cụm máy ghi các dao động địa chấn. - Tắt máy sau khi bắn súng, nổ mìn, ghi báo cáo đánh giá chất lượng băng, ghi số vào băng. - Kiểm tra lại máy ghi các dao động vào băng. + Thu thập, phân tích kiểm tra tài liệu thực địa. + Thu dọn khi kết thúc một quá trình hoặc một ca công tác.
+a) Ngoại nghiệp + Nhận nhiệm vụ, đề cương công tác, phương án địa vật lý bao gồm các văn bản cho phép và thỏa thuận. + Nhận vị trí điểm đo. + Chuẩn bị máy móc thiết bị vật tư cho máy TRIOSX-24 (24 mạch). + Triển khai các hệ thống đo. + Tiến hành đo vẽ: - Kiểm tra tình trạng máy, an toàn lao động khi bắn súng, nổ mìn. - Ra khẩu lệnh bắn súng, nổ mìn. - Đóng mạch cụm máy ghi các dao động địa chấn. - Tắt máy sau khi bắn súng, nổ mìn, ghi báo cáo đánh giá chất lượng băng, ghi số vào băng. - Kiểm tra lại máy ghi các dao động vào băng. + Thu thập, phân tích kiểm tra tài liệu thực địa. + Thu dọn khi kết thúc một quá trình hoặc một ca công tác.
 
-b) Nội nghiệp + Nghiên cứu nhiệm vụ, phương án thi công địa vật lý và thông qua phương án. + Hướng dẫn, kiểm tra, giám sát kỹ thuật địa vật lý, thu thập tài liệu hiện trường, nghiệm thu, chỉnh lý số liệu. - Phân tích tài liệu thực địa, lập các bảng kê, bản vẽ, tính toán các thông số. - Nghiệm thu chất lượng sản phẩm và bàn giao tài liệu.
+b) Nội nghiệp + Nghiên cứu nhiệm vụ, phương án thi công địa vật lý và thông qua phương án. + Hướng dẫn, kiểm tra, giám sát kỹ thuật địa vật lý, thu thập tài liệu hiện trường, nghiệm thu, chỉnh lý số liệu. - Phân tích tài liệu thực địa, lập các bảng kê, bản vẽ, tính toán các thông số. - Nghiệm thu chất lượng sản phẩm và bàn giao tài liệu.
 
-2\. Điều kiện áp dụng: - Bảng phân cấp địa hình: Theo phụ lục số 3. - Dùng phương pháp sóng khúc xạ và liên kết sóng khúc xạ khi gây dao động bằng phương pháp bắn súng. Phương pháp ghi sóng bằng giấy cảm quang khoảng quan sát với 1 băng ghi địa chấn.
+2\. Điều kiện áp dụng: - Bảng phân cấp địa hình: Theo phụ lục số 3. - Dùng phương pháp sóng khúc xạ và liên kết sóng khúc xạ khi gây dao động bằng phương pháp bắn súng. Phương pháp ghi sóng bằng giấy cảm quang khoảng quan sát với 1 băng ghi địa chấn.
 
-- Quan sát địa vật lý với một băng ghi địa chấn. - Vùng thăm dò không bị nhiễm bởi các dao động nhân tạo khác như (gần đường quốc lộ, đường sắt), công nghiệp (gần hầm mỏ và khu công nghiệp), thiên nhiên (gần thác nước). - Khoảng cách giữa các cực thu chuẩn là 5m đối với hệ thống quan sát đơn. - Dùng trong các tháng thuận lợi cho công tác ngoài trời quy định trong vùng lãnh thổ. - Số lần bắn là 1-3 lần.
+- Quan sát địa vật lý với một băng ghi địa chấn. - Vùng thăm dò không bị nhiễm bởi các dao động nhân tạo khác như (gần đường quốc lộ, đường sắt), công nghiệp (gần hầm mỏ và khu công nghiệp), thiên nhiên (gần thác nước). - Khoảng cách giữa các cực thu chuẩn là 5m đối với hệ thống quan sát đơn. - Dùng trong các tháng thuận lợi cho công tác ngoài trời quy định trong vùng lãnh thổ. - Số lần bắn là 1-3 lần.
 
 %% trang 15 %%
 
@@ -426,19 +426,19 @@ THĂM DÒ ĐỊA VẬT LÝ ĐIỆN BẰNG PHƯƠNG PHÁP ĐO MẶT CẮT ĐIỆN
 
 a) Ngoại nghiệp
 
-- Nhận nhiệm vụ, đề cương công tác, phương án thi công địa vật lý bao gồm các văn bản cho phép và thỏa thuận.
+- Nhận nhiệm vụ, đề cương công tác, phương án thi công địa vật lý bao gồm các văn bản cho phép và thỏa thuận.
 
 - Nhận vị trí điểm đo.
 
-- Chuẩn bị máy móc thiết bị vật tư cho máy UJ-18.
+- Chuẩn bị máy móc thiết bị vật tư cho máy UJ-18.
 
 - Triển khai các hệ thống đo.
 
 - Tiến hành đo vẽ:
 
-\+ Đặt máy móc thiết bị và kiểm tra sự hoạt động của máy móc, rải các đường dây thu phát.
+\+ Đặt máy móc thiết bị và kiểm tra sự hoạt động của máy móc, rải các đường dây thu phát.
 
-\+ Đóng các điểm cực, đóng mạch nguồn phát, kiểm tra hiện trường đo điện.
+\+ Đóng các điểm cực, đóng mạch nguồn phát, kiểm tra hiện trường đo điện.
 
 \+ Tiến hành đo điện thế giữa cao điểm cực thu và cường độ dòng điện, các điểm cực phát.
 
@@ -448,7 +448,7 @@ a) Ngoại nghiệp
 
 b) Nội nghiệp
 
-- Nghiên cứu nhiệm vụ, phương án thi công địa vật lý và thông qua phương án.
+- Nghiên cứu nhiệm vụ, phương án thi công địa vật lý và thông qua phương án.
 
 - Hướng dẫn, kiểm tra, giám sát kỹ thuật địa vật lý, thu thập tài liệu hiện trường, nghiệm thu, chỉnh lý số liệu.
 
@@ -458,7 +458,7 @@ b) Nội nghiệp
 
 2\. Điều kiện áp dụng:
 
-Bảng phân cấp địa hình: Theo phụ lục số 3.
+Bảng phân cấp địa hình: Theo phụ lục số 3.
 
 - Phương pháp đo mặt cắt điện đối xứng đơn giản.
 
@@ -525,19 +525,19 @@ THĂM DÒ ĐỊA VẬT LÝ ĐIỆN BẰNG PHƯƠNG PHÁP ĐIỆN TRƯỜNG THIÊ
 
 a) Ngoại nghiệp
 
-- Nhận nhiệm vụ, đề cương công tác, phương án thi công địa vật lý bao gồm các văn bản cho phép và thỏa thuận.
+- Nhận nhiệm vụ, đề cương công tác, phương án thi công địa vật lý bao gồm các văn bản cho phép và thỏa thuận.
 
 - Nhận vị trí điểm đo.
 
-- Chuẩn bị máy móc thiết bị vật tư cho máy UJ-18.
+- Chuẩn bị máy móc thiết bị vật tư cho máy UJ-18.
 
 - Triển khai các hệ thống đo.
 
 - Tiến hành đo vẽ:
 
-\+ Đặt máy móc thiết bị và kiểm tra sự hoạt động của máy móc (kiểm tra nguồn nuôi máy).
+\+ Đặt máy móc thiết bị và kiểm tra sự hoạt động của máy móc (kiểm tra nguồn nuôi máy).
 
-\+ Xác định các hệ số phân cực của các điện cực nếu các điện cực không phân cực với máy đó.
+\+ Xác định các hệ số phân cực của các điện cực nếu các điện cực không phân cực với máy đó.
 
 \+ Bố trí điện thoại viên (hoặc còi).
 
@@ -551,7 +551,7 @@ a) Ngoại nghiệp
 
 b) Nội nghiệp
 
-- Nghiên cứu nhiệm vụ, phương án thi công địa vật lý và thông qua phương án.
+- Nghiên cứu nhiệm vụ, phương án thi công địa vật lý và thông qua phương án.
 
 - Hướng dẫn, kiểm tra, giám sát kỹ thuật địa vật lý, thu thập tài liệu hiện trường, nghiệm thu, chỉnh lý số liệu.
 
@@ -561,13 +561,13 @@ b) Nội nghiệp
 
 2\. Điều kiện áp dụng:
 
-- Bảng phân cấp địa hình: Theo phụ lục số 3.
+- Bảng phân cấp địa hình: Theo phụ lục số 3.
 
 - Định mức chỉ đúng cho phương pháp đo thế ở điều kiện bình thường (chỉ cần dùng 1 điện cực ở 1 điểm và điều kiện đo thế bình thường) tại các điểm cần đo U = 0,3MV và phân cực phải bù đi bù lại không quá 10% tổng số điểm đo.
 
 3\. Khi đo điện trường thiên nhiên khác với điều kiện trên thì định mức nhân công và máy thi công được nhân với hệ số sau:
 
-- Khó khăn phải bù phân cực bù đi bù lại đến 30% tổng số điểm đo, hệ số k = 1,1
+- Khó khăn phải bù phân cực bù đi bù lại đến 30% tổng số điểm đo, hệ số k = 1,1
 
 - Điều kiện tiếp địa:
 
@@ -575,9 +575,9 @@ b) Nội nghiệp
 
 %% trang 19 %%
 
-\+ Khó khăn phải đo 3 điện cực 1 vị trí: k = 1,2;
+\+ Khó khăn phải đo 3 điện cực 1 vị trí: k = 1,2;
 
-\+ Đặc biệt khó khăn phải đổ nước:
+\+ Đặc biệt khó khăn phải đổ nước:
 
 - Nếu dùng phương pháp đo gradien thì định mức nhân công và máy thi công được nhân
 
@@ -607,19 +607,19 @@ THĂM DÒ ĐỊA VẬT LÝ ĐIỆN BẰNG PHƯƠNG PHÁP ĐO SÂU ĐIỆN ĐỐI
 
 a) Ngoại nghiệp
 
-- Nhận nhiệm vụ, đề cương công tác, phương án thi công địa vật lý bao gồm các văn bản cho phép và thoả thuận.
+- Nhận nhiệm vụ, đề cương công tác, phương án thi công địa vật lý bao gồm các văn bản cho phép và thoả thuận.
 
 - Nhận vị trí điểm đo.
 
-- Chuẩn bị máy móc, thiết bị vật tư cho máy UJ - 18.
+- Chuẩn bị máy móc, thiết bị vật tư cho máy UJ - 18.
 
 - Triển khai các hệ thống đo.
 
 - Tiến hành đo vẽ:
 
-\+ Đặt máy móc thiết bị và kiểm tra sự hoạt động của máy móc và rải các đường dây thu, phát tiếp địa.
+\+ Đặt máy móc thiết bị và kiểm tra sự hoạt động của máy móc và rải các đường dây thu, phát tiếp địa.
 
-\+ Đóng nguồn kiểm tra đo điện đường dây, đo hiệu điện thế giữa hai cực thu và đo cường độ dòng điện trong đường dây phát.
+\+ Đóng nguồn kiểm tra đo điện đường dây, đo hiệu điện thế giữa hai cực thu và đo cường độ dòng điện trong đường dây phát.
 
 \+ Ghi chép sổ thực địa, tính toán (đo lại khi cần) dựng đường cong (đồ thị) lên bảng logarit kép.
 
@@ -627,7 +627,7 @@ a) Ngoại nghiệp
 
 b) Nội nghiệp
 
-- Nghiên cứu nhiệm vụ, phương án thi công địa vật lý, thông qua phương án.
+- Nghiên cứu nhiệm vụ, phương án thi công địa vật lý, thông qua phương án.
 
 - Hướng dẫn, kiểm tra, giám sát kỹ thuật địa vật lý, thu thập tài liệu hiện trường, nghiệm thu chỉnh lý số liệu.
 
@@ -637,11 +637,11 @@ b) Nội nghiệp
 
 2\. Điều kiện áp dụng:
 
-- Bảng phân cấp địa hình: Theo phụ lục số 3.
+- Bảng phân cấp địa hình: Theo phụ lục số 3.
 
 - Định mức chỉ đúng khi độ dài AB max 1000m.
 
-- Khoảng cách trung bình giữa các điểm đo theo trục AB/2 trên bảng logarit kép (mô đun 6,25cm cách nhau 9-12mm).
+- Khoảng cách trung bình giữa các điểm đo theo trục AB/2 trên bảng logarit kép (mô đun 6,25cm cách nhau 9-12mm).
 
 3\. Khi thăm dò sâu điện đối xứng khác với điều kiện trên thì định mức nhân công và máy thi công được nhân với hệ số sau:
 
@@ -673,11 +673,11 @@ Từ 7- 9mm: k = 1,15; Từ 5- 7mm: k = 1,25; - Đo theo phương pháp 3 cực 
 
 a) Ngoại nghiệp
 
-- Nhận nhiệm vụ, đề cương công tác, phương án thi công địa vật lý bao gồm các văn bản cho phép và thoả thuận.
+- Nhận nhiệm vụ, đề cương công tác, phương án thi công địa vật lý bao gồm các văn bản cho phép và thoả thuận.
 
 - Nhận vị trí điểm đo.
 
-- Chuẩn bị máy móc, thiết bị vật tư cho máy MF-2-100.
+- Chuẩn bị máy móc, thiết bị vật tư cho máy MF-2-100.
 
 - Triển khai các hệ thống đo.
 
@@ -699,7 +699,7 @@ a) Ngoại nghiệp
 
 b) Nội nghiệp
 
-- Nghiên cứu nhiệm vụ, phương án thi công địa vật lý, thông qua phương án.
+- Nghiên cứu nhiệm vụ, phương án thi công địa vật lý, thông qua phương án.
 
 - Hướng dẫn, kiểm tra, giám sát kỹ thuật địa vật lý, thu thập tài liệu hiện trường, nghiệm thu, chỉnh lý các số liệu.
 
@@ -707,7 +707,7 @@ b) Nội nghiệp
 
 - Nghiệm thu chất lượng sản phẩm và bàn giao tài liệu.
 
-- Bảng phân cấp địa hình: Theo phụ lục số 3.
+- Bảng phân cấp địa hình: Theo phụ lục số 3.
 
 - Định mức chỉ dùng cho phương pháp đo giá trị z ở những điều kiện bình thường. Đơn vị tính: 1 quan sát địa vật lý
 
@@ -725,7 +725,7 @@ CHƯƠNG III CÔNG TÁC KHOAN
 
 CC.11000 KHOAN THỦ CÔNG TRÊN CẠN
 
-1\. Thành phần công việc: - Chuẩn bị dụng cụ, vật liệu, phương tiện thí nghiệm, khảo sát thực địa.
+1\. Thành phần công việc: - Chuẩn bị dụng cụ, vật liệu, phương tiện thí nghiệm, khảo sát thực địa.
 
 - Xác định vị trí và cao độ miệng lỗ khoan.
 
@@ -737,7 +737,7 @@ CC.11000 KHOAN THỦ CÔNG TRÊN CẠN
 
 - Mô tả địa chất công trình và địa chất thuỷ văn trong quá trình khoan.
 
-- Lập hình trụ lỗ khoan.
+- Lập hình trụ lỗ khoan.
 
 - Kiểm tra chất lượng sản phẩm, hoàn chỉnh tài liệu.
 
@@ -745,9 +745,9 @@ CC.11000 KHOAN THỦ CÔNG TRÊN CẠN
 
 2\. Điều kiện áp dụng:
 
-- Cấp đất đá: Theo phụ lục số 4.
+- Cấp đất đá: Theo phụ lục số 4.
 
-- Lỗ khoan thẳng đứng (vuông góc với mặt phẳng ngang) địa hình nền khoan khô ráo.
+- Lỗ khoan thẳng đứng (vuông góc với mặt phẳng ngang) địa hình nền khoan khô ráo.
 
 - Hiệp khoan dài 0,5m.
 
@@ -771,7 +771,7 @@ k = 1,1;
 
 k = 0,9;
 
-- Địa hình lầy lội (khoan trên cạn) khó khăn trong việc thi công: k = 1,2;
+- Địa hình lầy lội (khoan trên cạn) khó khăn trong việc thi công: k = 1,2;
 
 - Khi khoan trên sông nước thì định mức nhân công và máy thi công được nhân với hệ số k = 1,3 (không bao gồm hao phí cho phương tiện nổi).
 
@@ -822,7 +822,7 @@ k = 0,9;
 %% trang 26 %%
 CC.21000 KHOAN XOAY BƠM RỬA ĐỂ LẤY MẪU Ở TRÊN CẠN
 
-1\. Thành phần công việc: - Chuẩn bị dụng cụ, vật liệu, phương tiện thí nghiệm, khảo sát thực địa.
+1\. Thành phần công việc: - Chuẩn bị dụng cụ, vật liệu, phương tiện thí nghiệm, khảo sát thực địa.
 
 - Xác định vị trí và cao độ miệng lỗ khoan.
 
@@ -836,7 +836,7 @@ CC.21000 KHOAN XOAY BƠM RỬA ĐỂ LẤY MẪU Ở TRÊN CẠN
 
 - Mô tả địa chất công trình và địa chất thuỷ văn trong quá trình khoan.
 
-- Lập hình trụ lỗ khoan.
+- Lập hình trụ lỗ khoan.
 
 - Kiểm tra chất lượng sản phẩm, hoàn chỉnh tài liệu.
 
@@ -844,9 +844,9 @@ CC.21000 KHOAN XOAY BƠM RỬA ĐỂ LẤY MẪU Ở TRÊN CẠN
 
 2\. Điều kiện áp dụng:
 
-- Cấp đất đá: Theo phụ lục số 5.
+- Cấp đất đá: Theo phụ lục số 5.
 
-- Lỗ khoan thẳng đứng (vuông góc với mặt phẳng nằm ngang).
+- Lỗ khoan thẳng đứng (vuông góc với mặt phẳng nằm ngang).
 
 - Đường kính lỗ khoan đến 150 mm.
 
@@ -856,7 +856,7 @@ CC.21000 KHOAN XOAY BƠM RỬA ĐỂ LẤY MẪU Ở TRÊN CẠN
 
 - Chống ống  50% chiều dài lỗ khoan.
 
-- Lỗ khoan rửa bằng nước lã.
+- Lỗ khoan rửa bằng nước lã.
 
 - Vị trí lỗ khoan cách xa chỗ lấy nước  50m hoặc cao hơn chỗ lấy nước < 9m.
 
@@ -882,7 +882,7 @@ k = 1,2;
 
 k = 1,05;
 
-- Địa hình khoan lầy lội khó khăn trong việc thi công:
+- Địa hình khoan lầy lội khó khăn trong việc thi công:
 
 k = 1,05;
 
@@ -1021,7 +1021,7 @@ k = 1,3.
 
 Thành phần công việc: - Chuẩn bị máy bơm, ống nước và các vật liệu khác;
 
-- Lắp đặt ống nước, bơm nước phục vụ công tác khoan;
+- Lắp đặt ống nước, bơm nước phục vụ công tác khoan;
 
 - Tháo dỡ máy bơm, ống nước, thu dọn hiện trường và di chuyển sang lỗ khoan mới.
 
@@ -1081,7 +1081,7 @@ CC.31000 KHOAN XOAY BƠM RỬA ĐỂ LẤY MẪU Ở DƯỚI NƯỚC
 
 1\. Thành phần công việc:
 
-- Chuẩn bị dụng cụ, vật liệu, phương tiện thí nghiệm, khảo sát thực địa.
+- Chuẩn bị dụng cụ, vật liệu, phương tiện thí nghiệm, khảo sát thực địa.
 
 - Xác định vị trí và cao độ miệng lỗ khoan.
 
@@ -1095,7 +1095,7 @@ CC.31000 KHOAN XOAY BƠM RỬA ĐỂ LẤY MẪU Ở DƯỚI NƯỚC
 
 - Mô tả địa chất công trình và địa chất thuỷ văn trong quá trình khoan.
 
-- Lập hình trụ lỗ khoan.
+- Lập hình trụ lỗ khoan.
 
 - Kiểm tra chất lượng sản phẩm, hoàn chỉnh tài liệu.
 
@@ -1103,11 +1103,11 @@ CC.31000 KHOAN XOAY BƠM RỬA ĐỂ LẤY MẪU Ở DƯỚI NƯỚC
 
 2\. Điều kiện áp dụng:
 
-- Cấp đất đá: Theo phụ lục số 5.
+- Cấp đất đá: Theo phụ lục số 5.
 
 - Ống chống 100% chiều sâu lỗ khoan.
 
-- Lỗ khoan thẳng đứng (vuông góc với mặt nước).
+- Lỗ khoan thẳng đứng (vuông góc với mặt nước).
 
 - Tốc độ nước chảy đến 1 m/s.
 
@@ -1117,7 +1117,7 @@ CC.31000 KHOAN XOAY BƠM RỬA ĐỂ LẤY MẪU Ở DƯỚI NƯỚC
 
 - Lỗ khoan rửa bằng nước.
 
-- Định mức được xác định với điều kiện khi có phương tiện nổi ổn định trên mặt nước (phao, phà, bè mảng...).
+- Định mức được xác định với điều kiện khi có phương tiện nổi ổn định trên mặt nước (phao, phà, bè mảng...).
 
 - Độ sâu lỗ khoan được xác định từ mặt nước, khối lượng mét khoan tính từ mặt đất thiên nhiên.
 
@@ -1159,7 +1159,7 @@ k = 0,9;
 
 - Tốc độ nước chảy > 2m/s đến 3m/s:
 
-- Tốc độ nước chảy > 3m/s hoặc nơi có thuỷ triều lên xuống:
+- Tốc độ nước chảy > 3m/s hoặc nơi có thuỷ triều lên xuống:
 
 - Khoan bằng máy khoan CBY-150-ZUB hoặc loại tương tự:
 
@@ -1253,13 +1253,13 @@ k = 0,9;
 %% trang 39 %%
 CC.40000 KHOAN VÀO ĐẤT ĐƯỜNG KÍNH LỚN
 
-1\. Thành phần công việc: - Chuẩn bị dụng cụ, vật liệu, phương tiện thí nghiệm, khảo sát thực địa. - Xác định vị trí và cao độ miệng lỗ khoan. - Làm nền khoan (khối lượng đào đắp  5m3) và lắp ráp thiết bị khoan, chạy thử máy. - Tiến hành công tác khoan, thu thập các tài liệu địa chất và các loại mẫu. - Đo mực nước lỗ khoan đầu và cuối ca. - Kết thúc lỗ khoan, lấp lỗ khoan, thu dọn hiện trường và di chuyển sang lỗ khoan mới. - Mô tả địa chất công trình và địa chất thuỷ văn trong quá trình khoan. - Lập hình trụ lỗ khoan. - Kiểm tra chất lượng sản phẩm, hoàn chỉnh tài liệu. - Nghiệm thu bàn giao.
+1\. Thành phần công việc: - Chuẩn bị dụng cụ, vật liệu, phương tiện thí nghiệm, khảo sát thực địa. - Xác định vị trí và cao độ miệng lỗ khoan. - Làm nền khoan (khối lượng đào đắp  5m3) và lắp ráp thiết bị khoan, chạy thử máy. - Tiến hành công tác khoan, thu thập các tài liệu địa chất và các loại mẫu. - Đo mực nước lỗ khoan đầu và cuối ca. - Kết thúc lỗ khoan, lấp lỗ khoan, thu dọn hiện trường và di chuyển sang lỗ khoan mới. - Mô tả địa chất công trình và địa chất thuỷ văn trong quá trình khoan. - Lập hình trụ lỗ khoan. - Kiểm tra chất lượng sản phẩm, hoàn chỉnh tài liệu. - Nghiệm thu bàn giao.
 
-2\. Điều kiện áp dụng: - Cấp đất đá: Theo phụ lục số 6. - Hố khoan thẳng đứng. - Địa hình nền khoan khô ráo. - Chống ống 100% chiều sâu lỗ khoan.
+2\. Điều kiện áp dụng: - Cấp đất đá: Theo phụ lục số 6. - Hố khoan thẳng đứng. - Địa hình nền khoan khô ráo. - Chống ống 100% chiều sâu lỗ khoan.
 
 3\. Khi khoan khác với điều kiện trên thì định mức nhân công và máy thi công được nhân với hệ số sau:
 
-- Địa hình nền khoan lầy lội, khó khăn trong việc thi công: k = 1,05.
+- Địa hình nền khoan lầy lội, khó khăn trong việc thi công: k = 1,05.
 
 %% trang 40 %%
 #### CC.411 — Đường kính lỗ khoan đến 400mm, độ sâu khoan từ 0m đến 10m
@@ -1327,7 +1327,7 @@ CC.40000 KHOAN VÀO ĐẤT ĐƯỜNG KÍNH LỚN
 
 CHƯƠNG IV CÔNG TÁC ĐẶT ỐNG QUAN TRẮC MỰC NƯỚC NGẦM TRONG HỐ KHOAN
 
-CD.11100 ĐẶT ỐNG QUAN TRẮC MỰC NƯỚC NGẦM TRONG HỐ KHOAN 1. Thành phần công việc: - Nhận nhiệm vụ và chuẩn bị dụng cụ để đặt ống quan trắc. - Đo ống quan trắc, lắp và hạ ống xuống hố khoan. - Đặt nút đúng vị trí và gia cố. - Đổ bê tông xung quanh ống và gia cố nắp. - Thu dọn dụng cụ, kiểm tra chất lượng và nghiệm thu.
+CD.11100 ĐẶT ỐNG QUAN TRẮC MỰC NƯỚC NGẦM TRONG HỐ KHOAN 1. Thành phần công việc: - Nhận nhiệm vụ và chuẩn bị dụng cụ để đặt ống quan trắc. - Đo ống quan trắc, lắp và hạ ống xuống hố khoan. - Đặt nút đúng vị trí và gia cố. - Đổ bê tông xung quanh ống và gia cố nắp. - Thu dọn dụng cụ, kiểm tra chất lượng và nghiệm thu.
 
 #### CD.111 — Đặt ống quan trắc mực nước ngầm trong hố khoan
 > **Nhóm:** CD.11100 ĐẶT ỐNG QUAN TRẮC MỰC NƯỚC NGẦM TRONG HỐ KHOAN · **ĐVT:** `1 m` · **Mã hiệu:** `CD.11110`
@@ -1513,7 +1513,7 @@ Thành phần công việc: - Chuẩn bị máy, thiết bị, vật tư thí ng
 
 Thành phần công việc:
 
-- Nhận nhiệm vụ, khảo sát hiện trường.
+- Nhận nhiệm vụ, khảo sát hiện trường.
 
 - Tập kết xe, người và thiết bị thí nghiệm tới vị trí thí nghiệm.
 
@@ -1542,7 +1542,7 @@ Thành phần công việc:
 
 %% trang 51 %%
 
-Thành phần công việc: - Nhận nhiệm vụ, chuẩn bị máy móc, vật tư, thiết bị thí nghiệm. - Xác định vị trí thí nghiệm. - Lắp dựng, tháo dỡ, bảo dưỡng thiết bị thí nghiệm. - Tiến hành thí nghiệm theo đúng yêu cầu kỹ thuật. - Ghi chép chỉnh lý số liệu thí nghiệm. - Kiểm tra, nghiệm thu, bàn giao kết quả thí nghiệm.
+Thành phần công việc: - Nhận nhiệm vụ, chuẩn bị máy móc, vật tư, thiết bị thí nghiệm. - Xác định vị trí thí nghiệm. - Lắp dựng, tháo dỡ, bảo dưỡng thiết bị thí nghiệm. - Tiến hành thí nghiệm theo đúng yêu cầu kỹ thuật. - Ghi chép chỉnh lý số liệu thí nghiệm. - Kiểm tra, nghiệm thu, bàn giao kết quả thí nghiệm.
 
 #### CE.122 — Thí nghiệm đo mô đun đàn hồi bằng cần BELKENMAN
 > **Nhóm:** CE.12200 THÍ NGHIỆM ĐO MÔ ĐUN ĐÀN HỒI BẰNG CẦN BELKENMAN · **ĐVT:** `1 điểm thí nghiệm` · **Mã hiệu:** `CE.12210`
@@ -1561,7 +1561,7 @@ Thành phần công việc: - Nhận nhiệm vụ, chuẩn bị máy móc, vậ
 
 Thành phần công việc:
 
-- Nhận nhiệm vụ, chuẩn bị dụng cụ thí nghiệm (phao, phễu, cát chuẩn ...v v). - Đo đạc, đóng cọc mốc, bố trí các điểm thí nghiệm. - Tiến hành thí nghiệm, thu thập kết quả thí nghiệm. - Lấy mẫu ngoài hiện trường (trước hoặc sau khi tiến hành thí nghiệm hiện trường) để đầm chặt tiêu chuẩn xác định dung trọng khô lớn nhất và độ ẩm tốt nhất làm cơ sở xác định hệ số đầm chặt K. - Ghi chép, chỉnh lý kết quả thí nghiệm. - Kiểm tra, nghiệm thu, bàn giao kết quả thí nghiệm.
+- Nhận nhiệm vụ, chuẩn bị dụng cụ thí nghiệm (phao, phễu, cát chuẩn ...v v). - Đo đạc, đóng cọc mốc, bố trí các điểm thí nghiệm. - Tiến hành thí nghiệm, thu thập kết quả thí nghiệm. - Lấy mẫu ngoài hiện trường (trước hoặc sau khi tiến hành thí nghiệm hiện trường) để đầm chặt tiêu chuẩn xác định dung trọng khô lớn nhất và độ ẩm tốt nhất làm cơ sở xác định hệ số đầm chặt K. - Ghi chép, chỉnh lý kết quả thí nghiệm. - Kiểm tra, nghiệm thu, bàn giao kết quả thí nghiệm.
 
 #### CE.123 — Thí nghiệm xác định độ chặt của nền đường đất hoặc cát đồng nhất (thí nghiệm trên mặt)
 > **Nhóm:** CE.12310 THÍ NGHIỆM XÁC ĐỊNH ĐỘ CHẶT CỦA NỀN ĐƯỜNG ĐẤT HOẶC · **ĐVT:** `1 điểm thí nghiệm` · **Mã hiệu:** `CE.12310`, `CE.12320`
@@ -1583,7 +1583,7 @@ Thành phần công việc:
 
 %% trang 53 %%
 
-Thành phần công việc: - Nhận nhiệm vụ, chuẩn bị máy móc, vật tư, thiết bị thí nghiệm. - Tập kết xe, người và thiết bị thí nghiệm tới vị trí thí nghiệm. - Lắp ráp các thiết bị thí nghiệm. - Tiến hành thí nghiệm, thu thập kết quả thí nghiệm. - Tính toán, chỉnh lý số liệu thí nghiệm. - Kiểm tra, nghiệm thu, bàn giao kết quả thí nghiệm.
+Thành phần công việc: - Nhận nhiệm vụ, chuẩn bị máy móc, vật tư, thiết bị thí nghiệm. - Tập kết xe, người và thiết bị thí nghiệm tới vị trí thí nghiệm. - Lắp ráp các thiết bị thí nghiệm. - Tiến hành thí nghiệm, thu thập kết quả thí nghiệm. - Tính toán, chỉnh lý số liệu thí nghiệm. - Kiểm tra, nghiệm thu, bàn giao kết quả thí nghiệm.
 
 #### CE.124 — Thí nghiệm đo mô đun đàn hồi bằng tấm ép cứng; đường cứng bàn nén D = 34 cm
 > **Nhóm:** CE.12410 THÍ NGHIỆM ĐO MÔ ĐUN ĐÀN HỒI BẰNG TẤM ÉP CỨNG, ĐƯỜNG · **ĐVT:** `10 điểm` · **Mã hiệu:** `CE.12410`
@@ -1630,9 +1630,9 @@ Thành phần công việc: - Nhận nhiệm vụ, chuẩn bị máy móc, vậ
 
 1\. Thành phần công việc:
 
-- Chuẩn bị dụng cụ, vật tư trang thiết bị thí nghiệm, khảo sát hiện trường. - Đào đất đến đầu cọc, chuyển đất khỏi hố đào. - Chống hố đào bằng ván gỗ. - Đập đầu cọc và gia công đầu cọc. - Lắp đặt thiết bị (kích, dầm, đồng hồ...). - Cắt, uốn thép neo, hàn neo giữ dầm. - Tiến hành thí nghiệm và ghi chép số liệu theo quy trình quy phạm. - Tháo, dỡ dụng cụ thí nghiệm. - Chỉnh lý tài liệu, hoàn thành công tác thí nghiệm theo yêu cầu - Kiểm tra, nghiệm thu, bàn giao kết quả thí nghiệm.
+- Chuẩn bị dụng cụ, vật tư trang thiết bị thí nghiệm, khảo sát hiện trường. - Đào đất đến đầu cọc, chuyển đất khỏi hố đào. - Chống hố đào bằng ván gỗ. - Đập đầu cọc và gia công đầu cọc. - Lắp đặt thiết bị (kích, dầm, đồng hồ...). - Cắt, uốn thép neo, hàn neo giữ dầm. - Tiến hành thí nghiệm và ghi chép số liệu theo quy trình quy phạm. - Tháo, dỡ dụng cụ thí nghiệm. - Chỉnh lý tài liệu, hoàn thành công tác thí nghiệm theo yêu cầu - Kiểm tra, nghiệm thu, bàn giao kết quả thí nghiệm.
 
-- Trường hợp không có cọc để neo thì không tính thép  14, que hàn, máy hàn mà tính thêm hao phí khoan + neo. Đơn vị tính: 1 lần thí nghiệm
+- Trường hợp không có cọc để neo thì không tính thép  14, que hàn, máy hàn mà tính thêm hao phí khoan + neo. Đơn vị tính: 1 lần thí nghiệm
 
 #### CE.125 — Thí nghiệm nén tĩnh thử tải cọc bê tông bằng phương pháp cọc neo
 > **Nhóm:** CE.12500 THÍ NGHIỆM NÉN TĨNH THỬ TẢI CỌC BÊ TÔNG BẰNG PHƯƠNG · **ĐVT:** `1 lần thí nghiệm` · **Mã hiệu:** `CE.12510`
@@ -1653,7 +1653,7 @@ Thành phần công việc: - Nhận nhiệm vụ, chuẩn bị máy móc, vậ
 
 %% trang 56 %%
 
-1\. Thành phần công việc: - Chuẩn bị dụng cụ, trang thiết bị thí nghiệm, khảo sát hiện trường. - Đập đầu cọc và gia công đầu cọc, làm nền gối kê. - Lắp đặt, tháo dỡ dàn chất tải, đối trọng bêtông và thiết bị thí nghiệm (kích, đồng hồ đo ...). - Tiến hành thí nghiệm và ghi chép số liệu. - Chỉnh lý số liệu, hoàn thành công tác thí nghiệm theo đúng yêu cầu. - Kiểm tra, nghiệm thu, bàn giao kết quả thí nghiệm.
+1\. Thành phần công việc: - Chuẩn bị dụng cụ, trang thiết bị thí nghiệm, khảo sát hiện trường. - Đập đầu cọc và gia công đầu cọc, làm nền gối kê. - Lắp đặt, tháo dỡ dàn chất tải, đối trọng bêtông và thiết bị thí nghiệm (kích, đồng hồ đo ...). - Tiến hành thí nghiệm và ghi chép số liệu. - Chỉnh lý số liệu, hoàn thành công tác thí nghiệm theo đúng yêu cầu. - Kiểm tra, nghiệm thu, bàn giao kết quả thí nghiệm.
 
 #### CE.126 — Nén tĩnh thử tải cọc bê tông bằng phương pháp chất tải
 > **Nhóm:** CE.12600 THÍ NGHIỆM NÉN TĨNH THỬ TẢI CỌC BÊ TÔNG BẰNG PHƯƠNG · **ĐVT:** `1 tấn tải trọng thí nghiệm/1 lần thí nghiệm` · **Mã hiệu:** `CE.12610`, `CE.12620`, `CE.12630`, `CE.12640`
@@ -1675,7 +1675,7 @@ Thành phần công việc: - Nhận nhiệm vụ, chuẩn bị máy móc, vậ
 
 %% trang 57 %%
 
-Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường. - Lắp đặt và tháo dỡ thiết bị thí nghiệm. - Tiến hành thí nghiệm và ghi chép số liệu. - Chỉnh lý số liệu, hoàn thành công tác thí nghiệm theo đúng yêu cầu. - Kiểm tra, nghiệm thu, bàn giao kết quả thí nghiệm.
+Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường. - Lắp đặt và tháo dỡ thiết bị thí nghiệm. - Tiến hành thí nghiệm và ghi chép số liệu. - Chỉnh lý số liệu, hoàn thành công tác thí nghiệm theo đúng yêu cầu. - Kiểm tra, nghiệm thu, bàn giao kết quả thí nghiệm.
 
 #### CE.127 — Thí nghiệm biến dạng nhỏ (PIT)
 > **Nhóm:** CE.12700 THÍ NGHIỆM KIỂM TRA CHẤT LƯỢNG CỌC BÊ TÔNG BẰNG · **ĐVT:** `1 lần thí nghiệm/1 cọc thí nghiệm` · **Mã hiệu:** `CE.12710`
@@ -1694,7 +1694,7 @@ Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường.
 
 %% trang 58 %%
 
-1\. Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường - Chuẩn bị mặt bằng thí nghiệm - Lắp đặt và tháo dỡ sàn công tác - Gia công đầu cọc, lắp đặt tấm đệm đầu cọc đảm bảo yêu cầu thí nghiệm - Lắp đặt và tháo dỡ lồng hướng dẫn. - Lắp đặt và tháo dỡ dụng cụ, thiết bị thí nghiệm. - Tiến hành thí nghiệm và ghi chép số liệu. - Chỉnh lý số liệu, hoàn thành công tác thí nghiệm theo đúng yêu cầu. - Kiểm tra, nghiệm thu, bàn giao kết quả thí nghiệm.
+1\. Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường - Chuẩn bị mặt bằng thí nghiệm - Lắp đặt và tháo dỡ sàn công tác - Gia công đầu cọc, lắp đặt tấm đệm đầu cọc đảm bảo yêu cầu thí nghiệm - Lắp đặt và tháo dỡ lồng hướng dẫn. - Lắp đặt và tháo dỡ dụng cụ, thiết bị thí nghiệm. - Tiến hành thí nghiệm và ghi chép số liệu. - Chỉnh lý số liệu, hoàn thành công tác thí nghiệm theo đúng yêu cầu. - Kiểm tra, nghiệm thu, bàn giao kết quả thí nghiệm.
 
 #### CE.128 — Thí nghiệm ép cọc biến dạng lớn PDA
 > **Nhóm:** CE.12800 THÍ NGHIỆM ÉP CỌC BIẾN DẠNG LỚN PDA · **ĐVT:** `1 lần thí nghiệm/1 cọc thí nghiệm` · **Mã hiệu:** `CE.12810`, `CE.12820`, `CE.12830`
@@ -1721,7 +1721,7 @@ Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường.
 
 %% trang 59 %%
 
-Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường. - Lắp đặt và tháo dỡ thiết bị thí nghiệm. - Tiến hành thí nghiệm và ghi chép số liệu. - Chỉnh lý số liệu, hoàn thành công tác thí nghiệm theo đúng yêu cầu. - Kiểm tra, nghiệm thu, bàn giao kết quả thí nghiệm.
+Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường. - Lắp đặt và tháo dỡ thiết bị thí nghiệm. - Tiến hành thí nghiệm và ghi chép số liệu. - Chỉnh lý số liệu, hoàn thành công tác thí nghiệm theo đúng yêu cầu. - Kiểm tra, nghiệm thu, bàn giao kết quả thí nghiệm.
 
 #### CE.129 — Thí nghiệm siêu âm chất lượng cọc
 > **Nhóm:** CE.12800 THÍ NGHIỆM ÉP CỌC BIẾN DẠNG LỚN PDA · **ĐVT:** `1 mặt cắt siêu âm/ 1 lần thí nghiệm` · **Mã hiệu:** `CE.12910`
@@ -1737,11 +1737,11 @@ Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường.
 | Máy thi công | Máy khác | ca | 1,0 |
 
 %% trang 60 %%
-CE.13000 THÍ NGHIỆM CƠ ĐỊA TRÊN BỆ BÊ TÔNG TRONG HẦM NGANG Thành phần công việc: - Vệ sinh hiện trường. + Dọn, sửa nền bằng bàn chải và hơi khí ép. + Thổi sạch, khô nền. + Nếu đá lồi lõm quá 2cm phải dùng đục tẩy bằng. - Đổ, lắp cọc mốc + Xác định vị trí, khoan bằng búa khoan hơi ép. + Rửa sạch lỗ khoan. + Đặt cọc mốc. - Đổ bệ bê tông + Kích thước tuỳ theo yêu cầu kỹ thuật. + Bê tông đạt mác 200. - Lắp ráp + Lắp các tấm đệm, kích. + Lắp dàn khung đồng hồ. + Lắp tay đồng hồ, đồng hồ + Lắp bơm thuỷ lực, đồng hồ áp lực. + Lắp ráp hệ thống điện chiếu sáng. - Kiểm nghiệm dụng cụ + Đồng hồ áp lực. + Hệ thống làm việc của dầu. + Kiểm tra piston. + Kiểm tra hệ thống indicate. - Thí nghiệm thử + Lắp ráp xong, tăng tải trọng bằng 5% tải trọng tối đa của cấp chu trình có tải trọng thấp nhất. Tiến hành kiểm tra lại toàn bộ hệ thống bơm thuỷ lực, tuy ô, đầu nối, kích. Kiểm tra hệ thống đồng hồ áp lực, đồng hồ biến dạng v.v...
+CE.13000 THÍ NGHIỆM CƠ ĐỊA TRÊN BỆ BÊ TÔNG TRONG HẦM NGANG Thành phần công việc: - Vệ sinh hiện trường. + Dọn, sửa nền bằng bàn chải và hơi khí ép. + Thổi sạch, khô nền. + Nếu đá lồi lõm quá 2cm phải dùng đục tẩy bằng. - Đổ, lắp cọc mốc + Xác định vị trí, khoan bằng búa khoan hơi ép. + Rửa sạch lỗ khoan. + Đặt cọc mốc. - Đổ bệ bê tông + Kích thước tuỳ theo yêu cầu kỹ thuật. + Bê tông đạt mác 200. - Lắp ráp + Lắp các tấm đệm, kích. + Lắp dàn khung đồng hồ. + Lắp tay đồng hồ, đồng hồ + Lắp bơm thuỷ lực, đồng hồ áp lực. + Lắp ráp hệ thống điện chiếu sáng. - Kiểm nghiệm dụng cụ + Đồng hồ áp lực. + Hệ thống làm việc của dầu. + Kiểm tra piston. + Kiểm tra hệ thống indicate. - Thí nghiệm thử + Lắp ráp xong, tăng tải trọng bằng 5% tải trọng tối đa của cấp chu trình có tải trọng thấp nhất. Tiến hành kiểm tra lại toàn bộ hệ thống bơm thuỷ lực, tuy ô, đầu nối, kích. Kiểm tra hệ thống đồng hồ áp lực, đồng hồ biến dạng v.v...
 
 \+ Thay thế: Tăng tải trọng theo từng cấp 4, 8, 12, 16, 24 kG/cm2. Đọc biến dạng của mỗi cấp.
 
-\+ Sau đó để ổn định và đọc ở cấp cuối cùng vào 30' - 1giờ - 12 giờ giảm tải theo từng cấp và đọc biến dạng ở các đồng hồ.
+\+ Sau đó để ổn định và đọc ở cấp cuối cùng vào 30' - 1giờ - 12 giờ giảm tải theo từng cấp và đọc biến dạng ở các đồng hồ.
 
 \+ Đến cấp áp lực 0, đọc sau 10' và sau 2 giờ; Tổng cộng thời gian cho 1 chu trình là 16h.
 
@@ -1749,7 +1749,7 @@ CE.13000 THÍ NGHIỆM CƠ ĐỊA TRÊN BỆ BÊ TÔNG TRONG HẦM NGANG Thành 
 
 %% trang 61 %%
 
-\+ Mỗi bệ thí nghiệm ở các cấp áp lực tối đa 24 - 40 - 60 kG/cm2. + Mỗi cấp thí nghiệm với 3 chu trình tăng, giảm tải. + Thời gian mỗi cấp là 16  3 = 48 giờ. + Thời gian thí nghiệm chính thức 3 cấp 48  3 = 144 giờ. - Thu dọn, lật bệ + Chôn cọc, néo, tời, lắp tời hoặc palăng xích. + Dùng palăng xích để kéo lật bệ. + Rửa sạch mặt bệ và nền đá bằng nước để cho địa chất mô tả. + Thu dọn dụng cụ.
+\+ Mỗi bệ thí nghiệm ở các cấp áp lực tối đa 24 - 40 - 60 kG/cm2. + Mỗi cấp thí nghiệm với 3 chu trình tăng, giảm tải. + Thời gian mỗi cấp là 16  3 = 48 giờ. + Thời gian thí nghiệm chính thức 3 cấp 48  3 = 144 giờ. - Thu dọn, lật bệ + Chôn cọc, néo, tời, lắp tời hoặc palăng xích. + Dùng palăng xích để kéo lật bệ. + Rửa sạch mặt bệ và nền đá bằng nước để cho địa chất mô tả. + Thu dọn dụng cụ.
 
 #### CE.130 — Thí nghiệm cơ địa trên bệ bê tông trong hầm ngang
 > **Nhóm:** CE.13000 THÍ NGHIỆM CƠ ĐỊA TRÊN BỆ BÊ TÔNG TRONG HẦM NGANG · **ĐVT:** `1 bệ thí nghiệm` · **Mã hiệu:** `CE.13010`
@@ -1789,7 +1789,7 @@ CF.11000 ĐO LƯỚI KHỐNG CHẾ MẶT BẰNG
 
 1\. Thành phần công việc:
 
-- Nhận nhiệm vụ, đi thực địa, chuẩn bị dụng cụ, vật tư, trang thiết bị.
+- Nhận nhiệm vụ, đi thực địa, chuẩn bị dụng cụ, vật tư, trang thiết bị.
 
 - Chọn điểm, định hướng. Xác định vị trí điểm lần cuối.
 
@@ -1797,13 +1797,13 @@ CF.11000 ĐO LƯỚI KHỐNG CHẾ MẶT BẰNG
 
 - Vận chuyển nội bộ công trình để rải mốc bê tông.
 
-- Chôn, xây mốc khống chế các loại. Đào rãnh bảo vệ mốc, đánh dấu mốc.
+- Chôn, xây mốc khống chế các loại. Đào rãnh bảo vệ mốc, đánh dấu mốc.
 
 - Đo chiều dài đường đáy, cạnh đáy.
 
-- Đo góc, đo cạnh lưới khống chế.
+- Đo góc, đo cạnh lưới khống chế.
 
-- Khôi phục, tu bổ mốc sau khi đã hoàn thành công tác ngoại nghiệp.
+- Khôi phục, tu bổ mốc sau khi đã hoàn thành công tác ngoại nghiệp.
 
 - Bình sai lưới khống chế mặt bằng khu vực.
 
@@ -1811,9 +1811,9 @@ CF.11000 ĐO LƯỚI KHỐNG CHẾ MẶT BẰNG
 
 - Nghiệm thu bàn giao.
 
-2\. Điều kiện áp dụng: Cấp địa hình theo phụ lục số 7.
+2\. Điều kiện áp dụng: Cấp địa hình theo phụ lục số 7.
 
-3\. Quy định áp dụng định mức: Định mức công tác đo vẽ tam giác hạng IV, đường chuyền hạng IV, Giải tích cấp 1, giải tích cấp 2, đường chuyền cấp 1, đường chuyền cấp 2 dưới đây áp dụng cho địa hình cấp III. Trường hợp có cấp địa hình khác thì định mức nhân công và máy thi công được nhân với hệ số sau:
+3\. Quy định áp dụng định mức: Định mức công tác đo vẽ tam giác hạng IV, đường chuyền hạng IV, Giải tích cấp 1, giải tích cấp 2, đường chuyền cấp 1, đường chuyền cấp 2 dưới đây áp dụng cho địa hình cấp III. Trường hợp có cấp địa hình khác thì định mức nhân công và máy thi công được nhân với hệ số sau:
 
 - Địa hình cấp I:
 
@@ -1957,7 +1957,7 @@ k = 2,0.
 
 1\. Thành phần công việc:
 
-- Nhận nhiệm vụ, đi thực địa, chuẩn bị dụng cụ, vật tư, trang thiết bị.
+- Nhận nhiệm vụ, đi thực địa, chuẩn bị dụng cụ, vật tư, trang thiết bị.
 
 - Chọn điểm, định hướng. Xác định vị trí mốc cần cắm.
 
@@ -1967,7 +1967,7 @@ k = 2,0.
 
 - Hoàn thành theo yêu cầu kỹ thuật, nghiệm thu, bàn giao.
 
-- Cấp địa hình: Theo phụ lục số 7.
+- Cấp địa hình: Theo phụ lục số 7.
 
 #### CF.211 — Cắm mốc chỉ giới đường đỏ, cắm mốc ranh giới quy hoạch
 > **Nhóm:** CF.21100 CẮM MỐC CHỈ GIỚI ĐƯỜNG ĐỎ, CẮM MỐC RANH GIỚI QUY · **ĐVT:** `1 mốc` · **Mã hiệu:** `CF.21110`, `CF.21120`, `CF.21130`, `CF.21140`, `CF.21150`, `CF.21160`
@@ -1992,13 +1992,13 @@ Quy định áp dụng định mức:
 
 thi công được nhân với hệ số k = 1,35.
 
-- Trường hợp xác định mốc ranh giải phóng mặt bằng công trình thủy lợi theo tiêu chuẩn
+- Trường hợp xác định mốc ranh giải phóng mặt bằng công trình thủy lợi theo tiêu chuẩn
 
 TCVN 8478:2018 và mốc tim tuyến công trình thủy lợi theo tiêu chuẩn TCVN 8481:2010 thì
 
 định mức nhân công, máy thi công được nhân với hệ số sau:
 
-\+ Mốc ranh giải phóng mặt bằng: k = 1,8.
+\+ Mốc ranh giải phóng mặt bằng: k = 1,8.
 
 \+ Mốc tim tuyến công trình thuỷ lợi: k = 4,8.
 
@@ -2006,15 +2006,15 @@ TCVN 8478:2018 và mốc tim tuyến công trình thủy lợi theo tiêu chuẩ
 
 quan trọng: k = 5,2.
 
-\+ Mốc tim kênh sửa chữa nâng cấp hoặc kiên cố hóa kênh mương, mốc ranh ngập lụt
+\+ Mốc tim kênh sửa chữa nâng cấp hoặc kiên cố hóa kênh mương, mốc ranh ngập lụt
 
-lòng hồ, mốc ranh ngập lụt hạ du: k = 2,0.
+lòng hồ, mốc ranh ngập lụt hạ du: k = 2,0.
 
 %% trang 70 %%
 
 CHƯƠNG VII CÔNG TÁC ĐO KHỐNG CHẾ CAO
 
-CG. 11000 ĐO KHỐNG CHẾ CAO 1. Thành phần công việc: - Nhận nhiệm vụ, đi thực địa, chuẩn bị dụng cụ, vật tư, trang thiết bị. - Khảo sát chọn tuyến, xác định vị trí đặt mốc lần cuối. - Đúc mốc bê tông. - Vận chuyển nội bộ công trình để rải mốc đến vị trí điểm đã chọn. - Đo thủy chuẩn. - Bình sai tính toán lưới thủy chuẩn. - Tu bổ, dấu mốc thủy chuẩn sau khi đã hoàn thành công tác ngoại nghiệp. - Kiểm tra chất lượng sản phẩm, hoàn chỉnh hồ sơ. - Nghiệm thu và bàn giao.
+CG. 11000 ĐO KHỐNG CHẾ CAO 1. Thành phần công việc: - Nhận nhiệm vụ, đi thực địa, chuẩn bị dụng cụ, vật tư, trang thiết bị. - Khảo sát chọn tuyến, xác định vị trí đặt mốc lần cuối. - Đúc mốc bê tông. - Vận chuyển nội bộ công trình để rải mốc đến vị trí điểm đã chọn. - Đo thủy chuẩn. - Bình sai tính toán lưới thủy chuẩn. - Tu bổ, dấu mốc thủy chuẩn sau khi đã hoàn thành công tác ngoại nghiệp. - Kiểm tra chất lượng sản phẩm, hoàn chỉnh hồ sơ. - Nghiệm thu và bàn giao.
 
 #### CG.111 — Thủy chuẩn hạng 3
 > **Nhóm:** CG.11100 THỦY CHUẨN HẠNG 3 · **ĐVT:** `1 km` · **Mã hiệu:** `CG.11110`, `CG.11120`, `CG.11130`, `CG.11140`, `CG.11150`
@@ -2068,9 +2068,9 @@ CH.11000 CH.11100
 
 ĐO VẼ MẶT CẮT ĐỊA HÌNH ĐO VẼ MẶT CẮT DỌC Ở TRÊN CẠN
 
-1\. Thành phần công việc: - Thu thập, nghiên cứu và tổng hợp các tài liệu địa hình. - Đi thực địa, khảo sát tổng hợp. - Chuẩn bị máy móc, thiết bị, vật tư, kiểm nghiệm và hiệu chỉnh máy thiết bị. - Tìm điểm xuất phát, xác định tuyến các điểm chi tiết, các điểm ngoặt, các điểm chi tiết thuộc tuyến công trình. - Đóng cọc, chọn mốc bê tông. - Đo xác định khoảng cách, xác định độ cao, toạ độ các điểm ngoặt, các điểm chi tiết thuộc tuyến công trình. - Đo cắt dọc tuyến công trình. - Cắm đường cong của tuyến công trình. - Tính toán nội nghiệp, vẽ trắc đồ dọc tuyến công trình. - Kiểm tra, nghiệm thu tài liệu tính toán, bản vẽ, giao nộp tài liệu.
+1\. Thành phần công việc: - Thu thập, nghiên cứu và tổng hợp các tài liệu địa hình. - Đi thực địa, khảo sát tổng hợp. - Chuẩn bị máy móc, thiết bị, vật tư, kiểm nghiệm và hiệu chỉnh máy thiết bị. - Tìm điểm xuất phát, xác định tuyến các điểm chi tiết, các điểm ngoặt, các điểm chi tiết thuộc tuyến công trình. - Đóng cọc, chọn mốc bê tông. - Đo xác định khoảng cách, xác định độ cao, toạ độ các điểm ngoặt, các điểm chi tiết thuộc tuyến công trình. - Đo cắt dọc tuyến công trình. - Cắm đường cong của tuyến công trình. - Tính toán nội nghiệp, vẽ trắc đồ dọc tuyến công trình. - Kiểm tra, nghiệm thu tài liệu tính toán, bản vẽ, giao nộp tài liệu.
 
-2\. Điều kiện áp dụng: - Phân cấp địa hình: Theo phụ lục số 9 - Định mức đo vẽ mặt cắt dọc tuyến công trình mới được xây dựng trong trường hợp đã có các lưới khống chế cao, toạ độ, cơ sở. - Định mức cắm điểm tim công trình trên tuyến tính ngoài định mức này. - Công tác phát cây tính ngoài định mức. - Áp dụng định mức cho công tác đo vẽ tuyến đường, tuyến kênh mới.
+2\. Điều kiện áp dụng: - Phân cấp địa hình: Theo phụ lục số 9 - Định mức đo vẽ mặt cắt dọc tuyến công trình mới được xây dựng trong trường hợp đã có các lưới khống chế cao, toạ độ, cơ sở. - Định mức cắm điểm tim công trình trên tuyến tính ngoài định mức này. - Công tác phát cây tính ngoài định mức. - Áp dụng định mức cho công tác đo vẽ tuyến đường, tuyến kênh mới.
 
 3\. Các hệ số khi áp dụng định mức khác với các điều kiện trên: - Khi đo vẽ mặt cắt dọc tuyến đê, tuyến đường cũ, định mức nhân công và máy thi công được nhân với hệ số k = 1,1. - Khi đo vẽ mặt cắt dọc tuyến kênh cũ (đo vẽ hai bờ kênh ở trên cạn). Định mức nhân công và máy thi công được nhân với hệ số k = 1,35. - Khi đo vẽ mặt cắt dọc tuyến công trình đầu mối (đập đất, đập tràn, cống, tuynen...) định mức nhân công và máy thi công được nhân với hệ số k = 1,2.
 
@@ -2099,11 +2099,11 @@ CH.11000 CH.11100
 
 - Đi thực địa khảo sát thực địa.
 
-- Chuẩn bị máy, thiết bị vật tư, kiểm nghiệm, hiệu chỉnh máy, dụng cụ.
+- Chuẩn bị máy, thiết bị vật tư, kiểm nghiệm, hiệu chỉnh máy, dụng cụ.
 
 - Tìm điểm xuất phát, định vị trí mặt cắt.
 
-- Đóng cọc, chôn mốc bê tông (nếu có).
+- Đóng cọc, chôn mốc bê tông (nếu có).
 
 - Đo xác định độ cao, toạ độ, mốc ở hai đầu mặt cắt, các điểm chi tiết thuộc mặt cắt.
 
@@ -2111,11 +2111,11 @@ CH.11000 CH.11100
 
 - Kiểm tra, nghiệm thu tài liệu tính toán, bản vẽ, giao nộp tài liệu.
 
-- Phân cấp địa hình: Theo phụ lục số 9.
+- Phân cấp địa hình: Theo phụ lục số 9.
 
-- Định mức đo vẽ mặt cắt ngang tuyến công trình được xây dựng trong trường hợp đã có lưới khống chế độ cao cơ sở của khu vực.
+- Định mức đo vẽ mặt cắt ngang tuyến công trình được xây dựng trong trường hợp đã có lưới khống chế độ cao cơ sở của khu vực.
 
-- Trong định mức chưa tính công phát cây, nếu có phải tính thêm.
+- Trong định mức chưa tính công phát cây, nếu có phải tính thêm.
 
 - Nếu phải chôn mốc bê tông ở hai đầu mặt cắt thì mỗi mặt cắt được tính thêm:
 
@@ -2145,11 +2145,11 @@ CH.11000 CH.11100
 
 - Đi thực địa khảo sát tổng hợp.
 
-- Chuẩn bị máy móc, dụng cụ, vật tư, kiểm nghiệm và hiệu chỉnh máy, thiết bị.
+- Chuẩn bị máy móc, dụng cụ, vật tư, kiểm nghiệm và hiệu chỉnh máy, thiết bị.
 
 - Tìm điểm xuất phát, điểm khép. Xác định tuyến đo ở trên cạn.
 
-- Đo khoảng cách ở trên bờ, đóng cọc, mốc ở trên bờ.
+- Đo khoảng cách ở trên bờ, đóng cọc, mốc ở trên bờ.
 
 - Đo cao độ mặt nước, cao độ đáy sông, suối, kênh.
 
@@ -2157,9 +2157,9 @@ CH.11000 CH.11100
 
 - Kiểm tra, nghiệm thu tính toán bản vẽ, giao nộp tài liệu.
 
-- Cấp địa hình: Theo phụ lục số 10
+- Cấp địa hình: Theo phụ lục số 10
 
-- Định mức đo mặt cắt dọc ở dưới nước được xây dựng trong trường hợp đã có lưới khống chế cao, toạ độ cơ sở ở các khu vực.
+- Định mức đo mặt cắt dọc ở dưới nước được xây dựng trong trường hợp đã có lưới khống chế cao, toạ độ cơ sở ở các khu vực.
 
 - Trong định mức chưa tính phần chi phí các phương tiện như tàu, thuyền... chi phí này xác định bằng lập dự toán chi phí. Đơn vị tính: 100m
 
@@ -2200,11 +2200,11 @@ CH.11400 ĐO VẼ MẶT CẮT NGANG Ở DƯỚI NƯỚC 1. Thành phần công v
 %% trang 77 %%
 CH.21000 ĐO VẼ TUYẾN ĐƯỜNG DÂY TẢI ĐIỆN TRÊN KHÔNG CH.21100 ĐO VẼ TUYẾN ĐƯỜNG DÂY 22kV HOẶC 35kV
 
-1\. Thành phần công việc: - Nhận nhiệm vụ, nhận tuyến ngoài thực địa. - Chuẩn bị dụng cụ, vật tư trang thiết bị. - Chọn cọc mốc, đo các điểm chi tiết trên tuyến và điểm địa vật trong hành lang tuyến tỷ lệ 1/500. - Đo các góc trên tuyến, đo nối cao tọa độ quốc gia với tuyến. - Đo mặt cắt ngang tuyến ở những vùng núi có độ dốc >30%. - Đo phần giao chéo trên không. - Điều tra hệ thống thông tin liên lạc, hệ thống giao thông, sông suối, thủy văn nhà cửa trong phạm vi hành lang tuyến. - Tính toán và hoàn chỉnh các bản vẽ, giao nộp tài liệu.
+1\. Thành phần công việc: - Nhận nhiệm vụ, nhận tuyến ngoài thực địa. - Chuẩn bị dụng cụ, vật tư trang thiết bị. - Chọn cọc mốc, đo các điểm chi tiết trên tuyến và điểm địa vật trong hành lang tuyến tỷ lệ 1/500. - Đo các góc trên tuyến, đo nối cao tọa độ quốc gia với tuyến. - Đo mặt cắt ngang tuyến ở những vùng núi có độ dốc >30%. - Đo phần giao chéo trên không. - Điều tra hệ thống thông tin liên lạc, hệ thống giao thông, sông suối, thủy văn nhà cửa trong phạm vi hành lang tuyến. - Tính toán và hoàn chỉnh các bản vẽ, giao nộp tài liệu.
 
-2\. Điều kiện áp dụng: - Phân cấp địa hình: Theo phụ lục số 12. - Định mức áp dụng phục vụ thiết kế kỹ thuật. - Trường hợp đo vẽ tuyến đường dây có cấp điện áp 0,4kV (phục vụ thiết kế kỹ thuật) thì định mức được nhân với hệ số k = 0,3; - Trường hợp đo vẽ tuyến đường dây có cấp điện áp 22kV hoặc 35kV phục vụ lập dự án thì định mức được nhân với hệ số k = 0,3; - Trường hợp cắm mốc phân chia móng cột trung gian phục vụ thiết kế bản vẽ thi công thì định mức được nhân với hệ số k = 0,2; - Công tác phục hồi tuyến và bàn giao để thi công định mức được nhân với hệ số k = 0,2.
+2\. Điều kiện áp dụng: - Phân cấp địa hình: Theo phụ lục số 12. - Định mức áp dụng phục vụ thiết kế kỹ thuật. - Trường hợp đo vẽ tuyến đường dây có cấp điện áp 0,4kV (phục vụ thiết kế kỹ thuật) thì định mức được nhân với hệ số k = 0,3; - Trường hợp đo vẽ tuyến đường dây có cấp điện áp 22kV hoặc 35kV phục vụ lập dự án thì định mức được nhân với hệ số k = 0,3; - Trường hợp cắm mốc phân chia móng cột trung gian phục vụ thiết kế bản vẽ thi công thì định mức được nhân với hệ số k = 0,2; - Công tác phục hồi tuyến và bàn giao để thi công định mức được nhân với hệ số k = 0,2.
 
-3\. Các công việc chưa tính trong định mức: - Xác định cao tọa độ cấp nhà nước - Mua điểm mốc khống chế cấp nhà nước (nếu có). - Điều tra khí tượng thủy văn trên tuyến. - Phục hồi và bàn giao tuyến. - Phân chia, cắm mốc vị trí móng cột trung gian. - Phát cây phục vụ khảo sát (nếu có). - Bồi thường thiệt hại hoa màu, cây cối khi thực hiện khảo sát (nếu có). - Công tác điều tra thiệt hại phục vụ tính toán chi phí bồi thường, hỗ trợ tái định cư.
+3\. Các công việc chưa tính trong định mức: - Xác định cao tọa độ cấp nhà nước - Mua điểm mốc khống chế cấp nhà nước (nếu có). - Điều tra khí tượng thủy văn trên tuyến. - Phục hồi và bàn giao tuyến. - Phân chia, cắm mốc vị trí móng cột trung gian. - Phát cây phục vụ khảo sát (nếu có). - Bồi thường thiệt hại hoa màu, cây cối khi thực hiện khảo sát (nếu có). - Công tác điều tra thiệt hại phục vụ tính toán chi phí bồi thường, hỗ trợ tái định cư.
 
 %% trang 78 %%
 #### CH.211 — Đo vẽ tuyến đường dây có cấp điện áp 22kV hoặc 35kV
@@ -2225,11 +2225,11 @@ CH.21000 ĐO VẼ TUYẾN ĐƯỜNG DÂY TẢI ĐIỆN TRÊN KHÔNG CH.21100 ĐO
 | Máy thi công | Máy khác | % | 10 | 10 | 10 | 10 | 10 | 10 |
 
 %% trang 79 %%
-CH.21200 ĐO VẼ TUYẾN ĐƯỜNG DÂY 110kV VÀ 220 kV 1. Thành phần công việc: - Nhận nhiệm vụ, nhận tuyến ngoài thực địa. - Chuẩn bị dụng cụ, vật tư trang thiết bị. - Chọn cọc mốc, đo các điểm chi tiết trên tuyến và điểm địa vật trong hành lang tuyến. - Đo các góc trên tuyến, đo nối cao tọa độ quốc gia với tuyến. - Đo bình đồ các tuyến giao chéo, các công trình quan trọng - Đo mặt cắt ngang tuyến ở những vùng núi có độ dốc >30% về mỗi bên ít nhất 25m. - Đo phần giao chéo trên không. - Điều tra các đường thông tin, trạm thu phát sóng, sân bay, kho quân sự, đường giao thông và khu công nghiệp trong phạm vi hành lang tuyến mỗi bên 5km. - Điều tra cập nhật về cây lâu năm tồn tại trong hành lang tuyến và cạnh hành lang tuyến như loại cây, chiều cao cây khi phát triển tối đa. - Điều tra cập nhật các công trình nhà cửa, vật kiến trúc, chuồng trại chăn nuôi tồn tại trong, cạnh hành lang tuyến mà cần phải thiết kế tiếp địa hoặc thiết kế cải tạo. - Tính toán và hoàn chỉnh các bản vẽ, giao nộp tài liệu.
+CH.21200 ĐO VẼ TUYẾN ĐƯỜNG DÂY 110kV VÀ 220 kV 1. Thành phần công việc: - Nhận nhiệm vụ, nhận tuyến ngoài thực địa. - Chuẩn bị dụng cụ, vật tư trang thiết bị. - Chọn cọc mốc, đo các điểm chi tiết trên tuyến và điểm địa vật trong hành lang tuyến. - Đo các góc trên tuyến, đo nối cao tọa độ quốc gia với tuyến. - Đo bình đồ các tuyến giao chéo, các công trình quan trọng - Đo mặt cắt ngang tuyến ở những vùng núi có độ dốc >30% về mỗi bên ít nhất 25m. - Đo phần giao chéo trên không. - Điều tra các đường thông tin, trạm thu phát sóng, sân bay, kho quân sự, đường giao thông và khu công nghiệp trong phạm vi hành lang tuyến mỗi bên 5km. - Điều tra cập nhật về cây lâu năm tồn tại trong hành lang tuyến và cạnh hành lang tuyến như loại cây, chiều cao cây khi phát triển tối đa. - Điều tra cập nhật các công trình nhà cửa, vật kiến trúc, chuồng trại chăn nuôi tồn tại trong, cạnh hành lang tuyến mà cần phải thiết kế tiếp địa hoặc thiết kế cải tạo. - Tính toán và hoàn chỉnh các bản vẽ, giao nộp tài liệu.
 
-2\. Điều kiện áp dụng: - Phân cấp địa hình: Theo phụ lục số 12. - Định mức áp dụng để phục vụ thiết kế kỹ thuật. - Trường hợp đo vẽ tuyến đường dây 110 kV và 220 kV phục vụ lập dự án thì định mức được nhân với hệ số k = 0,3; - Trường hợp cắm mốc phân chia móng cột trung gian phục vụ thiết kế bản vẽ thi công thì định mức được nhân với hệ số k = 0,2; - Công tác phục hồi tuyến và bàn giao để thi công định mức được nhân với hệ số k = 0,2;
+2\. Điều kiện áp dụng: - Phân cấp địa hình: Theo phụ lục số 12. - Định mức áp dụng để phục vụ thiết kế kỹ thuật. - Trường hợp đo vẽ tuyến đường dây 110 kV và 220 kV phục vụ lập dự án thì định mức được nhân với hệ số k = 0,3; - Trường hợp cắm mốc phân chia móng cột trung gian phục vụ thiết kế bản vẽ thi công thì định mức được nhân với hệ số k = 0,2; - Công tác phục hồi tuyến và bàn giao để thi công định mức được nhân với hệ số k = 0,2;
 
-3\. Các công việc chưa tính trong định mức: - Xác định cao tọa độ cấp nhà nước - Mua điểm mốc khống chế cấp nhà nước (nếu có). - Điều tra khí tưởng thủy văn trên tuyến. - Phục hồi và bàn giao tuyến. - Phân chia, cắm mốc vị trí móng cột trung gian. - Phát cây phục vụ khảo sát (nếu có). - Bồi thường thiệt hại hoa màu, cây cối khi thực hiện khảo sát (nếu có). - Công tác điều tra thiệt hại phục vụ tính toán chi phí bồi thường, hỗ trợ tái định cư.
+3\. Các công việc chưa tính trong định mức: - Xác định cao tọa độ cấp nhà nước - Mua điểm mốc khống chế cấp nhà nước (nếu có). - Điều tra khí tưởng thủy văn trên tuyến. - Phục hồi và bàn giao tuyến. - Phân chia, cắm mốc vị trí móng cột trung gian. - Phát cây phục vụ khảo sát (nếu có). - Bồi thường thiệt hại hoa màu, cây cối khi thực hiện khảo sát (nếu có). - Công tác điều tra thiệt hại phục vụ tính toán chi phí bồi thường, hỗ trợ tái định cư.
 
 %% trang 80 %%
 #### CH.2121 — Đo vẽ tuyến đường dây 110kV
@@ -2269,15 +2269,15 @@ CH.21200 ĐO VẼ TUYẾN ĐƯỜNG DÂY 110kV VÀ 220 kV 1. Thành phần công
 %% trang 82 %%
 CH.21300 ĐO VẼ TUYẾN ĐƯỜNG DÂY 500 kV
 
-1\. Thành phần công việc: - Nhận nhiệm vụ, nhận tuyến ngoài thực địa. - Chuẩn bị dụng cụ, vật tư trang thiết bị. - Chọn cọc mốc, đo các điểm chi tiết trên tuyến và điểm địa vật trong hành lang tuyến mỗi bên 25m. - Đo các góc trên tuyến, đo nối cao tọa độ quốc gia bằng đo cao lượng giác. - Đo mặt cắt ngang tuyến ở những vùng núi có độ dốc >30% về mỗi bên ít nhất 25m. - Đo phần giao chéo trên không với các đường dây thông tin, điện lực. - Đo mặt cắt phụ thể hiện nét đứt sang mỗi bên tim tuyến từ 12m đến 15m ở những nơi có độ dốc ngang tuyến > 200. - Điều tra các đường thông tin, trạm thu phát sóng, sân bay, kho quân sự, đường giao thông và khu công nghiệp trong phạm vi hành lang tuyến mỗi bên 5km. - Điều tra trong hành lang tuyến 100m các công trình xây dựng đầy đủ địa chỉ, kích thước, kết cấu công trình. - Điều tra cập nhật về cây lâu năm tồn tại trong hành lang tuyến và cạnh hành lang tuyến như loại cây, chiều cao cây khi phát triển tối đa. - Điều tra cập nhật các công trình nhà cửa, vật kiến trúc, chuồng trại chăn nuôi tồn tại trong, cạnh hành lang tuyến mà cần phải thiết kế tiếp địa hoặc thiết kế cải tạo. - Mặt cắt địa chất vẽ trên mặt cắt dọc tỷ lệ đứng 1/200, ngang 1/500. - Tính toán và hoàn chỉnh các bản vẽ, giao nộp tài liệu.
+1\. Thành phần công việc: - Nhận nhiệm vụ, nhận tuyến ngoài thực địa. - Chuẩn bị dụng cụ, vật tư trang thiết bị. - Chọn cọc mốc, đo các điểm chi tiết trên tuyến và điểm địa vật trong hành lang tuyến mỗi bên 25m. - Đo các góc trên tuyến, đo nối cao tọa độ quốc gia bằng đo cao lượng giác. - Đo mặt cắt ngang tuyến ở những vùng núi có độ dốc >30% về mỗi bên ít nhất 25m. - Đo phần giao chéo trên không với các đường dây thông tin, điện lực. - Đo mặt cắt phụ thể hiện nét đứt sang mỗi bên tim tuyến từ 12m đến 15m ở những nơi có độ dốc ngang tuyến > 200. - Điều tra các đường thông tin, trạm thu phát sóng, sân bay, kho quân sự, đường giao thông và khu công nghiệp trong phạm vi hành lang tuyến mỗi bên 5km. - Điều tra trong hành lang tuyến 100m các công trình xây dựng đầy đủ địa chỉ, kích thước, kết cấu công trình. - Điều tra cập nhật về cây lâu năm tồn tại trong hành lang tuyến và cạnh hành lang tuyến như loại cây, chiều cao cây khi phát triển tối đa. - Điều tra cập nhật các công trình nhà cửa, vật kiến trúc, chuồng trại chăn nuôi tồn tại trong, cạnh hành lang tuyến mà cần phải thiết kế tiếp địa hoặc thiết kế cải tạo. - Mặt cắt địa chất vẽ trên mặt cắt dọc tỷ lệ đứng 1/200, ngang 1/500. - Tính toán và hoàn chỉnh các bản vẽ, giao nộp tài liệu.
 
-2\. Điều kiện áp dụng: - Phân cấp địa hình: Theo phụ lục số 12. - Trường hợp đo vẽ tuyến đường dây 500kV phục vụ lập dự án thì định mức được nhân với hệ số k = 0,3; - Trường hợp cắm mốc phân chia móng cột trung gian phục vụ thiết kế bản vẽ thi công thì định mức được nhân với hệ số k = 0,2; - Công tác phục hồi tuyến và bàn giao để thi công định mức được nhân với hệ số k = 0,2;
+2\. Điều kiện áp dụng: - Phân cấp địa hình: Theo phụ lục số 12. - Trường hợp đo vẽ tuyến đường dây 500kV phục vụ lập dự án thì định mức được nhân với hệ số k = 0,3; - Trường hợp cắm mốc phân chia móng cột trung gian phục vụ thiết kế bản vẽ thi công thì định mức được nhân với hệ số k = 0,2; - Công tác phục hồi tuyến và bàn giao để thi công định mức được nhân với hệ số k = 0,2;
 
-3\. Các công việc chưa tính trong định mức: - Xác định cao tọa độ cấp nhà nước - Mua điểm mốc khống chế cấp nhà nước (nếu có).
+3\. Các công việc chưa tính trong định mức: - Xác định cao tọa độ cấp nhà nước - Mua điểm mốc khống chế cấp nhà nước (nếu có).
 
 %% trang 83 %%
 
-- Điều tra khí tưởng thủy văn trên tuyến. - Phục hồi và bàn giao tuyến. - Phân chia, cắm mốc vị trí móng cột trung gian. - Phát cây phục vụ khảo sát (nếu có). - Bồi thường thiệt hại hoa màu, cây cối khi thực hiện khảo sát (nếu có). - Công tác điều tra thiệt hại phục vụ tính toán chi phí bồi thường, hỗ trợ tái định cư. - Vận chuyển máy móc, thiết bị, vật tư phục vụ khảo sát.
+- Điều tra khí tưởng thủy văn trên tuyến. - Phục hồi và bàn giao tuyến. - Phân chia, cắm mốc vị trí móng cột trung gian. - Phát cây phục vụ khảo sát (nếu có). - Bồi thường thiệt hại hoa màu, cây cối khi thực hiện khảo sát (nếu có). - Công tác điều tra thiệt hại phục vụ tính toán chi phí bồi thường, hỗ trợ tái định cư. - Vận chuyển máy móc, thiết bị, vật tư phục vụ khảo sát.
 
 #### CH.213 — Đo vẽ tuyến đường dây 500kV
 > **Nhóm:** CH.21300 ĐO VẼ TUYẾN ĐƯỜNG DÂY 500 kV · **ĐVT:** `100 m` · **Mã hiệu:** `CH.21310`, `CH.21320`, `CH.21330`, `CH.21340`, `CH.21350`, `CH.21360`
@@ -2301,26 +2301,26 @@ CHƯƠNG IX CÔNG TÁC SỐ HÓA BẢN ĐỒ ĐỊA HÌNH
 
 CI.11000 SỐ HÓA BẢN ĐỒ ĐỊA HÌNH 1. Thành phần công việc:
 
-a) Số hoá bản đồ địa hình: - Chuẩn bị: Nhận vật tư, tài liệu (bản đồ màu; phim dương, lý lịch và các tài liệu liên quan khác). Chuẩn bị hệ thống tin học (máy, dụng cụ setup phần mềm, sao chép các tệp chuẩn...). Chuẩn bị cơ sở toán học.
+a) Số hoá bản đồ địa hình: - Chuẩn bị: Nhận vật tư, tài liệu (bản đồ màu; phim dương, lý lịch và các tài liệu liên quan khác). Chuẩn bị hệ thống tin học (máy, dụng cụ setup phần mềm, sao chép các tệp chuẩn...). Chuẩn bị cơ sở toán học.
 
 - Quét tài liệu: Chuẩn bị tài liệu: kiểm tra bản đồ (hoặc phim dương...) về độ sạch, rõ nét, các mốc để nắn (điểm mốc khung, lưới kilomet, điểm toạ độ và bổ sung các điểm mốc để nắn nếu thiếu trên bản đồ gốc so với quy định). Quét tài liệu, kiểm tra chất lượng file ảnh quét.
 
-- Nắn file ảnh: Nắn ảnh theo khung trong bản đồ, lưới kilomet, điểm toạ độ (tam giác). Lưu file ảnh (để phục vụ cho bước số hóa và các bước KTNT sau này).
+- Nắn file ảnh: Nắn ảnh theo khung trong bản đồ, lưới kilomet, điểm toạ độ (tam giác). Lưu file ảnh (để phục vụ cho bước số hóa và các bước KTNT sau này).
 
-- Chuyển đổi bản đồ hệ HN-72 sang hệ VN-2000. Chuẩn bị: Lựa chọn, tính chuyển toạ độ các điểm dùng chuyển đổi và đưa vào tệp tin cơ sở của tờ bản đồ mới. Làm lam kỹ thuật hướng dẫn biên tập. Nắn chuyển theo các điểm chuyển đổi. Nắn ảnh theo cơ sở toán học đã chuyển đổi. Biên tập: Biên tập lại nội dung bản đồ theo mảnh mới (các yếu tố nội dung trong và ngoài khung, nội dung tại phần ghép giữa các mảnh). - Số hoá nội dung bản đồ: Số hoá các yếu tố nội dung bản đồ và làm sạch dữ liệu theo các lớp đối tượng. Kiểm tra trên máy các bước số hoá nội dung bản đồ theo lớp đã quy định và kiểm tra tiếp biên. Kiểm tra bản đồ giấy. Sửa chữa sau kiểm tra. - Biên tập nội dung bản đồ (biên tập để lưu dưới dạng bản đồ số): Định nghĩa đối tượng, gắn thuộc tính, tạo topology, tô màu nền, biên tập ký hiệu, chú giải. Trình bày khung và tiếp biên. - In bản đồ trên giấy (1 bản làm lam biên tập, 1 bản để kiểm tra và một bản để giao nộp). - Ghi bản đồ trên máy vi tính và quyển lý lịch. - Giao nộp sản phẩm: Hoàn thiện kết quả. Phục vụ KTNT, giao nộp sản phẩm. b) Chuyển BĐĐH số dạng véctor từ hệ VN-72 sang VN-2000: - Chuẩn bị: lựa chọn, tính chuyển toạ độ các điểm dùng chuyển đổi và đưa các điểm này vào tệp tin cơ sở của tờ bản đồ mới. Chuẩn bị tư liệu của mảnh liên quan. Làm lam kỹ thuật hướng dẫn biên tập. - Nắn chuyển: nắn 7 tệp tin thành phần của mảnh bản đồ sang VN-2000. Ghép các tờ bản đồ (khung cũ) và cắt ghép theo khung trong của tờ bản đồ mới.
+- Chuyển đổi bản đồ hệ HN-72 sang hệ VN-2000. Chuẩn bị: Lựa chọn, tính chuyển toạ độ các điểm dùng chuyển đổi và đưa vào tệp tin cơ sở của tờ bản đồ mới. Làm lam kỹ thuật hướng dẫn biên tập. Nắn chuyển theo các điểm chuyển đổi. Nắn ảnh theo cơ sở toán học đã chuyển đổi. Biên tập: Biên tập lại nội dung bản đồ theo mảnh mới (các yếu tố nội dung trong và ngoài khung, nội dung tại phần ghép giữa các mảnh). - Số hoá nội dung bản đồ: Số hoá các yếu tố nội dung bản đồ và làm sạch dữ liệu theo các lớp đối tượng. Kiểm tra trên máy các bước số hoá nội dung bản đồ theo lớp đã quy định và kiểm tra tiếp biên. Kiểm tra bản đồ giấy. Sửa chữa sau kiểm tra. - Biên tập nội dung bản đồ (biên tập để lưu dưới dạng bản đồ số): Định nghĩa đối tượng, gắn thuộc tính, tạo topology, tô màu nền, biên tập ký hiệu, chú giải. Trình bày khung và tiếp biên. - In bản đồ trên giấy (1 bản làm lam biên tập, 1 bản để kiểm tra và một bản để giao nộp). - Ghi bản đồ trên máy vi tính và quyển lý lịch. - Giao nộp sản phẩm: Hoàn thiện kết quả. Phục vụ KTNT, giao nộp sản phẩm. b) Chuyển BĐĐH số dạng véctor từ hệ VN-72 sang VN-2000: - Chuẩn bị: lựa chọn, tính chuyển toạ độ các điểm dùng chuyển đổi và đưa các điểm này vào tệp tin cơ sở của tờ bản đồ mới. Chuẩn bị tư liệu của mảnh liên quan. Làm lam kỹ thuật hướng dẫn biên tập. - Nắn chuyển: nắn 7 tệp tin thành phần của mảnh bản đồ sang VN-2000. Ghép các tờ bản đồ (khung cũ) và cắt ghép theo khung trong của tờ bản đồ mới.
 
 %% trang 85 %%
-- Biên tập bản đồ theo tờ bản đồ mới (Đặt tên, lập lại sơ đồ bảng chắp, tính lại góc lệch nam châm, góc hội tụ kinh tuyến, biên tập tên nước, tên tỉnh, tên huyện, góc khung, ghi chú tên các đơn vị hành chính, ghi chú các mảnh cạnh, ghi chú các đoạn đường đi tới, ...).
+- Biên tập bản đồ theo tờ bản đồ mới (Đặt tên, lập lại sơ đồ bảng chắp, tính lại góc lệch nam châm, góc hội tụ kinh tuyến, biên tập tên nước, tên tỉnh, tên huyện, góc khung, ghi chú tên các đơn vị hành chính, ghi chú các mảnh cạnh, ghi chú các đoạn đường đi tới, ...).
 
 Kiểm tra lại quá trình chuyển đổi, rà soát mức độ đầy đủ các yếu tố nội dung bản đồ (ký hiệu độc lập, ký hiệu hình tuyến, đối tượng vùng tiếp biên...).
 
-- Ghi bản đồ trên máy tính và quyển lý lịch. - Giao nộp sản phẩm: Hoàn thiện sản phẩm, nghiệm thu và giao nộp sản phẩm. c) Biên tập ra phim (biên tập ra phim phục vụ chế in và chế bản điện tử): - Lập bảng hướng dẫn biên tập: Tiếp nhận tài liệu, Làm lam kỹ thuật, lập bảng hướng dẫn biên tập. - Biên tập nội dung: Biên tập mỹ thuật cập nhật thông tin (địa giới hành chính, địa danh, giao thông...), biên tập các yếu tố nội dung theo quy định thể hiện bản đồ trên giấy. Kiểm tra bản đồ trên giấy. - In bản đồ (1 bản làm lam biên tập, 1 bản để kiểm tra). - Xử lý ra tệp in (tệp để gửi được ra máy in phim mapseter..., theo các khuôn dạng chuẩn: RLE, TIFF, POSTCRIPT). Ghi lý lịch bản đồ trên máy vi tính và quyển lý lịch.
+- Ghi bản đồ trên máy tính và quyển lý lịch. - Giao nộp sản phẩm: Hoàn thiện sản phẩm, nghiệm thu và giao nộp sản phẩm. c) Biên tập ra phim (biên tập ra phim phục vụ chế in và chế bản điện tử): - Lập bảng hướng dẫn biên tập: Tiếp nhận tài liệu, Làm lam kỹ thuật, lập bảng hướng dẫn biên tập. - Biên tập nội dung: Biên tập mỹ thuật cập nhật thông tin (địa giới hành chính, địa danh, giao thông...), biên tập các yếu tố nội dung theo quy định thể hiện bản đồ trên giấy. Kiểm tra bản đồ trên giấy. - In bản đồ (1 bản làm lam biên tập, 1 bản để kiểm tra). - Xử lý ra tệp in (tệp để gửi được ra máy in phim mapseter..., theo các khuôn dạng chuẩn: RLE, TIFF, POSTCRIPT). Ghi lý lịch bản đồ trên máy vi tính và quyển lý lịch.
 
 Kiểm tra tệp in và sửa chữa.
 
 - In phim chế in offset (trung bình 6 phim/ mảnh). - Hiện, tráng phim. - Sửa chữa phim. - Hoàn thiện sản phẩm, nghiệm thu, giao nộp sản phẩm.
 
-2\. Điều kiện áp dụng: Mức độ khó khăn theo phụ lục số 11
+2\. Điều kiện áp dụng: Mức độ khó khăn theo phụ lục số 11
 
 %% trang 86 %%
 #### CI.111 — Số hóa bản đồ địa hình tỷ lệ 1/500, đường đồng mức 0,5 m
@@ -2434,7 +2434,7 @@ Kiểm tra tệp in và sửa chữa.
 
 CHƯƠNG X CÔNG TÁC ĐO VẼ BẢN ĐỒ
 
-1\. Thành phần công việc: - Nhận nhiệm vụ, đi thực địa, chuẩn bị dụng cụ, vật tư trang thiết bị; - Công tác khống chế đo vẽ: Toàn bộ từ khâu chọn điểm đo góc, đo cạnh, tính toán bình sai lưới tam giác nhỏ, đường chuyền kinh vĩ, đường chuyền toàn đạc, thuỷ chuẩn đo vẽ; - Tiến hành đo vẽ chi tiết các điểm đặc trưng; - Vẽ đường đồng mức; - Kiểm tra hoàn chỉnh công tác nội, ngoại nghiệp; - Nghiệm thu, bàn giao.
+1\. Thành phần công việc: - Nhận nhiệm vụ, đi thực địa, chuẩn bị dụng cụ, vật tư trang thiết bị; - Công tác khống chế đo vẽ: Toàn bộ từ khâu chọn điểm đo góc, đo cạnh, tính toán bình sai lưới tam giác nhỏ, đường chuyền kinh vĩ, đường chuyền toàn đạc, thuỷ chuẩn đo vẽ; - Tiến hành đo vẽ chi tiết các điểm đặc trưng; - Vẽ đường đồng mức; - Kiểm tra hoàn chỉnh công tác nội, ngoại nghiệp; - Nghiệm thu, bàn giao.
 
 #### CK.111 — Bản đồ tỷ lệ 1/200, đường đồng mức 0,5m
 > **Nhóm:** CK.11100 TỶ LỆ 1/200, ĐƯỜNG ĐỒNG MỨC 0,5 M · **ĐVT:** `1 ha` · **Mã hiệu:** `CK.11110`, `CK.11120`, `CK.11130`, `CK.11140`, `CK.11150`
@@ -2618,7 +2618,7 @@ Quy định áp dụng định mức: Trường hợp do yêu cầu đo vẽ v�
 
 1\. Thành phần công việc:
 
-- Nhận nhiệm vụ, đi thực địa, chuẩn bị dụng cụ, vật tư trang thiết bị;
+- Nhận nhiệm vụ, đi thực địa, chuẩn bị dụng cụ, vật tư trang thiết bị;
 
 - Tiến hành công tác đo vẽ bản đồ địa hình;
 
@@ -2628,7 +2628,7 @@ Quy định áp dụng định mức: Trường hợp do yêu cầu đo vẽ v�
 
 - Nghiệm thu, bàn giao.
 
-- Cấp địa hình: Theo phụ lục số 12.
+- Cấp địa hình: Theo phụ lục số 12.
 
 #### CK.211 — Bản đồ tỷ lệ 1/200, đường đồng mức 0,5m
 > **Nhóm:** CK.21100 TỶ LỆ 1/200, ĐƯỜNG ĐỒNG MỨC 0,5 M · **ĐVT:** `1 ha` · **Mã hiệu:** `CK.21110`, `CK.21120`
@@ -2812,9 +2812,9 @@ Quy định áp dụng định mức: Trường hợp do yêu cầu đo vẽ v�
 
 1\. Thành phần công việc:
 
-- Nhận nhiệm vụ, đi thực địa, chuẩn bị dụng cụ, vật tư trang thiết bị;
+- Nhận nhiệm vụ, đi thực địa, chuẩn bị dụng cụ, vật tư trang thiết bị;
 
-- Công tác khống chế đo vẽ: Toàn bộ từ khâu chọn điểm đo góc, đo cạnh, tính toán bình sai lưới tam giác nhỏ, đường chuyền kinh vĩ, đường chuyền toàn đạc, thuỷ chuẩn đo vẽ;
+- Công tác khống chế đo vẽ: Toàn bộ từ khâu chọn điểm đo góc, đo cạnh, tính toán bình sai lưới tam giác nhỏ, đường chuyền kinh vĩ, đường chuyền toàn đạc, thuỷ chuẩn đo vẽ;
 
 - Tiến hành đo vẽ chi tiết các điểm đặc trưng;
 
@@ -2985,7 +2985,7 @@ Quy định áp dụng định mức: Trường hợp do yêu cầu đo vẽ v�
 
 %% trang 110 %%
 
-1\. Thành phần công việc: - Thu thập và nghiên cứu các tài liệu có liên quan đến khu vực đo vẽ, đi quan sát tổng thể. - Lập phương án thi công đo vẽ. - Chuẩn bị vật tư, thiết bị, phương tiện đo vẽ. - Tiến hành đo vẽ tại thực địa. - Mô tả các điểm lộ tự nhiên, hố khoan, hố đào, các điểm dọn sạch. - Lập mặt cắt thực đo bằng thước dây. - Đo vẽ các điểm khe nứt. - Quan sát, mô tả các điểm địa chất vật lý. - Đo vẽ, tìm kiếm các bãi VLXD phù hợp với giai đoạn khảo sát. - Nghiên cứu, thu thập về địa chất thuỷ văn, địa chất công trình. - Lấy mẫu thạch học, mẫu lưu ... vận chuyển mẫu. - Chỉnh lý tài liệu sơ bộ ngoài thực địa. - Chỉnh lý và lập bản đồ địa chất công trình, địa mạo của khu vực đo vẽ.
+1\. Thành phần công việc: - Thu thập và nghiên cứu các tài liệu có liên quan đến khu vực đo vẽ, đi quan sát tổng thể. - Lập phương án thi công đo vẽ. - Chuẩn bị vật tư, thiết bị, phương tiện đo vẽ. - Tiến hành đo vẽ tại thực địa. - Mô tả các điểm lộ tự nhiên, hố khoan, hố đào, các điểm dọn sạch. - Lập mặt cắt thực đo bằng thước dây. - Đo vẽ các điểm khe nứt. - Quan sát, mô tả các điểm địa chất vật lý. - Đo vẽ, tìm kiếm các bãi VLXD phù hợp với giai đoạn khảo sát. - Nghiên cứu, thu thập về địa chất thuỷ văn, địa chất công trình. - Lấy mẫu thạch học, mẫu lưu ... vận chuyển mẫu. - Chỉnh lý tài liệu sơ bộ ngoài thực địa. - Chỉnh lý và lập bản đồ địa chất công trình, địa mạo của khu vực đo vẽ.
 
 #### CK.322 — Bản đồ tỷ lệ 1/10.000, đường đồng mức 5m
 > **Nhóm:** CK.32200 TỶ LỆ 1/10.000, ĐƯỜNG ĐỒNG MỨC 5M · **ĐVT:** `100 ha` · **Mã hiệu:** `CK.32210`, `CK.32220`, `CK.32230`, `CK.32240`, `CK.32250`, `CK.32260`
@@ -3003,9 +3003,9 @@ Quy định áp dụng định mức: Trường hợp do yêu cầu đo vẽ v�
 
 %% trang 111 %%
 
-- Lập thuyết minh và các bản vẽ, phụ lục.
+- Lập thuyết minh và các bản vẽ, phụ lục.
 
-- Công tác phân tích, đánh giá bản đồ khoáng sản có ích. - Công tác xác định động đất. - Công tác tìm kiếm VLXD ngoài khu vực đo vẽ. - Công tác đo địa hình cho công tác đo vẽ địa chất. - Công tác chụp ảnh mặt đất và biên vẽ ảnh bằng máy bay, bằng vi tính. - Công tác thí nghiệm địa chất thuỷ văn và địa chất công trình. - Công tác khoan, đào, địa chất công trình, thăm dò địa vật lý.
+- Công tác phân tích, đánh giá bản đồ khoáng sản có ích. - Công tác xác định động đất. - Công tác tìm kiếm VLXD ngoài khu vực đo vẽ. - Công tác đo địa hình cho công tác đo vẽ địa chất. - Công tác chụp ảnh mặt đất và biên vẽ ảnh bằng máy bay, bằng vi tính. - Công tác thí nghiệm địa chất thuỷ văn và địa chất công trình. - Công tác khoan, đào, địa chất công trình, thăm dò địa vật lý.
 
 #### CK.411 — Đo vẽ bản đồ địa chất tỷ lệ 1/200.000
 > **Nhóm:** CK.41100 BẢN ĐỒ TỶ LỆ 1/200.000 · **ĐVT:** `1 km2` · **Mã hiệu:** `CK.41110`, `CK.41120`, `CK.41130`
@@ -3215,7 +3215,7 @@ III IV V
 
 Đặc tính
 
-- Đất trồng trọt không có rễ cây lớn. Đất dính chứa hữu cơ . - Đất than bùn, đất dạng hoàng thổ. - Đất dính các loại lẫn ít dăm sạn (dưới 5%), trạng thái dẻo mềm tới dẻo chảy. - Dùng xẻng hoặc cuốc bàn đào tương đối dễ dàng. - Đất trồng trọt có rễ cây lớn. - Đất dính chứa dưới 10% dăm sạn hoặc sỏi cuội. - Đất thuộc tầng văn hoá hoàng thổ, chứa đá vụn, gạch vụn, mảnh bê tông... dưới 10%. - Cát các loại khô ẩm lẫn dưới 10% cuội sỏi. - Trạng thái đất dẻo mềm tới dẻo cứng. - Đất rời trạng thái xốp. - Dùng xẻng và cuốc bàn đào được, dùng mai xắn được. - Đất dính chứa từ 10-30% mảnh dăm sạn hoặc sỏi cuội. - Đất thuộc tầng văn hoá hoàng thổ chứa từ 10 - 30% đá, gạch vụn, mảnh bê tông - Đất tàn tích các loại. - Cát lẫn cuội sỏi, hàm lượng cuội sỏi không quá 30%. - Đất dính có trạng thái thường dẻo cứng tới nửa cứng. - Đất rời ở trạng thái chặt vừa. - Cuốc bàn và cuốc chim to lưỡi đào được. - Đất dính lẫn 30- 50% dăm sạn hoặc cuội sỏi. Hàm lượng sét khá cao. Dẻo quánh. - Đất thuộc loại sản phẩm phong hoá hoàn toàn của các loại đá. Đất thuộc tầng văn hoá đã hoàng thổ và chứa gạch, đá vụn... từ 30 - 50%. - Đất dính ở trạng thái nửa cứng. - Đất rời ở trạng thái chặt. - Cuốc chim nhỏ lưỡi nặng 2,5kg đào được. Cuốc bàn cuốc chối tay. - Đất dính lẫn trên 50% dăm sạn. - Đất thuộc sản phẩm phong hoá mạnh của các đá. - Đất thuộc tầng văn hoá đã hoàng thổ có trên 50% đá, gạch vụn... - Cuội sỏi sạn rời rạc lẫn cát sét... - Đất dính ở trạng thái cứng. - Đất rời ở trạng thái rất chặt. - Cuốc chim đầu nhỏ lưỡi nặng 2,5kg hoặc xà beng mới đào được.
+- Đất trồng trọt không có rễ cây lớn. Đất dính chứa hữu cơ . - Đất than bùn, đất dạng hoàng thổ. - Đất dính các loại lẫn ít dăm sạn (dưới 5%), trạng thái dẻo mềm tới dẻo chảy. - Dùng xẻng hoặc cuốc bàn đào tương đối dễ dàng. - Đất trồng trọt có rễ cây lớn. - Đất dính chứa dưới 10% dăm sạn hoặc sỏi cuội. - Đất thuộc tầng văn hoá hoàng thổ, chứa đá vụn, gạch vụn, mảnh bê tông... dưới 10%. - Cát các loại khô ẩm lẫn dưới 10% cuội sỏi. - Trạng thái đất dẻo mềm tới dẻo cứng. - Đất rời trạng thái xốp. - Dùng xẻng và cuốc bàn đào được, dùng mai xắn được. - Đất dính chứa từ 10-30% mảnh dăm sạn hoặc sỏi cuội. - Đất thuộc tầng văn hoá hoàng thổ chứa từ 10 - 30% đá, gạch vụn, mảnh bê tông - Đất tàn tích các loại. - Cát lẫn cuội sỏi, hàm lượng cuội sỏi không quá 30%. - Đất dính có trạng thái thường dẻo cứng tới nửa cứng. - Đất rời ở trạng thái chặt vừa. - Cuốc bàn và cuốc chim to lưỡi đào được. - Đất dính lẫn 30- 50% dăm sạn hoặc cuội sỏi. Hàm lượng sét khá cao. Dẻo quánh. - Đất thuộc loại sản phẩm phong hoá hoàn toàn của các loại đá. Đất thuộc tầng văn hoá đã hoàng thổ và chứa gạch, đá vụn... từ 30 - 50%. - Đất dính ở trạng thái nửa cứng. - Đất rời ở trạng thái chặt. - Cuốc chim nhỏ lưỡi nặng 2,5kg đào được. Cuốc bàn cuốc chối tay. - Đất dính lẫn trên 50% dăm sạn. - Đất thuộc sản phẩm phong hoá mạnh của các đá. - Đất thuộc tầng văn hoá đã hoàng thổ có trên 50% đá, gạch vụn... - Cuội sỏi sạn rời rạc lẫn cát sét... - Đất dính ở trạng thái cứng. - Đất rời ở trạng thái rất chặt. - Cuốc chim đầu nhỏ lưỡi nặng 2,5kg hoặc xà beng mới đào được.
 
 %% trang 121 %%
 
@@ -3225,14 +3225,14 @@ Cấp đất đá I II III IV
 
 V VI
 
-Các đất đá đại diện cho mỗi cấp Than bùn và lớp đất trồng không có rễ cây, đất bở rời : Hoàng thổ, cát (không chảy). Á cát có cuội và đá dăm. Bùn ướt và đất bùn, á sét dạng hoàng thổ. Đất tảo cát, phần mềm. Than bùn và lớp đất trồng không có rễ cây hoặc một ít cuội và đá dăm nhỏ (dưới 3cm). Á sét và á sét có lẫn đến 20% tạp chất cuội và đá dăm nhỏ (dưới 30cm). Cát chặt, á sét chặt, đất hoàng thổ, mác nơ bở rời. Cát chảy không có áp lực, sét có độ chặt xít trung bình (dạng dai và dẻo). Đá phấn, điarômit, muối mỏ (halit). Các sản phẩm phong hoá của đá macma và biến chất đã bị các lanh hoá hoàn toàn, quặng sắt óc rơ. Á sét và cát lẫn đến 20% cuội và đá dăm (đến 3cm). Đất ướt, chặt xít, sạn, đất chảy có áp lực. Đất sét có nhiều lớp nhỏ đến 5cm. Cát kết gắn kết yếu bởi cát và macnơ, chắc xít, chứa macnơ thạch cao hoá chứa cát. Alôvrôlit chứa sét gắn kết yếu. Các gắn kết bằng xi măng sét vôi. Macnơ, đá vôi vỏ sò. Đá phấn chắc sét. Manhêtit. Thạch cao tinh thể vụn phong hoá. Thanh đá yếu, than nâu. Đá phiến tale huỷ hoại của tất cả các biến dạng quặng mangan, quặng sắt bị ôxy hoá bở rời. Bau xít dạng sét. Đá cuội: Gồm các cuội nhỏ,c ác đá trầm tích, bùn và than bùn. Alêvrôlit sét chắc xít. Các kết sét Macnơ chắc xít. Đá vôi không chắc và dôlômit: Manhêdit chắc xít và đá vôi có lỗ rỗng, tuf. Thạch cao kết tinh, anhydrit, muối kali. Than đá có độ cứng trung bình. Than nâu cứng. Cao lanh (nguyên sinh). Đá phiến sét, sét cát, alêvrôlit, sacpantinit (secpentin) bị phong hoá mạnh và bị talo hoá. Skacnơ không chắc thuộc thành phần clorit và amfibon mica, Apatit kết tinh. Đunit phong hoá mạnh pêridotit, kim-bec-lit bị phong hoá. Quặng mactit và các loại tương tự bị phong hoá mạnh. Quặng sắt màu dính nhớt, bau xít. Đá cuội, dăm. Cát kết xi măng gần kết là vôi và sắt, Alêvrôlit, acgilit rất chắc chắn, chứa nhiều cát, cuội kết, đá trầm tích với xi măng sét cát hoặc xi măng xốp khác. Đá vôi đôlômit chứa macnơ anhydrit rất chắc, than đế cứng antraxit, phốt pho rít kết hạch. Đá phiến sét mica, micaclorit-talac clorit, set clorit xemixit secpontin (secpontin), anbitophia phong hoá Kêratophia, tuf núi lửa bị xêrixit hoá, quặng mac tit và các loại tương tự không chắc. Dunit bị phong hoá. Kimbeclit dạng dăm sét. Anhydrit chặt xít bị vật liệu tù làm bẩn, sét chặt sít với các lớp đôlômit nhỏ và xiserit. Cuội kết trầm tích với xi măng vôi. Các kết pha cát vôi thạch anh. Alevrôlit chặt xít. Đá phiến sét, xerixit thạch anh, Mica Thạch anh, clorit-thạch anh, Xerixit-cloxitthạch anh, đá phiến lớp Anbitophia clorit hoá về phân phiến. Kêratophia, gabrô, acgilit silích hoá yếu. Đunit không bị phong hoá, Am I bolit. Pirôxennit tinh thể lớn. Các đá cácbonat, talo-apatit. Scacnơ can xít epi đốt. Pi rit rời. Sắt nâu xốp có dạng lỗ rỗng. Quặng hêmatit-mac xit tit, xiđêrit.
+Các đất đá đại diện cho mỗi cấp Than bùn và lớp đất trồng không có rễ cây, đất bở rời : Hoàng thổ, cát (không chảy). Á cát có cuội và đá dăm. Bùn ướt và đất bùn, á sét dạng hoàng thổ. Đất tảo cát, phần mềm. Than bùn và lớp đất trồng không có rễ cây hoặc một ít cuội và đá dăm nhỏ (dưới 3cm). Á sét và á sét có lẫn đến 20% tạp chất cuội và đá dăm nhỏ (dưới 30cm). Cát chặt, á sét chặt, đất hoàng thổ, mác nơ bở rời. Cát chảy không có áp lực, sét có độ chặt xít trung bình (dạng dai và dẻo). Đá phấn, điarômit, muối mỏ (halit). Các sản phẩm phong hoá của đá macma và biến chất đã bị các lanh hoá hoàn toàn, quặng sắt óc rơ. Á sét và cát lẫn đến 20% cuội và đá dăm (đến 3cm). Đất ướt, chặt xít, sạn, đất chảy có áp lực. Đất sét có nhiều lớp nhỏ đến 5cm. Cát kết gắn kết yếu bởi cát và macnơ, chắc xít, chứa macnơ thạch cao hoá chứa cát. Alôvrôlit chứa sét gắn kết yếu. Các gắn kết bằng xi măng sét vôi. Macnơ, đá vôi vỏ sò. Đá phấn chắc sét. Manhêtit. Thạch cao tinh thể vụn phong hoá. Thanh đá yếu, than nâu. Đá phiến tale huỷ hoại của tất cả các biến dạng quặng mangan, quặng sắt bị ôxy hoá bở rời. Bau xít dạng sét. Đá cuội: Gồm các cuội nhỏ,c ác đá trầm tích, bùn và than bùn. Alêvrôlit sét chắc xít. Các kết sét Macnơ chắc xít. Đá vôi không chắc và dôlômit: Manhêdit chắc xít và đá vôi có lỗ rỗng, tuf. Thạch cao kết tinh, anhydrit, muối kali. Than đá có độ cứng trung bình. Than nâu cứng. Cao lanh (nguyên sinh). Đá phiến sét, sét cát, alêvrôlit, sacpantinit (secpentin) bị phong hoá mạnh và bị talo hoá. Skacnơ không chắc thuộc thành phần clorit và amfibon mica, Apatit kết tinh. Đunit phong hoá mạnh pêridotit, kim-bec-lit bị phong hoá. Quặng mactit và các loại tương tự bị phong hoá mạnh. Quặng sắt màu dính nhớt, bau xít. Đá cuội, dăm. Cát kết xi măng gần kết là vôi và sắt, Alêvrôlit, acgilit rất chắc chắn, chứa nhiều cát, cuội kết, đá trầm tích với xi măng sét cát hoặc xi măng xốp khác. Đá vôi đôlômit chứa macnơ anhydrit rất chắc, than đế cứng antraxit, phốt pho rít kết hạch. Đá phiến sét mica, micaclorit-talac clorit, set clorit xemixit secpontin (secpontin), anbitophia phong hoá Kêratophia, tuf núi lửa bị xêrixit hoá, quặng mac tit và các loại tương tự không chắc. Dunit bị phong hoá. Kimbeclit dạng dăm sét. Anhydrit chặt xít bị vật liệu tù làm bẩn, sét chặt sít với các lớp đôlômit nhỏ và xiserit. Cuội kết trầm tích với xi măng vôi. Các kết pha cát vôi thạch anh. Alevrôlit chặt xít. Đá phiến sét, xerixit thạch anh, Mica Thạch anh, clorit-thạch anh, Xerixit-cloxitthạch anh, đá phiến lớp Anbitophia clorit hoá về phân phiến. Kêratophia, gabrô, acgilit silích hoá yếu. Đunit không bị phong hoá, Am I bolit. Pirôxennit tinh thể lớn. Các đá cácbonat, talo-apatit. Scacnơ can xít epi đốt. Pi rit rời. Sắt nâu xốp có dạng lỗ rỗng. Quặng hêmatit-mac xit tit, xiđêrit.
 
 %% trang 122 %%
 Cấp đất đá VII
 
 VIII IX X XI XII
 
-Các đất đá đại diện cho mỗi cấp Acgilit ailic hoá, cuội của đá macma và biến chất đá dăm không có tảng lăn. Cuội kết thuộc đá macma (50%) với xi măng sét cát. Cuội kết đá trầm tích với xi măng silic. Cát kết thạch anh. Đôlômit rất chắc xít. Cát kết penpat thạch hoá. Đá vôi. Cáclinaganmatolit. Phốt pho rít tấm. Đá phiến bộ Silic hoá yếu. Anphibon manhetit Hocnublen, hocnơblen-clorit anbi tofia phân phiến hoá. Kêratefia, pocfia pocfỉit, tuf diaoupocfia, pocfirit bị phong hoá tác động. Gromit hạt to và nhỏ bị phong hoá. Xêrixit cliorit, gabrô về các đá macma khác, pirô quặng kim beclit dạng bazan. Scacnơ augit-granat chứa can xít, thạch anh rỗng (nứt có hang, ocro), sát nên rỗng có hàng hoá, Gromit quặng sunphua, quặng amphiben - manhêtit. Acgilit chứa silic, cuội kết đá macma với xi măng vôi, đôlômit thạch anh hoá, đá vôi silic hoá và đôlômit fôtferit, dạng vỉa chắc xít. Đá phiến silic hoá. Clorit thạch anh, xêrixit thạch anh. Epiđôt clorit, thạch anh, mica Gơnai Anbitofia thạch anh, hạt trung bình và keratofia. Bazan phong hoá. Điabazpocffiorit. Andohit. Labra điêrit poridorit, Granit hạt nhỏ bị phong hoá. Xatit, gabrô, granito gơnai bị phong hoá. Prematit. Các đá tuốc malib thạch anh. Các đá cacbonat thạch anh và birit thạch anh. Sắt nâu có lỗ rỗng. Quặng hyđrô hamitit chắc xít, quắcsit hematit, manhêtit, pỉit chắc xít, bau xít (đia spe). Bazan không bị phong hoá. Cuội kết đá macma với xi măng xilic, vôi, đá vôi scacnơ. Cát kết silic đá vôi, đôlômit chứa silic, phốt pho rít vỉa silic hoá, đá phiến chứa Silic, Quắc xít manhêtit và hệ matit dạng dài mỏng Manhêtit mactit chắc xít, đá sừng amfibon manhêtit và xerixit hoá. Anbitofia và kêratofbi, trachit pocfia thạch anh hoá. Điabat tinh thể nhỏ ruf silic hoá, đá sừng hoá, lipôtit bị phong hoá, micrô grano điorit hạt lớn và trung bình granitô gnai, grano điorit xêrixit-gabrônplit-pocmatit. Bêrêzit Scacnơ tinh thể nhỏ thành phần augit Epidot, granat, đatomit granat-hêdenbargit scacnơ hạt lớn, granat, amfibolit thạch anh hoá, parit. Các đá tuốc bin thạch anh không bị phong hoá. Sét nâu chắc xít. Thạch anh với số lượng pirit lớn. Brarit chắc xít. Các trậm tích cuội đá tảng macma và bị biến chất các kết thạch anh chắc xít Japilit bị phong hoá. Các đá silio, fotfat. Quắc xít hạt không đầu. Đá sừng với tán khoáng vật sunfua. Aubitofia thạch anh va kêratofia. Liparit. Granit, micro granit pecmatit chắc xít chứa thạch anh. Scacnơ hạt nhỏ granat Đatolit-granat. Quặng manhêtit và mactit chắc xít với các lớp nhỏ đá sừng. Sác nêu silic hoá. Thạch anh mạch, peclirit bị thạch anh hoá mạnh và đá sừng hoá. Anbitofia hạt mịn và bị sừng hoá. Japitlit không bị phong hoá. Đá phiến dạng ngọc bích chứa silic-quắc xít đá sừng chứa sắt rất cứng. Thạch anh chắc xít. Các đá cơrinđôn. Jatpi lit, mactit - hêmatit và manhêtit - homanit. Jetpilit dạng khối đặc xít hoàn toàn không bị phong hoá, đá lửa, ngọc bích, đá sừng, quắc xít các đá egirin và côrin đơn.
+Các đất đá đại diện cho mỗi cấp Acgilit ailic hoá, cuội của đá macma và biến chất đá dăm không có tảng lăn. Cuội kết thuộc đá macma (50%) với xi măng sét cát. Cuội kết đá trầm tích với xi măng silic. Cát kết thạch anh. Đôlômit rất chắc xít. Cát kết penpat thạch hoá. Đá vôi. Cáclinaganmatolit. Phốt pho rít tấm. Đá phiến bộ Silic hoá yếu. Anphibon manhetit Hocnublen, hocnơblen-clorit anbi tofia phân phiến hoá. Kêratefia, pocfia pocfỉit, tuf diaoupocfia, pocfirit bị phong hoá tác động. Gromit hạt to và nhỏ bị phong hoá. Xêrixit cliorit, gabrô về các đá macma khác, pirô quặng kim beclit dạng bazan. Scacnơ augit-granat chứa can xít, thạch anh rỗng (nứt có hang, ocro), sát nên rỗng có hàng hoá, Gromit quặng sunphua, quặng amphiben - manhêtit. Acgilit chứa silic, cuội kết đá macma với xi măng vôi, đôlômit thạch anh hoá, đá vôi silic hoá và đôlômit fôtferit, dạng vỉa chắc xít. Đá phiến silic hoá. Clorit thạch anh, xêrixit thạch anh. Epiđôt clorit, thạch anh, mica Gơnai Anbitofia thạch anh, hạt trung bình và keratofia. Bazan phong hoá. Điabazpocffiorit. Andohit. Labra điêrit poridorit, Granit hạt nhỏ bị phong hoá. Xatit, gabrô, granito gơnai bị phong hoá. Prematit. Các đá tuốc malib thạch anh. Các đá cacbonat thạch anh và birit thạch anh. Sắt nâu có lỗ rỗng. Quặng hyđrô hamitit chắc xít, quắcsit hematit, manhêtit, pỉit chắc xít, bau xít (đia spe). Bazan không bị phong hoá. Cuội kết đá macma với xi măng xilic, vôi, đá vôi scacnơ. Cát kết silic đá vôi, đôlômit chứa silic, phốt pho rít vỉa silic hoá, đá phiến chứa Silic, Quắc xít manhêtit và hệ matit dạng dài mỏng Manhêtit mactit chắc xít, đá sừng amfibon manhêtit và xerixit hoá. Anbitofia và kêratofbi, trachit pocfia thạch anh hoá. Điabat tinh thể nhỏ ruf silic hoá, đá sừng hoá, lipôtit bị phong hoá, micrô grano điorit hạt lớn và trung bình granitô gnai, grano điorit xêrixit-gabrônplit-pocmatit. Bêrêzit Scacnơ tinh thể nhỏ thành phần augit Epidot, granat, đatomit granat-hêdenbargit scacnơ hạt lớn, granat, amfibolit thạch anh hoá, parit. Các đá tuốc bin thạch anh không bị phong hoá. Sét nâu chắc xít. Thạch anh với số lượng pirit lớn. Brarit chắc xít. Các trậm tích cuội đá tảng macma và bị biến chất các kết thạch anh chắc xít Japilit bị phong hoá. Các đá silio, fotfat. Quắc xít hạt không đầu. Đá sừng với tán khoáng vật sunfua. Aubitofia thạch anh va kêratofia. Liparit. Granit, micro granit pecmatit chắc xít chứa thạch anh. Scacnơ hạt nhỏ granat Đatolit-granat. Quặng manhêtit và mactit chắc xít với các lớp nhỏ đá sừng. Sác nêu silic hoá. Thạch anh mạch, peclirit bị thạch anh hoá mạnh và đá sừng hoá. Anbitofia hạt mịn và bị sừng hoá. Japitlit không bị phong hoá. Đá phiến dạng ngọc bích chứa silic-quắc xít đá sừng chứa sắt rất cứng. Thạch anh chắc xít. Các đá cơrinđôn. Jatpi lit, mactit - hêmatit và manhêtit - homanit. Jetpilit dạng khối đặc xít hoàn toàn không bị phong hoá, đá lửa, ngọc bích, đá sừng, quắc xít các đá egirin và côrin đơn.
 
 %% trang 123 %%
 
@@ -3244,7 +3244,7 @@ III IV
 
 Những địa hình tiêu biểu cho mỗi cấp
 
-- Vùng địa hình bằng phẳng, thung lũng rộng hoặc đồng bằng. - Đồi trọc hoặc cây thưa lẫn cỏ tranh, sườn dốc không quá 10 độ. - Ao hồ, mương, suối, ruộng nước chiếm không quá 20% diện tích khu vực khảo sát. - Vùng công tác khá bằng phẳng, đồi thấp, dốc thoải (sườn dốc không quá 20 độ) hoặc một phần là bãi cát hoặc đầm lầy. - Rừng thưa, ít cây to, giang nứa. Vùng ruộng nước canh tác, ít nước, chiếm không quá 30% diện tích khu vực khảo sát. - Khu vực có thôn xóm, nhà cửa, vườn cây, ao hồ chiếm đến 20% diện tích khu vực khảo sát. - Khu vực ít công trình, hầm mỏ, công trường (khoảng 20%) chiều dài các tuyến khảo sát nằm trong khu vực đã xây dựng. - Vùng địa hình ít bị cắt bởi mạng lưới khe suối. Đồi núi gồ ghề, sườn dốc không quá 30%. - Vùng trũng có nhiều mương máng hoặc vùng đầm lầy, rừng rậm, cây leo, giang nứa chiếm 50% diện tích khảo sát. - Khu vực công trường, mỏ khai thác lộ thiên. Thành phố có nhiều nhà cửa, công trình (khoảng 50% chiều dài các tuyến thăm dò nằm trong khu vực đã xây dựng). - Vùng địa hình phức tạp, vận chuyển máy móc, thiết bị khó khăn. - Vùng bị phân cắt mạnh, đồi núi dốc cao, sườn dốc lớn hơn 30 độ, khe suối sâu, hiểm trở. - Rừng rậm nhiều cây leo chằng chịt hoặc đầm lầy, đồng trũng, ao hồ nhiều chiếm hơn 70% diện tích khảo sát. - Các tuyến khảo sát thường xuyên cắt qua suối hoặc tất cả các tuyến thăm dò đều đi qua khu vực đã xây dựng.
+- Vùng địa hình bằng phẳng, thung lũng rộng hoặc đồng bằng. - Đồi trọc hoặc cây thưa lẫn cỏ tranh, sườn dốc không quá 10 độ. - Ao hồ, mương, suối, ruộng nước chiếm không quá 20% diện tích khu vực khảo sát. - Vùng công tác khá bằng phẳng, đồi thấp, dốc thoải (sườn dốc không quá 20 độ) hoặc một phần là bãi cát hoặc đầm lầy. - Rừng thưa, ít cây to, giang nứa. Vùng ruộng nước canh tác, ít nước, chiếm không quá 30% diện tích khu vực khảo sát. - Khu vực có thôn xóm, nhà cửa, vườn cây, ao hồ chiếm đến 20% diện tích khu vực khảo sát. - Khu vực ít công trình, hầm mỏ, công trường (khoảng 20%) chiều dài các tuyến khảo sát nằm trong khu vực đã xây dựng. - Vùng địa hình ít bị cắt bởi mạng lưới khe suối. Đồi núi gồ ghề, sườn dốc không quá 30%. - Vùng trũng có nhiều mương máng hoặc vùng đầm lầy, rừng rậm, cây leo, giang nứa chiếm 50% diện tích khảo sát. - Khu vực công trường, mỏ khai thác lộ thiên. Thành phố có nhiều nhà cửa, công trình (khoảng 50% chiều dài các tuyến thăm dò nằm trong khu vực đã xây dựng). - Vùng địa hình phức tạp, vận chuyển máy móc, thiết bị khó khăn. - Vùng bị phân cắt mạnh, đồi núi dốc cao, sườn dốc lớn hơn 30 độ, khe suối sâu, hiểm trở. - Rừng rậm nhiều cây leo chằng chịt hoặc đầm lầy, đồng trũng, ao hồ nhiều chiếm hơn 70% diện tích khảo sát. - Các tuyến khảo sát thường xuyên cắt qua suối hoặc tất cả các tuyến thăm dò đều đi qua khu vực đã xây dựng.
 
 %% trang 124 %%
 
@@ -3256,13 +3256,13 @@ III IV V
 
 Đặc tính
 
-- Đất trồng trọt không có rễ cây lớn. - Đất dính chứa hữu cơ. Đất than bùn. Đất dạng hoàng thổ. Khi nắm chặt, nước và cả đất phòi qua kẽ các ngón tay. - Đất dính thường ở trạng thái dẻo mềm tới dẻo chảy. - Đất rời ở trạng thái rất xốp. - Đất trồng trọt có rễ cây, gốc cây lớn. - Đất dính chứa dưới 10% dăm sạn hoặc cuội sỏi. - Đất thuộc tầng văn hoá chưa hoàng thổ, chứa đá vụn, gạch vụn, mảnh bê tông... dưới 10%. - Cát từ các loại (từ thô tới mịn) bão hoà nước và cát chảy có lẫn tới 10% hạt cuội sỏi. - Đất rất dễ nhào nặn bằng tay. - Trạng thái đất dính thường dẻo cứng dẻo mềm. - Đất rời ở trạng thái xốp. - Đất dính chứa từ 10-30% dăm sạn hoặc sỏi. - Đất thuộc tầng văn hoá đã hoàng thổ, chứa từ 10-30% đá vụn, gạch vụn, mảnh bê tông... - Cát lẫn cuội sỏi với hàm lượng cuội sỏi 10-30%. - Cát các loại chứa nước có áp lực. Quá trình khoan thường dễ bị sập vách hoặc bị bồi lấp hố. - Đất dính dùng ngón tay có thể ấn lõm hoặc nặn được mẫu đất theo ý muốn. - Đất dính thường ở trạng thái nửa cứng tới dẻo cứng. Đất rời ở trạng thái chặt vừa. - Đất dính lẫn 30-50% dăm sạn hoặc cuội sỏi. - Đất thuộc tầng văn hoá đã hoàng thổ và chứa từ 30- 50% đá vụn, gạch vụn... - Đất không thể nặn hoặc ấn lõm được bằng các ngón tay bình thường. - Đất dính thường ở trạng thái cứng tới nửa cứng. - Đất rời ở trạng thái chặt. - Đất dính chứa trên 50% dăm sạn hoặc cuội sỏi. - Đất Laterit kết thể non (đá ong mềm). - Đất thuộc tầng văn hoá đã hoàng thổ có trên 50% đá vụn, gạch vụn... - Sản phẩm phong hoá hoàn toàn của các đá. - Cuội sỏi lẫn cát với hàm lượng cuội sỏi trên 50%. - Đất không thể ẩn lõm bằng ngón tay cái. - Đất dính ở trạng thái cứng. - Đất rời ở trạng thái rất chặt.
+- Đất trồng trọt không có rễ cây lớn. - Đất dính chứa hữu cơ. Đất than bùn. Đất dạng hoàng thổ. Khi nắm chặt, nước và cả đất phòi qua kẽ các ngón tay. - Đất dính thường ở trạng thái dẻo mềm tới dẻo chảy. - Đất rời ở trạng thái rất xốp. - Đất trồng trọt có rễ cây, gốc cây lớn. - Đất dính chứa dưới 10% dăm sạn hoặc cuội sỏi. - Đất thuộc tầng văn hoá chưa hoàng thổ, chứa đá vụn, gạch vụn, mảnh bê tông... dưới 10%. - Cát từ các loại (từ thô tới mịn) bão hoà nước và cát chảy có lẫn tới 10% hạt cuội sỏi. - Đất rất dễ nhào nặn bằng tay. - Trạng thái đất dính thường dẻo cứng dẻo mềm. - Đất rời ở trạng thái xốp. - Đất dính chứa từ 10-30% dăm sạn hoặc sỏi. - Đất thuộc tầng văn hoá đã hoàng thổ, chứa từ 10-30% đá vụn, gạch vụn, mảnh bê tông... - Cát lẫn cuội sỏi với hàm lượng cuội sỏi 10-30%. - Cát các loại chứa nước có áp lực. Quá trình khoan thường dễ bị sập vách hoặc bị bồi lấp hố. - Đất dính dùng ngón tay có thể ấn lõm hoặc nặn được mẫu đất theo ý muốn. - Đất dính thường ở trạng thái nửa cứng tới dẻo cứng. Đất rời ở trạng thái chặt vừa. - Đất dính lẫn 30-50% dăm sạn hoặc cuội sỏi. - Đất thuộc tầng văn hoá đã hoàng thổ và chứa từ 30- 50% đá vụn, gạch vụn... - Đất không thể nặn hoặc ấn lõm được bằng các ngón tay bình thường. - Đất dính thường ở trạng thái cứng tới nửa cứng. - Đất rời ở trạng thái chặt. - Đất dính chứa trên 50% dăm sạn hoặc cuội sỏi. - Đất Laterit kết thể non (đá ong mềm). - Đất thuộc tầng văn hoá đã hoàng thổ có trên 50% đá vụn, gạch vụn... - Sản phẩm phong hoá hoàn toàn của các đá. - Cuội sỏi lẫn cát với hàm lượng cuội sỏi trên 50%. - Đất không thể ẩn lõm bằng ngón tay cái. - Đất dính ở trạng thái cứng. - Đất rời ở trạng thái rất chặt.
 
 %% trang 125 %%
 
 ## Phụ lục 5 – BẢNG PHÂN CẤP ĐẤT ĐÁ CHO CÔNG TÁC KHOAN XOAY BƠM RỬA BẰNG ỐNG MẪU
 
-- Than bùn, đất trồng trọt không có rễ cây to. Cát hạt nhỏ lẫn bụi sét và rất ít cuội sỏi (dưới 5%). - Đất bở rời dạng hoàng thổ, ngón tay ấn nhẹ đất dễ bị lõm hoặc dễ nặn thành khuôn. - Than bùn và lớp đất trồng trọt lẫn gốc cây hoặc rễ cây to hoặc lẫn ít cuội sỏi nhỏ. - Đất thuộc tầng văn hoá lẫn gạch vụn, mảnh bê tông, đá dăm... (dưới 30%). - Các loại đất khác lẫn dưới 20% cuội sỏi, đá dăm. - Cát chảy không áp. - Đá phấn mềm bở. Cát bột sét kết phong hoá hoàn toàn. - Đất dính khó ấn lõm và nặn được bằng ngón tay cái. - Đất sét và cát có chứa trên 20% dăm sạn, cuội nhỏ. - Đá thuộc tầng văn hoá lẫn nhiều gạch vụn, mảnh bê tông, đá ... (trên 30%). - Cát chảy có áp lực. Cát gắn kết yếu bằng xi măng sét hoặc vôi. - Đá vôi vỏ sò, than đá mềm bở, than nâu, Bocxit, quặng sắt bị ô xy hoá bở rời. Đá Macnơ. - Các sản phẩm phong hoá hoàn toàn của các đá. - Đẽo gọt và rạch được bằng móng tay cái. Bóp vỡ hoặc bẻ gãy bằng tay khó khăn. - Đá phiến sét, phiến than, phiến Xeritxit. - Cát kết, Dunit, Feridolit, Secpantinit... bị phong hoá mạnh tới vừa. Đá Macnơ chặt, than đá có độ cứng trung bình. Tup, bột kết bị phong hoá vừa. - Có thể bẻ nõn đá bằng tay thành từng mảnh. Tạo được vết lõm sâu tới 5mm trên mặt đá bằng mũi nhọn của búa địa chất. - Đá phiến sét Clorit, Phylit, cát kết với xi măng là vôi, oxit sắt, đá vôi và Đolomit không thuần. Than Antraxit, Porphiarit, Secpantinit, Dunit, Keratophia phong hoá vừa. Tup núi lửa bị Kericit hoá. - Mẫu nõn khoan gọt, bẻ khó, rạch được dễ dàng bằng dao, tạo được điểm lõm sâu bằng 1 nhát búa địa chất đập mạnh.
+- Than bùn, đất trồng trọt không có rễ cây to. Cát hạt nhỏ lẫn bụi sét và rất ít cuội sỏi (dưới 5%). - Đất bở rời dạng hoàng thổ, ngón tay ấn nhẹ đất dễ bị lõm hoặc dễ nặn thành khuôn. - Than bùn và lớp đất trồng trọt lẫn gốc cây hoặc rễ cây to hoặc lẫn ít cuội sỏi nhỏ. - Đất thuộc tầng văn hoá lẫn gạch vụn, mảnh bê tông, đá dăm... (dưới 30%). - Các loại đất khác lẫn dưới 20% cuội sỏi, đá dăm. - Cát chảy không áp. - Đá phấn mềm bở. Cát bột sét kết phong hoá hoàn toàn. - Đất dính khó ấn lõm và nặn được bằng ngón tay cái. - Đất sét và cát có chứa trên 20% dăm sạn, cuội nhỏ. - Đá thuộc tầng văn hoá lẫn nhiều gạch vụn, mảnh bê tông, đá ... (trên 30%). - Cát chảy có áp lực. Cát gắn kết yếu bằng xi măng sét hoặc vôi. - Đá vôi vỏ sò, than đá mềm bở, than nâu, Bocxit, quặng sắt bị ô xy hoá bở rời. Đá Macnơ. - Các sản phẩm phong hoá hoàn toàn của các đá. - Đẽo gọt và rạch được bằng móng tay cái. Bóp vỡ hoặc bẻ gãy bằng tay khó khăn. - Đá phiến sét, phiến than, phiến Xeritxit. - Cát kết, Dunit, Feridolit, Secpantinit... bị phong hoá mạnh tới vừa. Đá Macnơ chặt, than đá có độ cứng trung bình. Tup, bột kết bị phong hoá vừa. - Có thể bẻ nõn đá bằng tay thành từng mảnh. Tạo được vết lõm sâu tới 5mm trên mặt đá bằng mũi nhọn của búa địa chất. - Đá phiến sét Clorit, Phylit, cát kết với xi măng là vôi, oxit sắt, đá vôi và Đolomit không thuần. Than Antraxit, Porphiarit, Secpantinit, Dunit, Keratophia phong hoá vừa. Tup núi lửa bị Kericit hoá. - Mẫu nõn khoan gọt, bẻ khó, rạch được dễ dàng bằng dao, tạo được điểm lõm sâu bằng 1 nhát búa địa chất đập mạnh.
 
 #### CK.41900 BẢN ĐỒ TỶ LỆ 1/500
 
@@ -3276,9 +3276,9 @@ III IV V
 
 %% trang 126 %%
 
-- Đá phiến Clorit thạch anh, đá phiến Xericit thạch anh. Sét kết bị silic hoá yếu. Anhydric chặt xít lẫn vật liệu túp. - Cuội kết với xi măng gắn kết là vôi. Đá vôi và Đolomit chặt xít. Đá Skanơ. Đunit phong hoá nhẹ đến tươi. - Mẫu nõn có thể gọt hoặc cạo được bằng dao con. Đầu nhọn búa địa chất tạo được vết lõm tương đối sâu. - Sét kết silic hoá, đá phiến giả sừng, đá giả sừng Clorit. Các loại đá Pocphiarit, Điabazơ, Túp bị phong hoá nhẹ. - Cuội kết chứa trên 50% cuội có thành phần là đá Macna, xi măng gắn kết là Silic và sét. - Cuội kết có thành phần là đá trầm tích với xi măng gắn kết là silic Điorit và Gabro hạt thô. - Mẫu nõn có thể bị rạch nhưng không thể gọt hoặc cạo được bằng dao con. Đầu nhọn của búa địa chất có thể tạo được vết lõm nông. - Cát kết thạch anh. Đá phiến Silic. Các loại đá Skanơ thạch anh Gơnat tinh thể lớn. Đá Granit hạt thô. - Cuội kết có thành phần là đá Macna, đá Nai, Granit, Pecmatit, Syenit, Gabro, Tuôcmalin thạch anh bị phong hoá nhẹ. - Chỉ cần một nhát búa đập mạnh mẫu đá bị vỡ. Đầu nhọn của búa địa chất đập mạnh chỉ làm xây xát mặt ngoài của mẫu nõn.
+- Đá phiến Clorit thạch anh, đá phiến Xericit thạch anh. Sét kết bị silic hoá yếu. Anhydric chặt xít lẫn vật liệu túp. - Cuội kết với xi măng gắn kết là vôi. Đá vôi và Đolomit chặt xít. Đá Skanơ. Đunit phong hoá nhẹ đến tươi. - Mẫu nõn có thể gọt hoặc cạo được bằng dao con. Đầu nhọn búa địa chất tạo được vết lõm tương đối sâu. - Sét kết silic hoá, đá phiến giả sừng, đá giả sừng Clorit. Các loại đá Pocphiarit, Điabazơ, Túp bị phong hoá nhẹ. - Cuội kết chứa trên 50% cuội có thành phần là đá Macna, xi măng gắn kết là Silic và sét. - Cuội kết có thành phần là đá trầm tích với xi măng gắn kết là silic Điorit và Gabro hạt thô. - Mẫu nõn có thể bị rạch nhưng không thể gọt hoặc cạo được bằng dao con. Đầu nhọn của búa địa chất có thể tạo được vết lõm nông. - Cát kết thạch anh. Đá phiến Silic. Các loại đá Skanơ thạch anh Gơnat tinh thể lớn. Đá Granit hạt thô. - Cuội kết có thành phần là đá Macna, đá Nai, Granit, Pecmatit, Syenit, Gabro, Tuôcmalin thạch anh bị phong hoá nhẹ. - Chỉ cần một nhát búa đập mạnh mẫu đá bị vỡ. Đầu nhọn của búa địa chất đập mạnh chỉ làm xây xát mặt ngoài của mẫu nõn.
 
-- Syenit, Granit hạt thô- nhỏ. Đá vôi hàm lượng silic cao. Cuội kết có thành phần là đá Macna. Đá Bazan. Các loại đá Nai-Granit. Nai Gabrô, Pocphia thạch anh, Pecmatit, Skanơ tinh thể nhỏ. Các Tup silic. Barit chặt xít. - Búa đập mạnh một vài lần mẫu nõn mới bị vỡ. Đầu nhọn búa địa chất đập nhiều lần tại một điểm tạo được vết lõm nông trên mặt đá. - Đá Skanơ grơnat. Các đá Granit hạt nhỏ, đá Granơdiorit. Liparit. Đá Skanơ silic, mạch thạch anh. Cuội kết núi lửa có thành phần Macna. Cát kết thạch anh rắn chắc, đá sừng. - Búa đập mạnh nhiều lần mẫu nõn mới bị vỡ. - Đá Quắczit, Đá sừng cứng chắc, chứa ít sắt. Đá Anbitophia hạt mịn bị sừng hoá. Đá ngọc (Ngọc bích...). Các loại quặng chứa sắt. - Búa đập mạnh một nhát chỉ làm sứt mẫu đá. - Đá Quắczit các loại. - Đá Côranhđông. - Búa đập mạnh nhiều lần mới làm sứt được mẫu đá.
+- Syenit, Granit hạt thô- nhỏ. Đá vôi hàm lượng silic cao. Cuội kết có thành phần là đá Macna. Đá Bazan. Các loại đá Nai-Granit. Nai Gabrô, Pocphia thạch anh, Pecmatit, Skanơ tinh thể nhỏ. Các Tup silic. Barit chặt xít. - Búa đập mạnh một vài lần mẫu nõn mới bị vỡ. Đầu nhọn búa địa chất đập nhiều lần tại một điểm tạo được vết lõm nông trên mặt đá. - Đá Skanơ grơnat. Các đá Granit hạt nhỏ, đá Granơdiorit. Liparit. Đá Skanơ silic, mạch thạch anh. Cuội kết núi lửa có thành phần Macna. Cát kết thạch anh rắn chắc, đá sừng. - Búa đập mạnh nhiều lần mẫu nõn mới bị vỡ. - Đá Quắczit, Đá sừng cứng chắc, chứa ít sắt. Đá Anbitophia hạt mịn bị sừng hoá. Đá ngọc (Ngọc bích...). Các loại quặng chứa sắt. - Búa đập mạnh một nhát chỉ làm sứt mẫu đá. - Đá Quắczit các loại. - Đá Côranhđông. - Búa đập mạnh nhiều lần mới làm sứt được mẫu đá.
 
 #### CK.41900 BẢN ĐỒ TỶ LỆ 1/500
 
@@ -3302,7 +3302,7 @@ Các đất đá đại diện cho mỗi cấp
 
 I II III IV-V
 
-Đất lấp, đất trồng trọt cát pha lẫn dăm sạn rời rạc . Đất lấp và đất phân tích lẫn dăm cuội rời rạc (hàm lượng đến 30%, kích thước đến 5cm). Sét, sét pha, cát pha từ dẻo mềm đến dẻo cứng ít dính bết vào mũi khoan, đất lẫn gạch vỡ, bê tông vụn. Sét và sét pha dẻo mềm đến dẻo cứng hay dính bết vào mũi khoan. Đất lấp lẫn gạch vỡ, bê tông vụn kích thước đến 10cm.
+Đất lấp, đất trồng trọt cát pha lẫn dăm sạn rời rạc . Đất lấp và đất phân tích lẫn dăm cuội rời rạc (hàm lượng đến 30%, kích thước đến 5cm). Sét, sét pha, cát pha từ dẻo mềm đến dẻo cứng ít dính bết vào mũi khoan, đất lẫn gạch vỡ, bê tông vụn. Sét và sét pha dẻo mềm đến dẻo cứng hay dính bết vào mũi khoan. Đất lấp lẫn gạch vỡ, bê tông vụn kích thước đến 10cm.
 
 %% trang 128 %%
 
@@ -3314,7 +3314,7 @@ Cấp địa hình I II III IV V VI
 
 - Vùng đồng bằng địa hình đơn giản, dân cư thưa thớt, hướng ngắm không bị vướng. - Vùng trung du, đồi thấp sườn rất thoải và độ cao thấp dưới 20m chủ yếu là đồi trọc, không ảnh hưởng đến hướng ngắm.
 
-- Vùng đồng bằng địa hình tương đối đơn giản, ít dân cư, hướng ngắm bị vướng ít, dễ chặt phát. - Vùng đồi dân cư thưa, độ cao từ 20 - 30m chủ yếu là đồi trọc ít cỏ cây nhưng khối lượng chặt phát ít, dân cư thưa. - Vùng đồng bằng dân cư đông, địa hình bị chia cắt nhiều bởi kênh rạch sông suối, hướng ngắm khó thông suốt, phải chặt phát. Vùng trung du đồi núi cao từ 30m- 50m, trên đỉnh có bụi hoặc lùm cây, mật độ dân cư vừa phải, hướng ngắm khó thông suốt phải phát dọn. - Vùng ruộng sình lầy hoặc bãi thuỷ triều cỏ sú vẹt mọc thấp xen lẫn có đồi núi, làng mạc, đi lại khó khăn, hướng ngắm không thông suốt. - Khu vực thị trấn, thị xã địa hình phức tạp, hướng ngắm khó thông suốt. - Vùng bãi thuỷ triều lầy lội, thụt sâu, sú vẹt mọc cao hơn tầm ngắm, đi lại khó khăn, phải chặt phá nhiều. - Vùng đồi núi cao từ 50 - 100m, hướng ngắm không thông suốt, phải chặt phát địa hình bị phân cắt xen lẫn có rừng cây công nghiệp, cây đặc sản, việc chặt phát thông hướng bị hạn chế. - Vùng Tây Nguyên nhiều cây trồng, cây công nghiệp như cà phê, cao su... Rừng cây khộp, địa hình chia cắt trung bình, mật độ sông suối trung bình. - Khu vực nhiều nhà cao tầng, ống khói, cột điện, cây cao ảnh hưởng đến độ thông suốt của hướng ngắm. - Vùng rừng núi cao trên 100m địa hình phân cắt nhiều, cây cối rậm rạp, hướng ngắm không thông suốt, đi lại khó khăn. - Vùng Tây Nguyên rừng khộp dày, chia cắt nhiều, vùng giáp biên có rừng khộp. - Vùng rừng núi hoang vu rậm rạp, nhiều thú dữ, muỗi, vắt, rắn độc, hướng ngắm rất khó thông suốt, khối lượng chặt phá rất lớn, đi lại rất khó khăn. - Vùng núi cao từ 100m đến 300m, hiểm trở, vách đứng, khó leo trèo, đi lại. - Vùng hải đảo đất liền, đồi núi cây cối rậm rạp, địa hình phức tạp. - Vùng đặc biệt, vùng biên giới xa xôi, hẻo lánh, các hải đảo xa đất liền, cây cối rậm rạp đi lại khó khăn, vùng có nhiều bom mìn chưa được rà phá.
+- Vùng đồng bằng địa hình tương đối đơn giản, ít dân cư, hướng ngắm bị vướng ít, dễ chặt phát. - Vùng đồi dân cư thưa, độ cao từ 20 - 30m chủ yếu là đồi trọc ít cỏ cây nhưng khối lượng chặt phát ít, dân cư thưa. - Vùng đồng bằng dân cư đông, địa hình bị chia cắt nhiều bởi kênh rạch sông suối, hướng ngắm khó thông suốt, phải chặt phát. Vùng trung du đồi núi cao từ 30m- 50m, trên đỉnh có bụi hoặc lùm cây, mật độ dân cư vừa phải, hướng ngắm khó thông suốt phải phát dọn. - Vùng ruộng sình lầy hoặc bãi thuỷ triều cỏ sú vẹt mọc thấp xen lẫn có đồi núi, làng mạc, đi lại khó khăn, hướng ngắm không thông suốt. - Khu vực thị trấn, thị xã địa hình phức tạp, hướng ngắm khó thông suốt. - Vùng bãi thuỷ triều lầy lội, thụt sâu, sú vẹt mọc cao hơn tầm ngắm, đi lại khó khăn, phải chặt phá nhiều. - Vùng đồi núi cao từ 50 - 100m, hướng ngắm không thông suốt, phải chặt phát địa hình bị phân cắt xen lẫn có rừng cây công nghiệp, cây đặc sản, việc chặt phát thông hướng bị hạn chế. - Vùng Tây Nguyên nhiều cây trồng, cây công nghiệp như cà phê, cao su... Rừng cây khộp, địa hình chia cắt trung bình, mật độ sông suối trung bình. - Khu vực nhiều nhà cao tầng, ống khói, cột điện, cây cao ảnh hưởng đến độ thông suốt của hướng ngắm. - Vùng rừng núi cao trên 100m địa hình phân cắt nhiều, cây cối rậm rạp, hướng ngắm không thông suốt, đi lại khó khăn. - Vùng Tây Nguyên rừng khộp dày, chia cắt nhiều, vùng giáp biên có rừng khộp. - Vùng rừng núi hoang vu rậm rạp, nhiều thú dữ, muỗi, vắt, rắn độc, hướng ngắm rất khó thông suốt, khối lượng chặt phá rất lớn, đi lại rất khó khăn. - Vùng núi cao từ 100m đến 300m, hiểm trở, vách đứng, khó leo trèo, đi lại. - Vùng hải đảo đất liền, đồi núi cây cối rậm rạp, địa hình phức tạp. - Vùng đặc biệt, vùng biên giới xa xôi, hẻo lánh, các hải đảo xa đất liền, cây cối rậm rạp đi lại khó khăn, vùng có nhiều bom mìn chưa được rà phá.
 
 %% trang 129 %%
 
@@ -3324,15 +3324,15 @@ Cấp địa hình I II III IV V
 
 Đặc điểm địa hình
 
-- Tuyến đo đi qua vùng địa hình đơn giản, quang đãng, khô ráo, đi lại dễ dàng.
+- Tuyến đo đi qua vùng địa hình đơn giản, quang đãng, khô ráo, đi lại dễ dàng.
 
-- Tuyến đo đi qua vùng địa hình bằng phẳng, độ dốc không quá 1%. - Tuyến thuỷ chuẩn đo qua cánh đồng, ruộng có nước nhưng có thể đặt được máy và mia. - Tuyến thuỷ chuẩn chạy cắt qua các trục đường giao thông quang đãng, ít bị ảnh hưởng người và xe cộ trong khi đo ngắm.
+- Tuyến đo đi qua vùng địa hình bằng phẳng, độ dốc không quá 1%. - Tuyến thuỷ chuẩn đo qua cánh đồng, ruộng có nước nhưng có thể đặt được máy và mia. - Tuyến thuỷ chuẩn chạy cắt qua các trục đường giao thông quang đãng, ít bị ảnh hưởng người và xe cộ trong khi đo ngắm.
 
-- Tuyến thuỷ chuẩn đo trong khu dân cư, làng mạc, tầm nhìn bị vướng, phải chặt phát, xen lẫn có ruộng nước lầy lội, tuyến thuỷ chuẩn băng qua vùng đồi núi sườn thoải, độ dốc  5%, vùng trung du khá bằng phẳng địa hình ít lồi lõm, phân cắt ít.
+- Tuyến thuỷ chuẩn đo trong khu dân cư, làng mạc, tầm nhìn bị vướng, phải chặt phát, xen lẫn có ruộng nước lầy lội, tuyến thuỷ chuẩn băng qua vùng đồi núi sườn thoải, độ dốc  5%, vùng trung du khá bằng phẳng địa hình ít lồi lõm, phân cắt ít.
 
-- Tuyến thuỷ chuẩn đo trong khu vực có mật độ người và xe cộ qua lại lớn ảnh hưởng đến công việc đo đạc. - Tuyến thuỷ chuẩn qua rừng núi, địa hình khá phức tạp độ dốc  10%, nhiều cây cối, ảnh hưởng đến tầm nhìn, hoặc đo qua vùng nhiều sông ngòi lớn, kênh rạch.
+- Tuyến thuỷ chuẩn đo trong khu vực có mật độ người và xe cộ qua lại lớn ảnh hưởng đến công việc đo đạc. - Tuyến thuỷ chuẩn qua rừng núi, địa hình khá phức tạp độ dốc  10%, nhiều cây cối, ảnh hưởng đến tầm nhìn, hoặc đo qua vùng nhiều sông ngòi lớn, kênh rạch.
 
-- Tuyến thuỷ chuẩn đo qua vùng sình lầy, bãi lầy ven biển sú vẹt, hoặc rừng đước mọc cao hơn máy, ảnh hưởng lớn đến tầm nhìn, phải chặt phát hoặc chỗ đặt máy bị lún, phải đóng cọc đệm chân máy. - Tuyến thuỷ chuẩn đi qua rừng núi cao, núi đá, rậm rạp, địa hình rất phức tạp khó khăn, độ dốc  20% đo đạc theo các triền sông lớn vùng thượng lưu. - Vùng Tây Nguyên rừng khộp dày, nhiều gai rậm, qua khu rừng nguyên sinh, giáp biên giới. - Vùng núi đá vôi hiểm trở, vách đứng. - Vùng hải đảo núi đá lởm chởm. - Vùng rừng núi hoang vu rậm rạp, hướng ngắm rất khó thông suốt, đi lại rất khó khăn, phải chặt phát nhiều. - Vùng núi đá cao hơn 100m, vùng đá vôi hiểm trở, vách đứng, khó leo trèo, đi lại. -Vùng hải đảo, vùng biên giới xa xôi có nhiều cây, rừng nguyên sinh hẻo lánh.
+- Tuyến thuỷ chuẩn đo qua vùng sình lầy, bãi lầy ven biển sú vẹt, hoặc rừng đước mọc cao hơn máy, ảnh hưởng lớn đến tầm nhìn, phải chặt phát hoặc chỗ đặt máy bị lún, phải đóng cọc đệm chân máy. - Tuyến thuỷ chuẩn đi qua rừng núi cao, núi đá, rậm rạp, địa hình rất phức tạp khó khăn, độ dốc  20% đo đạc theo các triền sông lớn vùng thượng lưu. - Vùng Tây Nguyên rừng khộp dày, nhiều gai rậm, qua khu rừng nguyên sinh, giáp biên giới. - Vùng núi đá vôi hiểm trở, vách đứng. - Vùng hải đảo núi đá lởm chởm. - Vùng rừng núi hoang vu rậm rạp, hướng ngắm rất khó thông suốt, đi lại rất khó khăn, phải chặt phát nhiều. - Vùng núi đá cao hơn 100m, vùng đá vôi hiểm trở, vách đứng, khó leo trèo, đi lại. -Vùng hải đảo, vùng biên giới xa xôi có nhiều cây, rừng nguyên sinh hẻo lánh.
 
 %% trang 130 %%
 
@@ -3344,45 +3344,45 @@ Cấp địa hình I II
 
 - Vùng đồng bằng địa hình khô ráo, bằng phẳng, dân cư thưa thớt, không ảnh hưởng hướng ngắm.
 
-- Vùng đồng bằng, tuyến đo qua vùng trồng lúa nước, vùng ruộng bậc thang thuộc trung du hay cây màu cao 1m, vùng đồi trọc. - Vùng bằng phẳng Tây Nguyên có xen kẽ cây lau sậy, bụi gai có chiều cao < 1m.
+- Vùng đồng bằng, tuyến đo qua vùng trồng lúa nước, vùng ruộng bậc thang thuộc trung du hay cây màu cao 1m, vùng đồi trọc. - Vùng bằng phẳng Tây Nguyên có xen kẽ cây lau sậy, bụi gai có chiều cao < 1m.
 
-- Vùng đồng bằng, dân cư thưa, ít nhà cửa, ruộng nước ít lầy lội hoặc vùng bãi thuỷ
+- Vùng đồng bằng, dân cư thưa, ít nhà cửa, ruộng nước ít lầy lội hoặc vùng bãi thuỷ
 
-triều có sú vẹt mọc thấp, vùng trung du có địa hình ít phức tạp, đồi cao từ 30 - 50m,
+triều có sú vẹt mọc thấp, vùng trung du có địa hình ít phức tạp, đồi cao từ 30 - 50m,
 
 III
 
-hướng ngắm khó thông suốt, phải phát dọn.
+hướng ngắm khó thông suốt, phải phát dọn.
 
-- Vùng bằng phẳng Tây Nguyên có cây trồng thưa, xen kẽ có bản làng, rừng khộp
+- Vùng bằng phẳng Tây Nguyên có cây trồng thưa, xen kẽ có bản làng, rừng khộp
 
 thưa thớt.
 
-- Tuyến đo qua vùng có mật độ người và xe cộ qua lại lớn, vườn cây ăn quả không được chặt phát.
+- Tuyến đo qua vùng có mật độ người và xe cộ qua lại lớn, vườn cây ăn quả không được chặt phát.
 
-- Tuyến đo qua vùng bãi thuỷ triều lầy thụt, sú vẹt mọc cao hơn tầm ngắm, đi lại IV khó khăn phải chặt phát nhiều.
+- Tuyến đo qua vùng bãi thuỷ triều lầy thụt, sú vẹt mọc cao hơn tầm ngắm, đi lại IV khó khăn phải chặt phát nhiều.
 
-- Tuyến đo qua vùng đồi núi cao 50  100m, vùng trồng cây công nghiệp, cây ăn quả, hướng ngắm khó thông suốt, phải chặt phá nhiều.
+- Tuyến đo qua vùng đồi núi cao 50  100m, vùng trồng cây công nghiệp, cây ăn quả, hướng ngắm khó thông suốt, phải chặt phá nhiều.
 
-- Tuyến qua vùng Tây Nguyên, cây trồng dày đặc, không được phát, rừng khộp phủ kín 40% hoặc có nhiều bản làng phải đo gián tiếp.
+- Tuyến qua vùng Tây Nguyên, cây trồng dày đặc, không được phát, rừng khộp phủ kín 40% hoặc có nhiều bản làng phải đo gián tiếp.
 
-- Vùng rừng núi cao 100 150m, cây cối rậm rạp, đi lại khó khăn, hướng ngắm
+- Vùng rừng núi cao 100 150m, cây cối rậm rạp, đi lại khó khăn, hướng ngắm
 
 không thông suốt, phải chặt phá nhiều, từ tuyến đo men theo đồi núi dốc đứng, khu
 
 V
 
-có đường mòn, đi lại phải leo trèo, có nhiều cây con, gai góc, vướng tầm ngắm.
+có đường mòn, đi lại phải leo trèo, có nhiều cây con, gai góc, vướng tầm ngắm.
 
 - Vùng bằng phẳng Tây Nguyên rừng khộp dày đặc > 80% hoặc qua nhiều làng mạc, dày đặc cây trồng, cây công nghiệp cao, không được phát (cao su, cà phê...).
 
-- Vùng rừng núi cao trên 150m hoang vu, rậm rạp, có nhiều thú dữ, côn trùng độc hại, khối lượng chặt phá rất lớn, đi lại khó khăn.
+- Vùng rừng núi cao trên 150m hoang vu, rậm rạp, có nhiều thú dữ, côn trùng độc hại, khối lượng chặt phá rất lớn, đi lại khó khăn.
 
 VI
 
-- Vùng rừng núi giang, nứa phủ dày, cây cối gai góc rậm rạp, đi lại khó khăn.
+- Vùng rừng núi giang, nứa phủ dày, cây cối gai góc rậm rạp, đi lại khó khăn.
 
-- Vùng bằng phẳng Tây Nguyên, có rừng nguyên sinh, rừng khộp dày gần 100%, vùng giáp biên giới có rừng khộp > 80%
+- Vùng bằng phẳng Tây Nguyên, có rừng nguyên sinh, rừng khộp dày gần 100%, vùng giáp biên giới có rừng khộp > 80%
 
 %% trang 131 %%
 
@@ -3392,19 +3392,19 @@ Cấp địa hình
 
 Đặc điểm
 
-I - Sông rộng dưới 100m, lòng sông có nhiều đoạn thẳng, nước chảy chậm. - Hai bờ sông thấp, thoải đều, đi lại thuận tiện, không ảnh hưởng hướng ngắm.
+I - Sông rộng dưới 100m, lòng sông có nhiều đoạn thẳng, nước chảy chậm. - Hai bờ sông thấp, thoải đều, đi lại thuận tiện, không ảnh hưởng hướng ngắm.
 
-- Sông rộng từ 100m đến dưới 300m, có bãi nổi hoặc công trình thuỷ công, nước II chảy chậm hoặc chịu ảnh hưởng thuỷ triều.
+- Sông rộng từ 100m đến dưới 300m, có bãi nổi hoặc công trình thuỷ công, nước II chảy chậm hoặc chịu ảnh hưởng thuỷ triều.
 
-- Bờ sông thấp, thoải đều, cây thưa, có ao hồ và ruộng nước, hướng ngắm ít bị che khuất.
+- Bờ sông thấp, thoải đều, cây thưa, có ao hồ và ruộng nước, hướng ngắm ít bị che khuất.
 
-- Sông rộng từ 300m đến dưới 500m hoặc sông chịu ảnh hưởng của thuỷ triều, có nhiều bãi nổi và công trình thuỷ công, có sóng nhỏ. III - Hai bờ sông có đồi thấp, cây cối vướng tầm ngắm phải chặt phát. - Khi đo cấp I + II vào mùa lũ: Nước chảy mạnh, khó qua lại trên sông nước.
+- Sông rộng từ 300m đến dưới 500m hoặc sông chịu ảnh hưởng của thuỷ triều, có nhiều bãi nổi và công trình thuỷ công, có sóng nhỏ. III - Hai bờ sông có đồi thấp, cây cối vướng tầm ngắm phải chặt phát. - Khi đo cấp I + II vào mùa lũ: Nước chảy mạnh, khó qua lại trên sông nước.
 
-- Sông rộng từ 500m đến dưới 1000m. IV - Sông có nước chảy xiết (< 1,0m/s), có ghềnh thác, suối sâu.
+- Sông rộng từ 500m đến dưới 1000m. IV - Sông có nước chảy xiết (< 1,0m/s), có ghềnh thác, suối sâu.
 
-- Hai bờ sông có núi cao, cây cối rậm rạp, vướng tầm ngắm, phải chặt phát nhiều. - Khi đo địa hình cấp III vào mùa lũ: Nước chảy xiết.
+- Hai bờ sông có núi cao, cây cối rậm rạp, vướng tầm ngắm, phải chặt phát nhiều. - Khi đo địa hình cấp III vào mùa lũ: Nước chảy xiết.
 
-- Vùng sông rộng > 1000m, có sóng cao, gió mạnh hoặc vùng ven biển. V - Hai bờ là vùng dân cư hoặc khu công nghiệp hoặc vùng lầy thụt, mọc nhiều sú vẹt, vướng tầm ngắm, phải chặt phá nhiều. - Khi đo địa hình cấp IV vào mùa lũ: Nước chảy xiết.
+- Vùng sông rộng > 1000m, có sóng cao, gió mạnh hoặc vùng ven biển. V - Hai bờ là vùng dân cư hoặc khu công nghiệp hoặc vùng lầy thụt, mọc nhiều sú vẹt, vướng tầm ngắm, phải chặt phá nhiều. - Khi đo địa hình cấp IV vào mùa lũ: Nước chảy xiết.
 
 %% trang 132 %%
 
@@ -3418,7 +3418,7 @@ Loại khó khăn
 
 1
 
-mương ít, ao hồ rải rác). Hệ thống giao thông thưa thớt. Bình độ thưa, giãn cách
+mương ít, ao hồ rải rác). Hệ thống giao thông thưa thớt. Bình độ thưa, giãn cách
 
 trên 1mm. Thực phủ chủ yếu là lúa, màu tập trung từng khu vực. Ghi chú dễ vẽ
 
@@ -3440,13 +3440,13 @@ suối, thung lũng). Sông ngòi là loại tự nhiên, đường sá thưa (c
 
 3
 
-mòn). Đường bình độ không hoàn chỉnh, ngoằn nghèo, vụn vặt, cắt xẻ nhiều,
+mòn). Đường bình độ không hoàn chỉnh, ngoằn nghèo, vụn vặt, cắt xẻ nhiều,
 
-vách đứng, núi đá... bình độ dày, dãn cách dưới 0,3mm. Thực phủ đơn giản, chủ
+vách đứng, núi đá... bình độ dày, dãn cách dưới 0,3mm. Thực phủ đơn giản, chủ
 
 yếu là rừng già.
 
-- Vùng ven biển, cửa sông nhiều bãi sú, vẹt và lạch thủy triều. Vùng đồng bằng 4 dân cư tập trung, nhà cửa dày đặc. Vùng khu công nghiệp lớn. Hệ thống giao thông, thuỷ hệ dày, phức tạp. Các yếu tố nét quá dày. Ghi chú nhiều, trung bình có trên 35 ghi chú 1 dm2.
+- Vùng ven biển, cửa sông nhiều bãi sú, vẹt và lạch thủy triều. Vùng đồng bằng 4 dân cư tập trung, nhà cửa dày đặc. Vùng khu công nghiệp lớn. Hệ thống giao thông, thuỷ hệ dày, phức tạp. Các yếu tố nét quá dày. Ghi chú nhiều, trung bình có trên 35 ghi chú 1 dm2.
 
 %% trang 133 %%
 
@@ -3456,19 +3456,19 @@ Cấp địa hình
 
 Đặc điểm địa hình
 
-- Vùng đồng bằng chủ yếu ruộng mầu khô ráo, thưa dân cư, quang đãng, đi lại dễ I dàng, địa hình đơn giản.
+- Vùng đồng bằng chủ yếu ruộng mầu khô ráo, thưa dân cư, quang đãng, đi lại dễ I dàng, địa hình đơn giản.
 
 - Vùng bằng phẳng của thung lũng sông chảy qua vùng trung du đồi thấp dưới 20m, cây cỏ thấp dưới 0,5m đi lại dễ dàng.
 
 - Vùng đồng bằng ruộng màu xen lẫn ruộng lúa nước không lầy lội, làng mạc thưa,
 
-có đường giao thông, mương máng, cột điện chạy qua khu đo.
+có đường giao thông, mương máng, cột điện chạy qua khu đo.
 
 II
 
 - Vùng bằng phẳng chân đồi, vùng đồi thoải dưới 20m, cỏ cây mọc thấp, không
 
-vướng tầm ngắm, chân núi có ruộng cấy lúa, trồng màu, không lầy lội, đi lại thuận
+vướng tầm ngắm, chân núi có ruộng cấy lúa, trồng màu, không lầy lội, đi lại thuận
 
 tiện.
 
@@ -3478,23 +3478,23 @@ tiện.
 
 III
 
-- Vùng đồi sườn thoải, đồi cao dưới 30m, lác đác có bụi cây, lùm cây cao bằng
+- Vùng đồi sườn thoải, đồi cao dưới 30m, lác đác có bụi cây, lùm cây cao bằng
 
-máy, phải chặt phát, sườn đồi có ruộng trồng khoai, sắn, có bậc thang, địa hình ít
+máy, phải chặt phát, sườn đồi có ruộng trồng khoai, sắn, có bậc thang, địa hình ít
 
 phức tạp.
 
-- Vùng bằng phẳng Tây Nguyên, vùng có lau sậy, có vườn cây ăn quả, cây công nghiệp, độ chia cắt trung bình.
+- Vùng bằng phẳng Tây Nguyên, vùng có lau sậy, có vườn cây ăn quả, cây công nghiệp, độ chia cắt trung bình.
 
-- Vùng nhiều nhà cửa, vườn cây rậm rạp, có công trình nổi và ngầm, hệ thống giao thông thuỷ bộ, lưới điện cao, hạ thế, điện thoại phức tạp.
+- Vùng nhiều nhà cửa, vườn cây rậm rạp, có công trình nổi và ngầm, hệ thống giao thông thuỷ bộ, lưới điện cao, hạ thế, điện thoại phức tạp.
 
-- Vùng đồi núi cao dưới 50m xen lẫn có rừng thưa hoặc rừng cây công nghiệp cao IV su, cà phê, sơn, bạch đàn ... khi đo không được chặt phát hoặc hạn chế việc phát, địa hình tương đối phức tạp.
+- Vùng đồi núi cao dưới 50m xen lẫn có rừng thưa hoặc rừng cây công nghiệp cao IV su, cà phê, sơn, bạch đàn ... khi đo không được chặt phát hoặc hạn chế việc phát, địa hình tương đối phức tạp.
 
-- Vùng bằng phẳng Tây Nguyên có nhiều vườn cây ăn quả không chặt phá được, nhiều bản làng, có rừng khộp bao phủ không quá 50%.
+- Vùng bằng phẳng Tây Nguyên có nhiều vườn cây ăn quả không chặt phá được, nhiều bản làng, có rừng khộp bao phủ không quá 50%.
 
-- Vùng bãi thuỷ triều lầy lội, sú vẹt mọc cao hơn tầm ngắm phải chặt phát.
+- Vùng bãi thuỷ triều lầy lội, sú vẹt mọc cao hơn tầm ngắm phải chặt phát.
 
-- Vùng mật độ người và xe qua lại đông đúc, tấp nập, ảnh hưởng đến việc đo đạc, V có công trình kiến trúc nổi và ngầm, hệ thống đường cống rãnh phức tạp.
+- Vùng mật độ người và xe qua lại đông đúc, tấp nập, ảnh hưởng đến việc đo đạc, V có công trình kiến trúc nổi và ngầm, hệ thống đường cống rãnh phức tạp.
 
 - Vùng đồi núi cao dưới 100m, cây cối rậm rạp núi đá vôi tai mèo lởm chởm, nhiều vách đứng hay hang động phức tạp.
 
@@ -3504,7 +3504,7 @@ phức tạp.
 
 VI
 
-- Vùng biên giới hải đảo xa xôi, đi lại khó khăn, địa hình hết sức phức tạp.
+- Vùng biên giới hải đảo xa xôi, đi lại khó khăn, địa hình hết sức phức tạp.
 
 - Vùng núi đá vôi tai mèo lởm chởm, cheo leo nhiều thung lũng vực sâu, hang động, cây cối rậm rạp.
 
@@ -3516,49 +3516,49 @@ Cấp địa hình
 
 Đặc điểm địa hình
 
-- Sông rộng dưới 50m, nước yên tĩnh hoặc chảy rất chậm, lòng sông có nhiều đoạn I thẳng bằng, bờ sông thấp thoải đều. - Bờ hai bên có bãi hoa mầu, ruộng, nhà cửa thưa thớt, chiếm 10 - 15% diện tích, cây cối thấp, thưa (khi đo không phải phát)
+- Sông rộng dưới 50m, nước yên tĩnh hoặc chảy rất chậm, lòng sông có nhiều đoạn I thẳng bằng, bờ sông thấp thoải đều. - Bờ hai bên có bãi hoa mầu, ruộng, nhà cửa thưa thớt, chiếm 10 - 15% diện tích, cây cối thấp, thưa (khi đo không phải phát)
 
-- Sông rộng từ 50m đến dưới 100m, nước yên tĩnh hoặc chảy rất chậm, gợn sóng II có bãi nổi hoặc công trình thuỷ công, chịu ảnh hưởng của thuỷ triều. - Hai bờ sông thấp thoải đều, cây thưa, diện tích ao hồ ruộng nước, làng mạc chiếm từ < 30%.
+- Sông rộng từ 50m đến dưới 100m, nước yên tĩnh hoặc chảy rất chậm, gợn sóng II có bãi nổi hoặc công trình thuỷ công, chịu ảnh hưởng của thuỷ triều. - Hai bờ sông thấp thoải đều, cây thưa, diện tích ao hồ ruộng nước, làng mạc chiếm từ < 30%.
 
-- Sông rộng từ 100m đến dưới 300m hoặc sông chịu ảnh hưởng của thuỷ triều, có nhiều bãi nổi hoặc công trình thuỷ công, có sóng nhỏ.
+- Sông rộng từ 100m đến dưới 300m hoặc sông chịu ảnh hưởng của thuỷ triều, có nhiều bãi nổi hoặc công trình thuỷ công, có sóng nhỏ.
 
 III
 
-- Hai bờ sông có núi thấp, cây cối dày, diện tích ao, hồ, đầm lầy, làng mạc chiếm
+- Hai bờ sông có núi thấp, cây cối dày, diện tích ao, hồ, đầm lầy, làng mạc chiếm
 
 từ < 40%.
 
-- Khi đo địa hình cấp I + II vào mùa lũ. Nước chảy mạnh, khó qua lại trên sông
+- Khi đo địa hình cấp I + II vào mùa lũ. Nước chảy mạnh, khó qua lại trên sông
 
 nước.
 
-- Sông rộng từ 300m đến dưới 500m. Sóng gió trung bình. Sông có thác ghềnh, IV suối sâu, bờ dốc đứng, sóng cao, gió mạnh. Diện tích ao hồ đầm lầy, làng mạc chiếm trên 50%, có bến cảng lớn đang hoạt động.
+- Sông rộng từ 300m đến dưới 500m. Sóng gió trung bình. Sông có thác ghềnh, IV suối sâu, bờ dốc đứng, sóng cao, gió mạnh. Diện tích ao hồ đầm lầy, làng mạc chiếm trên 50%, có bến cảng lớn đang hoạt động.
 
 - Khi đo địa hình cấp III vào mùa lũ: Nước chảy xiết, thác ghềnh.
 
-- Sông rộng từ 500m đến dưới 1.000m, sóng cao, gió lớn hoặc ven biển.
+- Sông rộng từ 500m đến dưới 1.000m, sóng cao, gió lớn hoặc ven biển.
 
 V
 
-- Bờ sông có đồi núi, ao hồ đầm lầy đi lại khó khăn, cây cối che khuất có nhiều
+- Bờ sông có đồi núi, ao hồ đầm lầy đi lại khó khăn, cây cối che khuất có nhiều
 
 làng mạc, đầm hồ chiếm 70%.
 
-- Khi đo địa hình cấp IV vào mùa lũ: Nước chảy xiết, sóng cao.
+- Khi đo địa hình cấp IV vào mùa lũ: Nước chảy xiết, sóng cao.
 
-- Sông rộng > 1000m, sóng cao nước chảy xiết (< 2m/s). Dải biển cách bờ không VI quá 5 km, nếu có đảo chắn thì không quá 5km.
+- Sông rộng > 1000m, sóng cao nước chảy xiết (< 2m/s). Dải biển cách bờ không VI quá 5 km, nếu có đảo chắn thì không quá 5km.
 
 - Vùng biển quanh đảo, cách bờ đảo không quá 5 km.
 
-- Khi đo địa hình cấp V vào mùa lũ: Nước chảy xiết, sóng cao.
+- Khi đo địa hình cấp V vào mùa lũ: Nước chảy xiết, sóng cao.
 
 %% trang 135 %%
 
 ## Phụ lục 14 – BẢNG PHÂN CẤP ĐỊA CHẤT THEO YẾU TỐ ẢNH HƯỞNG CHO CÔNG TÁC ĐO VẼ BẢN ĐỒ ĐỊA CHẤT CÔNG TRÌNH
 
-- Sản trạng nằm ngang - Uốn nếp đứt gãy thể hiện - Uốn nếp phức tạp nhiều
+- Sản trạng nằm ngang - Uốn nếp đứt gãy thể hiện - Uốn nếp phức tạp nhiều
 
-- Địa tầng đã được nghiên cứu.
+- Địa tầng đã được nghiên cứu.
 
 - Đá mácma biến chất
 
@@ -3568,9 +3568,9 @@ làng mạc, đầm hồ chiếm 70%.
 
 - Nham thạch ổn định. tương đối không bền vững. được nghiên cứu.
 
-- Có thể gặp đá phún - Có đá macma nhưng phân - Nham thạch đổi nhiều
+- Có thể gặp đá phún - Có đá macma nhưng phân - Nham thạch đổi nhiều
 
-- Các dạng địa hình bào - Dạng địa hình xâm thực - Các dạng địa mạo khó
+- Các dạng địa hình bào - Dạng địa hình xâm thực - Các dạng địa mạo khó
 
 - Các hiện tượng địa - Hiện tượng địa chất vật lý - Các hiện tượng địa chất
 
@@ -3588,7 +3588,7 @@ làng mạc, đầm hồ chiếm 70%.
 
 - Đá gốc lộ nhiều cá - Đá gốc ít lộ chỉ gặp ở dạng - Đá gốc ít lộ hầu hết bị
 
-- Giao thông khó khăn.
+- Giao thông khó khăn.
 
 #### CK.41900 BẢN ĐỒ TỶ LỆ 1/500
 
@@ -3622,7 +3622,7 @@ Mã hiệu
 
 CA.10000 CA.11000 CA.11100 CA.11200 CA.12000 CA.12100 CA.12200 CA.12300 CA.21100 CB.11000 CB.11100 CB.11200 CB.11300 CB.21000 CB.21100 CB.21200 CB.21300 CB.31000 CC.11000 CC.11100 CC.11200 CC.21000 CC.21100 CC.21200 CC.21300 CC.21400 CC.21500
 
-Nội dung THUYẾT MINH CHƯƠNG I: CÔNG TÁC ĐÀO ĐẤT ĐÁ ĐỂ LẤY MẪU THÍ NGHIỆM Đào đất đá bằng thủ công Đào không chống Đào không chống độ sâu từ 0m đến 2m Đào không chống độ sâu từ 0m đến 4m Đào có chống Đào có chống độ sâu từ 0m đến 2m Đào có chống độ sâu từ 0m đến 4m Đào có chống độ sâu từ 0m đến 6m Đào giếng đứng CHƯƠNG II: CÔNG TÁC THĂM DÒ ĐỊA VẬT LÝ Thăm dò địa vật lý địa chấn trên cạn Thăm dò địa chấn bằng máy ES-125 Thăm dò địa chấn bằng máy TRIOSX-12 Thăm dò địa chấn bằng máy TRIOSX-24 Thăm dò địa vật lý điện Thăm dò địa vật lý điện bằng phương pháp đo mặt cắt điện Thăm dò địa vật lý điện bằng phương pháp điện trường thiên nhiên Thăm dò địa vật lý điện bằng phương pháp đo sâu điện đối xứng Thăm dò từ CHƯƠNG III: CÔNG TÁC KHOAN Khoan thủ công trên cạn Độ sâu hố khoan từ 0 đến 10m Độ sâu hố khoan từ 0 đến 20m Khoan xoay bơm rửa bằng ống mẫu ở trên cạn Độ sâu hố khoan từ 0m đến 30m Độ sâu hố khoan từ 0m đến 60m Độ sâu hố khoan từ 0m đến 100m Độ sâu hố khoan từ 0m đến 150m Độ sâu hố khoan từ 0m đến 200m CÔNG TÁC BƠM CẤP NƯỚC PHỤC VỤ KHOAN XOAY BƠM RỬA Ở TRÊN CẠN (KHI PHẢI TIẾP NƯỚC CHO CÁC LỖ KHOAN
+Nội dung THUYẾT MINH CHƯƠNG I: CÔNG TÁC ĐÀO ĐẤT ĐÁ ĐỂ LẤY MẪU THÍ NGHIỆM Đào đất đá bằng thủ công Đào không chống Đào không chống độ sâu từ 0m đến 2m Đào không chống độ sâu từ 0m đến 4m Đào có chống Đào có chống độ sâu từ 0m đến 2m Đào có chống độ sâu từ 0m đến 4m Đào có chống độ sâu từ 0m đến 6m Đào giếng đứng CHƯƠNG II: CÔNG TÁC THĂM DÒ ĐỊA VẬT LÝ Thăm dò địa vật lý địa chấn trên cạn Thăm dò địa chấn bằng máy ES-125 Thăm dò địa chấn bằng máy TRIOSX-12 Thăm dò địa chấn bằng máy TRIOSX-24 Thăm dò địa vật lý điện Thăm dò địa vật lý điện bằng phương pháp đo mặt cắt điện Thăm dò địa vật lý điện bằng phương pháp điện trường thiên nhiên Thăm dò địa vật lý điện bằng phương pháp đo sâu điện đối xứng Thăm dò từ CHƯƠNG III: CÔNG TÁC KHOAN Khoan thủ công trên cạn Độ sâu hố khoan từ 0 đến 10m Độ sâu hố khoan từ 0 đến 20m Khoan xoay bơm rửa bằng ống mẫu ở trên cạn Độ sâu hố khoan từ 0m đến 30m Độ sâu hố khoan từ 0m đến 60m Độ sâu hố khoan từ 0m đến 100m Độ sâu hố khoan từ 0m đến 150m Độ sâu hố khoan từ 0m đến 200m CÔNG TÁC BƠM CẤP NƯỚC PHỤC VỤ KHOAN XOAY BƠM RỬA Ở TRÊN CẠN (KHI PHẢI TIẾP NƯỚC CHO CÁC LỖ KHOAN
 
 Trang 1 3 3 4 4 4 5 5 5 6 7 9 9 9 11 13 15 15 17 19 21 22 22 23 24 25 26 27 28 29 30
 
@@ -3631,7 +3631,7 @@ Mã hiệu
 
 CC.21600 CC.21700 CC.21800 CC.21900 CC.22000 CC.31000 CC.31100 CC.31200 CC.31300 CC.31400 CC.40000 CC.41000 CC.41100 CC.41200 CC.42000 CC.42100 CC.42200 CD.11100 CE.10000 CE.11100 CE.11200 CE.11300 CE.11400 CE.11500 CE.11600 CE.11700 CE.11800
 
-Nội dung Ở XA NGUỒN NƯỚC > 50M HOẶC CAO HƠN NƠI LẤY NƯỚC > 9 M Độ sâu hố khoan từ 0m đến 30m Độ sâu hố khoan từ 0m đến 60m Bơm tiếp nước phục vụ khoan ở trên cạn. Độ sâu hố khoan từ 0m đến 100m Bơm tiếp nước phục vụ khoan ở trên cạn. Độ sâu hố khoan từ 0m đến 150m Bơm tiếp nước phục vụ khoan ở trên cạn. Độ sâu hố khoan từ 0m đến 200m Khoan xoay bơm rửa bằng ống mẫu ở dưới nước Độ sâu hố khoan từ 0m đến 30m Độ sâu hố khoan từ 0m đến 60m Độ sâu hố khoan từ 0m đến 100m Độ sâu hố khoan từ 0m đến 150m Khoan vào đất đường kính lớn Đường kính lỗ khoan đến 400mm Đường kính lỗ khoan đến 400mm, độ sâu hố khoan từ 0m đến 10m Đường kính lỗ khoan đến 400mm, độ sâu hố khoan > 10m. Đường kính lỗ khoan từ > 400mm đến 600mm Đường kính lỗ khoan từ > 400mm đến 600mm, độ sâu hố khoan từ 0m đến 10m Đường kính lỗ khoan từ > 400mm đến 600mm, độ sâu hố khoan > 10m CHƯƠNG IV: CÔNG TÁC ĐẶT ỐNG QUAN TRẮC MỰC NƯỚC NGẦM TRONG HỐ KHOAN Đặt ống quan trắc mực nước ngầm trong hố khoan CHƯƠNG V: CÔNG TÁC THÍ NGHIỆM TẠI HIỆN TRƯỜNG Thí nghiệm tại hiện trường Thí nghiệm xuyên tĩnh Thí nghiệm xuyên động Thí nghiệm cắt cánh bằng máy Thí nghiệm xuyên tiêu chuẩn SPT Nén ngang trong lỗ khoan Hút nước thí nghiệm trong lỗ khoan Ép nước thí nghiệm trong lỗ khoan Đổ nước thí nghiệm trong lỗ khoan
+Nội dung Ở XA NGUỒN NƯỚC > 50M HOẶC CAO HƠN NƠI LẤY NƯỚC > 9 M Độ sâu hố khoan từ 0m đến 30m Độ sâu hố khoan từ 0m đến 60m Bơm tiếp nước phục vụ khoan ở trên cạn. Độ sâu hố khoan từ 0m đến 100m Bơm tiếp nước phục vụ khoan ở trên cạn. Độ sâu hố khoan từ 0m đến 150m Bơm tiếp nước phục vụ khoan ở trên cạn. Độ sâu hố khoan từ 0m đến 200m Khoan xoay bơm rửa bằng ống mẫu ở dưới nước Độ sâu hố khoan từ 0m đến 30m Độ sâu hố khoan từ 0m đến 60m Độ sâu hố khoan từ 0m đến 100m Độ sâu hố khoan từ 0m đến 150m Khoan vào đất đường kính lớn Đường kính lỗ khoan đến 400mm Đường kính lỗ khoan đến 400mm, độ sâu hố khoan từ 0m đến 10m Đường kính lỗ khoan đến 400mm, độ sâu hố khoan > 10m. Đường kính lỗ khoan từ > 400mm đến 600mm Đường kính lỗ khoan từ > 400mm đến 600mm, độ sâu hố khoan từ 0m đến 10m Đường kính lỗ khoan từ > 400mm đến 600mm, độ sâu hố khoan > 10m CHƯƠNG IV: CÔNG TÁC ĐẶT ỐNG QUAN TRẮC MỰC NƯỚC NGẦM TRONG HỐ KHOAN Đặt ống quan trắc mực nước ngầm trong hố khoan CHƯƠNG V: CÔNG TÁC THÍ NGHIỆM TẠI HIỆN TRƯỜNG Thí nghiệm tại hiện trường Thí nghiệm xuyên tĩnh Thí nghiệm xuyên động Thí nghiệm cắt cánh bằng máy Thí nghiệm xuyên tiêu chuẩn SPT Nén ngang trong lỗ khoan Hút nước thí nghiệm trong lỗ khoan Ép nước thí nghiệm trong lỗ khoan Đổ nước thí nghiệm trong lỗ khoan
 
 Trang 31 31 32 32 32 33 34 35 36 37 38 39 39 39 40 40 40 41 41 42 42 42 43 43 44 44 45 46 47
 
@@ -3749,7 +3749,7 @@ Mã hiệu
 
 CH.11000 CH.11100 CH.11200 CH.11300 CH.11400 CH.21000 CH.21100 CH.21200 CH.21300 CI.11000 CI.11100 CI.11200 CI.11300 CI.11400 CI.11500 CI.11600 CI.11700 CI.11800 CK.10000 CK.11100 CK.11200 CK.11300 CK.11400 CK.11500 CK.11600 CK.11700 CK.11800 CK.11900 CK.12000 CK.12100 CK.12200
 
-Nội dung CHƯƠNG VIII: CÔNG TÁC ĐO VẼ MẶT CẮT ĐỊA HÌNH Đo vẽ mặt cắt địa hình Đo vẽ mặt cắt dọc ở trên cạn Đo vẽ mặt cắt ngang ở trên cạn Đo vẽ mặt cắt dọc ở dưới nước Đo vẽ mặt cắt ngang ở dưới nước Đo vẽ tuyến đường dây tải điện trên không Đo vẽ tuyến đường dây 22kV hoặc 35kV Đo vẽ tuyến đường dây 110kV và 220kV Đo vẽ tuyến đường dây 500kV CHƯƠNG IX: CÔNG TÁC SỐ HÓA BẢN ĐỒ ĐỊA HÌNH Số hóa bản đồ địa hình Tỷ lệ 1/500, đường đồng mức 0,5m Tỷ lệ 1/500, đường đồng mức 1m Tỷ lệ 1/1.000, đường đồng mức 1m Tỷ lệ 1/2.000, đường đồng mức 1m Tỷ lệ 1/2.000, đường đồng mức 2m Tỷ lệ 1/5.000, đường đồng mức 1m Tỷ lệ 1/5.000, đường đồng mức 5m Tỷ lệ 1/10.000, đường đồng mức 5m CHƯƠNG X: CÔNG TÁC ĐO VẼ BẢN ĐỒ Đo vẽ chi tiết bản đồ địa hình trên cạn bằng máy toàn đạc điện tử và máy thủy bình điện tử Tỷ lệ 1/200, đường đồng mức 0,5m Tỷ lệ 1/200, đường đồng mức 1m Tỷ lệ 1/500, đường đồng mức 0,5m Tỷ lệ 1/500, đường đồng mức 1m Tỷ lệ 1/1.000, đường đồng mức 1m Tỷ lệ 1/1.000, đường đồng mức 2m Tỷ lệ 1/2.000, đường đồng mức 1m Tỷ lệ 1/2.000, đường đồng mức 2m Tỷ lệ 1/5.000, đường đồng mức 2m Tỷ lệ 1/5.000, đường đồng mức 5m Tỷ lệ 1/10.000, đường đồng mức 2m Tỷ lệ 1/10.000, đường đồng mức 5m
+Nội dung CHƯƠNG VIII: CÔNG TÁC ĐO VẼ MẶT CẮT ĐỊA HÌNH Đo vẽ mặt cắt địa hình Đo vẽ mặt cắt dọc ở trên cạn Đo vẽ mặt cắt ngang ở trên cạn Đo vẽ mặt cắt dọc ở dưới nước Đo vẽ mặt cắt ngang ở dưới nước Đo vẽ tuyến đường dây tải điện trên không Đo vẽ tuyến đường dây 22kV hoặc 35kV Đo vẽ tuyến đường dây 110kV và 220kV Đo vẽ tuyến đường dây 500kV CHƯƠNG IX: CÔNG TÁC SỐ HÓA BẢN ĐỒ ĐỊA HÌNH Số hóa bản đồ địa hình Tỷ lệ 1/500, đường đồng mức 0,5m Tỷ lệ 1/500, đường đồng mức 1m Tỷ lệ 1/1.000, đường đồng mức 1m Tỷ lệ 1/2.000, đường đồng mức 1m Tỷ lệ 1/2.000, đường đồng mức 2m Tỷ lệ 1/5.000, đường đồng mức 1m Tỷ lệ 1/5.000, đường đồng mức 5m Tỷ lệ 1/10.000, đường đồng mức 5m CHƯƠNG X: CÔNG TÁC ĐO VẼ BẢN ĐỒ Đo vẽ chi tiết bản đồ địa hình trên cạn bằng máy toàn đạc điện tử và máy thủy bình điện tử Tỷ lệ 1/200, đường đồng mức 0,5m Tỷ lệ 1/200, đường đồng mức 1m Tỷ lệ 1/500, đường đồng mức 0,5m Tỷ lệ 1/500, đường đồng mức 1m Tỷ lệ 1/1.000, đường đồng mức 1m Tỷ lệ 1/1.000, đường đồng mức 2m Tỷ lệ 1/2.000, đường đồng mức 1m Tỷ lệ 1/2.000, đường đồng mức 2m Tỷ lệ 1/5.000, đường đồng mức 2m Tỷ lệ 1/5.000, đường đồng mức 5m Tỷ lệ 1/10.000, đường đồng mức 2m Tỷ lệ 1/10.000, đường đồng mức 5m
 
 Trang 71 71 71 73 74 75 76 76 78 81 83 83 85 85 86 86 87 87 88 88 89 89 89 90 90 91 91 92 92 93 93 94 94 95
 
@@ -3767,9 +3767,9 @@ Mã hiệu
 
 CK.41800 CK.41900
 
-Phụ lục số 1 Phụ lục số 2 Phụ lục số 3 Phụ lục số 4 Phụ lục số 5 Phụ lục số 6 Phụ lục số 7 Phụ lục số 8 Phụ lục số 9 Phụ lục số 10 Phụ lục số 11 Phụ lục số 12 Phụ lục số 13 Phụ lục số 14
+Phụ lục số 1 Phụ lục số 2 Phụ lục số 3 Phụ lục số 4 Phụ lục số 5 Phụ lục số 6 Phụ lục số 7 Phụ lục số 8 Phụ lục số 9 Phụ lục số 10 Phụ lục số 11 Phụ lục số 12 Phụ lục số 13 Phụ lục số 14
 
-Nội dung Bản đồ tỷ lệ 1/1.000 Bản đồ tỷ lệ 1/500 PHÂN CẤP ĐỊA HÌNH Bảng phân cấp đất đá cho công tác đào đất đá bằng thủ công để thí nghiệm Bảng phân cấp đất đá cho công tác đào giếng đứng Bảng phân cấp địa hình cho công tác thăm dò địa vật lý Bảng phân cấp đất đá cho công tác khoan thủ công Bảng phân cấp đất đá cho công tác khoan xoay bơm rửa bằng ống mẫu Bảng phân cấp đất đá cho công tác khoan đường kính lớn Bảng phân cấp địa hình cho công tác khống chế mặt bằng Bảng phân cấp địa hình cho công tác khống chế cao Bảng phân cấp địa hình cho công tác đo mặt cắt ở trên cạn Bảng phân cấp địa hình cho công tác đo mặt cắt ở dưới nước Bảng phân cấp khó khăn cho công tác số hóa bản đồ địa hình Bảng phân cấp địa hình cho công tác đo vẽ chi tiết bản đồ địa hình ở trên cạn Bảng phân cấp địa hình cho công tác đo vẽ chi tiết bản đồ địa hình ở dưới nước Bảng phân cấp địa chất theo yếu tố ảnh hưởng cho công tác đo vẽ bản đồ địa chất công trình
+Nội dung Bản đồ tỷ lệ 1/1.000 Bản đồ tỷ lệ 1/500 PHÂN CẤP ĐỊA HÌNH Bảng phân cấp đất đá cho công tác đào đất đá bằng thủ công để thí nghiệm Bảng phân cấp đất đá cho công tác đào giếng đứng Bảng phân cấp địa hình cho công tác thăm dò địa vật lý Bảng phân cấp đất đá cho công tác khoan thủ công Bảng phân cấp đất đá cho công tác khoan xoay bơm rửa bằng ống mẫu Bảng phân cấp đất đá cho công tác khoan đường kính lớn Bảng phân cấp địa hình cho công tác khống chế mặt bằng Bảng phân cấp địa hình cho công tác khống chế cao Bảng phân cấp địa hình cho công tác đo mặt cắt ở trên cạn Bảng phân cấp địa hình cho công tác đo mặt cắt ở dưới nước Bảng phân cấp khó khăn cho công tác số hóa bản đồ địa hình Bảng phân cấp địa hình cho công tác đo vẽ chi tiết bản đồ địa hình ở trên cạn Bảng phân cấp địa hình cho công tác đo vẽ chi tiết bản đồ địa hình ở dưới nước Bảng phân cấp địa chất theo yếu tố ảnh hưởng cho công tác đo vẽ bản đồ địa chất công trình
 
 Trang 117 118 119 119 120 122 123 124 126 127 128 129 130 131 132 133
 

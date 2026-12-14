@@ -36,6 +36,7 @@ tags:
   - nam/y2024
   - nguon/cong-bao-docx
 aliases:
+  - "55/2024/QH15"
   - "58/VBHN-VPQH-Luat-PCCC-CNCH"
   - "58/VBHN-VPQH"
 ---
@@ -667,9 +668,9 @@ c) Giám đốc Công an cấp tỉnh và Trưởng Công an cấp xã được 
 
 #### Điều 27. Nguồn nước chữa cháy
 
-1. Nguồn nước chữa cháy lấy từ trụ nước chữa cháy thuộc hệ thống cấp nước tập trung, hệ thống cấp nước chữa cháy, bồn, bể, ao, hồ, sông, suối, kênh hoặc nguồn nước sẵn có khác. ^d27-k1
+1. Nguồn nước chữa cháy lấy từ trụ nước chữa cháy thuộc hệ thống cấp nước tập trung, hệ thống cấp nước chữa cháy, bồn, bể, ao, hồ, sông, suối, kênh hoặc nguồn nước sẵn có khác. ^d27-k1
 
-2. Trên hệ thống cấp nước tập trung bố trí các trụ nước chữa cháy theo tiêu chuẩn, quy chuẩn kỹ thuật bảo đảm yêu cầu cấp nước phục vụ chữa cháy. Chi phí sử dụng nước từ hệ thống cấp nước tập trung do cơ quan Công an sử dụng để chữa cháy và thực tập phương án chữa cháy, cứu nạn, cứu hộ được chi trả từ ngân sách nhà nước. ^d27-k2
+2. Trên hệ thống cấp nước tập trung bố trí các trụ nước chữa cháy theo tiêu chuẩn, quy chuẩn kỹ thuật bảo đảm yêu cầu cấp nước phục vụ chữa cháy. Chi phí sử dụng nước từ hệ thống cấp nước tập trung do cơ quan Công an sử dụng để chữa cháy và thực tập phương án chữa cháy, cứu nạn, cứu hộ được chi trả từ ngân sách nhà nước. ^d27-k2
 
 3. Tại khu vực bồn, bể, ao, hồ, sông, suối, kênh trong đô thị, khu dân cư tập trung bố trí các điểm, bến để xe chữa cháy, máy bơm chữa cháy lấy nước phục vụ chữa cháy. ^d27-k3
 

@@ -16,7 +16,7 @@ do_tin_cay: "Văn bản gốc – PDF có lớp chữ (bản lưu máy)"
 so_dieu: 46
 ten_file_pdf: "32-VBHN-BNNMT-Hop-nhat-TT-Ho-so-dia-chinh-cap-GCN-kem-mau.pdf"
 duong_dan_goc: "03. Quy hoạch – Đất đai\\32-VBHN-BNNMT-Hop-nhat-TT-Ho-so-dia-chinh-cap-GCN-kem-mau.pdf"
-ngay_cap_nhat: 2026-12-08
+ngay_cap_nhat: 2026-12-14
 co_quan_ban_hanh: "Bộ Nông nghiệp và Môi trường"
 ma_linh_vuc: "03"
 tags:
@@ -28,6 +28,7 @@ tags:
   - nam/y2024
   - nguon/pdf-ban-luu
 aliases:
+  - "10/2024/TT-BTNMT"
   - "32/VBHN-BNNMT-Hop-nhat-TT-Ho-so-dia-chinh-cap-GCN-kem-mau"
   - "32/VBHN-BNNMT"
 ---
@@ -142,7 +143,9 @@ d) Thông tin về quyền sử dụng đất, quyền sở hữu tài sản g�
 
 2. Nội dung cụ thể của sổ địa chính thực hiện theo Mẫu số 01/ĐK của Phụ lục số 06 ban hành kèm theo Thông tư này. ^d4-k2
 
-#### Điều 5. Bản sao Giấy chứng nhận Bản sao các loại Giấy chứng nhận, bao gồm:
+#### Điều 5. Bản sao Giấy chứng nhận
+
+Bản sao các loại Giấy chứng nhận, bao gồm:
 
 1. Giấy chứng nhận quyền sử dụng đất. ^d5-k1
 
@@ -156,7 +159,9 @@ d) Thông tin về quyền sử dụng đất, quyền sở hữu tài sản g�
 
 6. Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất. ^d5-k6
 
-#### Điều 6. Nội dung hồ sơ địa chính Nội dung hồ sơ địa chính bao gồm các thông tin sau:
+#### Điều 6. Nội dung hồ sơ địa chính
+
+Nội dung hồ sơ địa chính bao gồm các thông tin sau:
 
 1. Thông tin về thửa đất, đối tượng địa lý hình tuyến, gồm: ^d6-k1
 

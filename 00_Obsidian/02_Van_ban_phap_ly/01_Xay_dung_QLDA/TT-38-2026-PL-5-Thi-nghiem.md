@@ -42,7 +42,7 @@ aliases:
 
 - [[#Chương I – : Thí nghiệm vật liệu xây dựng|Chương I – : Thí nghiệm vật liệu xây dựng]]
 - [[#Chương II – : Thí nghiệm cấu kiện, kết cấu và công trình xây dựng|Chương II – : Thí nghiệm cấu kiện, kết cấu và công trình xây dựng]]
-- [[#Chương III – : Công tác thí nghiệm trong phòng phục vụ khảo sát xây dựng|Chương III – : Công tác thí nghiệm trong phòng phục vụ khảo sát xây dựng]]
+- [[#Chương III – : Công tác thí nghiệm trong phòng phục vụ khảo sát xây dựng|Chương III – : Công tác thí nghiệm trong phòng phục vụ khảo sát xây dựng]]
 
 ---
 
@@ -58,19 +58,19 @@ Phần 1
 
 THUYẾT MINH ĐỊNH MỨC DỰ TOÁN THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG
 
-1\. Nội dung định mức dự toán thí nghiệm chuyên ngành xây dựng a. Định mức dự toán thí nghiệm chuyên ngành xây dựng (sau đây gọi tắt là Định mức dự toán thí nghiệm) quy định mức hao phí về vật liệu; lao động; máy, thiết bị và dụng cụ thí nghiệm để hoàn thành một đơn vị công tác thí nghiệm chuyên ngành xây dựng từ khi chuẩn bị đến khi kết thúc công tác thí nghiệm theo đúng yêu cầu tiêu chuẩn kỹ thuật, quy trình, quy phạm kỹ thuật. b. Định mức dự toán thí nghiệm được lập trên cơ sở các yêu cầu kỹ thuật, tiêu chuẩn, quy chuẩn thí nghiệm và những tiến bộ khoa học kỹ thuật trong lĩnh vực thí nghiệm chuyên ngành xây dựng (các vật liệu mới, máy và thiết bị thí nghiệm tiên tiến v.v...). c. Định mức dự toán thí nghiệm bao gồm: mã hiệu, tên công tác, đơn vị tính, thành phần công việc, quy định áp dụng (nếu có) và bảng các hao phí định mức; trong đó:
+1\. Nội dung định mức dự toán thí nghiệm chuyên ngành xây dựng a. Định mức dự toán thí nghiệm chuyên ngành xây dựng (sau đây gọi tắt là Định mức dự toán thí nghiệm) quy định mức hao phí về vật liệu; lao động; máy, thiết bị và dụng cụ thí nghiệm để hoàn thành một đơn vị công tác thí nghiệm chuyên ngành xây dựng từ khi chuẩn bị đến khi kết thúc công tác thí nghiệm theo đúng yêu cầu tiêu chuẩn kỹ thuật, quy trình, quy phạm kỹ thuật. b. Định mức dự toán thí nghiệm được lập trên cơ sở các yêu cầu kỹ thuật, tiêu chuẩn, quy chuẩn thí nghiệm và những tiến bộ khoa học kỹ thuật trong lĩnh vực thí nghiệm chuyên ngành xây dựng (các vật liệu mới, máy và thiết bị thí nghiệm tiên tiến v.v...). c. Định mức dự toán thí nghiệm bao gồm: mã hiệu, tên công tác, đơn vị tính, thành phần công việc, quy định áp dụng (nếu có) và bảng các hao phí định mức; trong đó:
 
 - Thành phần công việc quy định nội dung các bước công việc từ khi chuẩn bị đến khi hoàn thành công tác thí nghiệm theo yêu cầu kỹ thuật, tiêu chuẩn, quy chuẩn thí nghiệm và điều kiện thí nghiệm cụ thể.
 
-- Bảng các hao phí định mức gồm:
+- Bảng các hao phí định mức gồm:
 
-\+ Mức hao phí vật liệu: Là số lượng vật liệu chính, vật liệu khác (gồm cả hao phí nhiên liệu, năng lượng dùng cho máy và thiết bị thí nghiệm) cần thiết cho việc hoàn thành một đơn vị công tác thí nghiệm.
+\+ Mức hao phí vật liệu: Là số lượng vật liệu chính, vật liệu khác (gồm cả hao phí nhiên liệu, năng lượng dùng cho máy và thiết bị thí nghiệm) cần thiết cho việc hoàn thành một đơn vị công tác thí nghiệm.
 
 Mức hao phí vật liệu chính được tính bằng số lượng phù hợp với đơn vị tính của vật liệu. Mức hao phí vật liệu khác được tính bằng tỷ lệ % tính trên chi phí vật liệu chính.
 
-- Mức hao phí lao động: Là số ngày công lao động của kỹ sư, công nhân cần thiết (gồm cả nhân công điều khiển, sử dụng máy và thiết bị thí nghiệm) để hoàn thành một đơn vị công tác thí nghiệm. Mức hao phí lao động được tính bằng số ngày công của kỹ sư, công nhân.
+- Mức hao phí lao động: Là số ngày công lao động của kỹ sư, công nhân cần thiết (gồm cả nhân công điều khiển, sử dụng máy và thiết bị thí nghiệm) để hoàn thành một đơn vị công tác thí nghiệm. Mức hao phí lao động được tính bằng số ngày công của kỹ sư, công nhân.
 
-- Mức hao phí máy, thiết bị và dụng cụ thí nghiệm (sau đây gọi tắt là máy thi công): Là số ca sử dụng máy và thiết bị thí nghiệm trực tiếp thí nghiệm, máy phục vụ cần thiết (nếu có) để hoàn thành một đơn vị khối lượng công tác thí nghiệm. Mức hao phí máy thi công được tính bằng số ca máy sử dụng. Mức hao phí máy khác phục vụ được tính bằng tỷ lệ % trên chi phí máy và thiết bị thí nghiệm trực tiếp thí nghiệm.
+- Mức hao phí máy, thiết bị và dụng cụ thí nghiệm (sau đây gọi tắt là máy thi công): Là số ca sử dụng máy và thiết bị thí nghiệm trực tiếp thí nghiệm, máy phục vụ cần thiết (nếu có) để hoàn thành một đơn vị khối lượng công tác thí nghiệm. Mức hao phí máy thi công được tính bằng số ca máy sử dụng. Mức hao phí máy khác phục vụ được tính bằng tỷ lệ % trên chi phí máy và thiết bị thí nghiệm trực tiếp thí nghiệm.
 
 2\. Kết cấu tập định mức dự toán thí nghiệm chuyên ngành xây dựng Tập định mức dự toán thí nghiệm bao gồm 03 chương được mã hoá thống nhất theo nhóm, loại công tác; cụ thể như sau:
 
@@ -80,17 +80,17 @@ Mức hao phí vật liệu chính được tính bằng số lượng phù hợ
 
 %% trang 3 %%
 
-## Chương III – : Công tác thí nghiệm trong phòng phục vụ khảo sát xây dựng
+## Chương III – : Công tác thí nghiệm trong phòng phục vụ khảo sát xây dựng
 
 3\. Hướng dẫn áp dụng định mức dự toán thí nghiệm chuyên ngành xây dựng
 
 - Ngoài thuyết minh áp dụng chung, trong các chương của định mức dự toán thí nghiệm còn có phần thuyết minh và hướng dẫn áp dụng cụ thể đối với từng nhóm, loại công tác thí nghiệm vật liệu, cấu kiện, kết cấu và công trình xây dựng phù hợp với yêu cầu kỹ thuật, tiêu chuẩn, quy chuẩn của công tác thí nghiệm.
 
-- Định mức dự toán thí nghiệm được tính cụ thể cho từng chỉ tiêu (hoặc mẫu) cần thí nghiệm. Khi thực hiện công tác thí nghiệm, căn cứ theo yêu cầu thí nghiệm và các quy định về quản lý chất lượng công trình, tiêu chuẩn chất lượng vật liệu; cấu kiện, kết cấu xây dựng để xác định các chỉ tiêu (hoặc mẫu) thí nghiệm cho phù hợp, tránh trùng lặp.
+- Định mức dự toán thí nghiệm được tính cụ thể cho từng chỉ tiêu (hoặc mẫu) cần thí nghiệm. Khi thực hiện công tác thí nghiệm, căn cứ theo yêu cầu thí nghiệm và các quy định về quản lý chất lượng công trình, tiêu chuẩn chất lượng vật liệu; cấu kiện, kết cấu xây dựng để xác định các chỉ tiêu (hoặc mẫu) thí nghiệm cho phù hợp, tránh trùng lặp.
 
-- Một chỉ tiêu thí nghiệm cho một kết quả thí nghiệm hoàn chỉnh và có thể gồm một mẫu thí nghiệm hoặc nhiều mẫu thí nghiệm (gồm cả số lượng mẫu thí nghiệm phải lưu). Số lượng mẫu thí nghiệm của từng chỉ tiêu thí nghiệm phải tuân thủ theo yêu cầu của tiêu chuẩn kỹ thuật, quy trình, quy phạm công tác thí nghiệm.
+- Một chỉ tiêu thí nghiệm cho một kết quả thí nghiệm hoàn chỉnh và có thể gồm một mẫu thí nghiệm hoặc nhiều mẫu thí nghiệm (gồm cả số lượng mẫu thí nghiệm phải lưu). Số lượng mẫu thí nghiệm của từng chỉ tiêu thí nghiệm phải tuân thủ theo yêu cầu của tiêu chuẩn kỹ thuật, quy trình, quy phạm công tác thí nghiệm.
 
-- Định mức dự toán công tác thí nghiệm trong phòng phục vụ khảo sát xây dựng hoặc để xác định các chỉ tiêu (hoặc mẫu) thí nghiệm cần thiết khi đánh giá chất lượng vật liệu xây dựng.
+- Định mức dự toán công tác thí nghiệm trong phòng phục vụ khảo sát xây dựng hoặc để xác định các chỉ tiêu (hoặc mẫu) thí nghiệm cần thiết khi đánh giá chất lượng vật liệu xây dựng.
 
 - Định mức dự toán thí nghiệm chưa bao gồm hao phí công tác vận chuyển mẫu và vật liệu thí nghiệm đến phòng thí nghiệm.
 
@@ -98,7 +98,7 @@ Mức hao phí vật liệu chính được tính bằng số lượng phù hợ
 
 CHƯƠNG I THÍ NGHIỆM VẬT LIỆU XÂY DỰNG
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.010 — Thí nghiệm xi măng
 > **Nhóm:** DA.01000 THÍ NGHIỆM XI MĂNG · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.01001`, `DA.01002`, `DA.01003`, `DA.01004`
@@ -288,11 +288,11 @@ Thành phần công việc:
 
 - Tiến hành thí nghiệm theo quy trình;
 
-- Tính toán, tổng hợp kết quả thí nghiệm;
+- Tính toán, tổng hợp kết quả thí nghiệm;
 
 - Thu dọn, lau chùi máy thi công;
 
-- Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm.
+- Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm.
 
 #### DA.020 — Thí nghiệm cát
 > **Nhóm:** DA.02000 THÍ NGHIỆM CÁT · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.02001`, `DA.02002`, `DA.02003`, `DA.02004`, `DA.02005`, `DA.02006`, `DA.02007`, `DA.02008`, `DA.02009`
@@ -364,7 +364,7 @@ Thành phần công việc:
 
 %% trang 13 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.030 — Thí nghiệm đá dăm (sỏi)
 > **Nhóm:** DA.03000 THÍ NGHIỆM ĐÁ DĂM (SỎI) · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.03001`, `DA.03002`, `DA.03003`, `DA.03004`, `DA.03005`, `DA.03006`, `DA.03007`, `DA.03008`, `DA.03009`
@@ -456,7 +456,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, kiểm 
 
 %% trang 17 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.040 — Thí nghiệm mài mòn hóa chất của cốt liệu bê tông
 > **Nhóm:** DA.04000 THÍ NGHIỆM MÀI MÒN HÓA CHẤT CỦA CỐT LIỆU BÊ TÔNG (THÍ · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.04001`
@@ -474,7 +474,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, kiểm 
 
 %% trang 18 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.051 — Thí nghiệm phản ứng kiềm của cốt liệu đá, cát
 > **Nhóm:** DA.05100 THÍ NGHIỆM PHẢN ỨNG KIỀM CỦA CỐT LIỆU ĐÁ, CÁT · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.05101`
@@ -505,7 +505,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, kiểm 
 
 %% trang 19 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.052 — Thí nghiệm phản ứng Alkali của cốt liệu đá, cát
 > **Nhóm:** DA.05200 THÍ NGHIỆM PHẢN ỨNG ALKALI CỦA CỐT LIỆU ĐÁ, CÁT · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.05201`
@@ -525,7 +525,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, kiểm 
 
 %% trang 20 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.060 — Thí nghiệm phân tích thành phần hoá học vật liệu cát, đá gạch
 > **Nhóm:** DA.06000 THÍ NGHIỆM PHÂN TÍCH THÀNH PHẦN HÓA HỌC VẬT LIỆU CÁT, · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.06001`, `DA.06002`, `DA.06003`, `DA.06004`
@@ -647,7 +647,7 @@ Thành phần công việc:
 
 - Phần xi măng : DA.01002+DA.01003+DA.01004+DA.01005+DA.01006 - Phần cát : DA.02001+DA.02002+DA.02003+DA.02004+DA.02006
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu (lấy hỗn hợp bê tông từ mẻ trộn sẵn, trộn lại), kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu (lấy hỗn hợp bê tông từ mẻ trộn sẵn, trộn lại), kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.090 — Xác định độ sụt hỗn hợp bê tông
 > **Nhóm:** DA.09000 XÁC ĐỊNH ĐỘ SỤT HỖN HỢP BÊ TÔNG TRONG PHÒNG THÍ · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.09001`
@@ -661,7 +661,7 @@ Quy định áp dụng định mức: Trường hợp thí nghiệm tại hiện
 
 %% trang 25 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.100 — Ép mẫu bê tông lập phương 150x150x150 (mm)
 > **Nhóm:** DA.10000 ÉP MẪU BÊ TÔNG, MẪU VỮA · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.10001`, `DA.10002`
@@ -675,7 +675,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng 
 
 Quy định áp dụng định mức: Trường hợp ép mẫu bê tông kích thước 100x100x100 thì định mức được điều chỉnh với hệ số K=0,9; Trường hợp ép mẫu bê tông kích thước 200x200x200 thì định mức được điều chỉnh với hệ số K=1,15. Đơn vị tính: 1 chỉ tiêu
 
-Mã hiệu Công tác thí nghiệm
+Mã hiệu Công tác thí nghiệm
 
 Quy định áp dụng định mức: Trường hợp ép mẫu bê tông trụ kích thước 100x200 thì định mức được điều chỉnh với hệ số K = 0,9.
 
@@ -692,7 +692,7 @@ Quy định áp dụng định mức: Trường hợp ép mẫu bê tông trụ 
 
 %% trang 27 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm.
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm.
 
 #### DA.111 — Thí nghiệm bê tông nặng
 > **Nhóm:** DA.11100 THÍ NGHIỆM BÊ TÔNG NẶNG · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.11101`, `DA.11102`, `DA.11103`, `DA.11104`, `DA.11105`
@@ -796,7 +796,7 @@ Quy định áp dụng định mức: Riêng chỉ tiêu độ chống thấm n�
 
 %% trang 32 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.112 — Thí nghiệm bê tông đầm lăn
 > **Nhóm:** DA.11200 THÍ NGHIỆM BÊ TÔNG ĐẦM LĂN · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.11201`, `DA.11202`
@@ -819,7 +819,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng 
 
 %% trang 33 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.120 — Thí nghiệm vôi xây dựng
 > **Nhóm:** DA.12000 THÍ NGHIỆM VÔI XÂY DỰNG · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.12001`, `DA.12002`, `DA.12003`, `DA.12004`, `DA.12005`, `DA.12006`, `DA.12007`
@@ -842,7 +842,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng 
 
 %% trang 34 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.130 — Thí nghiệm vữa xây dựng
 > **Nhóm:** DA.13000 THÍ NGHIỆM VỮA XÂY DỰNG · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.13001`, `DA.13002`, `DA.13003`, `DA.13004`, `DA.13005`
@@ -886,7 +886,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng 
 
 %% trang 36 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.140 — Thí nghiệm gạch xây sét nung
 > **Nhóm:** DA.14000 THÍ NGHIỆM GẠCH XÂY ĐẤT SÉT NUNG · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.14001`, `DA.14002`, `DA.14003`, `DA.14004`, `DA.14005`
@@ -904,7 +904,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng 
 
 %% trang 37 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.150 — Thí nghiệm gạch lát xi măng
 > **Nhóm:** DA.15000 THÍ NGHIỆM GẠCH LÁT XI MĂNG · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.15001`, `DA.15002`, `DA.15003`, `DA.15004`
@@ -925,7 +925,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng 
 
 %% trang 38 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.160 — Thí nghiệm gạch chịu lửa
 > **Nhóm:** DA.16000 THÍ NGHIỆM GẠCH CHỊU LỬA · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.16001`, `DA.16002`, `DA.16003`, `DA.16004`
@@ -992,7 +992,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng 
 
 %% trang 41 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.170 — Thí nghiệm ngói sét nung
 > **Nhóm:** DA.17000 THÍ NGHIỆM NGÓI SÉT NUNG · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.17001`, `DA.17002`, `DA.17003`, `DA.17004`
@@ -1011,7 +1011,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng 
 
 %% trang 42 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.180 — Thí nghiệm ngói xi măng cát
 > **Nhóm:** DA.18000 THÍ NGHIỆM NGÓI XI MĂNG CÁT · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.18001`, `DA.18002`, `DA.18003`, `DA.18004`
@@ -1030,7 +1030,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng 
 
 %% trang 43 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.190 — Thí nghiệm gạch gốm ốp lát, gạch men, đá ốp lát tự nhiên, đá ốp lát nhân tạo trên cơ sở chất kết dính hữu cơ
 > **Nhóm:** DA.19000 THÍ NGHIỆM GẠCH GỐM ỐP LÁT, GẠCH MEN, ĐÁ ỐP LÁT TỰ · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.19001`, `DA.19002`, `DA.19003`, `DA.19004`, `DA.19005`
@@ -1099,7 +1099,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng 
 
 %% trang 46 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.200 — Thí nghiệm cơ lý gạch bê tông
 > **Nhóm:** DA.20000 THÍ NGHIỆM CƠ LÝ GẠCH BÊ TÔNG · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.20001`, `DA.20002`, `DA.20003`, `DA.20004`, `DA.20005`
@@ -1126,11 +1126,11 @@ Thành phần công việc:
 
 - Tiến hành thí nghiệm theo quy trình;
 
-- Tính toán, tổng hợp kết quả thí nghiệm;
+- Tính toán, tổng hợp kết quả thí nghiệm;
 
 - Thu dọn, lau chùi máy thi công;
 
-- Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm.
+- Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm.
 
 #### DA.210 — Thí nghiệm Ngói Fibro xi măng, xicaday
 > **Nhóm:** DA.21000 THÍ NGHIỆM NGÓI FIBRO XI MĂNG, XICADAY · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.21001`, `DA.21002`, `DA.21003`
@@ -1149,7 +1149,7 @@ Thành phần công việc:
 
 %% trang 48 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.220 — Thí nghiệm sứ vệ sinh
 > **Nhóm:** DA.22000 THÍ NGHIỆM SỨ VỆ SINH · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.22001`, `DA.22002`, `DA.22003`
@@ -1187,7 +1187,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng 
 
 %% trang 50 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.230 — Thí nghiệm kính xây dựng
 > **Nhóm:** DA.23000 THÍ NGHIỆM KÍNH XÂY DỰNG · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.23001`, `DA.23002`, `DA.23003`, `DA.23004`, `DA.23005`, `DA.23006`, `DA.23007`
@@ -1252,7 +1252,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng 
 
 %% trang 53 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.240 — Thí nghiệm cơ lý gỗ
 > **Nhóm:** DA.24000 THÍ NGHIỆM CƠ LÝ GỖ · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.24001`, `DA.24002`, `DA.24003`, `DA.24004`, `DA.24005`, `DA.24006`, `DA.24007`, `DA.24008`, `DA.24009`
@@ -1288,7 +1288,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng 
 
 %% trang 55 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.250 — Phân tích vật liệu bitum
 > **Nhóm:** DA.25000 THÍ NGHIỆM PHÂN TÍCH VẬT LIỆU BITUM · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.25001`, `DA.25002`, `DA.25003`, `DA.25004`, `DA.25005`
@@ -1379,7 +1379,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng 
 
 %% trang 59 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm.
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm.
 
 #### DA.260 — Thí nghiệm đường Polime
 > **Nhóm:** DA.26000 THÍ NGHIỆM NHỰA ĐƯỜNG POLIME · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.26001`, `DA.26002`, `DA.26003`
@@ -1399,7 +1399,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng 
 
 %% trang 60 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm.
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm.
 
 #### DA.270 — Thí nghiệm Mastic
 > **Nhóm:** DA.27000 THÍ NGHIỆM MASTIC · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.27001`, `DA.27002`, `DA.27003`, `DA.27004`, `DA.27005`
@@ -1421,7 +1421,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng 
 
 %% trang 61 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.280 — Thí nghiệm bê tông nhựa
 > **Nhóm:** DA.28000 THÍ NGHIỆM BÊ TÔNG NHỰA · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.28001`, `DA.28002`, `DA.28003`, `DA.28004`
@@ -1466,7 +1466,7 @@ Quy định áp dụng định mức: Thí nghiệm độ sâu vệt hằn bánh
 
 %% trang 63 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.290 — Thí nghiệm cơ lý vật liệu bột khoáng trong bê tông nhựa
 > **Nhóm:** DA.29000 THÍ NGHIỆM CƠ LÝ VẬT LIỆU BỘT KHOÁNG TRONG BÊ TÔNG · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.29001`, `DA.29002`, `DA.29003`, `DA.29004`
@@ -1507,7 +1507,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng 
 
 %% trang 65 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.300 — Thí nghiệm bê tông nhựa tái chế
 > **Nhóm:** DA.30000 THÍ NGHIỆM BÊ TÔNG NHỰA TÁI CHẾ · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.30001`, `DA.30002`, `DA.30003`
@@ -1526,7 +1526,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng 
 
 %% trang 66 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.310 — Thí nghiệm tính năng cơ lý màng sơn
 > **Nhóm:** DA.31000 THÍ NGHIỆM TÍNH NĂNG CƠ LÝ MÀNG SƠN · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.31001`, `DA.31002`, `DA.31003`, `DA.31004`, `DA.31005`, `DA.31006`, `DA.31007`, `DA.31008`, `DA.31009`
@@ -1567,7 +1567,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng 
 
 %% trang 68 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mặt bằng, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mặt bằng, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.320 — Thí nghiệm chiều dày màng sơn
 > **Nhóm:** DA.32000 THÍ NGHIỆM CHIỀU DÀY MÀNG SƠN TRÊN NỀN BÊ TÔNG, GỖ, · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.32001`
@@ -1585,7 +1585,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mặt bằng, 
 
 %% trang 69 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.330 — Thí nghiệm gia cố bằng chất kết dính
 > **Nhóm:** DA.33000 THÍ NGHIỆM ĐẤT GIA CỐ BẰNG CHẤT KẾT DÍNH · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.33001`, `DA.33002`, `DA.33003`
@@ -1603,7 +1603,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng 
 
 %% trang 70 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.340 — Thí nghiệm kéo thép thép tròn, thép dẹt cường độ, độ dãn dài
 > **Nhóm:** DA.34000 THÍ NGHIỆM KÉO THÉP TRÒN, THÉP DẸT, CƯỜNG ĐỘ, ĐỘ DÃN DÀI · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.34001`, `DA.34002`, `DA.34003`, `DA.34004`, `DA.34005`
@@ -1619,7 +1619,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng 
 
 %% trang 71 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.350 — Thí nghiệm kéo mối hàn thép tròn, mối hàn thép dẹt, độ bền mối hàn
 > **Nhóm:** DA.35000 THÍ NGHIỆM KÉO MỐI HÀN THÉP TRÒN, MỐI HÀN THÉP DẸT, ĐỘ · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.35001`, `DA.35002`, `DA.35003`, `DA.35004`
@@ -1635,7 +1635,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng 
 
 %% trang 72 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.360 — Thí nghiệm uốn thép tròn, thép dẹt,mối hàn thép tròn, dẹt,goć uốn
 > **Nhóm:** DA.36000 THÍ NGHIỆM UỐN THÉP TRÒN, THÉP DẸT, MỐI HÀN THÉP TRÒN, · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.36001`, `DA.36002`, `DA.36003`, `DA.36004`, `DA.36005`
@@ -1651,7 +1651,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng 
 
 %% trang 73 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.370 — Thí nghiệm nén thép ống co ́ mối hàn độ bền uốn
 > **Nhóm:** DA.37000 THÍ NGHIỆM NÉN THÉP ỐNG CÓ MỐI HÀN ĐỘ BỀN UỐN · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.37001`, `DA.37002`, `DA.37003`, `DA.37004`, `DA.37005`
@@ -1667,7 +1667,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng 
 
 %% trang 74 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.380 — Thí nghiệm kéo thép ống nguyên và thép ống có mối hàn
 > **Nhóm:** DA.38000 THÍ NGHIỆM KÉO THÉP ỐNG NGUYÊN VÀ THÉP ỐNG CÓ MỐI HÀN · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.38001`, `DA.38002`, `DA.38003`, `DA.38004`, `DA.38005`
@@ -1683,7 +1683,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng 
 
 %% trang 75 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.390 — Mô đun đàn hồi thép tròn, thép dẹt
 > **Nhóm:** DA.39000 THÍ NGHIỆM MÔ ĐUN ĐÀN HỒI THÉP TRÒN, THÉP DẸT · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.39001`, `DA.39002`, `DA.39003`, `DA.39004`, `DA.39005`
@@ -1699,7 +1699,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng 
 
 %% trang 76 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.400 — Thí nghiệm kéo cáp dự ứng lực
 > **Nhóm:** DA.40000 THÍ NGHIỆM KÉO CÁP DỰ ỨNG LỰC · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.40001`
@@ -1726,13 +1726,13 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng 
 | Máy thi công | Máy kéo, nén thủy lực 100 tấn | ca | 0,088 |
 | Máy thi công | Máy khác | % | 5 |
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
-Mã hiệu
+Mã hiệu
 
 %% trang 77 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.420 — Thí nghiệm nhổ bu lông tại hiệntrường
 > **Nhóm:** DA.42000 THÍ NGHIỆM NHỔ BU LÔNG TẠI HIỆN TRƯỜNG · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.42001`
@@ -1749,7 +1749,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng 
 
 %% trang 78 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.430 — Thí nghiệm cửa sổ và cửa đi bằng gỗ; bằng kim loại, bằng nhựa
 > **Nhóm:** DA.43000 THÍ NGHIỆM CỬA SỔ VÀ CỬA ĐI BẰNG GỖ, BẰNG KIM LOẠI, · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.43001`, `DA.43002`, `DA.43003`, `DA.43004`, `DA.43005`
@@ -1775,7 +1775,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng 
 
 %% trang 79 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.440 — Thí nghiệm ống và phụ tùng bằng gang
 > **Nhóm:** DA.44000 THÍ NGHIỆM ỐNG VÀ PHỤ TÙNG BẰNG GANG · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.44001`, `DA.44002`, `DA.44003`, `DA.44004`
@@ -1803,7 +1803,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng 
 
 %% trang 80 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.450 — Thí nghiệm vải địa kỹ thuật
 > **Nhóm:** DA.45000 THÍ NGHIỆM VẢI ĐỊA KỸ THUẬT · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.45001`, `DA.45002`, `DA.45003`, `DA.45004`, `DA.45005`
@@ -1850,7 +1850,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng 
 
 %% trang 82 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.460 — Thí nghiệm vật liệu nhôm, hợp kim định
 > **Nhóm:** DA.46000 THÍ NGHIỆM VẬT LIỆU NHÔM, HỢP KIM ĐỊNH HÌNH · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.46001`, `DA.46002`, `DA.46003`, `DA.46004`, `DA.46005`
@@ -1874,7 +1874,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng 
 
 %% trang 83 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.470 — Thí nghiệm thạch cao và tấm thạch cao
 > **Nhóm:** DA.47000 THÍ NGHIỆM THẠCH CAO VÀ TẤM THẠCH CAO · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.47001`, `DA.47002`, `DA.47003`
@@ -1918,7 +1918,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng 
 
 %% trang 85 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.480 — Thí nghiệm phân tích than
 > **Nhóm:** DA.48000 THÍ NGHIỆM PHÂN TÍCH THAN · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.48001`, `DA.48002`, `DA.48003`, `DA.48004`, `DA.48005`, `DA.48006`
@@ -1955,7 +1955,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng 
 
 %% trang 86 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.490 — Hệ số dẫn nhiệt, cách âm của liệu xây dựng
 > **Nhóm:** DA.49000 THÍ NGHIỆM ĐO HỆ SỐ DẪN NHIỆT, CÁCH ÂM CỦA VẬT LIỆU XÂY · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.49001`, `DA.49002`, `DA.49003`, `DA.49004`, `DA.49005`, `DA.49006`
@@ -1979,7 +1979,7 @@ Quy định áp dụng định mức: Định mức của một mẫu thí nghi�
 
 %% trang 87 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm.
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm.
 
 #### DA.500 — Thí nghiệm bentonite
 > **Nhóm:** DA.50000 THÍ NGHIỆM BENTONITE · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.50001`, `DA.50002`, `DA.50003`, `DA.50004`
@@ -1993,7 +1993,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng 
 
 %% trang 88 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.510 — Thí nghiệm cơ lý bê tông nhẹ - Gạch bê tông khí chưng áp (AAC)
 > **Nhóm:** DA.51000 THÍ NGHIỆM CƠ LÝ BÊ TÔNG NHẸ - GẠCH BÊ TÔNG KHÍ CHƯNG ÁP (AAC) · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.51001`, `DA.51002`, `DA.51003`, `DA.51004`
@@ -2019,11 +2019,11 @@ Thành phần công việc:
 
 - Tiến hành thí nghiệm theo quy trình;
 
-- Tính toán, tổng hợp kết quả thí nghiệm;
+- Tính toán, tổng hợp kết quả thí nghiệm;
 
 - Thu dọn, lau chùi máy thi công;
 
-- Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm.
+- Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm.
 
 #### DA.520 — Thí nghiệm cơ lý bê tông nhẹ - gạch bê tông bọt, khí không chưng áp
 > **Nhóm:** DA.52000 THÍ NGHIỆM CƠ LÝ BÊ TÔNG NHẸ - GẠCH BÊ TÔNG NHẸ, KHÍ · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.52001`, `DA.52002`, `DA.52003`, `DA.52004`
@@ -2064,11 +2064,11 @@ Thành phần công việc:
 
 - Tiến hành thí nghiệm theo quy trình;
 
-- Tính toán, tổng hợp kết quả thí nghiệm;
+- Tính toán, tổng hợp kết quả thí nghiệm;
 
 - Thu dọn, lau chùi máy thi công;
 
-- Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm.
+- Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm.
 
 #### DA.530 — Thí nghiệm vữa xi măng khô trộn sẵn không co
 > **Nhóm:** DA.53000 THÍ NGHIỆM VỮA XI MĂNG KHÔ TRỘN SẴN KHÔNG CO · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.53001`, `DA.53002`, `DA.53003`, `DA.53004`, `DA.53005`
@@ -2089,7 +2089,7 @@ Thành phần công việc:
 
 %% trang 92 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.540 — Thí nghiệm vữa cho bê tông nhẹ
 > **Nhóm:** DA.54000 THÍ NGHIỆM VỮA CHO BÊ TÔNG NHẸ · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.54001`, `DA.54002`, `DA.54003`, `DA.54004`
@@ -2136,7 +2136,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng 
 
 %% trang 94 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.550 — Thí nghiệm bột ba ̉ tường gốc xi măng pooc lăng
 > **Nhóm:** DA.55000 THÍ NGHIỆM BỘT BẢ TƯỜNG GỐC XI MĂNG POOC LĂNG · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.55001`, `DA.55002`, `DA.55003`, `DA.55004`, `DA.55005`, `DA.55006`, `DA.55007`
@@ -2159,7 +2159,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng 
 
 %% trang 95 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DA.560 — Thí nghiệm xác định hệ số thấm nước của bê tông thủy công
 > **Nhóm:** DA.56000 THÍ NGHIỆM XÁC ĐỊNH HỆ SỐ THẤM NƯỚC CỦA BÊ TÔNG THỦY · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DA.56001`
@@ -2177,7 +2177,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng 
 
 CHƯƠNG II THÍ NGHIỆM CẤU KIỆN, KẾT CẤU VÀ CÔNG TRÌNH XÂY DỰNG
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 m dài mối hàn
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 m dài mối hàn
 
 #### DB.010 — Kiểm tra mối hàn bằng Sóng siêu âm
 > **Nhóm:** DB.01000 THÍ NGHIỆM KIỂM TRA MỐI HÀN BẰNG SÓNG SIÊU ÂM · **ĐVT:** `1 m dài mối hàn` · **Mã hiệu:** `DB.01001`
@@ -2194,7 +2194,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng 
 
 %% trang 97 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DB.020 — Phân tích chất lượng kim loại bằng quang phổ
 > **Nhóm:** DB.02000 THÍ NGHIỆM PHÂN TÍCH CHẤT LƯỢNG KIM LOẠI BẰNG QUANG · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DB.02001`
@@ -2211,7 +2211,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng 
 
 %% trang 98 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DB.030 — Siêu âm chiều dày kim loại
 > **Nhóm:** DB.03000 THÍ NGHIỆM SIÊU ÂM CHIỀU DÀY KIM LOẠI · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DB.03001`
@@ -2230,7 +2230,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng 
 
 %% trang 99 %%
 
-Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DB.040 — Thí nghiệm đo tốc độ ăn mòn của cốt thép trong bê tông bằng máy đo điện hoá
 > **Nhóm:** DB.04001 THÍ NGHIỆM ĐO TỐC ĐỘ ĂN MÒN CỦA CỐT THÉP TRONG BÊ TÔNG · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DB.04001`
@@ -2250,7 +2250,7 @@ Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường;
 
 %% trang 100 %%
 
-Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DB.040 — Thí nghiệm ăn mòn cốt thép trong bê tông tại hiện trường bằng phương pháp đo điện thế
 > **Nhóm:** DB.04002 THÍ NGHIỆM ĂN MÒN CỐT THÉP TRONG BÊ TÔNG TẠI HIỆN · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DB.04002`
@@ -2270,7 +2270,7 @@ Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường;
 
 %% trang 101 %%
 
-Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành khoan lấy mẫu kiểm tra tiếp xúc mũi cọc; - Tiến hành khoan lấy mẫu kiểm tra tiếp xúc mũi cọc theo quy trình; - Thu dọn, lau chùi máy và thiết bị; - Kiểm tra, nghiệm thu và bàn giao kết quả. Đơn vị tính: 1md khoan
+Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành khoan lấy mẫu kiểm tra tiếp xúc mũi cọc; - Tiến hành khoan lấy mẫu kiểm tra tiếp xúc mũi cọc theo quy trình; - Thu dọn, lau chùi máy và thiết bị; - Kiểm tra, nghiệm thu và bàn giao kết quả. Đơn vị tính: 1md khoan
 
 #### DB.050 — Khoan lấy mẫu kiểm tra tiếp xúc mũi cọc
 > **Nhóm:** DB.05000 KHOAN LẤY MẪU KIỂM TRA TIẾP XÚC MŨI CỌC · **ĐVT:** `1md khoan` · **Mã hiệu:** `DB.05001`
@@ -2299,7 +2299,7 @@ Quy định áp dụng và phạm vi định mức:
 
 %% trang 102 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DB.060 — Thí nghiệm panel hộp
 > **Nhóm:** DB.06000 THÍ NGHIỆM PANEL HỘP · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DB.06001`
@@ -2318,11 +2318,11 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, dụng 
 | Máy thi công | Máy đo chuyển vị | ca | 5,46 |
 | Máy thi công | Máy khác | % | 0,5 |
 
-Quy định áp dụng định mức: Kết quả thí nghiệm panel hộp ở trên để xác định độ bền, nứt và biến dạng.
+Quy định áp dụng định mức: Kết quả thí nghiệm panel hộp ở trên để xác định độ bền, nứt và biến dạng.
 
 %% trang 103 %%
 
-Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DB.070 — Kiểm tra cường độ bê tông của cấu kiện bê tông và BTCT tại hiện trường
 > **Nhóm:** DB.07000 THÍ NGHIỆM KIỂM TRA CƯỜNG ĐỘ BÊ TÔNG CỦA CẤU KIỆN BÊ · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DB.07001`, `DB.07002`, `DB.07003`
@@ -2341,11 +2341,11 @@ Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường;
 | Vật liệu | Mỡ | kg | — | 0,2 | 0,4 |
 | Máy thi công | độ bê tông của cấu kiện bê tông, bê tông cốt thép tại hiện | ca | — | 0,9 | 0,9 |
 
-Quy định áp dụng định mức: Định mức chưa gồm hao phí công tác tạo lập hiện trường thí nghiệm (như dàn giáo, điều kiện khó khăn …). Cấu kiện thí nghiệm là dầm, cột hoặc tấm BTCT có chiều dài < 6 m.
+Quy định áp dụng định mức: Định mức chưa gồm hao phí công tác tạo lập hiện trường thí nghiệm (như dàn giáo, điều kiện khó khăn …). Cấu kiện thí nghiệm là dầm, cột hoặc tấm BTCT có chiều dài < 6 m.
 
 %% trang 104 %%
 
-Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DB.080 — Thí nghiệm xác định cường độ bê tông bằng phương pháp khoan lấy mẫu
 > **Nhóm:** DB.08000 THÍ NGHIỆM XÁC ĐỊNH CƯỜNG ĐỘ BÊ TÔNG BẰNG PHƯƠNG · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DB.08001`
@@ -2370,7 +2370,7 @@ Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường;
 
 %% trang 105 %%
 
-Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DB.090 — Kiểm tra chiều dày lớp bê tông bảo vệ và đường kính cốt thép
 > **Nhóm:** DB.09000 THÍ NGHIỆM KIỂM TRA CHIỀU DÀY LỚP BÊ TÔNG BẢO VỆ VÀ · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DB.09001`, `DB.09002`
@@ -2384,11 +2384,11 @@ Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường;
 | Máy thi công | Máy đo chiều dày lớp bê tông bảo vệ và đo đường kính cốt thép | ca | 0,81 | 1,08 |
 | Máy thi công | Máy khác | % | 5 | 5 |
 
-Quy định áp dụng định mức: Định mức chưa gồm hao phí công tác tạo lập hiện trường thí nghiệm (như dàn giáo, điều kiện khó khăn…)
+Quy định áp dụng định mức: Định mức chưa gồm hao phí công tác tạo lập hiện trường thí nghiệm (như dàn giáo, điều kiện khó khăn…)
 
 %% trang 106 %%
 
-Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DB.101 — Thí nghiệm mức độ thấm ion Cl- vào trong bê tông
 > **Nhóm:** DB.10100 THÍ NGHIỆM MỨC ĐỘ THẤM ION CL- VÀO TRONG BÊ TÔNG · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DB.10101`
@@ -2409,7 +2409,7 @@ Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường;
 
 %% trang 107 %%
 
-Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DB.102 — Xác định hệ số khuếch tán của ion Cl- trong bê tông
 > **Nhóm:** DB.10200 THÍ NGHIỆM XÁC ĐỊNH HỆ SỐ KHUẾCH TÁN CỦA ION CL- TRONG · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DB.10201`
@@ -2430,7 +2430,7 @@ Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường;
 
 %% trang 108 %%
 
-Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DB.110 — Thí nghiệm khả năng chống ăn mòn của BTCT bằng phương pháp gia tốc
 > **Nhóm:** DB.11000 THÍ NGHIỆM KHẢ NĂNG CHỐNG ĂN MÒN CỦA BÊ TÔNG CỐT · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DB.11001`
@@ -2450,7 +2450,7 @@ Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường;
 
 %% trang 109 %%
 
-Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 điểm
+Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 điểm
 
 #### DB.120 — Thí nghiệm độ chặt nền đường bằng phương pháp đếm phóng xạ
 > **Nhóm:** DB.12000 THÍ NGHIỆM XÁC ĐỊNH ĐỘ CHẶT NỀN ĐƯỜNG BẰNG PHƯƠNG · **ĐVT:** `1 điểm` · **Mã hiệu:** `DB.12001`
@@ -2467,7 +2467,7 @@ Quy định áp dụng định mức: Định mức chưa gồm hao phí cho cô
 
 %% trang 110 %%
 
-Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 điểm
+Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 điểm
 
 #### DB.130 — Thí nghiệm đo E động và chậu võng bằng thiết bị FWD
 > **Nhóm:** DB.13000 THÍ NGHIỆM ĐO E ĐỘNG VÀ CHẬU VÕNG BẰNG THIẾT BỊ FWD · **ĐVT:** `1 điểm` · **Mã hiệu:** `DB.13001`
@@ -2490,7 +2490,7 @@ Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường;
 
 %% trang 111 %%
 
-Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 điểm
+Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 điểm
 
 #### DB.140 — Thí nghiệm đo E động và chậu võng mặt đường sân bay bằng thiết bị SHWD
 > **Nhóm:** DB.14000 THÍ NGHIỆM ĐO E ĐỘNG VÀ CHẬU VÕNG MẶT ĐƯỜNG SÂN BAY · **ĐVT:** `1 điểm` · **Mã hiệu:** `DB.14001`
@@ -2511,11 +2511,11 @@ Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường;
 | Máy thi công | Máy vi tính | ca | 0,04 |
 | Máy thi công | Xe chuyên dùng | ca | 0,035 |
 
-Quy định áp dụng định mức: Định mức chưa gồm hao phí công tác huy động thiết bị ra hiện trường và hao phí công tác đánh giá sức chịu tải phục vụ công bố chỉ số phân cấp mặt đường (PCN).
+Quy định áp dụng định mức: Định mức chưa gồm hao phí công tác huy động thiết bị ra hiện trường và hao phí công tác đánh giá sức chịu tải phục vụ công bố chỉ số phân cấp mặt đường (PCN).
 
 %% trang 112 %%
 
-Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DB.150 — Định chuẩn thiết lập phương trình tương quan giữa IRI và độ đo xóc cộng dồn
 > **Nhóm:** DB.15000 ĐỊNH CHUẨN THIẾT LẬP PHƯƠNG TRÌNH TƯƠNG QUAN THỰC · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DB.15001`
@@ -2533,7 +2533,7 @@ Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường;
 
 %% trang 113 %%
 
-Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DB.160 — Thí nghiệm đo IRI bằng thiết bị phản ứng (Romdas)
 > **Nhóm:** DB.16000 THÍ NGHIỆM ĐO IRI BẰNG THIẾT BỊ PHẢN ỨNG (ROMDAS) · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DB.16001`
@@ -2552,7 +2552,7 @@ Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường;
 
 %% trang 114 %%
 
-Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DB.170 — Thí nghiệm đất, đá bằng chuỳ xuyên động DCP
 > **Nhóm:** DB.17000 THÍ NGHIỆM ĐẤT, ĐÁ BẰNG CHÙY XUYÊN ĐỘNG DCP · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DB.17001`, `DB.17002`
@@ -2568,7 +2568,7 @@ Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường;
 
 %% trang 115 %%
 
-Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DB.180 — Xác định cường độ vữa trát bằng súng bật nẩy
 > **Nhóm:** DB.18000 THÍ NGHIỆM XÁC ĐỊNH CƯỜNG ĐỘ VỮA TRÁT BẰNG SÚNG BẬT · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DB.18001`
@@ -2581,11 +2581,11 @@ Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường;
 | Máy thi công | Súng bật nẩy | ca | 0,1 |
 | Máy thi công | Máy khác | % | 5 |
 
-Quy định áp dụng định mức: Định mức chưa gồm hao phí công tác tạo lập hiện trường thí nghiệm (như dàn giáo, điều kiện khó khăn …).
+Quy định áp dụng định mức: Định mức chưa gồm hao phí công tác tạo lập hiện trường thí nghiệm (như dàn giáo, điều kiện khó khăn …).
 
 %% trang 116 %%
 
-Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DB.190 — Xác định cường độ gạch xây bằng súng bật nẩy
 > **Nhóm:** DB.19000 THÍ NGHIỆM XÁC ĐỊNH CƯỜNG ĐỘ GẠCH XÂY BẰNG SÚNG BẬT · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DB.19001`
@@ -2598,7 +2598,7 @@ Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường;
 | Máy thi công | Súng bật nẩy | ca | 0,1 |
 | Máy thi công | Máy khác | % | 5 |
 
-Quy định áp dụng định mức: Định mức chưa gồm hao phí công tác tạo lập hiện trường thí nghiệm (như dàn giáo, điều kiện khó khăn …).
+Quy định áp dụng định mức: Định mức chưa gồm hao phí công tác tạo lập hiện trường thí nghiệm (như dàn giáo, điều kiện khó khăn …).
 
 %% trang 117 %%
 
@@ -2610,11 +2610,11 @@ Thành phần công việc:
 
 - Tiến hành thí nghiệm theo quy trình;
 
-- Tính toán, tổng hợp kết quả thí nghiệm;
+- Tính toán, tổng hợp kết quả thí nghiệm;
 
 - Thu dọn, lau chùi máy thi công;
 
-- Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm.
+- Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm.
 
 #### DB.200 — Thí nghiệm ống bê tông cốt thép đúc sẵn
 > **Nhóm:** DB.20000 THÍ NGHIỆM ỐNG BÊ TÔNG CỐT THÉP ĐÚC SẴN · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DB.20001`, `DB.20002`, `DB.20003`, `DB.20004`, `DB.20005`
@@ -2638,15 +2638,15 @@ Thành phần công việc:
 | Máy thi công | Cần trục 5T | ca | — | — | — | 0,125 | 0,125 |
 | Máy thi công | Máy kéo, nén thủy lực 50 tấn | ca | — | — | — | — | 0,125 |
 
-Quy định áp dụng định mức: Kết quả thí nghiệm ống bê tông cốt thép đúc sẵn ở trên để xác định độ bền, nứt và biến dạng.
+Quy định áp dụng định mức: Kết quả thí nghiệm ống bê tông cốt thép đúc sẵn ở trên để xác định độ bền, nứt và biến dạng.
 
 Tiếp theo
 
-Mã hiệu Công tác thí nghiệm
+Mã hiệu Công tác thí nghiệm
 
 %% trang 118 %%
 
-Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DB.210 — Đo điện trở tại hiện trường
 > **Nhóm:** DB.21000 THÍ NGHIỆM ĐO ĐIỆN TRỞ TẠI HIỆN TRƯỜNG · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DB.21001`
@@ -2674,15 +2674,15 @@ Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường;
 | Máy thi công | Máy nâng 5T | ca | 0,125 |
 | Máy thi công | Máy khác | % | 5 |
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
-Mã hiệu Công tác thí nghiệm
+Mã hiệu Công tác thí nghiệm
 
 %% trang 119 %%
 
 Thành phần công việc:
 
-- Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị trước khi tiến hành đo lún công trình; - Tiến hành đo lún công trình theo quy trình; - Tính toán, tổng hợp kết quả; - Thu dọn, lau chùi máy và thiết bị; - Kiểm tra, nghiệm thu và bàn giao kết quả.
+- Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị trước khi tiến hành đo lún công trình; - Tiến hành đo lún công trình theo quy trình; - Tính toán, tổng hợp kết quả; - Thu dọn, lau chùi máy và thiết bị; - Kiểm tra, nghiệm thu và bàn giao kết quả.
 
 #### DB.230 — Đo lún công trình
 > **Nhóm:** DB.23000 CÔNG TÁC ĐO LÚN CÔNG TRÌNH · **ĐVT:** `1 chu kỳ đo` · **Mã hiệu:** `DB.23001`, `DB.23002`, `DB.23003`, `DB.23004`, `DB.23005`, `DB.23006`
@@ -2736,7 +2736,7 @@ Quy định áp dụng định mức:
 
 Thành phần công việc:
 
-- Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị trước khi tiến hành đo điện trở nối đất hệ thống chống sét công trình; - Tiến hành đo điện trở nối đất hệ thống chống sét công trình theo quy trình; - Tính toán, tổng hợp kết quả; - Thu dọn, lau chùi máy và thiết bị; - Kiểm tra, nghiệm thu và bàn giao kết quả. Đơn vị tính: hệ thống
+- Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị trước khi tiến hành đo điện trở nối đất hệ thống chống sét công trình; - Tiến hành đo điện trở nối đất hệ thống chống sét công trình theo quy trình; - Tính toán, tổng hợp kết quả; - Thu dọn, lau chùi máy và thiết bị; - Kiểm tra, nghiệm thu và bàn giao kết quả. Đơn vị tính: hệ thống
 
 #### DB.240 — Đo điện trở nối đất hệ thống chống sét công trình
 > **Nhóm:** DB.24000 CÔNG TÁC ĐO ĐIỆN TRỞ NỐI ĐẤT HỆ THỐNG CHỐNG SÉT CÔNG · **ĐVT:** `hệ thống` · **Mã hiệu:** `DB.24001`
@@ -2750,7 +2750,7 @@ Thành phần công việc:
 
 %% trang 122 %%
 
-Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị trước khi tiến hành đo ứng suất dầm; - Tiến hành đo ứng suất dầm theo quy trình; - Tính toán, tổng hợp kết quả; - Thu dọn, lau chùi máy và thiết bị; - Kiểm tra, nghiệm thu và bàn giao kết quả. Đơn vị tính: 1 điểm đo
+Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị trước khi tiến hành đo ứng suất dầm; - Tiến hành đo ứng suất dầm theo quy trình; - Tính toán, tổng hợp kết quả; - Thu dọn, lau chùi máy và thiết bị; - Kiểm tra, nghiệm thu và bàn giao kết quả. Đơn vị tính: 1 điểm đo
 
 #### DB.250 — Đo ứng suất dầm
 > **Nhóm:** DB.25000 CÔNG TÁC ĐO ỨNG SUẤT DẦM · **ĐVT:** `1 điểm đo` · **Mã hiệu:** `DB.25001`
@@ -2770,15 +2770,15 @@ Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường;
 | Máy thi công | Máy phát điện 5kW | ca | 0,04 |
 | Máy thi công | Máy bộ đàm | ca | 0,16 |
 
-Quy định áp dụng định mức: 1. Định mức được xác định với điều kiện thực hiện đo cầu có kết cấu nhịp giản đơn và số lượng ≥30 điểm đo/mặt cắt. Khi thực hiện dưới 30 điểm đo/mặt cắt và đo ứng suất dầm cầu có kết cấu nhịp liên tục thì hao phí nhân công, máy thi công được điều chỉnh với hệ số k như sau:
+Quy định áp dụng định mức: 1. Định mức được xác định với điều kiện thực hiện đo cầu có kết cấu nhịp giản đơn và số lượng ≥30 điểm đo/mặt cắt. Khi thực hiện dưới 30 điểm đo/mặt cắt và đo ứng suất dầm cầu có kết cấu nhịp liên tục thì hao phí nhân công, máy thi công được điều chỉnh với hệ số k như sau:
 
-- Trường hợp thực hiện từ 20 đến dưới 30 điểm đo/mặt cắt: k=1,2 - Trường hợp thực hiện từ 10 đến dưới 20 điểm đo/mặt cắt: k=1,5 - Trường hợp thực hiện <10 điểm đo/mặt cắt: k=2 - Trường hợp thực hiện đo cầu có kết cấu nhịp liên tục: k=3 2. Định mức được xác định với điều kiện thực hiện đo bằng máy đo ứng suất điện tử. Trường hợp thực hiện đo bằng đồng hồ đo biến dạng thì hao phí máy đo ứng suất điện tử được thay bằng đồng hồ đo biến dạng và không tính hao phí vật liệu phiến điện trở (Sensor).
+- Trường hợp thực hiện từ 20 đến dưới 30 điểm đo/mặt cắt: k=1,2 - Trường hợp thực hiện từ 10 đến dưới 20 điểm đo/mặt cắt: k=1,5 - Trường hợp thực hiện <10 điểm đo/mặt cắt: k=2 - Trường hợp thực hiện đo cầu có kết cấu nhịp liên tục: k=3 2. Định mức được xác định với điều kiện thực hiện đo bằng máy đo ứng suất điện tử. Trường hợp thực hiện đo bằng đồng hồ đo biến dạng thì hao phí máy đo ứng suất điện tử được thay bằng đồng hồ đo biến dạng và không tính hao phí vật liệu phiến điện trở (Sensor).
 
-3\. Trong định mức dự toán chưa bao gồm tải trọng thí nghiệm dùng để đo (hoạt tải và tải trọng đi kèm) và dàn giáo, ca nô… phục vụ công tác thí nghiệm (nếu có).
+3\. Trong định mức dự toán chưa bao gồm tải trọng thí nghiệm dùng để đo (hoạt tải và tải trọng đi kèm) và dàn giáo, ca nô… phục vụ công tác thí nghiệm (nếu có).
 
 %% trang 123 %%
 
-Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị trước khi tiến hành đo ứng suất bản mặt cầu; - Tiến hành đo ứng suất bản mặt cầu theo quy trình; - Tính toán, tổng hợp kết quả; - Thu dọn, lau chùi máy và thiết bị; - Kiểm tra, nghiệm thu và bàn giao kết quả. Đơn vị tính: 1 điểm đo
+Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị trước khi tiến hành đo ứng suất bản mặt cầu; - Tiến hành đo ứng suất bản mặt cầu theo quy trình; - Tính toán, tổng hợp kết quả; - Thu dọn, lau chùi máy và thiết bị; - Kiểm tra, nghiệm thu và bàn giao kết quả. Đơn vị tính: 1 điểm đo
 
 #### DB.260 — Đo ứng suất bản mặt cầu
 > **Nhóm:** DB.26000 CÔNG TÁC ĐO ỨNG SUẤT BẢN MẶT CẦU · **ĐVT:** `1 điểm đo` · **Mã hiệu:** `DB.26001`
@@ -2798,15 +2798,15 @@ Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường;
 | Máy thi công | Máy phát điện 5kW | ca | 0,04 |
 | Máy thi công | Máy bộ đàm | ca | 0,17 |
 
-Quy định áp dụng định mức: 1. Định mức được xác định với điều kiện thực hiện đo cầu có kết cấu nhịp giản đơn và số lượng ≥ 6 điểm đo/mặt cắt. Khi thực hiện dưới 6 điểm đo/mặt cắt và đo ứng suất dầm cầu có kết cấu nhịp liên tục thì hao phí nhân công, máy thi công được điều chỉnh với hệ số k như sau:
+Quy định áp dụng định mức: 1. Định mức được xác định với điều kiện thực hiện đo cầu có kết cấu nhịp giản đơn và số lượng ≥ 6 điểm đo/mặt cắt. Khi thực hiện dưới 6 điểm đo/mặt cắt và đo ứng suất dầm cầu có kết cấu nhịp liên tục thì hao phí nhân công, máy thi công được điều chỉnh với hệ số k như sau:
 
-- Trường hợp thực hiện < 6 điểm đo / mặt cắt: k=1,2 - Trường hợp thực hiện đo cầu có kết cấu nhịp liên tục: k=1,5 2. Định mức được xác định với điều kiện thực hiện đo bằng máy đo ứng suất điện tử. Trường hợp thực hiện đo bằng đồng hồ đo biến dạng thì hao phí máy đo ứng suất điện tử được thay bằng đồng hồ đo biến dạng và không tính hao phí vật liệu phiến điện trở (Sensor).
+- Trường hợp thực hiện < 6 điểm đo / mặt cắt: k=1,2 - Trường hợp thực hiện đo cầu có kết cấu nhịp liên tục: k=1,5 2. Định mức được xác định với điều kiện thực hiện đo bằng máy đo ứng suất điện tử. Trường hợp thực hiện đo bằng đồng hồ đo biến dạng thì hao phí máy đo ứng suất điện tử được thay bằng đồng hồ đo biến dạng và không tính hao phí vật liệu phiến điện trở (Sensor).
 
-3\. Trong định mức dự toán chưa bao gồm tải trọng thí nghiệm dùng để đo (hoạt tải và tải trọng đi kèm) và dàn giáo, ca nô… phục vụ công tác thí nghiệm (nếu có).
+3\. Trong định mức dự toán chưa bao gồm tải trọng thí nghiệm dùng để đo (hoạt tải và tải trọng đi kèm) và dàn giáo, ca nô… phục vụ công tác thí nghiệm (nếu có).
 
 %% trang 124 %%
 
-Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị trước khi tiến hành xác định độ võng tĩnh của dầm; - Tiến hành xác định độ võng tĩnh của dầm theo quy trình; - Tính toán, tổng hợp kết quả; - Thu dọn, lau chùi máy và thiết bị; - Kiểm tra, nghiệm thu và bàn giao kết quả. Đơn vị tính: 1 điểm đo
+Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị trước khi tiến hành xác định độ võng tĩnh của dầm; - Tiến hành xác định độ võng tĩnh của dầm theo quy trình; - Tính toán, tổng hợp kết quả; - Thu dọn, lau chùi máy và thiết bị; - Kiểm tra, nghiệm thu và bàn giao kết quả. Đơn vị tính: 1 điểm đo
 
 #### DB.270 — Xác định độ võng tĩnh của dầm
 > **Nhóm:** DB.27000 XÁC ĐỊNH ĐỘ VÕNG TĨNH CỦA DẦM · **ĐVT:** `1 điểm đo` · **Mã hiệu:** `DB.27001`
@@ -2823,11 +2823,11 @@ Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường;
 
 Quy định áp dụng định mức:
 
-1\. Định mức được xác định với điều kiện thực hiện ≥ 30 điểm đo/nhịp. Khi thực hiện dưới 30 điểm đo/nhịp thì hao phí nhân công, máy thi công được điều chỉnh với hệ số k như sau: - Trường hợp thực hiện từ 20 đến dưới 30 điểm đo/nhịp: k=1,2 - Trường hợp thực hiện từ 10 đến dưới 20 điểm đo/nhịp: k=1,5 - Trường hợp thực hiện < 10 điểm đo/nhịp: k=1,8 2. Trong định mức dự toán chưa bao gồm dàn giáo, ca nô,… phục vụ công tác thí nghiệm (nếu có).
+1\. Định mức được xác định với điều kiện thực hiện ≥ 30 điểm đo/nhịp. Khi thực hiện dưới 30 điểm đo/nhịp thì hao phí nhân công, máy thi công được điều chỉnh với hệ số k như sau: - Trường hợp thực hiện từ 20 đến dưới 30 điểm đo/nhịp: k=1,2 - Trường hợp thực hiện từ 10 đến dưới 20 điểm đo/nhịp: k=1,5 - Trường hợp thực hiện < 10 điểm đo/nhịp: k=1,8 2. Trong định mức dự toán chưa bao gồm dàn giáo, ca nô,… phục vụ công tác thí nghiệm (nếu có).
 
 %% trang 125 %%
 
-Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị trước khi tiến hành xác định độ võng do hoạt tải đặt tĩnh của dầm; - Tiến hành xác định độ võng do hoạt tải đặt tĩnh của dầm theo quy trình; - Tính toán, tổng hợp kết quả; - Thu dọn, lau chùi máy và thiết bị; - Kiểm tra, nghiệm thu và bàn giao kết quả. Đơn vị tính: 1 điểm đo
+Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị trước khi tiến hành xác định độ võng do hoạt tải đặt tĩnh của dầm; - Tiến hành xác định độ võng do hoạt tải đặt tĩnh của dầm theo quy trình; - Tính toán, tổng hợp kết quả; - Thu dọn, lau chùi máy và thiết bị; - Kiểm tra, nghiệm thu và bàn giao kết quả. Đơn vị tính: 1 điểm đo
 
 #### DB.280 — Xác định độ võng do hoạt taỉ đặt tĩnh của dầm
 > **Nhóm:** DB.28000 XÁC ĐỊNH ĐỘ VÕNG DO HOẠT TẢI ĐẶT TĨNH CỦA DẦM · **ĐVT:** `1 điểm đo` · **Mã hiệu:** `DB.28001`
@@ -2849,11 +2849,11 @@ Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường;
 
 Quy định áp dụng định mức:
 
-1\. Định mức được xác định với điều kiện thực hiện đo cầu có kết cấu nhịp giản đơn và số lượng ≥ 10 điểm đo/mặt cắt. Khi thực hiện dưới 10 điểm đo/mặt cắt và khi xác định độ võng động của cầu có kết cấu nhịp liên tục thì hao phí nhân công, máy thi công được điều chỉnh với hệ số k như sau: - Trường hợp thực hiện từ 5 đến dưới 10 điểm đo/mặt cắt: k=1,5 - Trường hợp thực hiện <5 điểm đo/mặt cắt: k=2 - Trường hợp thực hiện đo cầu có kết cấu nhịp liên tục: k=3 2. Trong định mức dự toán chưa bao gồm tải trọng thí nghiệm dùng để đo (hoạt tải và tải trọng đi kèm) và dàn giáo, ca nô,… phục vụ công tác thí nghiệm (nếu có).
+1\. Định mức được xác định với điều kiện thực hiện đo cầu có kết cấu nhịp giản đơn và số lượng ≥ 10 điểm đo/mặt cắt. Khi thực hiện dưới 10 điểm đo/mặt cắt và khi xác định độ võng động của cầu có kết cấu nhịp liên tục thì hao phí nhân công, máy thi công được điều chỉnh với hệ số k như sau: - Trường hợp thực hiện từ 5 đến dưới 10 điểm đo/mặt cắt: k=1,5 - Trường hợp thực hiện <5 điểm đo/mặt cắt: k=2 - Trường hợp thực hiện đo cầu có kết cấu nhịp liên tục: k=3 2. Trong định mức dự toán chưa bao gồm tải trọng thí nghiệm dùng để đo (hoạt tải và tải trọng đi kèm) và dàn giáo, ca nô,… phục vụ công tác thí nghiệm (nếu có).
 
 %% trang 126 %%
 
-Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị trước khi tiến hành đo dao động kết cấu nhịp cầu; - Tiến hành đo dao động kết cấu nhịp cầu theo quy trình; - Tính toán, tổng hợp kết quả; - Thu dọn, lau chùi máy và thiết bị; - Kiểm tra, nghiệm thu và bàn giao kết quả. Đơn vị tính: 1 điểm đo
+Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị trước khi tiến hành đo dao động kết cấu nhịp cầu; - Tiến hành đo dao động kết cấu nhịp cầu theo quy trình; - Tính toán, tổng hợp kết quả; - Thu dọn, lau chùi máy và thiết bị; - Kiểm tra, nghiệm thu và bàn giao kết quả. Đơn vị tính: 1 điểm đo
 
 #### DB.290 — Đo dao động kết cấu nhịp cầu
 > **Nhóm:** DB.29000 CÔNG TÁC ĐO DAO ĐỘNG KẾT CẤU NHỊP CẦU · **ĐVT:** `1 điểm đo` · **Mã hiệu:** `DB.29001`
@@ -2873,13 +2873,13 @@ Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường;
 
 Quy định áp dụng và phạm vi định mức:
 
-1\. Định mức được xác định với điều kiện thực hiện đo cầu có kết cấu nhịp giản đơn. Trường hợp thực hiện đo cầu có kết cấu nhịp liên tục hao phí nhân công, máy thi công được điều chỉnh với hệ số k=1,2.
+1\. Định mức được xác định với điều kiện thực hiện đo cầu có kết cấu nhịp giản đơn. Trường hợp thực hiện đo cầu có kết cấu nhịp liên tục hao phí nhân công, máy thi công được điều chỉnh với hệ số k=1,2.
 
-2\. Trong định mức dự toán chưa bao gồm tải trọng thí nghiệm dùng để đo (hoạt tải và tải trọng đi kèm) và dàn giáo, ca nô,… phục vụ công tác thí nghiệm (nếu có).
+2\. Trong định mức dự toán chưa bao gồm tải trọng thí nghiệm dùng để đo (hoạt tải và tải trọng đi kèm) và dàn giáo, ca nô,… phục vụ công tác thí nghiệm (nếu có).
 
 %% trang 127 %%
 
-Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị trước khi tiến hành đo dao động và chuyển vị mố, trụ cầu; - Tiến hành đo dao động và chuyển vị mố, trụ cầu theo quy trình; - Tính toán, tổng hợp kết quả; - Thu dọn, lau chùi máy và thiết bị; - Kiểm tra, nghiệm thu và bàn giao kết quả. Đơn vị tính: 1 điểm đo
+Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, kiểm tra dụng cụ và thiết bị trước khi tiến hành đo dao động và chuyển vị mố, trụ cầu; - Tiến hành đo dao động và chuyển vị mố, trụ cầu theo quy trình; - Tính toán, tổng hợp kết quả; - Thu dọn, lau chùi máy và thiết bị; - Kiểm tra, nghiệm thu và bàn giao kết quả. Đơn vị tính: 1 điểm đo
 
 #### DB.300 — Đo dao động và chuyển vị mố, trụ cầu
 > **Nhóm:** DB.30000 CÔNG TÁC ĐO DAO ĐỘNG VÀ CHUYỂN VỊ MỐ, TRỤ CẦU · **ĐVT:** `1 điểm đo` · **Mã hiệu:** `DB.30001`
@@ -2899,13 +2899,13 @@ Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường;
 
 Quy định áp dụng và phạm vi định mức:
 
-1\. Định mức được xác định với điều kiện thực hiện đo cầu có kết cấu nhịp giản đơn. Trường hợp thực hiện đo cầu có kết cấu nhịp liên tục hao phí nhân công, máy thi công được điều chỉnh với hệ số k=1,2.
+1\. Định mức được xác định với điều kiện thực hiện đo cầu có kết cấu nhịp giản đơn. Trường hợp thực hiện đo cầu có kết cấu nhịp liên tục hao phí nhân công, máy thi công được điều chỉnh với hệ số k=1,2.
 
-2\. Trong định mức dự toán chưa bao gồm tải trọng thí nghiệm dùng để đo (hoạt tải và tải trọng đi kèm) và dàn giáo, ca nô,… phục vụ công tác thí nghiệm (nếu có).
+2\. Trong định mức dự toán chưa bao gồm tải trọng thí nghiệm dùng để đo (hoạt tải và tải trọng đi kèm) và dàn giáo, ca nô,… phục vụ công tác thí nghiệm (nếu có).
 
 %% trang 128 %%
 
-Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: mặt cắt ngang
+Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường; - Chuẩn bị mặt bằng, dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: mặt cắt ngang
 
 #### DB.310 — Xác định độ nhám bằng phương pháp rắc cát
 > **Nhóm:** DB.31000 THÍ NGHIỆM XÁC ĐỊNH ĐỘ NHÁM MẶT ĐƯỜNG BẰNG PHƯƠNG · **ĐVT:** `mặt cắt ngang` · **Mã hiệu:** `DB.31002`
@@ -2922,7 +2922,7 @@ Thành phần công việc: - Nhận nhiệm vụ, khảo sát hiện trường;
 
 CHƯƠNG III CÔNG TÁC THÍ NGHIỆM TRONG PHÒNG PHỤC VỤ KHẢO SÁT XÂY DỰNG
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DC.010 — Thí nghiệm phân tích nước
 > **Nhóm:** DC.01000 THÍ NGHIỆM PHÂN TÍCH NƯỚC · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DC.01001`, `DC.01002`, `DC.01003`, `DC.01004`, `DC.01005`
@@ -3001,7 +3001,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, kiểm 
 
 %% trang 132 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm.
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm.
 
 #### DC.020 — Thí nghiệm cơ lý hóa của đất trong phòng thí nghiệm
 > **Nhóm:** DC.02000 THÍ NGHIỆM CƠ LÝ HÓA CỦA ĐẤT TRONG PHÒNG THÍ NGHIỆM · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DC.02001`, `DC.02002`, `DC.02003`, `DC.02004`, `DC.02005`
@@ -3051,9 +3051,9 @@ Quy định áp dụng định mức: Định mức DC.02007 quy định cho né
 
 Tiếp theo
 
-Mã hiệu
+Mã hiệu
 
-Thí nghiệm cơ lý hóa của đất trong phòng thí nghiệm
+Thí nghiệm cơ lý hóa của đất trong phòng thí nghiệm
 
 %% trang 134 %%
 #### DC.020 — Thí nghiệm cơ lý hóa của đất trong Phòng thí nghiệm
@@ -3107,7 +3107,7 @@ Thí nghiệm cơ lý hóa của đất trong phòng thí nghiệm
 
 %% trang 136 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DC.030 — Thí nghiệm độ co ngót và trương nở của mẫu đất
 > **Nhóm:** DC.03000 THÍ NGHIỆM ĐỘ CO NGÓT VÀ TRƯƠNG NỞ CỦA MẪU ĐẤT · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DC.03001`
@@ -3139,7 +3139,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, kiểm 
 
 %% trang 137 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DC.040 — Thí nghiệm xác định hệ số thấm, của mẫu đất; thí nghiệm nén sập mẫu đất
 > **Nhóm:** DC.04000 THÍ NGHIỆM XÁC ĐỊNH HỆ SỐ THẤM CỦA MẪU ĐẤT; THÍ NGHIỆM · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DC.04001`, `DC.04002`
@@ -3168,7 +3168,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, kiểm 
 
 %% trang 138 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 01 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 01 chỉ tiêu
 
 #### DC.050 — Thí nghiệm đầm nèn
 > **Nhóm:** DC.05000 THÍ NGHIỆM ĐẦM NÉN · **ĐVT:** `01 chỉ tiêu` · **Mã hiệu:** `DC.05001`, `DC.05002`, `DC.05003`, `DC.05004`
@@ -3189,7 +3189,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, kiểm 
 
 %% trang 139 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DC.060 — Thí nghiệm xác định chỉ số CBR của đất, (California Bearing Ratio)
 > **Nhóm:** DC.06000 THÍ NGHIỆM XÁC ĐỊNH CHỈ SỐ CBR CỦA ĐẤT, ĐÁ DĂM · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DC.06001`
@@ -3210,7 +3210,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, kiểm 
 
 %% trang 140 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DC.070 — Xác định cấu trúc vật liệu bằng kính hiển vi điện tử quét
 > **Nhóm:** DC.07000 THÍ NGHIỆM XÁC ĐỊNH CẤU TRÚC VẬT LIỆU BẰNG KÍNH HIỂN VI ĐIỆN · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DC.07001`
@@ -3226,7 +3226,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, kiểm 
 
 %% trang 141 %%
 
-Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Thu dọn, lau chùi máy thi công; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DC.080 — Phân tích khoáng trên máy vi nhiệt
 > **Nhóm:** DC.08000 THÍ NGHIỆM PHÂN TÍCH KHOÁNG TRÊN MÁY VI NHIỆT · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DC.08001`, `DC.08002`, `DC.08003`
@@ -3252,7 +3252,7 @@ Thành phần công việc: - Nhận nhiệm vụ; - Chuẩn bị mẫu, kiểm 
 
 %% trang 142 %%
 
-Thành phần công việc: - Giao nhận mẫu và nhận nhiệm vụ; - Kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
+Thành phần công việc: - Giao nhận mẫu và nhận nhiệm vụ; - Kiểm tra dụng cụ và thiết bị thí nghiệm trước khi tiến hành thí nghiệm; - Tiến hành thí nghiệm theo quy trình; - Tính toán, tổng hợp kết quả thí nghiệm; - Kiểm tra, nghiệm thu và bàn giao kết quả thí nghiệm. Đơn vị tính: 1 chỉ tiêu
 
 #### DC.090 — Thí nghiệm phân tích mẫu clo - trong nguyên liệu làm xi măng
 > **Nhóm:** DC.09000 THÍ NGHIỆM PHÂN TÍCH MẪU CLO - TRONG NGUYÊN LIỆU LÀM XI · **ĐVT:** `1 chỉ tiêu` · **Mã hiệu:** `DC.09001`
@@ -3276,7 +3276,7 @@ Thành phần công việc: - Giao nhận mẫu và nhận nhiệm vụ; - Kiể
 %% trang 143 %%
 MỤC LỤC
 
-Mã hiệu
+Mã hiệu
 
 Nội dung
 
@@ -3284,30 +3284,30 @@ DA.01000 DA.02000 DA.03000 DA.04000 DA.05100 DA.05200 DA.06000 DA.07000 DA.08000
 
 THUYẾT MINH
 
-CHƯƠNG I: THÍ NGHIỆM VẬT LIỆU XÂY DỰNG Thí nghiệm xi măng Thí nghiệm cát Thí nghiệm đá dăm (sỏi) Thí nghiệm mài mòn hóa chất của cốt liệu bê tông (Thí nghiệm Soundness) Thí nghiệm phản ứng kiềm của cốt liệu đá, cát Thí nghiệm phản ứng alkali của cốt liệu đá, cát (Phương pháp thanh vữa) Thí nghiệm phân tích thành phần hóa học vật liệu cát, đá, gạch Thiết kế mác bê tông Thiết kế mác vữa Xác định độ sụt hỗn hợp bê tông trong phòng thí nghiệm Ép mẫu bê tông, mẫu vữa Thí nghiệm bê tông nặng Thí nghiệm bê tông đầm lăn Thí nghiệm vôi xây dựng Thí nghiệm vữa xây dựng Thí nghiệm gạch xây đất sét nung Thí nghiệm gạch lát xi măng Thí nghiệm gạch chịu lủa Thí nghiệm ngói sét nung Thí nghiệm ngói xi măng cát Thí nghiệm gạch gốm ốp lát, gạch men, đá ốp lát tự nhiên và đá ốp lát nhân tạo trên cơ sở chất kết dính hữu cơ Thí nghiệm cơ lý gạch bê tông Thí nghiệm ngói fibro xi măng, xicaday Thí nghiệm sứ vệ sinh Thí nghiệm kính xây dựng Thí nghiệm cơ lý gỗ Thí nghiệm phân tích vật liệu bitum Thí nghiệm nhựa đường polime Thí nghiệm mastic Thí nghiệm bê tông nhựa Thí nghiệm cơ lý vật liệu bột khoáng trong bê tông nhựa Thí nghiệm bê tông nhựa tái chế Thí nghiệm tính năng cơ lý màng sơn
+CHƯƠNG I: THÍ NGHIỆM VẬT LIỆU XÂY DỰNG Thí nghiệm xi măng Thí nghiệm cát Thí nghiệm đá dăm (sỏi) Thí nghiệm mài mòn hóa chất của cốt liệu bê tông (Thí nghiệm Soundness) Thí nghiệm phản ứng kiềm của cốt liệu đá, cát Thí nghiệm phản ứng alkali của cốt liệu đá, cát (Phương pháp thanh vữa) Thí nghiệm phân tích thành phần hóa học vật liệu cát, đá, gạch Thiết kế mác bê tông Thiết kế mác vữa Xác định độ sụt hỗn hợp bê tông trong phòng thí nghiệm Ép mẫu bê tông, mẫu vữa Thí nghiệm bê tông nặng Thí nghiệm bê tông đầm lăn Thí nghiệm vôi xây dựng Thí nghiệm vữa xây dựng Thí nghiệm gạch xây đất sét nung Thí nghiệm gạch lát xi măng Thí nghiệm gạch chịu lủa Thí nghiệm ngói sét nung Thí nghiệm ngói xi măng cát Thí nghiệm gạch gốm ốp lát, gạch men, đá ốp lát tự nhiên và đá ốp lát nhân tạo trên cơ sở chất kết dính hữu cơ Thí nghiệm cơ lý gạch bê tông Thí nghiệm ngói fibro xi măng, xicaday Thí nghiệm sứ vệ sinh Thí nghiệm kính xây dựng Thí nghiệm cơ lý gỗ Thí nghiệm phân tích vật liệu bitum Thí nghiệm nhựa đường polime Thí nghiệm mastic Thí nghiệm bê tông nhựa Thí nghiệm cơ lý vật liệu bột khoáng trong bê tông nhựa Thí nghiệm bê tông nhựa tái chế Thí nghiệm tính năng cơ lý màng sơn
 
 Trang 1 3 3 9 12 16 17 18 19 23 23 23 24 26 31 32 33 35 36 37 40 41 42 45 46 47 49 52 54 58 59 60 62 64 65
 
 %% trang 144 %%
-Mã hiệu DA.32000 DA.33000 DA.34000
+Mã hiệu DA.32000 DA.33000 DA.34000
 
 DA.35000 DA.36000 DA.37000 DA.38000 DA.39000 DA.40000 DA.41000 DA.42000 DA.43000 DA.44000 DA.45000 DA.46000 DA.47000 DA.48000 DA.49000 DA.50000 DA.51000 DA.52000 DA.53000 DA.54000 DA.55000 DA.56000 DB.01000 DB.02000 DB.03000 DB.04001 DB.04002 DB.05000 DB.06000
 
-Nội dung Thí nghiệm chiều dày màng sơn trên nền bê tông, gỗ, thép và tôn Thí nghiệm đất gia cố bằng chất kết dính Thí nghiệm kéo thép tròn, thép dẹt, cường độ, độ dãn dài Thí nghiệm kéo mối hàn thép tròn, mối hàn thép dẹt, độ bền mối hàn Thí nghiệm uốn thép tròn, thép dẹt, mối hàn thép tròn, mối hàn thép dẹt, góc uốn Thí nghiệm nén thép ống có mối hàn độ bền uốn Thí nghiệm kéo thép ống nguyên và thép ống có mối hàn Thí nghiệm mô đun đàn hồi thép tròn, thép dẹt Thí nghiệm kéo cáp dự ứng lực Thí nghiệm phá hủy bu lông Thí nghiệm nhổ bu lông tại hiện trường Thí nghiệm cửa sổ và cửa đi bằng gỗ, bằng kim loại, bằng nhựa Thí nghiệm ống và phụ tùng bằng gang Thí nghiệm vải địa kỹ thuật Thí nghiệm vật liệu nhôm, hợp kim định hình Thí nghiệm thạch cao và tấm thạch cao Thí nghiệm phân tích than Thí nghiệm đo hệ số dẫn nhiệt, cách âm của vật liệu xây dựng Thí nghiệm bentonite Thí nghiệm cơ lý bê tông nhẹ - gạch bê tông khí chưng áp (AAC) Thí nghiệm cơ lý bê tông nhẹ - gạch bê tông nhẹ, khí không chưng áp Thí nghiệm vữa xi măng khô trộn sẵn không co Thí nghiệm vữa cho bê tông nhẹ Thí nghiệm bột bả tường gốc xi măng pooc lăng Thí nghiệm xác định hệ số thấm nước của bê tông thủy công CHƯƠNG II: THÍ NGHIỆM CẤU KIỆN, KẾT CẤU VÀ CÔNG TRÌNH XÂY DỰNG Thí nghiệm kiểm tra mối hàn bằng sóng siêu âm Thí nghiệm phân tích chất lượng kim loại bằng quang phổ Thí nghiệm siêu âm chiều dày kim loại Thí nghiệm đo tốc độ ăn mòn của cốt thép trong bê tông bằng máy đo điện hóa Thí nghiệm ăn mòn cốt thép trong bê tông tại hiện trường bằng phương pháp đo điện thế Khoan lấy mẫu kiểm tra tiếp xúc mũi cọc Thí nghiệm panel hộp
+Nội dung Thí nghiệm chiều dày màng sơn trên nền bê tông, gỗ, thép và tôn Thí nghiệm đất gia cố bằng chất kết dính Thí nghiệm kéo thép tròn, thép dẹt, cường độ, độ dãn dài Thí nghiệm kéo mối hàn thép tròn, mối hàn thép dẹt, độ bền mối hàn Thí nghiệm uốn thép tròn, thép dẹt, mối hàn thép tròn, mối hàn thép dẹt, góc uốn Thí nghiệm nén thép ống có mối hàn độ bền uốn Thí nghiệm kéo thép ống nguyên và thép ống có mối hàn Thí nghiệm mô đun đàn hồi thép tròn, thép dẹt Thí nghiệm kéo cáp dự ứng lực Thí nghiệm phá hủy bu lông Thí nghiệm nhổ bu lông tại hiện trường Thí nghiệm cửa sổ và cửa đi bằng gỗ, bằng kim loại, bằng nhựa Thí nghiệm ống và phụ tùng bằng gang Thí nghiệm vải địa kỹ thuật Thí nghiệm vật liệu nhôm, hợp kim định hình Thí nghiệm thạch cao và tấm thạch cao Thí nghiệm phân tích than Thí nghiệm đo hệ số dẫn nhiệt, cách âm của vật liệu xây dựng Thí nghiệm bentonite Thí nghiệm cơ lý bê tông nhẹ - gạch bê tông khí chưng áp (AAC) Thí nghiệm cơ lý bê tông nhẹ - gạch bê tông nhẹ, khí không chưng áp Thí nghiệm vữa xi măng khô trộn sẵn không co Thí nghiệm vữa cho bê tông nhẹ Thí nghiệm bột bả tường gốc xi măng pooc lăng Thí nghiệm xác định hệ số thấm nước của bê tông thủy công CHƯƠNG II: THÍ NGHIỆM CẤU KIỆN, KẾT CẤU VÀ CÔNG TRÌNH XÂY DỰNG Thí nghiệm kiểm tra mối hàn bằng sóng siêu âm Thí nghiệm phân tích chất lượng kim loại bằng quang phổ Thí nghiệm siêu âm chiều dày kim loại Thí nghiệm đo tốc độ ăn mòn của cốt thép trong bê tông bằng máy đo điện hóa Thí nghiệm ăn mòn cốt thép trong bê tông tại hiện trường bằng phương pháp đo điện thế Khoan lấy mẫu kiểm tra tiếp xúc mũi cọc Thí nghiệm panel hộp
 
 Trang 67 68 69 70 71 72 73 74 75 75 76 77 78 79 81 82 84 85 86 87 88 90 91 93 94 95 95 96 97 98 99 100 101
 
 %% trang 145 %%
-Mã hiệu
+Mã hiệu
 
 DB.07000 DB.08000 DB.09000 DB.10100 DB.10200 DB.11000 DB.12000 DB.13000 DB.14000 DB.15000 DB.16000 DB.17000 DB.18000 DB.19000 DB.20000 DB.21000 DB.22000 DB.23000 DB.24000 DB.25000 DB.26000 DB.27000 DB.28000 DB.29000 DB.30000 DB.31000 DC.01000 DC.02000 DC.03000 DC.04000
 
-Nội dung Thí nghiệm kiểm tra cường độ bê tông của cấu kiện bê tông và bê tông cốt thép tại hiện trường Thí nghiệm xác định cường độ bê tông bằng phương pháp khoan lấy mẫu Thí nghiệm kiểm tra chiều dày lớp bê tông bảo vệ và đường kính cốt thép Thí nghiệm mức độ thấm ion cl- vào trong bê tông Thí nghiệm xác định hệ số khuếch tán của ion cl- trong bê tông Thí nghiệm khả năng chống ăn mòn của bê tông cốt thép bằng phương pháp gia tốc Thí nghiệm xác định độ chặt nền đường bằng phương pháp đếm phóng xạ Thí nghiệm đo E động và chậu võng bằng thiết bị FWD Thí nghiệm đo E động và chậu võng mặt đường sân bay bằng thiết bị SHWD Định chuẩn thiết lập phương trình tương quan thực nghiệm giữa iri và độ đo xóc cộng dồn Thí nghiệm đo IRI bằng thiết bị phản ứng (Romdas) Thí nghiệm đất, đá bằng chùy xuyên động DCP Thí nghiệm xác định cường độ vữa trát bằng súng bật nẩy Thí nghiệm xác định cường độ gạch xây bằng súng bật nẩy Thí nghiệm ống bê tông cốt thép đúc sẵn Thí nghiệm đo điện trở tại hiện trường Thí nghiệm kiểm tra sức chịu tải nắp hố ga Công tác đo lún công trình Công tác đo điện trở nối đất hệ thống chống sét công trình Công tác đo ứng suất dầm Công tác đo ứng suất bản mặt cầu Xác định độ võng tĩnh của dầm Xác định độ võng do hoạt tải đặt tĩnh của dầm Công tác đo dao động kết cấu nhịp cầu Công tác đo dao động và chuyển vị mố, trụ cầu Thí nghiệm xác định độ nhám mặt đường bằng phương pháp rắc cát CHƯƠNG III: CÔNG TÁC THÍ NGHIỆM TRONG PHÒNG PHỤC VỤ KHẢO SÁT XÂY DỰNG Thí nghiệm phân tích nước Thí nghiệm cơ lý hóa của đất trong phòng thí nghiệm Thí nghiệm độ co ngót và trương nở của mẫu đất Thí nghiệm xác định hệ số thấm của mẫu đất; thí nghiệm nén sập mẫu đất
+Nội dung Thí nghiệm kiểm tra cường độ bê tông của cấu kiện bê tông và bê tông cốt thép tại hiện trường Thí nghiệm xác định cường độ bê tông bằng phương pháp khoan lấy mẫu Thí nghiệm kiểm tra chiều dày lớp bê tông bảo vệ và đường kính cốt thép Thí nghiệm mức độ thấm ion cl- vào trong bê tông Thí nghiệm xác định hệ số khuếch tán của ion cl- trong bê tông Thí nghiệm khả năng chống ăn mòn của bê tông cốt thép bằng phương pháp gia tốc Thí nghiệm xác định độ chặt nền đường bằng phương pháp đếm phóng xạ Thí nghiệm đo E động và chậu võng bằng thiết bị FWD Thí nghiệm đo E động và chậu võng mặt đường sân bay bằng thiết bị SHWD Định chuẩn thiết lập phương trình tương quan thực nghiệm giữa iri và độ đo xóc cộng dồn Thí nghiệm đo IRI bằng thiết bị phản ứng (Romdas) Thí nghiệm đất, đá bằng chùy xuyên động DCP Thí nghiệm xác định cường độ vữa trát bằng súng bật nẩy Thí nghiệm xác định cường độ gạch xây bằng súng bật nẩy Thí nghiệm ống bê tông cốt thép đúc sẵn Thí nghiệm đo điện trở tại hiện trường Thí nghiệm kiểm tra sức chịu tải nắp hố ga Công tác đo lún công trình Công tác đo điện trở nối đất hệ thống chống sét công trình Công tác đo ứng suất dầm Công tác đo ứng suất bản mặt cầu Xác định độ võng tĩnh của dầm Xác định độ võng do hoạt tải đặt tĩnh của dầm Công tác đo dao động kết cấu nhịp cầu Công tác đo dao động và chuyển vị mố, trụ cầu Thí nghiệm xác định độ nhám mặt đường bằng phương pháp rắc cát CHƯƠNG III: CÔNG TÁC THÍ NGHIỆM TRONG PHÒNG PHỤC VỤ KHẢO SÁT XÂY DỰNG Thí nghiệm phân tích nước Thí nghiệm cơ lý hóa của đất trong phòng thí nghiệm Thí nghiệm độ co ngót và trương nở của mẫu đất Thí nghiệm xác định hệ số thấm của mẫu đất; thí nghiệm nén sập mẫu đất
 
 Trang 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 117 118 120 121 122 123 124 125 126 127 128 128 131 135
 
 %% trang 146 %%
-Mã hiệu DC.05000 DC.06000
+Mã hiệu DC.05000 DC.06000
 
 DC.07000 DC.08000 DC.09000
 

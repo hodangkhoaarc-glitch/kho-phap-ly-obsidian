@@ -520,13 +520,13 @@ Trường hợp pháp luật về xây dựng quy định lập báo cáo nghiê
 
 c) Tài liệu, giấy tờ giải trình đề xuất hình thức lựa chọn nhà đầu tư theo quy định. ^d18-k2-c
 
-3. Đối với dự án đầu tư xây dựng, đề xuất dự án đầu tư gồm: ^d18-k3
+3. Đối với dự án đầu tư xây dựng, đề xuất dự án đầu tư gồm: ^d18-k3
 
-a) Nội dung quy định tại điểm d khoản 1 hoặc điểm b khoản 2 Điều này; thuyết minh việc đáp ứng mục tiêu, định hướng phát triển đô thị, chương trình, kế hoạch phát triển nhà ở; dự kiến phân chia dự án thành phần (nếu có); sơ bộ phương án phân kỳ đầu tư bảo đảm yêu cầu đồng bộ; sơ bộ cơ cấu sản phẩm nhà ở và việc dành quỹ đất phát triển nhà ở xã hội. ^d18-k3-a
+a) Nội dung quy định tại điểm d khoản 1 hoặc điểm b khoản 2 Điều này; thuyết minh việc đáp ứng mục tiêu, định hướng phát triển đô thị, chương trình, kế hoạch phát triển nhà ở; dự kiến phân chia dự án thành phần (nếu có); sơ bộ phương án phân kỳ đầu tư bảo đảm yêu cầu đồng bộ; sơ bộ cơ cấu sản phẩm nhà ở và việc dành quỹ đất phát triển nhà ở xã hội. ^d18-k3-a
 
-Đối với dự án khu đô thị, trường hợp pháp luật về xây dựng quy định lập báo cáo nghiên cứu tiền khả thi, nhà đầu tư hoặc cơ quan nhà nước có thẩm quyền được nộp hoặc sử dụng báo cáo nghiên cứu tiền khả thi thay cho đề xuất dự án đầu tư, trong đó đề xuất sơ bộ phần hạ tầng đô thị mà nhà đầu tư giữ lại để đầu tư kinh doanh, phần hạ tầng đô thị mà nhà đầu tư có trách nhiệm bàn giao hoặc đề xuất bàn giao cho địa phương;
+Đối với dự án khu đô thị, trường hợp pháp luật về xây dựng quy định lập báo cáo nghiên cứu tiền khả thi, nhà đầu tư hoặc cơ quan nhà nước có thẩm quyền được nộp hoặc sử dụng báo cáo nghiên cứu tiền khả thi thay cho đề xuất dự án đầu tư, trong đó đề xuất sơ bộ phần hạ tầng đô thị mà nhà đầu tư giữ lại để đầu tư kinh doanh, phần hạ tầng đô thị mà nhà đầu tư có trách nhiệm bàn giao hoặc đề xuất bàn giao cho địa phương;
 
-b) Nội dung quy định tại điểm d khoản 1 hoặc điểm b khoản 2 Điều này, dự kiến phân chia dự án thành phần (nếu có) đối với các dự án đầu tư xây dựng không thuộc trường hợp quy định tại điểm a khoản này. ^d18-k3-b
+b) Nội dung quy định tại điểm d khoản 1 hoặc điểm b khoản 2 Điều này, dự kiến phân chia dự án thành phần (nếu có) đối với các dự án đầu tư xây dựng không thuộc trường hợp quy định tại điểm a khoản này. ^d18-k3-b
 
 #### Điều 19. Thủ tục thẩm định
 

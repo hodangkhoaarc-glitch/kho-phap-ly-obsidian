@@ -28,6 +28,7 @@ tags:
   - nam/y2024
   - nguon/pdf-ban-luu
 aliases:
+  - "101/2024/NĐ-CP"
   - "51/VBHN-BNNMT-Hop-nhat-ND-Dang-ky-dat-dai-va-cap-GCN"
   - "51/VBHN-BNNMT"
 ---
@@ -1605,7 +1606,7 @@ Nơi nhận:
 
 XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 29tháng 4 năm 2026
 
-KT. BỘ TRƯỞNG THỨ TRƯỞNG
+KT. BỘ TRƯỞNG THỨ TRƯỞNG
 
 Nguyễn Thị Phương Hoa
 

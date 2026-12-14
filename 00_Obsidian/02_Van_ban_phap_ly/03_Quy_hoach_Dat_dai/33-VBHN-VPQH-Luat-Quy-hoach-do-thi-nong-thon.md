@@ -30,6 +30,7 @@ tags:
   - nam/y2024
   - nguon/cong-bao-docx
 aliases:
+  - "47/2024/QH15"
   - "33/VBHN-VPQH-Luat-Quy-hoach-do-thi-nong-thon"
   - "33/VBHN-VPQH"
 ---
@@ -1190,13 +1191,13 @@ a) Thay thế cụm từ “quy hoạch xây dựng” bằng cụm từ “quy 
 
 b) Thay thế cụm từ “quy hoạch xây dựng” bằng cụm từ “quy hoạch theo pháp luật về quy hoạch đô thị và nông thôn” tại [[#^d51-k1|khoản 1 Điều 51]]; điểm b khoản 2 [[#Điều 58. Hiệu lực thi hành|Điều 58]]; điểm c khoản 1 Điều 61; điểm b khoản 7 Điều 79; điểm d, điểm e khoản 2 Điều 89; điểm d khoản 1 Điều 94; khoản 1 Điều 117; điểm d khoản 1 Điều 118; khoản 5 Điều 130; ^d57-k1-b
 
-c) Thay thế cụm từ “quy hoạch xây dựng khu chức năng hoặc quy hoạch chi tiết xây dựng điểm dân cư nông thôn” bằng cụm từ “quy hoạch khu chức năng hoặc quy hoạch chi tiết khu vực xây dựng được xác định trong quy hoạch chung huyện, quy hoạch chung xã” tại điểm d khoản 1 Điều 83a và điểm i khoản 2 Điều 89; ^d57-k1-c
+c) Thay thế cụm từ “quy hoạch xây dựng khu chức năng hoặc quy hoạch chi tiết xây dựng điểm dân cư nông thôn” bằng cụm từ “quy hoạch khu chức năng hoặc quy hoạch chi tiết khu vực xây dựng được xác định trong quy hoạch chung huyện, quy hoạch chung xã” tại điểm d khoản 1 Điều 83a và điểm i khoản 2 Điều 89; ^d57-k1-c
 
 d) Thay thế cụm từ “quy hoạch chi tiết xây dựng điểm dân cư nông thôn” bằng cụm từ “quy hoạch chi tiết theo pháp luật về quy hoạch đô thị và nông thôn” tại khoản 3 Điều 93; ^d57-k1-d
 
 đ) Thay thế cụm từ “thiết kế quy hoạch xây dựng” bằng cụm từ “quy hoạch đô thị và nông thôn” tại khoản 3, khoản 4 Điều 148 và Điều 158; ^d57-k1-dd
 
-e) Bỏ cụm từ “theo kế hoạch thực hiện quy hoạch xây dựng” tại khoản 18 [[#Điều 3. Hệ thống quy hoạch đô thị và nông thôn|Điều 3]]; bỏ cụm từ “lập và thực hiện quy hoạch xây dựng” tại khoản 9 [[#Điều 4. Phân loại đô thị và hệ thống đô thị|Điều 4]]; bỏ cụm từ “quy hoạch xây dựng” tại khoản 4 Điều 160, khoản 3 Điều 162, điểm a khoản 2 Điều 163; ^d57-k1-e
+e) Bỏ cụm từ “theo kế hoạch thực hiện quy hoạch xây dựng” tại khoản 18 [[#Điều 3. Hệ thống quy hoạch đô thị và nông thôn|Điều 3]]; bỏ cụm từ “lập và thực hiện quy hoạch xây dựng” tại khoản 9 [[#Điều 4. Phân loại đô thị và hệ thống đô thị|Điều 4]]; bỏ cụm từ “quy hoạch xây dựng” tại khoản 4 Điều 160, khoản 3 Điều 162, điểm a khoản 2 Điều 163; ^d57-k1-e
 
 g) Sửa đổi, bổ sung khoản 1 Điều 91 như sau: ^d57-k1-g
 
@@ -1204,11 +1205,11 @@ g) Sửa đổi, bổ sung khoản 1 Điều 91 như sau: ^d57-k1-g
 
 h) Sửa đổi, bổ sung khoản 1 Điều 92 như sau: ^d57-k1-h
 
-“1. Phù hợp với quy hoạch theo pháp luật về quy hoạch đô thị và nông thôn hoặc vị trí và tổng mặt bằng của dự án đã được cơ quan nhà nước có thẩm quyền chấp thuận bằng văn bản.”;
+“1. Phù hợp với quy hoạch theo pháp luật về quy hoạch đô thị và nông thôn hoặc vị trí và tổng mặt bằng của dự án đã được cơ quan nhà nước có thẩm quyền chấp thuận bằng văn bản.”;
 
 i) Sửa đổi, bổ sung khoản 2 Điều 93 như sau: ^d57-k1-i
 
-“2. Đối với nhà ở riêng lẻ tại đô thị phải đáp ứng các điều kiện quy định tại [[#^d57-k1|khoản 1 Điều này]] và phù hợp với quy hoạch chi tiết theo pháp luật về đô thị và nông thôn; đối với nhà ở riêng lẻ thuộc khu vực, tuyến phố trong đô thị đã ổn định thì phải phù hợp với quy hoạch chi tiết theo pháp luật về đô thị và nông thôn hoặc thiết kế đô thị riêng hoặc quy chế quản lý kiến trúc được cơ quan nhà nước có thẩm quyền ban hành.”;
+“2. Đối với nhà ở riêng lẻ tại đô thị phải đáp ứng các điều kiện quy định tại [[#^d57-k1|khoản 1 Điều này]] và phù hợp với quy hoạch chi tiết theo pháp luật về đô thị và nông thôn; đối với nhà ở riêng lẻ thuộc khu vực, tuyến phố trong đô thị đã ổn định thì phải phù hợp với quy hoạch chi tiết theo pháp luật về đô thị và nông thôn hoặc thiết kế đô thị riêng hoặc quy chế quản lý kiến trúc được cơ quan nhà nước có thẩm quyền ban hành.”;
 
 k) Sửa đổi, bổ sung điểm a khoản 1 Điều 94 như sau: ^d57-k1-k
 
@@ -1224,7 +1225,7 @@ m) Sửa đổi, bổ sung khoản 4 Điều 94 như sau: ^d57-k1-m
 
 n) Sửa đổi, bổ sung điểm a khoản 1 Điều 164 như sau: ^d57-k1-n
 
-“a) Thực hiện quản lý nhà nước về hoạt động đầu tư xây dựng theo phân cấp của Chính phủ; quản lý trật tự xây dựng trên địa bàn theo quy hoạch, thiết kế xây dựng và giấy phép xây dựng theo quy định của Chính phủ; ban hành văn bản theo thẩm quyền; chỉ đạo tổ chức thực hiện quy hoạch theo pháp luật về quy hoạch đô thị và nông thôn, kế hoạch đầu tư xây dựng; tổ chức hướng dẫn, kiểm tra, giải quyết khiếu nại, tố cáo, xử lý vi phạm pháp luật trong hoạt động đầu tư xây dựng;”;
+“a) Thực hiện quản lý nhà nước về hoạt động đầu tư xây dựng theo phân cấp của Chính phủ; quản lý trật tự xây dựng trên địa bàn theo quy hoạch, thiết kế xây dựng và giấy phép xây dựng theo quy định của Chính phủ; ban hành văn bản theo thẩm quyền; chỉ đạo tổ chức thực hiện quy hoạch theo pháp luật về quy hoạch đô thị và nông thôn, kế hoạch đầu tư xây dựng; tổ chức hướng dẫn, kiểm tra, giải quyết khiếu nại, tố cáo, xử lý vi phạm pháp luật trong hoạt động đầu tư xây dựng;”;
 
 o) Bãi bỏ các khoản 7, 8, 16, 22, 25, 30, 31, 32, 33, 44 [[#Điều 3. Hệ thống quy hoạch đô thị và nông thôn|Điều 3]], Điều 150 và Chương II. ^d57-k1-o
 

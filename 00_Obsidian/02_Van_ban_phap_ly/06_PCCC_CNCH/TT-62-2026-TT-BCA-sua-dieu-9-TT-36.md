@@ -19,7 +19,7 @@ do_tin_cay: "Văn bản gốc – DOCX Công báo Chính phủ"
 so_dieu: 10
 ten_file_pdf: "TT-62-2026-TT-BCA-sua-dieu-9-TT-36.pdf"
 duong_dan_goc: "06. PCCC và cứu nạn, cứu hộ\\TT-62-2026-TT-BCA-sua-dieu-9-TT-36.pdf"
-ngay_cap_nhat: 2026-12-08
+ngay_cap_nhat: 2026-12-14
 ma_linh_vuc: "06"
 trich_yeu_nguyen_van: "Quy định về phân cấp, cắt giảm, đơn giản hóa thủ tục hành chính thuộc phạm vi quản lý của Bộ Công an"
 tags:
@@ -41,6 +41,7 @@ aliases:
 > - **PDF gốc (máy):** [TT-62-2026-TT-BCA-sua-dieu-9-TT-36.pdf](file:///H:/My%20Drive/Th%C6%B0%20vi%E1%BB%87n%20ph%C3%A1p%20l%C3%BD/06.%20PCCC%20v%C3%A0%20c%E1%BB%A9u%20n%E1%BA%A1n%2C%20c%E1%BB%A9u%20h%E1%BB%99/TT-62-2026-TT-BCA-sua-dieu-9-TT-36.pdf)
 > - **Nguồn văn bản:** [Công báo điện tử (DOCX)](https://congbao.chinhphu.vn/van-ban/thong-tu-so-62-2026-tt-bca-469658.htm)
 > - **Độ tin cậy:** Văn bản gốc – DOCX Công báo Chính phủ
+> - **Văn bản được sửa:** [[TT-36-2025-TT-BCA-Huong-dan-Luat-PCCC-va-ND-105-kem-6-phu-luc#^d9-k1|Điều 9 Thông tư 36/2025/TT-BCA]] (bản gốc trong thư viện)
 > - **Tra nhanh:** `[[TT-62-2026-TT-BCA-sua-dieu-9-TT-36#^d2-k1]]` = khoản 1 Điều 2 · nhúng nguyên khoản: `![[TT-62-2026-TT-BCA-sua-dieu-9-TT-36#^d2-k1]]`
 
 ## Mục lục
@@ -108,13 +109,13 @@ Thẩm quyền giải quyết thủ tục hành chính trong các lĩnh vực th
 
 #### Điều 4. Sửa đổi, bổ sung Điều 4 Thông tư số 75/2024/TT-BCA ngày 15 tháng 11 năm 2024 của Bộ trưởng Bộ Công an quy định chi tiết thi hành một số điều của Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ được sửa đổi, bổ sung bởi Thông tư số 02/2026/TT-BCA
 
-“Điều 4. Thẩm quyền cấp giấy phép vũ khí, vật liệu nổ, tiền chất thuốc nổ, công cụ hỗ trợ, thông báo đăng ký khai báo công cụ hỗ trợ
+“Điều 4. Thẩm quyền cấp giấy phép vũ khí, vật liệu nổ, tiền chất thuốc nổ, công cụ hỗ trợ, thông báo đăng ký khai báo công cụ hỗ trợ
 
-1. Cục trưởng Cục Cảnh sát quản lý hành chính về trật tự xã hội có thẩm quyền cấp giấy phép về vũ khí, vật liệu nổ, tiền chất thuốc nổ, công cụ hỗ trợ; cấp thông báo đăng ký khai báo công cụ hỗ trợ đối với cơ quan, tổ chức, doanh nghiệp, bao gồm: ^d4-k1
+1. Cục trưởng Cục Cảnh sát quản lý hành chính về trật tự xã hội có thẩm quyền cấp giấy phép về vũ khí, vật liệu nổ, tiền chất thuốc nổ, công cụ hỗ trợ; cấp thông báo đăng ký khai báo công cụ hỗ trợ đối với cơ quan, tổ chức, doanh nghiệp, bao gồm: ^d4-k1
 
 a) Giấy phép kinh doanh công cụ hỗ trợ; ^d4-k1-a
 
-b) Giấy phép mua vũ khí, công cụ hỗ trợ; ^d4-k1-b
+b) Giấy phép mua vũ khí, công cụ hỗ trợ; ^d4-k1-b
 
 c) Giấy phép mang vũ khí, công cụ hỗ trợ vào, ra lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam; ^d4-k1-c
 

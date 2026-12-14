@@ -2,7 +2,7 @@
 title: "MOC - 01. Xây dựng – Quản lý dự án đầu tư công"
 loai_ghi_chu: moc
 linh_vuc: "Xây dựng – Quản lý dự án đầu tư công"
-so_luong_van_ban: 68
+so_luong_van_ban: 71
 tags:
   - phap-ly
   - moc
@@ -13,7 +13,7 @@ tags:
 
 > [!abstract] Điều hướng theo cây phân cấp
 > - **Trang chủ:** [[00_Home|Thư viện pháp lý]]
-> - **Tổng số văn bản:** 68 văn bản (phân cấp 4 tầng: Luật → Nghị định → Thông tư/QCVN/QĐ → Phụ lục/Sửa đổi)
+> - **Tổng số văn bản:** 71 văn bản (phân cấp 4 tầng: Luật → Nghị định → Thông tư/QCVN/QĐ → Phụ lục/Sửa đổi)
 
 ## Cẩm nang & Danh mục áp dụng
 
@@ -33,6 +33,12 @@ tags:
 - [[TT-46-2026-TT-BXD-QCVN-01-2026-Quy-hoach-DTNT|46/2026/TT-BXD — QCVN 01:2026/BXD Quy hoạch đô thị và nông thôn (hiệu lực 01/01/2027)]]
 - [[TT-61-2026-TT-BXD-QCVN-04-3-2026-Nang-luong-hieu-qua|61/2026/TT-BXD — QCVN 04-3:2026/BXD Công trình sử dụng năng lượng hiệu quả (hiệu lực 01/02/2027)]]
 - [[TT-85-2026-Sua-doi-TT-38-Dinh-muc-xay-dung|85/2026/TT-BXD — Sửa đổi, bổ sung một số định mức ban hành kèm theo TT 38/2026/TT-BXD (hiệu lực 15/01/2027)]] *(kèm 04 Phụ lục sửa PL II, IV, VI, VII)*
+
+## Bổ sung 12/2026 · Phân cấp, phân quyền chính quyền 2 cấp
+
+- [[ND-140-2025-Phan-dinh-tham-quyen-CQDP-2-cap-linh-vuc-Xay-dung|NĐ 140/2025/NĐ-CP]] – phân định thẩm quyền chính quyền 2 cấp (xây dựng) · *áp dụng một phần, hết hiệu lực 01/03/2027*
+- [[ND-144-2025-Phan-quyen-phan-cap-linh-vuc-Xay-dung-kem-phu-luc|NĐ 144/2025/NĐ-CP]] – phân quyền, phân cấp lĩnh vực Bộ Xây dựng · *áp dụng một phần, hết hiệu lực 01/03/2027*
+- [[ND-209-2026-Quan-ly-vat-lieu-xay-dung|NĐ 209/2026/NĐ-CP]] – quản lý vật liệu xây dựng (thay NĐ 09/2021)
 
 ## Toàn bộ văn bản phân cấp trong lĩnh vực (Bảng lọc tự động)
 

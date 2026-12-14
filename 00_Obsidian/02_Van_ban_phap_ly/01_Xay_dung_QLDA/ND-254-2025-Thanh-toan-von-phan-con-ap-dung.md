@@ -18,7 +18,7 @@ do_tin_cay: "Văn bản gốc – PDF Công báo (lớp chữ gốc)"
 so_dieu: 55
 ten_file_pdf: "ND-254-2025-Thanh-toan-von-phan-con-ap-dung.pdf"
 duong_dan_goc: "01. Xây dựng – Quản lý dự án đầu tư công\\01 · Luật, nghị định, thông tư\\ND-254-2025-Thanh-toan-von-phan-con-ap-dung.pdf"
-ngay_cap_nhat: 2026-12-08
+ngay_cap_nhat: 2026-12-14
 co_quan_ban_hanh: "Chính phủ"
 trich_yeu_nguyen_van: "Quy định về quản lý, thanh toán, quyết toán dự án sử dụng vốn đầu tư công"
 ma_linh_vuc: "01"
@@ -1074,7 +1074,9 @@ b) Tổng hợp quyết toán năm của các đơn vị theo quy định tại 
 
 ### Mục 2 – QUYẾT TOÁN VỐN ĐẦU TƯ CÔNG DỰ ÁN HOÀN THÀNH
 
-#### Điều 30. Vốn đầu tư được quyết toán Vốn đầu tư được quyết toán là toàn bộ chi phí hợp pháp đã thực hiện trong quá trình đầu tư để đưa dự án vào khai thác, sử dụng hoặc dừng thực hiện theo văn bản cho phép dừng thực hiện của người có thẩm quyền quyết định đầu tư (bao gồm cả các chi phí thanh toán hợp đồng bảo hiểm, lệ phí thẩm định, chi phí thẩm tra, phê duyệt quyết toán theo quy định tại khoản 5 Điều 3 Nghị định này). Chi phí hợp
+#### Điều 30. Vốn đầu tư được quyết toán
+
+Vốn đầu tư được quyết toán là toàn bộ chi phí hợp pháp đã thực hiện trong quá trình đầu tư để đưa dự án vào khai thác, sử dụng hoặc dừng thực hiện theo văn bản cho phép dừng thực hiện của người có thẩm quyền quyết định đầu tư (bao gồm cả các chi phí thanh toán hợp đồng bảo hiểm, lệ phí thẩm định, chi phí thẩm tra, phê duyệt quyết toán theo quy định tại khoản 5 Điều 3 Nghị định này). Chi phí hợp
 
 Vốn đầu tư được quyết toán Vốn đầu tư được quyết toán là toàn bộ chi phí hợp pháp đã thực hiện trong quá trình đầu tư để đưa dự án vào khai thác, sử dụng hoặc dừng thực hiện theo văn bản cho phép dừng thực hiện của người có thẩm quyền quyết định đầu tư (bao gồm cả các chi phí thanh toán hợp đồng bảo hiểm, lệ phí thẩm định, chi phí thẩm tra, phê duyệt quyết toán theo quy định tại [[#^d3-k5|khoản 5 Điều 3]] Nghị định này). Chi phí hợp ^d30-p1
 

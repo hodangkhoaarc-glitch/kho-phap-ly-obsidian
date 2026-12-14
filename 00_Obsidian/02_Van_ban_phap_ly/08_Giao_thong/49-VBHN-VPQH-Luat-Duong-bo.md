@@ -29,6 +29,7 @@ tags:
   - nam/y2026
   - nguon/cong-bao-docx
 aliases:
+  - "35/2024/QH15"
   - "49/VBHN-VPQH"
   - "49-VBHN-VPQH-Luat-Duong-bo"
 ---

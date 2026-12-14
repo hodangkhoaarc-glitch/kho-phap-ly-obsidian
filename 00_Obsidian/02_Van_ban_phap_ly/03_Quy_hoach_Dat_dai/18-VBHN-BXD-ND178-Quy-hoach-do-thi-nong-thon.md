@@ -30,6 +30,7 @@ tags:
   - nam/y2025
   - nguon/cong-bao-docx
 aliases:
+  - "178/2025/NĐ-CP"
   - "18/VBHN-BXD-ND"
   - "18/VBHN-BXD"
 ---

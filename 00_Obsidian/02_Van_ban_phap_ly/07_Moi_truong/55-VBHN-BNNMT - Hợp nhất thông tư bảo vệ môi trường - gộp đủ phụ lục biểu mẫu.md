@@ -16,7 +16,7 @@ do_tin_cay: "Văn bản gốc – PDF có lớp chữ (bản lưu máy)"
 so_dieu: 100
 ten_file_pdf: "55-VBHN-BNNMT - Hợp nhất thông tư bảo vệ môi trường - gộp đủ phụ lục biểu mẫu.pdf"
 duong_dan_goc: "07. Môi trường công trình\\55-VBHN-BNNMT - Hợp nhất thông tư bảo vệ môi trường - gộp đủ phụ lục biểu mẫu.pdf"
-ngay_cap_nhat: 2026-12-08
+ngay_cap_nhat: 2026-12-14
 co_quan_ban_hanh: "Bộ Nông nghiệp và Môi trường"
 ma_linh_vuc: "07"
 tags:
@@ -28,6 +28,7 @@ tags:
   - nam/y2022
   - nguon/pdf-ban-luu
 aliases:
+  - "02/2022/TT-BTNMT"
   - "55/VBHN-BNNMT"
 ---
 # Văn bản hợp nhất (TT) 55/VBHN-BNNMT
@@ -235,7 +236,9 @@ Căn cứ Luật Tổ chức Chính phủ số 63/2025/QH15;
 
 ## Chương I – QUY ĐỊNH CHUNG
 
-#### Điều 1. Phạm vi điều chỉnh2 Thông tư này quy định chi tiết thi hành một số điều của
+#### Điều 1. Phạm vi điều chỉnh2
+
+Thông tư này quy định chi tiết thi hành một số điều của
 
 Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Luật sửa đổi, bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường, Nghị định số 08/2022/NĐ-CP ngày 10 tháng 01 năm 2022 của Chính phủ quy định chi tiết một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Nghị định số 05/2025/NĐ-CP ngày 06 tháng 01 năm 2025 và Nghị định số 48/2026/NĐ-CP ngày 29 tháng 01 năm 2026, bao gồm:
 
@@ -250,9 +253,11 @@ Căn cứ Nghị định số 35/2025/NĐ-CP ngày 25 tháng 02 năm 2025 của 
 
 #### Điều 2. Đối tượng áp dụng
 
-Thông tư này áp dụng đối với cơ quan, tổ chức, cộng đồng dân cư, hộ gia đình và cá nhân có hoạt động liên quan đến các nội dung quy định tại [[#Điều 1. Phạm vi điều chỉnh2 Thông tư này quy định chi tiết thi hành một số điều của|Điều 1]] Thông tư này trên lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam, bao gồm đất liền, hải đảo, vùng biển, lòng đất và vùng trời. ^d2
+Thông tư này áp dụng đối với cơ quan, tổ chức, cộng đồng dân cư, hộ gia đình và cá nhân có hoạt động liên quan đến các nội dung quy định tại [[#Điều 1. Phạm vi điều chỉnh2|Điều 1]] Thông tư này trên lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam, bao gồm đất liền, hải đảo, vùng biển, lòng đất và vùng trời.
 
-#### Điều 3. Giải thích từ ngữ Trong Thông tư này, các từ ngữ dưới đây được hiểu như sau:
+#### Điều 3. Giải thích từ ngữ
+
+Trong Thông tư này, các từ ngữ dưới đây được hiểu như sau:
 
 1. Chủ nguồn thải là tổ chức, cá nhân sở hữu hoặc được giao quản lý, điều hành cơ sở phát sinh chất thải. ^d3-k1
 
@@ -264,7 +269,7 @@ Thông tư này áp dụng đối với cơ quan, tổ chức, cộng đồng d�
 
 5. Khu xử lý chất thải tập trung là khu vực được quy hoạch để xử lý tập trung một hoặc nhiều loại chất thải bao gồm chất thải rắn sinh hoạt, chất thải rắn công nghiệp thông thường, chất thải nguy hại và các loại chất thải rắn khác, trừ hoạt động đồng xử lý chất thải và xử lý chất thải y tế theo mô hình cụm. Khu xử lý chất thải tập trung là một hoặc nhiều cơ sở xử lý chất thải, bãi chôn lấp. ^d3-k5
 
-6. Khu vực đa dạng sinh học cao là khu vực tự nhiên có giá trị sinh học nổi bật hoặc quan trọng đối với tỉnh, vùng, quốc gia, quốc tế, cần được quản lý thích hợp để duy trì, phát triển bền vững và bảo tồn tại chỗ nhằm nâng cao các giá trị đã có, đáp ứng tiêu chí quy định tại điểm b khoản 2 Điều 20 Luật Bảo vệ môi trường. ^d3-k6
+6. Khu vực đa dạng sinh học cao là khu vực tự nhiên có giá trị sinh học nổi bật hoặc quan trọng đối với tỉnh, vùng, quốc gia, quốc tế, cần được quản lý thích hợp để duy trì, phát triển bền vững và bảo tồn tại chỗ nhằm nâng cao các giá trị đã có, đáp ứng tiêu chí quy định tại điểm b khoản 2 Điều 20 Luật Bảo vệ môi trường. ^d3-k6
 
 %% trang 5 %%
 7. Cảnh quan sinh thái quan trọng là khu vực được hình thành do tương tác của các yếu tố tự nhiên và nhân tạo, có hệ sinh thái tự nhiên đặc thù hoặc đại diện đối với địa phương, quốc gia hoặc quốc tế, đáp ứng các tiêu chí quy định tại điểm a và điểm d khoản 2 Điều 20 Luật Bảo vệ môi trường. ^d3-k7
@@ -290,7 +295,7 @@ Thông tư này áp dụng đối với cơ quan, tổ chức, cộng đồng d�
 %% trang 6 %%
 23/2026/NĐ-CP ngày 17 tháng 01 năm 2026.
 
-3. Cơ quan, tổ chức, cộng đồng dân cư, hộ gia đình và cá nhân gây ô nhiễm môi trường nước dưới đất có trách nhiệm thực hiện các biện pháp quản lý, xử lý nước thải, chất thải rắn và biện pháp bảo vệ môi trường khác nhằm ngăn chặn việc phát tán chất ô nhiễm vào môi trường nước dưới đất theo quy định về quản lý, xử lý nước thải, chất thải rắn và quy định của pháp luật có liên quan. ^d5-k3
+3. Cơ quan, tổ chức, cộng đồng dân cư, hộ gia đình và cá nhân gây ô nhiễm môi trường nước dưới đất có trách nhiệm thực hiện các biện pháp quản lý, xử lý nước thải, chất thải rắn và biện pháp bảo vệ môi trường khác nhằm ngăn chặn việc phát tán chất ô nhiễm vào môi trường nước dưới đất theo quy định về quản lý, xử lý nước thải, chất thải rắn và quy định của pháp luật có liên quan. ^d5-k3
 
 ### Mục 2 – BẢO VỆ MÔI TRƯỜNG ĐẤT
 
@@ -317,7 +322,7 @@ c) Mức độ ô nhiễm đặc biệt nghiêm trọng khi khu vực ô nhiễm
 6 Khoản này được sửa đổi theo quy định tại khoản 2 Điều 1 Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 của Bộ trưởng Bộ Tài nguyên và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TTBTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường, có hiệu lực kể từ ngày 28 tháng 02 năm 2025.
 
 %% trang 7 %%
-2. Trước ngày 25 tháng 12 hằng năm, Ủy ban nhân dân cấp tỉnh, Bộ Quốc phòng, Bộ Công an tổng hợp và gửi Bộ Nông nghiệp và Môi trường7 về danh mục các khu vực ô nhiễm môi trường đất đặc biệt nghiêm trọng do lịch sử để lại hoặc không xác định được đối tượng gây ô nhiễm theo quy định tại Mẫu số 04 Phụ lục I ban hành kèm theo Thông tư này. ^d7-k2
+2. Trước ngày 25 tháng 12 hằng năm, Ủy ban nhân dân cấp tỉnh, Bộ Quốc phòng, Bộ Công an tổng hợp và gửi Bộ Nông nghiệp và Môi trường7 về danh mục các khu vực ô nhiễm môi trường đất đặc biệt nghiêm trọng do lịch sử để lại hoặc không xác định được đối tượng gây ô nhiễm theo quy định tại Mẫu số 04 Phụ lục I ban hành kèm theo Thông tư này. ^d7-k2
 
 ### Mục 3 – BẢO VỆ MÔI TRƯỜNG DI SẢN THIÊN NHIÊN
 
@@ -335,12 +340,12 @@ c) Mức độ ô nhiễm đặc biệt nghiêm trọng khi khu vực ô nhiễm
 
 a) Cơ quan được giao quản lý di sản thiên nhiên có trách nhiệm xây dựng dự thảo quy chế, kế hoạch theo mẫu quy định tại khoản 2 và [[#^d9-k3|khoản 3 Điều này]] và tổ chức lấy ý kiến của các cơ quan, tổ chức có liên quan; ^d9-k1-a
 
-b) Cơ quan được giao quản lý di sản thiên nhiên nghiên cứu, tiếp thu, giải trình các ý kiến góp ý, hoàn thiện dự thảo quy chế, kế hoạch, trình Ủy ban nhân 7 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 8 Cụm từ “Mẫu biểu đề nghị thẩm định, báo cáo dự án xác lập và báo cáo điều tra, đánh giá di sản thiên nhiên” được thay thế bằng cụm từ “Mẫu biểu báo cáo điều tra, đánh giá di sản thiên nhiên” theo quy định tại khoản 6 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TTBNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 9 Khoản này được bãi bỏ theo quy định tại Điều 25 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 10 Khoản này được bãi bỏ theo quy định tại Điều 25 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. ^d9-k1-b
+b) Cơ quan được giao quản lý di sản thiên nhiên nghiên cứu, tiếp thu, giải trình các ý kiến góp ý, hoàn thiện dự thảo quy chế, kế hoạch, trình Ủy ban nhân 7 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 8 Cụm từ “Mẫu biểu đề nghị thẩm định, báo cáo dự án xác lập và báo cáo điều tra, đánh giá di sản thiên nhiên” được thay thế bằng cụm từ “Mẫu biểu báo cáo điều tra, đánh giá di sản thiên nhiên” theo quy định tại khoản 6 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TTBNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 9 Khoản này được bãi bỏ theo quy định tại Điều 25 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 10 Khoản này được bãi bỏ theo quy định tại Điều 25 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. ^d9-k1-b
 
 %% trang 8 %%
 dân cấp tỉnh xem xét, ban hành; Hồ sơ trình ban hành quy chế, kế hoạch bao gồm: tờ trình, dự thảo quyết định ban hành quy chế, kế hoạch; báo cáo tổng hợp, giải trình tiếp thu hoàn thiện dự thảo quy chế, kế hoạch; văn bản góp ý của các cơ quan, tổ chức có liên quan;
 
-c) Đối với di sản thiên nhiên nằm trên địa bàn từ 02 tỉnh, thành phố trực thuộc trung ương trở lên hoặc nằm trên vùng biển chưa xác định được trách nhiệm quản lý hành chính của Ủy ban nhân dân cấp tỉnh, dự thảo quy chế, kế hoạch phải được gửi lấy ý kiến của Ủy ban nhân dân cấp tỉnh có ranh giới diện tích thuộc di sản thiên nhiên, các bộ, cơ quan ngang bộ có liên quan và hoàn thiện, trình Bộ Nông nghiệp và Môi trường11 thẩm định, phê duyệt; ^d9-k1-c
+c) Đối với di sản thiên nhiên nằm trên địa bàn từ 02 tỉnh, thành phố trực thuộc trung ương trở lên hoặc nằm trên vùng biển chưa xác định được trách nhiệm quản lý hành chính của Ủy ban nhân dân cấp tỉnh, dự thảo quy chế, kế hoạch phải được gửi lấy ý kiến của Ủy ban nhân dân cấp tỉnh có ranh giới diện tích thuộc di sản thiên nhiên, các bộ, cơ quan ngang bộ có liên quan và hoàn thiện, trình Bộ Nông nghiệp và Môi trường11 thẩm định, phê duyệt; ^d9-k1-c
 
 d) Đối với di sản thiên nhiên đã có quy chế, kế hoạch, phương án quản lý trước ngày Thông tư này có hiệu lực thi hành thì thực hiện theo quy định tại điểm a khoản 6 Điều 21 Nghị định số 08/2022/NĐ-CP và trình cấp có thẩm quyền phê duyệt trong thời hạn 06 tháng. ^d9-k1-d
 
@@ -350,7 +355,7 @@ d) Đối với di sản thiên nhiên đã có quy chế, kế hoạch, phươn
 
 4. Cơ quan được giao quản lý di sản thiên nhiên có trách nhiệm tổ chức thực hiện quy chế, kế hoạch sau khi được cấp có thẩm quyền phê duyệt; định kỳ hàng năm báo cáo cơ quan có thẩm quyền phê duyệt quy chế, kế hoạch kết quả thực hiện quy chế, kế hoạch trong báo cáo công tác quản lý di sản thiên nhiên; cập nhật kết quả thực hiện vào cơ sở dữ liệu đa dạng sinh học quốc gia. ^d9-k4
 
-11 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026
+11 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026
 
 %% trang 9 %%
 Chương III NỘI DUNG BẢO VỆ MÔI TRƯỜNG TRONG QUY HOẠCH TỈNH, ĐÁNH GIÁ MÔI TRƯỜNG CHIẾN LƯỢC, ĐÁNH GIÁ TÁC ĐỘNG MÔI TRƯỜNG, GIẤY PHÉP MÔI TRƯỜNG VÀ ĐĂNG KÝ MÔI TRƯỜNG
@@ -466,7 +471,7 @@ b) Không quá 20 ngày đối với dự án đầu tư nhóm II quy định t�
 
 c) Không quá 10 ngày đối với các dự án được thẩm định theo hình thức quy định tại điểm c khoản 1 Điều này; ^d13a-k2-c
 
-d) Trong thời hạn quy định tại các điểm a, b và c khoản này, cơ quan thẩm định, người có thẩm quyền thẩm định có trách nhiệm thông báo bằng văn bản cho chủ dự án đầu tư về kết quả thẩm định theo quy định tại điểm g khoản 1 Điều này. ^d13a-k2-d
+d) Trong thời hạn quy định tại các điểm a, b và c khoản này, cơ quan thẩm định, người có thẩm quyền thẩm định có trách nhiệm thông báo bằng văn bản cho chủ dự án đầu tư về kết quả thẩm định theo quy định tại điểm g khoản 1 Điều này. ^d13a-k2-d
 
 3. Nội dung thẩm định báo cáo đánh giá tác động môi trường bao gồm: ^d13a-k3
 
@@ -494,14 +499,14 @@ h) Sự phù hợp của chương trình quản lý và giám sát môi trườn
 
 a) Cơ quan thẩm định hoặc cơ quan chuyên môn của cơ quan thẩm định hoặc cơ quan chuyên môn được người có thẩm quyền thẩm định giao tổ chức khảo sát thực tế khu vực dự kiến thực hiện dự án, trừ trường hợp quy định tại điểm b và điểm c khoản này; ^d13a-k4-a
 
-b) Đối với dự án đầu tư trong khu sản xuất, kinh doanh, dịch vụ tập trung, cụm công nghiệp do Bộ Nông nghiệp và Môi trường tổ chức thẩm định, cơ quan thẩm định không tổ chức khảo sát thực tế và có văn bản đề nghị Ban quản lý khu sản xuất, kinh doanh, dịch vụ tập trung (đối với dự án đầu tư trong khu sản xuất, kinh doanh, dịch vụ tập trung) hoặc Ủy ban nhân dân cấp xã (đối với dự án đầu tư trong cụm công nghiệp) nơi thực hiện dự án cung cấp thông tin bằng văn bản hoặc trực tiếp tại phiên họp hội đồng về hiện trạng khu vực thực hiện dự án đầu tư; ^d13a-k4-b
+b) Đối với dự án đầu tư trong khu sản xuất, kinh doanh, dịch vụ tập trung, cụm công nghiệp do Bộ Nông nghiệp và Môi trường tổ chức thẩm định, cơ quan thẩm định không tổ chức khảo sát thực tế và có văn bản đề nghị Ban quản lý khu sản xuất, kinh doanh, dịch vụ tập trung (đối với dự án đầu tư trong khu sản xuất, kinh doanh, dịch vụ tập trung) hoặc Ủy ban nhân dân cấp xã (đối với dự án đầu tư trong cụm công nghiệp) nơi thực hiện dự án cung cấp thông tin bằng văn bản hoặc trực tiếp tại phiên họp hội đồng về hiện trạng khu vực thực hiện dự án đầu tư; ^d13a-k4-b
 
 c) Các dự án không tổ chức khảo sát thực tế, gồm: Dự án đầu tư công theo quy định của pháp luật về đầu tư công; dự án khai thác dầu thô, khí đốt tự nhiên ngoài khơi; dự án xây dựng hạ tầng viễn thông hoặc tuyến đường dây tải điện; dự án thực hiện tại khu vực đang xảy ra dịch bệnh, thiên tai, hiện tượng thời tiết bất thường trong thời gian thẩm định; dự án khác do cơ quan thẩm định, người có thẩm quyền thẩm định xem xét, quyết định. ^d13a-k4-c
 
 5. Cơ quan thẩm định, người có thẩm quyền thẩm định xem xét kết quả thẩm định của hội đồng thẩm định hoặc ý kiến chuyên gia, ý kiến của cơ quan, tổ chức có liên quan (nếu có) để làm căn cứ ban hành văn bản thông báo kết quả thẩm định báo cáo đánh giá tác động môi trường của dự án đầu tư, trừ trường hợp hội đồng thẩm định hoặc tất cả các chuyên gia theo hình thức lấy ý kiến chuyên gia thông qua báo cáo đánh giá tác động môi trường không cần chỉnh sửa, bổ sung. ^d13a-k5
 
 %% trang 16 %%
-6. Việc tiếp nhận hồ sơ đề nghị thẩm định báo cáo đánh giá tác động môi trường bằng hình thức gửi trực tiếp, qua dịch vụ bưu chính công ích hoặc trên môi trường điện tử thông qua hệ thống dịch vụ công trực tuyến. ^d13a-k6
+6. Việc tiếp nhận hồ sơ đề nghị thẩm định báo cáo đánh giá tác động môi trường bằng hình thức gửi trực tiếp, qua dịch vụ bưu chính công ích hoặc trên môi trường điện tử thông qua hệ thống dịch vụ công trực tuyến. ^d13a-k6
 
 7. Hồ sơ đề nghị thẩm định báo cáo đánh giá tác động môi trường bao gồm: ^d13a-k7
 
@@ -568,11 +573,11 @@ c) Thông qua với điều kiện phải chỉnh sửa, bổ sung: không thu�
 
 2. Trong thời hạn 12 tháng kể từ ngày văn bản thông báo kết quả thẩm định thông qua với điều kiện phải chỉnh sửa, bổ sung có hiệu lực, chủ dự án đầu tư có trách nhiệm gửi lại báo cáo đánh giá tác động môi trường đã được chỉnh sửa, bổ sung theo yêu cầu của cơ quan thẩm định, người có thẩm quyền thẩm định để phê duyệt kết quả thẩm định báo cáo đánh giá tác động môi trường. Quá thời hạn nêu trên, chủ dự án đầu tư phải thực hiện đánh giá tác động môi trường và đề nghị thẩm định lại theo quy định tại [[#Điều 13a. Tổ chức thẩm|Điều 13a]] Thông tư này. ^d13d-k2
 
-3. Trong thời hạn 15 ngày kể từ ngày nhận được báo cáo đánh giá tác động môi trường đã được chỉnh sửa, bổ sung do chủ dự án đầu tư gửi đến, cơ quan thẩm định, người có thẩm quyền thẩm định ban hành quyết định phê duyệt kết quả thẩm định báo cáo đánh giá tác động môi trường của dự án; trường hợp không phê duyệt thì phải trả lời bằng văn bản cho chủ dự án đầu tư và nêu rõ lý do. ^d13d-k3
+3. Trong thời hạn 15 ngày kể từ ngày nhận được báo cáo đánh giá tác động môi trường đã được chỉnh sửa, bổ sung do chủ dự án đầu tư gửi đến, cơ quan thẩm định, người có thẩm quyền thẩm định ban hành quyết định phê duyệt kết quả thẩm định báo cáo đánh giá tác động môi trường của dự án; trường hợp không phê duyệt thì phải trả lời bằng văn bản cho chủ dự án đầu tư và nêu rõ lý do. ^d13d-k3
 
 4. Trường hợp dự án đầu tư thuộc đối tượng phải đánh giá tác động tới lòng, bờ, bãi sông, hồ hoặc có hoạt động lấn, lấp sông, suối, kênh, mương, rạch không thuộc hành vi bị cấm theo quy định của pháp luật về tài nguyên nước, cơ quan thẩm định, người có thẩm quyền thẩm định chỉ đạo việc lấy ý kiến nội bộ cơ quan, đơn vị tham mưu quản lý nhà nước về lĩnh vực tài nguyên nước đối với biện pháp khắc phục nguy cơ gây mất ổn định lòng, bờ, bãi sông, hồ hoặc tác động của hoạt động lấn, lấp sông, suối, kênh, mương, rạch do chủ dự án đề xuất để làm căn cứ xem xét, phê duyệt kết quả thẩm định báo cáo đánh giá tác động môi trường của dự án. ^d13d-k4
 
-5. Việc trả kết quả giải quyết thủ tục hành chính về phê duyệt kết quả thẩm định báo cáo đánh giá tác động môi trường được thực hiện bằng hình thức gửi 22 Điều này được bổ sung theo quy định tại Điều 7 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. ^d13d-k5
+5. Việc trả kết quả giải quyết thủ tục hành chính về phê duyệt kết quả thẩm định báo cáo đánh giá tác động môi trường được thực hiện bằng hình thức gửi 22 Điều này được bổ sung theo quy định tại Điều 7 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. ^d13d-k5
 
 %% trang 20 %%
 trực tiếp, qua dịch vụ bưu chính công ích hoặc trên môi trường điện tử thông qua hệ thống dịch vụ công trực tuyến.
@@ -615,9 +620,9 @@ Trường hợp văn bản trả lời tham vấn của cơ quan quản lý nhà
 
 2. Trường hợp cơ quan thẩm định đồng thời là cơ quan quản lý nhà nước về thuỷ lợi, cơ quan thẩm định, người có thẩm quyền thẩm định chỉ đạo việc lấy ý kiến nội bộ giữa các cơ quan này về việc đồng thuận hoặc không đồng thuận đối với hoạt động xả nước thải vào công trình thuỷ lợi của dự án đầu tư. ^d16-k2
 
-3. Trường hợp cơ quan thẩm định không phải là cơ quan quản lý nhà nước về thuỷ lợi, cơ quan thẩm định, người có thẩm quyền thẩm định lấy ý kiến cơ quan quản lý nhà nước về thủy lợi bằng văn bản về việc đồng thuận hoặc không đồng thuận đối với hoạt động xả nước thải của dự án đầu tư vào công trình thuỷ lợi trước khi phê duyệt kết quả thẩm định. ^d16-k3
+3. Trường hợp cơ quan thẩm định không phải là cơ quan quản lý nhà nước về thuỷ lợi, cơ quan thẩm định, người có thẩm quyền thẩm định lấy ý kiến cơ quan quản lý nhà nước về thủy lợi bằng văn bản về việc đồng thuận hoặc không đồng thuận đối với hoạt động xả nước thải của dự án đầu tư vào công trình thuỷ lợi trước khi phê duyệt kết quả thẩm định. ^d16-k3
 
-Trong thời hạn 03 ngày, kể từ ngày nhận được văn bản lấy ý kiến của cơ quan thẩm định, người có thẩm quyền thẩm định, cơ quan quản lý nhà nước về thủy lợi có trách nhiệm trả lời ý kiến bằng văn bản về việc đồng thuận hoặc không đồng thuận đối với hoạt động xả nước thải vào công trình thủy lợi; trường hợp hết thời hạn lấy ý kiến mà không có văn bản trả lời thì được coi là đồng thuận. Văn bản lấy ý kiến, trả lời ý kiến theo quy định tại Mẫu số 04b và Mẫu số 04c Phụ lục II ban hành kèm theo Thông tư này.
+Trong thời hạn 03 ngày, kể từ ngày nhận được văn bản lấy ý kiến của cơ quan thẩm định, người có thẩm quyền thẩm định, cơ quan quản lý nhà nước về thủy lợi có trách nhiệm trả lời ý kiến bằng văn bản về việc đồng thuận hoặc không đồng thuận đối với hoạt động xả nước thải vào công trình thủy lợi; trường hợp hết thời hạn lấy ý kiến mà không có văn bản trả lời thì được coi là đồng thuận. Văn bản lấy ý kiến, trả lời ý kiến theo quy định tại Mẫu số 04b và Mẫu số 04c Phụ lục II ban hành kèm theo Thông tư này.
 
 24 Điều này được sửa đổi theo quy định tại Điều 8 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026.
 
@@ -799,13 +804,13 @@ a) Không quá 32 ngày đối với giấy phép môi trường thuộc thẩm 
 
 b) Không quá 30 ngày đối với giấy phép môi trường thuộc thẩm quyền cấp giấy phép môi trường của Chủ tịch Ủy ban nhân dân cấp tỉnh. ^d18b-k3-b
 
-4. Chủ dự án đầu tư, cơ sở nộp hồ sơ đề nghị cấp giấy phép môi trường bằng hình thức gửi trực tiếp, qua dịch vụ bưu chính công ích hoặc trên môi trường điện tử thông qua hệ thống dịch vụ công trực tuyến; thực hiện việc nộp phí thẩm định cấp giấy phép môi trường theo quy định. ^d18b-k4
+4. Chủ dự án đầu tư, cơ sở nộp hồ sơ đề nghị cấp giấy phép môi trường bằng hình thức gửi trực tiếp, qua dịch vụ bưu chính công ích hoặc trên môi trường điện tử thông qua hệ thống dịch vụ công trực tuyến; thực hiện việc nộp phí thẩm định cấp giấy phép môi trường theo quy định. ^d18b-k4
 
 5. Trừ trường hợp quy định tại các khoản 8, 9 và 10 Điều này, trong thời hạn 07 ngày kể từ ngày nhận được đầy đủ hồ sơ hợp lệ, cơ quan cấp giấy phép môi trường, người có thẩm quyền cấp giấy phép môi trường thực hiện các nội dung sau: ^d18b-k5
 
 a) Công khai nội dung báo cáo đề xuất cấp giấy phép môi trường trên trang thông tin điện tử của cơ quan cấp phép hoặc cơ quan được người có thẩm quyền cấp giấy phép môi trường ủy quyền, trừ thông tin thuộc bí mật nhà nước, bí mật của doanh nghiệp theo quy định của pháp luật; thời gian công khai báo cáo đề xuất cấp giấy phép môi trường ít nhất là 10 ngày kể từ ngày đăng tải; ^d18b-k5-a
 
-b) Đối với dự án đầu tư xả nước thải trực tiếp ra môi trường từ 10.000 m3/ngày (24 giờ) trở lên (trừ nước trao đổi nhiệt, nước nuôi trồng thủy sản) vào sông, hồ liên tỉnh, sông, hồ giáp ranh giữa các tỉnh hoặc xả trực tiếp nước thải ra biển ven bờ, cơ quan cấp giấy phép môi trường, người có thẩm quyền cấp giấy phép môi trường lấy ý kiến tham vấn của Ủy ban nhân dân cấp tỉnh liền kề có sông, hồ liên tỉnh, sông, hồ giáp ranh hoặc biển ven bờ của tỉnh liền kề để phối hợp giải quyết những vấn đề bảo vệ môi trường trong khu vực, trừ trường hợp dự án đầu tư đã có quyết định phê duyệt kết quả thẩm định báo cáo đánh giá tác động môi trường và không thay đổi nội dung liên quan đến hoạt động xả nước thải so với quyết định phê duyệt kết quả thẩm định báo cáo đánh giá tác động môi trường. Ủy ban nhân dân cấp tỉnh được lấy ý kiến có trách nhiệm trả lời bằng văn bản về nội dung được lấy ý kiến trong thời hạn 03 ngày kể từ ngày nhận được văn bản lấy ý kiến, trường hợp quá thời hạn nêu trên mà không có văn bản trả lời thì được coi là đồng thuận với việc cấp giấy phép môi trường. Đối với dự án đầu tư xả trực tiếp ra môi trường từ 10.000 m3/ngày (24 giờ) nước thải trở lên (trừ nước trao đổi nhiệt, nước nuôi trồng thủy sản) hoặc xả bụi, khí thải có tổng lưu lượng từ 200.000 m3/giờ trở lên, cơ quan cấp giấy phép môi trường, người có thẩm quyền cấp giấy phép môi trường lấy ý kiến tham vấn của tổ chức chuyên môn về kết quả tính toán của mô hình phát tán chất ô nhiễm, sự cố chất thải (nếu có), trừ trường hợp dự án đầu tư đã có quyết định phê duyệt kết quả thẩm định báo cáo đánh giá tác động môi trường và không thay đổi nội dung liên quan đến hoạt động xả nước thải, bụi, khí thải so với quyết định phê duyệt kết quả thẩm định báo cáo đánh giá tác động môi trường. Tổ chức chuyên môn được lấy ý kiến trả lời bằng văn bản về nội dung được lấy ý kiến trong thời hạn 10 ngày kể từ ngày nhận được văn bản lấy ý kiến, trường hợp quá thời hạn nêu trên mà không có văn bản trả lời thì được coi là đồng thuận với kết quả tính toán mô hình; ^d18b-k5-b
+b) Đối với dự án đầu tư xả nước thải trực tiếp ra môi trường từ 10.000 m3/ngày (24 giờ) trở lên (trừ nước trao đổi nhiệt, nước nuôi trồng thủy sản) vào sông, hồ liên tỉnh, sông, hồ giáp ranh giữa các tỉnh hoặc xả trực tiếp nước thải ra biển ven bờ, cơ quan cấp giấy phép môi trường, người có thẩm quyền cấp giấy phép môi trường lấy ý kiến tham vấn của Ủy ban nhân dân cấp tỉnh liền kề có sông, hồ liên tỉnh, sông, hồ giáp ranh hoặc biển ven bờ của tỉnh liền kề để phối hợp giải quyết những vấn đề bảo vệ môi trường trong khu vực, trừ trường hợp dự án đầu tư đã có quyết định phê duyệt kết quả thẩm định báo cáo đánh giá tác động môi trường và không thay đổi nội dung liên quan đến hoạt động xả nước thải so với quyết định phê duyệt kết quả thẩm định báo cáo đánh giá tác động môi trường. Ủy ban nhân dân cấp tỉnh được lấy ý kiến có trách nhiệm trả lời bằng văn bản về nội dung được lấy ý kiến trong thời hạn 03 ngày kể từ ngày nhận được văn bản lấy ý kiến, trường hợp quá thời hạn nêu trên mà không có văn bản trả lời thì được coi là đồng thuận với việc cấp giấy phép môi trường. Đối với dự án đầu tư xả trực tiếp ra môi trường từ 10.000 m3/ngày (24 giờ) nước thải trở lên (trừ nước trao đổi nhiệt, nước nuôi trồng thủy sản) hoặc xả bụi, khí thải có tổng lưu lượng từ 200.000 m3/giờ trở lên, cơ quan cấp giấy phép môi trường, người có thẩm quyền cấp giấy phép môi trường lấy ý kiến tham vấn của tổ chức chuyên môn về kết quả tính toán của mô hình phát tán chất ô nhiễm, sự cố chất thải (nếu có), trừ trường hợp dự án đầu tư đã có quyết định phê duyệt kết quả thẩm định báo cáo đánh giá tác động môi trường và không thay đổi nội dung liên quan đến hoạt động xả nước thải, bụi, khí thải so với quyết định phê duyệt kết quả thẩm định báo cáo đánh giá tác động môi trường. Tổ chức chuyên môn được lấy ý kiến trả lời bằng văn bản về nội dung được lấy ý kiến trong thời hạn 10 ngày kể từ ngày nhận được văn bản lấy ý kiến, trường hợp quá thời hạn nêu trên mà không có văn bản trả lời thì được coi là đồng thuận với kết quả tính toán mô hình; ^d18b-k5-b
 
 %% trang 32 %%
 c) Việc thẩm định cấp giấy phép môi trường được thực hiện như sau: Đối với dự án đầu tư đã có quyết định phê duyệt kết quả thẩm định báo cáo đánh giá tác động môi trường, đồng thời không có thay đổi so với quyết định phê duyệt kết quả thẩm định báo cáo đánh giá tác động môi trường hoặc có thay đổi nhưng không thuộc trường hợp quy định tại điểm b khoản 4 Điều 37 Luật Bảo vệ môi trường và chưa đến mức phải thực hiện đánh giá tác động môi trường theo quy định, cơ quan cấp giấy phép môi trường, người có thẩm quyền cấp giấy phép môi trường thành lập hội đồng thẩm định, không tổ chức kiểm tra thực tế. Đối với dự án đầu tư không thuộc đối tượng phải thực hiện đánh giá tác động môi trường, cơ quan cấp giấy phép môi trường, người có thẩm quyền cấp giấy phép môi trường thành lập hội đồng thẩm định, không tổ chức khảo sát thực tế. Đối với cơ sở, dự án đầu tư đã có quyết định phê duyệt kết quả thẩm định báo cáo đánh giá tác động môi trường nhưng có thay đổi so với quyết định phê duyệt kết quả thẩm định báo cáo đánh giá tác động môi trường theo quy định tại điểm b khoản 4 Điều 37 Luật Bảo vệ môi trường và chưa đến mức phải thực hiện đánh giá tác động môi trường theo quy định, cơ quan cấp giấy phép môi trường, người có thẩm quyền cấp giấy phép môi trường thành lập đoàn kiểm tra. ^d18b-k5-c
@@ -950,11 +955,11 @@ Một mẫu tổ hợp được xác định là mẫu đơn khi lấy theo phư
 31 Điểm này được sửa đổi theo quy định tại điểm a khoản 8 Điều 1 Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 của Bộ trưởng Bộ Tài nguyên và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường, có hiệu lực kể từ ngày 28 tháng 02 năm 2025.
 
 %% trang 40 %%
-Một mẫu tổ hợp khi được đo bằng các thiết bị đo nhanh hiện trường (kết quả đo bằng các thiết bị đo hiện số) thì được xác định kết quả là giá trị trung bình của ít nhất 03 kết quả đo đạc theo quy định ở 03 thời điểm khác nhau trong ngày (sáng, trưa - chiều, chiều - tối) hoặc ở 03 thời điểm khác nhau của ca sản xuất (đầu, giữa, cuối);
+Một mẫu tổ hợp khi được đo bằng các thiết bị đo nhanh hiện trường (kết quả đo bằng các thiết bị đo hiện số) thì được xác định kết quả là giá trị trung bình của ít nhất 03 kết quả đo đạc theo quy định ở 03 thời điểm khác nhau trong ngày (sáng, trưa - chiều, chiều - tối) hoặc ở 03 thời điểm khác nhau của ca sản xuất (đầu, giữa, cuối);
 
 b) Thời gian đánh giá trong giai đoạn điều chỉnh hiệu quả của từng công trình, thiết bị xử lý bụi, khí thải ít nhất là 75 ngày kể từ ngày bắt đầu vận hành thử nghiệm. Tần suất và thông số quan trắc được quy định như sau: tần suất quan trắc bụi, khí thải tối thiểu là 15 ngày/lần (đo đạc, lấy và phân tích mẫu tổ hợp đầu vào (nếu có) và mẫu tổ hợp đầu ra); thông số quan trắc thực hiện theo giấy phép môi trường; ^d21-k2-b
 
-c) Thời gian đánh giá hiệu quả trong giai đoạn vận hành ổn định các công trình, thiết bị xử lý bụi, khí thải ít nhất là 07 ngày liên tiếp sau giai đoạn điều chỉnh quy định tại điểm b khoản này; trường hợp bất khả kháng không thể đo đạc, lấy và phân tích mẫu liên tiếp thì phải thực hiện đo đạc, lấy và phân tích mẫu sang ngày kế tiếp. Tần suất và thông số quan trắc được quy định như sau: tần suất quan trắc bụi, khí thải ít nhất là 01 ngày/lần (đo đạc, lấy và phân tích mẫu đơn hoặc mẫu được lấy bằng thiết bị lấy mẫu liên tục trước khi xả, thải ra ngoài môi trường của công trình, thiết bị xử lý bụi, khí thải); thông số quan trắc thực hiện theo giấy phép môi trường. ^d21-k2-c
+c) Thời gian đánh giá hiệu quả trong giai đoạn vận hành ổn định các công trình, thiết bị xử lý bụi, khí thải ít nhất là 07 ngày liên tiếp sau giai đoạn điều chỉnh quy định tại điểm b khoản này; trường hợp bất khả kháng không thể đo đạc, lấy và phân tích mẫu liên tiếp thì phải thực hiện đo đạc, lấy và phân tích mẫu sang ngày kế tiếp. Tần suất và thông số quan trắc được quy định như sau: tần suất quan trắc bụi, khí thải ít nhất là 01 ngày/lần (đo đạc, lấy và phân tích mẫu đơn hoặc mẫu được lấy bằng thiết bị lấy mẫu liên tục trước khi xả, thải ra ngoài môi trường của công trình, thiết bị xử lý bụi, khí thải); thông số quan trắc thực hiện theo giấy phép môi trường. ^d21-k2-c
 
 3. Việc quan trắc, phân định, phân loại chất thải rắn (bao gồm cả bùn thải) là chất thải nguy hại hoặc chất thải rắn công nghiệp thông thường được thực hiện theo quy định của pháp luật về quản lý chất thải nguy hại. ^d21-k3
 
@@ -985,7 +990,7 @@ Thông tư này.
 
 #### Điều 23. Tiếp nhận đăng ký môi trường
 
-1. Ủy ban nhân dân cấp xã tiếp nhận hồ sơ đăng ký môi trường của chủ dự án đầu tư, cơ sở gửi đến bằng hình thức nhận trực tiếp, qua đường bưu điện hoặc qua bản điện tử. ^d23-k1
+1. Ủy ban nhân dân cấp xã tiếp nhận hồ sơ đăng ký môi trường của chủ dự án đầu tư, cơ sở gửi đến bằng hình thức nhận trực tiếp, qua đường bưu điện hoặc qua bản điện tử. ^d23-k1
 
 2. Ủy ban nhân dân cấp xã cập nhật dữ liệu về đăng ký môi trường vào hệ thống thông tin, cơ sở dữ liệu môi trường cấp quốc gia. ^d23-k2
 
@@ -1055,7 +1060,7 @@ c) Chủ dự án đầu tư, chủ sở hữu, ban quản lý khu đô thị m�
 
 d) Chủ cơ sở sản xuất, kinh doanh, dịch vụ có thể bố trí điểm tập kết theo quy định tại điểm b khoản này hoặc có thể lưu chứa trong thiết bị lưu chứa chất thải rắn sinh hoạt; ^d26-k1-d
 
-đ) Ủy ban nhân dân cấp tỉnh chỉ đạo Ủy ban nhân dân cấp xã39 chủ trì, phối 39 Cụm từ “cấp huyện” được thay thế bằng cụm từ “cấp xã” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. ^d26-k1-dd
+đ) Ủy ban nhân dân cấp tỉnh chỉ đạo Ủy ban nhân dân cấp xã39 chủ trì, phối 39 Cụm từ “cấp huyện” được thay thế bằng cụm từ “cấp xã” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. ^d26-k1-dd
 
 %% trang 45 %%
 hợp với đơn vị thu gom, vận chuyển chất thải rắn sinh hoạt để xác định vị trí, thời gian tập kết, thời gian hoạt động và quy mô tiếp nhận chất thải rắn sinh hoạt tại điểm tập kết phù hợp; bảo đảm an toàn giao thông; hạn chế tối đa hoạt động vào giờ cao điểm.
@@ -1066,7 +1071,7 @@ a) Thực hiện theo quy định tại QCVN 01:2021/BXD - Quy chuẩn kỹ thu�
 
 b) Trạm trung chuyển cố định đầu tư mới tại các khu vực nội thành đô thị loại I và đô thị loại đặc biệt phải sử dụng công nghệ tự động, hiện đại và phù hợp với điều kiện từng địa phương; ^d26-k2-b
 
-c) Khuyến khích sử dụng công nghệ trạm trung chuyển ngầm, bán ngầm hoặc ngầm hóa một số hạng mục công trình tại đô thị nhằm tiết kiệm diện tích sử dụng đất nhưng phải có thiết kế bảo đảm mỹ quan đô thị và không gây ô nhiễm môi trường; ^d26-k2-c
+c) Khuyến khích sử dụng công nghệ trạm trung chuyển ngầm, bán ngầm hoặc ngầm hóa một số hạng mục công trình tại đô thị nhằm tiết kiệm diện tích sử dụng đất nhưng phải có thiết kế bảo đảm mỹ quan đô thị và không gây ô nhiễm môi trường; ^d26-k2-c
 
 d) Bảo đảm kết nối đồng bộ với hệ thống thu gom, vận chuyển chất thải rắn sinh hoạt tại địa phương; ^d26-k2-d
 
@@ -1165,7 +1170,7 @@ c) Thông qua việc cân xác định khối lượng chất thải rắn sinh 
 
 2. Yêu cầu kỹ thuật đối với bao bì đựng chất thải rắn sinh hoạt quy định tại [[#^d30-k1-a|điểm a khoản 1 Điều này]]: ^d30-k2
 
-a) Có quy cách, kiểu dáng, kích thước cụ thể, thể tích khác nhau theo quy định của Ủy ban nhân dân cấp tỉnh để bảo đảm dễ dàng phân biệt với các loại bao bì thông thường khác. Mỗi loại bao bì đựng chất thải rắn sinh hoạt có thể tích khác nhau tương ứng với mức giá bán khác nhau; b)42 Bao bì đựng các loại chất thải rắn sinh hoạt khác nhau có màu sắc khác 41 Khoản này được sửa đổi theo quy định tại khoản 13 Điều 1 Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 của Bộ trưởng Bộ Tài nguyên và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TTBTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường, có hiệu lực kể từ ngày 28 tháng 02 năm 2025. 42 Điểm này được sửa đổi theo quy định tại điểm a khoản 14 Điều 1 Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 của Bộ trưởng Bộ Tài nguyên và Môi trường sửa đổi, bổ sung một số điều của Thông tư số nhau; bao bì màu xanh lá cây đựng chất thải thực phẩm, bao bì màu xám đựng chất thải rắn sinh hoạt khác còn lại quy định tại [[#^d26a-k3|khoản 3 Điều 26a]] Thông tư này hoặc chất thải rắn sinh hoạt không phân loại theo quy định. Trong trường hợp cần thiết, Ủy ban nhân dân cấp tỉnh có thể quy định màu sắc khác, bảo đảm đồng bộ, thống nhất trên địa bàn tỉnh; ^d30-k2-a
+a) Có quy cách, kiểu dáng, kích thước cụ thể, thể tích khác nhau theo quy định của Ủy ban nhân dân cấp tỉnh để bảo đảm dễ dàng phân biệt với các loại bao bì thông thường khác. Mỗi loại bao bì đựng chất thải rắn sinh hoạt có thể tích khác nhau tương ứng với mức giá bán khác nhau; b)42 Bao bì đựng các loại chất thải rắn sinh hoạt khác nhau có màu sắc khác 41 Khoản này được sửa đổi theo quy định tại khoản 13 Điều 1 Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 của Bộ trưởng Bộ Tài nguyên và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TTBTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường, có hiệu lực kể từ ngày 28 tháng 02 năm 2025. 42 Điểm này được sửa đổi theo quy định tại điểm a khoản 14 Điều 1 Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 của Bộ trưởng Bộ Tài nguyên và Môi trường sửa đổi, bổ sung một số điều của Thông tư số nhau; bao bì màu xanh lá cây đựng chất thải thực phẩm, bao bì màu xám đựng chất thải rắn sinh hoạt khác còn lại quy định tại [[#^d26a-k3|khoản 3 Điều 26a]] Thông tư này hoặc chất thải rắn sinh hoạt không phân loại theo quy định. Trong trường hợp cần thiết, Ủy ban nhân dân cấp tỉnh có thể quy định màu sắc khác, bảo đảm đồng bộ, thống nhất trên địa bàn tỉnh; ^d30-k2-a
 
 %% trang 49 %%
 c) Chất liệu bao bì đựng chất thải phải phù hợp với công nghệ xử lý chất thải của địa phương. Khuyến khích sử dụng bao bì là chất liệu dễ phân hủy sinh học; ^d30-k2-c
@@ -1180,7 +1185,7 @@ g) Chất thải rắn có khả năng tái sử dụng, tái chế được lư
 
 a) Ủy ban nhân dân cấp tỉnh lựa chọn cơ sở sản xuất và phân phối bao bì đựng chất thải rắn sinh hoạt thông qua hình thức đấu thầu theo quy định của pháp luật về đấu thầu; trường hợp không thể lựa chọn thông qua hình thức đấu thầu thì thực hiện theo hình thức đặt hàng hoặc giao nhiệm vụ theo quy định của pháp luật. Cơ sở sản xuất và phân phối bao bì đựng chất thải rắn sinh hoạt là cơ sở chuyên biệt hoặc cơ sở thu gom, vận chuyển chất thải rắn sinh hoạt; ^d30-k3-a
 
-b) Cơ sở phân phối bao bì đựng chất thải rắn sinh hoạt sử dụng hình thức phân phối bằng cách bán; phân phối cho các hộ gia đình, cá nhân với số lượng bao bì theo định mức hàng tháng nhất định hoặc các hình thức khác cho phù hợp. ^d30-k3-b
+b) Cơ sở phân phối bao bì đựng chất thải rắn sinh hoạt sử dụng hình thức phân phối bằng cách bán; phân phối cho các hộ gia đình, cá nhân với số lượng bao bì theo định mức hàng tháng nhất định hoặc các hình thức khác cho phù hợp. ^d30-k3-b
 
 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường, có hiệu lực kể từ ngày 28 tháng 02 năm 2025. 43 Điểm này được sửa đổi theo quy định tại điểm b khoản 14 Điều 1 Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 của Bộ trưởng Bộ Tài nguyên và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường, có hiệu lực kể từ ngày 28 tháng 02 năm 2025.
 
@@ -1206,7 +1211,7 @@ d) Đóng bãi chôn lấp chất thải rắn sinh hoạt theo yêu cầu của
 
 3. Quy trình đóng bãi chôn lấp chất thải rắn sinh hoạt: ^d32-k3
 
-a) Bãi chôn lấp chất thải rắn sinh hoạt phải có lớp đất phủ trên cùng có hàm lượng sét hoặc lớp vải nhựa HDPE hoặc chất liệu tương đương lớn hơn 30%, bảo đảm độ ẩm tiêu chuẩn và được đầm nén cẩn thận, chiều dày lớn hơn hoặc bằng 60 cm. Độ dốc từ chân đến đỉnh bãi tăng dần từ 3% đến 5%, luôn bảo đảm thoát nước tốt và không trượt lở, sụt lún. Sau đó thực hiện các hoạt động: phủ lớp đệm bằng đất có thành phần phổ biến là cát dày từ 50 cm đến 60 cm; phủ lớp đất trồng (lớp đất thổ nhưỡng) dày từ 20 cm đến 30 cm; trồng cỏ và cây xanh; ^d32-k3-a
+a) Bãi chôn lấp chất thải rắn sinh hoạt phải có lớp đất phủ trên cùng có hàm lượng sét hoặc lớp vải nhựa HDPE hoặc chất liệu tương đương lớn hơn 30%, bảo đảm độ ẩm tiêu chuẩn và được đầm nén cẩn thận, chiều dày lớn hơn hoặc bằng 60 cm. Độ dốc từ chân đến đỉnh bãi tăng dần từ 3% đến 5%, luôn bảo đảm thoát nước tốt và không trượt lở, sụt lún. Sau đó thực hiện các hoạt động: phủ lớp đệm bằng đất có thành phần phổ biến là cát dày từ 50 cm đến 60 cm; phủ lớp đất trồng (lớp đất thổ nhưỡng) dày từ 20 cm đến 30 cm; trồng cỏ và cây xanh; ^d32-k3-a
 
 b) Bãi chôn lấp chất thải rắn sinh hoạt có nhiều ô chôn lấp có thể thực hiện đóng từng ô chôn lấp chất thải rắn sinh hoạt theo trình tự quy định tại điểm a 44 Điều này được sửa đổi theo quy định tại khoản 15 Điều 1 Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 của Bộ trưởng Bộ Tài nguyên và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TTBTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường, có hiệu lực kể từ ngày 28 tháng 02 năm 2025. ^d32-k3-b
 
@@ -1227,11 +1232,11 @@ b) Nước thải và khí thải từ bãi chôn lấp chất thải rắn sinh
 
 5. Sau khi đóng bãi chôn lấp chất thải rắn sinh hoạt, tiếp tục không cho người và súc vật ra, vào tự do, đặc biệt trên đỉnh bãi nơi tập trung khí gas; phải có các biển báo, chỉ dẫn an toàn trong bãi chôn lấp. ^d32-k5
 
-6. Bàn giao mặt bằng cho cơ quan nhà nước có thẩm quyền sau khi hoàn thành đóng bãi chôn lấp chất thải rắn sinh hoạt theo quy định tại điểm c khoản 2 Điều 80 Luật Bảo vệ môi trường. ^d32-k6
+6. Bàn giao mặt bằng cho cơ quan nhà nước có thẩm quyền sau khi hoàn thành đóng bãi chôn lấp chất thải rắn sinh hoạt theo quy định tại điểm c khoản 2 Điều 80 Luật Bảo vệ môi trường. ^d32-k6
 
 7. Trước khi tái sử dụng bãi chôn lấp chất thải rắn sinh hoạt, chủ dự án đầu tư tái sử dụng bãi chôn lấp có trách nhiệm sau: ^d32-k7
 
-a) Theo dõi biến động của môi trường tại các điểm quan trắc; đánh giá các yếu tố môi trường có liên quan; kiểm tra chặt chẽ các lỗ khoan thu hồi khí gas, khi nồng độ khí gas không lớn hơn 5% mới được tái sử dụng; ^d32-k7-a
+a) Theo dõi biến động của môi trường tại các điểm quan trắc; đánh giá các yếu tố môi trường có liên quan; kiểm tra chặt chẽ các lỗ khoan thu hồi khí gas, khi nồng độ khí gas không lớn hơn 5% mới được tái sử dụng; ^d32-k7-a
 
 b) Thành lập lại bản đồ địa hình của khu vực bãi chôn lấp chất thải rắn sinh hoạt; ^d32-k7-b
 
@@ -1323,7 +1328,7 @@ biệt tại điểm tiếp nối và vị trí xếp, dỡ hoặc nạp, xả c
 
 b) Kết cấu cứng chịu được va chạm, không bị hư hỏng, biến dạng, rách vỡ bởi trọng lượng chất thải lưu chứa trong quá trình sử dụng; ^d35-k5-b
 
-c) Có biển dấu hiệu cảnh báo theo tiêu chuẩn Việt Nam về dấu hiệu cảnh báo liên quan đến chất thải nguy hại và có kích thước tối thiểu 30 cm mỗi chiều; ^d35-k5-c
+c) Có biển dấu hiệu cảnh báo theo tiêu chuẩn Việt Nam về dấu hiệu cảnh báo liên quan đến chất thải nguy hại và có kích thước tối thiểu 30 cm mỗi chiều; ^d35-k5-c
 
 d) Thiết bị lưu chứa chất thải nguy hại ở thể lỏng hoặc có thành phần nguy hại dễ bay hơi phải có nắp đậy kín và biện pháp kiểm soát bay hơi, đặc biệt tại điểm nạp, xả, phải có biện pháp kiểm soát nạp đầy tràn để bảo đảm mức chứa cao nhất cách giới hạn trên của thiết bị lưu chứa 10 cm. Trường hợp thiết bị lưu chứa chất thải nguy hại không có các thành phần nguy hại dễ bay hơi thì có thể không cần nắp đậy kín nhưng phải có mái che hoặc biện pháp che hoàn toàn nắng, mưa và biện pháp kiểm soát gió trực tiếp vào bên trong; ^d35-k5-d
 
@@ -1335,7 +1340,7 @@ a) Khu vực lưu giữ chất thải nguy hại (không bắt buộc phải xâ
 
 b) Chất thải lỏng có PCB, các chất ô nhiễm hữu cơ khó phân huỷ thuộc đối tượng quản lý theo quy định của Công ước Stockholm về các chất ô nhiễm hữu cơ khó phân hủy (POP) và các thành phần nguy hại hữu cơ halogen khác (vượt ngưỡng chất thải nguy hại theo quy định tại quy chuẩn kỹ thuật quốc gia về ngưỡng chất thải nguy hại) phải chứa trong các bao bì cứng hoặc thiết bị lưu chứa đặt trên bục hoặc tấm nâng và không xếp chồng lên nhau; ^d35-k6-b
 
-c) Khu vực lưu giữ chất thải nguy hại phải trang bị các dụng cụ, thiết bị, vật liệu sau: có đầy đủ thiết bị, dụng cụ phòng cháy chữa cháy theo quy định của pháp luật về phòng cháy chữa cháy; có vật liệu hấp thụ (như cát khô hoặc mùn cưa) và xẻng để sử dụng trong trường hợp rò rỉ, rơi vãi, đổ tràn chất thải nguy hại ở thể lỏng; có biển dấu hiệu cảnh báo, phòng ngừa phù hợp với loại chất thải nguy hại được lưu giữ theo tiêu chuẩn Việt Nam về dấu hiệu cảnh báo liên quan đến chất thải nguy hại và có kích thước tối thiểu 30 cm mỗi chiều. Đối với các cơ sở y tế thì khu vực lưu chứa phải đáp ứng các quy định về quản lý chất thải y tế. ^d35-k6-c
+c) Khu vực lưu giữ chất thải nguy hại phải trang bị các dụng cụ, thiết bị, vật liệu sau: có đầy đủ thiết bị, dụng cụ phòng cháy chữa cháy theo quy định của pháp luật về phòng cháy chữa cháy; có vật liệu hấp thụ (như cát khô hoặc mùn cưa) và xẻng để sử dụng trong trường hợp rò rỉ, rơi vãi, đổ tràn chất thải nguy hại ở thể lỏng; có biển dấu hiệu cảnh báo, phòng ngừa phù hợp với loại chất thải nguy hại được lưu giữ theo tiêu chuẩn Việt Nam về dấu hiệu cảnh báo liên quan đến chất thải nguy hại và có kích thước tối thiểu 30 cm mỗi chiều. Đối với các cơ sở y tế thì khu vực lưu chứa phải đáp ứng các quy định về quản lý chất thải y tế. ^d35-k6-c
 
 %% trang 56 %%
 7. Chứng từ chất thải nguy hại theo quy định tại Mẫu số 04 Phụ lục III ban hành kèm theo Thông tư này. ^d35-k7
@@ -1373,9 +1378,9 @@ a) Có cao độ nền bảo đảm không bị ngập lụt; mặt sàn trong k
 
 b) 55(được bãi bỏ) ^d36-k3-b
 
-c) Có mái che kín nắng, mưa cho toàn bộ khu vực lưu giữ chất thải nguy hại bằng vật liệu không cháy, trừ các thiết bị lưu chứa chất thải nguy hại với dung tích lớn hơn 05 m3 thì được đặt ngoài trời; có biện pháp hoặc thiết kế để hạn chế gió trực tiếp vào bên trong; ^d36-k3-c
+c) Có mái che kín nắng, mưa cho toàn bộ khu vực lưu giữ chất thải nguy hại bằng vật liệu không cháy, trừ các thiết bị lưu chứa chất thải nguy hại với dung tích lớn hơn 05 m3 thì được đặt ngoài trời; có biện pháp hoặc thiết kế để hạn chế gió trực tiếp vào bên trong; ^d36-k3-c
 
-d) Có phân chia các ô hoặc bộ phận riêng cho từng loại chất thải nguy hại hoặc nhóm chất thải nguy hại có cùng tính chất để cách ly với các loại chất thải nguy hại hoặc nhóm chất thải nguy hại khác có khả năng phản ứng hoá học với nhau bằng vách không cháy cao hơn chiều cao xếp chất thải nguy hại. ^d36-k3-d
+d) Có phân chia các ô hoặc bộ phận riêng cho từng loại chất thải nguy hại hoặc nhóm chất thải nguy hại có cùng tính chất để cách ly với các loại chất thải nguy hại hoặc nhóm chất thải nguy hại khác có khả năng phản ứng hoá học với nhau bằng vách không cháy cao hơn chiều cao xếp chất thải nguy hại. ^d36-k3-d
 
 4. Trường hợp khu vực lưu giữ hoặc trung chuyển chất thải nguy hại được xây dựng theo dạng nhà kho thì phải đáp ứng tiêu chuẩn Việt Nam về nhà kho. ^d36-k4
 
@@ -1400,7 +1405,7 @@ d) 59(được bãi bỏ) ^d36-k7-d
 
 e) 61(được bãi bỏ) ^d36-k7-e
 
-g) Trong từng ô hoặc phân khu của khu vực lưu giữ hoặc trung chuyển phải có dấu hiệu cảnh báo, phòng ngừa phù hợp với loại chất thải nguy hại được lưu giữ theo tiêu chuẩn Việt Nam về dấu hiệu cảnh báo liên quan đến chất thải nguy hại và có kích thước tối thiểu 30 cm mỗi chiều; vật liệu và mực của dấu hiệu và các dòng chữ nêu trên không bị mờ hoặc phai màu; ^d36-k7-g
+g) Trong từng ô hoặc phân khu của khu vực lưu giữ hoặc trung chuyển phải có dấu hiệu cảnh báo, phòng ngừa phù hợp với loại chất thải nguy hại được lưu giữ theo tiêu chuẩn Việt Nam về dấu hiệu cảnh báo liên quan đến chất thải nguy hại và có kích thước tối thiểu 30 cm mỗi chiều; vật liệu và mực của dấu hiệu và các dòng chữ nêu trên không bị mờ hoặc phai màu; ^d36-k7-g
 
 h) 62(được bãi bỏ) 57 Điểm này được bãi bỏ theo quy định tại Điều 25 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 58 Điểm này được bãi bỏ theo quy định tại Điều 25 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 59 Điểm này được bãi bỏ theo quy định tại Điều 25 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 60 Điểm này được bãi bỏ theo quy định tại Điều 25 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 61 Điểm này được bãi bỏ theo quy định tại Điều 25 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 62 Điểm này được bãi bỏ theo quy định tại Điều 25 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. ^d36-k7-h
 
@@ -1409,13 +1414,13 @@ i) 63(được bãi bỏ) ^d36-k7-i
 
 8. 64Bể đóng kén để cô lập, lưu giữ lâu dài chất thải nguy hại phải đáp ứng các yêu cầu sau: ^d36-k8
 
-a) Bể đóng kén có dạng hình trụ, hình hộp hoặc các dạng khác kết cấu bằng bê tông cốt thép đặt ngầm; đặt trên mặt đất hoặc đặt nửa nổi, nửa chìm. Kết cấu của bể phải đảm bảo yêu cầu không thấm nước, chống ăn mòn và không bị ảnh hưởng của môi trường xâm thực theo đúng tiêu chuẩn, quy chuẩn kỹ thuật về xây dựng. Vị trí đặt bể phải phù hợp với điều kiện địa chất thủy văn để đảm bảo tránh sụt lún, nứt gãy; ^d36-k8-a
+a) Bể đóng kén có dạng hình trụ, hình hộp hoặc các dạng khác kết cấu bằng bê tông cốt thép đặt ngầm; đặt trên mặt đất hoặc đặt nửa nổi, nửa chìm. Kết cấu của bể phải đảm bảo yêu cầu không thấm nước, chống ăn mòn và không bị ảnh hưởng của môi trường xâm thực theo đúng tiêu chuẩn, quy chuẩn kỹ thuật về xây dựng. Vị trí đặt bể phải phù hợp với điều kiện địa chất thủy văn để đảm bảo tránh sụt lún, nứt gãy; ^d36-k8-a
 
-b) Diện tích đáy của mỗi bể không quá 100 m2 và chiều cao không quá 05 m; trường hợp có nhiều hơn một bể thì các bể phải được xây dựng với kết cấu độc lập, không chung thành bể trừ trường hợp tổng diện tích các bể không quá 100 m2; ^d36-k8-b
+b) Diện tích đáy của mỗi bể không quá 100 m2 và chiều cao không quá 05 m; trường hợp có nhiều hơn một bể thì các bể phải được xây dựng với kết cấu độc lập, không chung thành bể trừ trường hợp tổng diện tích các bể không quá 100 m2; ^d36-k8-b
 
-c) Chất thải (dạng khối hoặc bao bì) phải được xếp gọn gàng trong bể, giữa các lớp chất thải hoặc các khoảng trống phải được chèn thêm cát khô hoặc vật liệu đệm để giảm độ rỗng, hạn chế sụt lún theo thời gian. Trong suốt quá trình nạp chất thải (khi bể chưa đầy), bể phải có mái che hoặc bạt phủ kín để không cho nước mưa chảy vào; có biển hiệu và dấu hiệu cảnh báo theo quy định; ^d36-k8-c
+c) Chất thải (dạng khối hoặc bao bì) phải được xếp gọn gàng trong bể, giữa các lớp chất thải hoặc các khoảng trống phải được chèn thêm cát khô hoặc vật liệu đệm để giảm độ rỗng, hạn chế sụt lún theo thời gian. Trong suốt quá trình nạp chất thải (khi bể chưa đầy), bể phải có mái che hoặc bạt phủ kín để không cho nước mưa chảy vào; có biển hiệu và dấu hiệu cảnh báo theo quy định; ^d36-k8-c
 
-d) Sau khi bể đầy, phải đóng kín bể bằng nắp bê tông cốt thép đảm bảo kết cấu bền vững, phủ thêm các lớp màng chống thấm (HDPE) hoặc nhũ tương nhựa đường lên trên nắp bê tông để ngăn nước mưa thấm từ trên xuống theo đúng quy định tại các quy chuẩn, tiêu chuẩn kỹ thuật về xây dựng; lắp đặt biển báo khu vực chất thải nguy hại, cấm đào bới; trường hợp sử dụng khu vực mặt bể sau khi đóng kín cho mục đích khác thì phải bảo đảm tải trọng khả năng chịu lực. ^d36-k8-d
+d) Sau khi bể đầy, phải đóng kín bể bằng nắp bê tông cốt thép đảm bảo kết cấu bền vững, phủ thêm các lớp màng chống thấm (HDPE) hoặc nhũ tương nhựa đường lên trên nắp bê tông để ngăn nước mưa thấm từ trên xuống theo đúng quy định tại các quy chuẩn, tiêu chuẩn kỹ thuật về xây dựng; lắp đặt biển báo khu vực chất thải nguy hại, cấm đào bới; trường hợp sử dụng khu vực mặt bể sau khi đóng kín cho mục đích khác thì phải bảo đảm tải trọng khả năng chịu lực. ^d36-k8-d
 
 #### Điều 37. Yêu cầu kỹ thuật về bảo vệ môi trường đối với phương tiện vận chuyển chất thải nguy hại
 
@@ -1436,7 +1441,7 @@ c) 70(được bãi bỏ) ^d37-k4-c
 
 d) 71(được bãi bỏ) ^d37-k4-d
 
-đ) Dấu hiệu cảnh báo lắp linh hoạt tùy theo loại chất thải nguy hại được vận chuyển ít nhất ở hai bên của phương tiện; có dòng chữ “VẬN CHUYỂN CHẤT THẢI” với chiều cao chữ ít nhất 15 cm kèm theo tên cơ sở, địa chỉ, số điện thoại liên hệ được đặt cố định ít nhất ở hai bên của phương tiện; vật liệu và mực của dấu hiệu, các dòng chữ nêu trên không bị mờ và phai màu; trường hợp vận chuyển bằng xe gắn máy thì kích thước dấu hiệu cảnh báo được lựa chọn cho phù hợp với thực tế; ^d37-k4-dd
+đ) Dấu hiệu cảnh báo lắp linh hoạt tùy theo loại chất thải nguy hại được vận chuyển ít nhất ở hai bên của phương tiện; có dòng chữ “VẬN CHUYỂN CHẤT THẢI” với chiều cao chữ ít nhất 15 cm kèm theo tên cơ sở, địa chỉ, số điện thoại liên hệ được đặt cố định ít nhất ở hai bên của phương tiện; vật liệu và mực của dấu hiệu, các dòng chữ nêu trên không bị mờ và phai màu; trường hợp vận chuyển bằng xe gắn máy thì kích thước dấu hiệu cảnh báo được lựa chọn cho phù hợp với thực tế; ^d37-k4-dd
 
 e) 72(được bãi bỏ) 66 Khoản này được bãi bỏ theo quy định tại Điều 25 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 67 Khoản này được bãi bỏ theo quy định tại Điều 25 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 68 Điểm này được bãi bỏ theo quy định tại Điều 25 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 69 Điểm này được bãi bỏ theo quy định tại Điều 25 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 70 Điểm này được bãi bỏ theo quy định tại Điều 25 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 71 Điểm này được bãi bỏ theo quy định tại Điều 25 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 72 Điểm này được bãi bỏ theo quy định tại Điều 25 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ^d37-k4-e
 
@@ -1444,7 +1449,7 @@ e) 72(được bãi bỏ) 66 Khoản này được bãi bỏ theo quy định t�
 
 #### Điều 38. Đăng ký vận chuyển xuyên biên giới chất thải nguy hại theo Công ước Basel về kiểm soát vận chuyển xuyên biên giới chất thải nguy hại và việc tiêu hủy chúng
 
-1. Việc đăng ký xuất khẩu chất thải nguy hại được thực hiện bằng việc vận chuyển xuyên biên giới chất thải nguy hại. Đối với cùng một loại chất thải nguy hại, việc đăng ký xuất khẩu được thực hiện cho từng đợt xuất khẩu đơn lẻ hoặc chung cho nhiều đợt xuất khẩu trong một năm. Chủ nguồn thải chất thải nguy hại hoặc nhà xuất khẩu đại diện cho các chủ nguồn thải phải phối hợp với các bên liên quan lập hồ sơ theo quy định tại [[#^d38-k2|khoản 2 Điều này]]. ^d38-k1
+1. Việc đăng ký xuất khẩu chất thải nguy hại được thực hiện bằng việc vận chuyển xuyên biên giới chất thải nguy hại. Đối với cùng một loại chất thải nguy hại, việc đăng ký xuất khẩu được thực hiện cho từng đợt xuất khẩu đơn lẻ hoặc chung cho nhiều đợt xuất khẩu trong một năm. Chủ nguồn thải chất thải nguy hại hoặc nhà xuất khẩu đại diện cho các chủ nguồn thải phải phối hợp với các bên liên quan lập hồ sơ theo quy định tại [[#^d38-k2|khoản 2 Điều này]]. ^d38-k1
 
 2. Hồ sơ đăng ký vận chuyển xuyên biên giới chất thải nguy hại: ^d38-k2
 
@@ -1456,24 +1461,24 @@ c) Bản sao hợp đồng ký với chủ nguồn thải chất thải nguy h�
 
 d) 73(được bãi bỏ) ^d38-k2-d
 
-đ) Thông báo vận chuyển bằng tiếng Anh thực hiện theo mẫu quy định của Công ước Basel về kiểm soát vận chuyển xuyên biên giới chất thải nguy hại và việc tiêu hủy chúng (sau đây gọi tắt là Công ước Basel) tại địa chỉ: http://www.basel.int/Portals/4/Basel%20Convention/docs/techmatters/for ms-notif-mov/vCOP8.doc. ^d38-k2-dd
+đ) Thông báo vận chuyển bằng tiếng Anh thực hiện theo mẫu quy định của Công ước Basel về kiểm soát vận chuyển xuyên biên giới chất thải nguy hại và việc tiêu hủy chúng (sau đây gọi tắt là Công ước Basel) tại địa chỉ: http://www.basel.int/Portals/4/Basel%20Convention/docs/techmatters/for ms-notif-mov/vCOP8.doc. ^d38-k2-dd
 
 3. Trình tự đăng ký vận chuyển xuyên biên giới chất thải nguy hại: ^d38-k3
 
-a) Tổ chức, cá nhân lập hồ sơ đăng ký vận chuyển xuyên biên giới chất thải nguy hại theo quy định tại [[#^d38-k2|khoản 2 Điều này]] gửi trực tiếp hoặc qua đường bưu điện hoặc bản điện tử thông qua hệ thống dịch vụ công trực tuyến đến Bộ Nông nghiệp và Môi trường74; ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 73 Điểm này được bãi bỏ theo quy định tại Điều 25 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 74 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. ^d38-k3-a
+a) Tổ chức, cá nhân lập hồ sơ đăng ký vận chuyển xuyên biên giới chất thải nguy hại theo quy định tại [[#^d38-k2|khoản 2 Điều này]] gửi trực tiếp hoặc qua đường bưu điện hoặc bản điện tử thông qua hệ thống dịch vụ công trực tuyến đến Bộ Nông nghiệp và Môi trường74; ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 73 Điểm này được bãi bỏ theo quy định tại Điều 25 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 74 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. ^d38-k3-a
 
 %% trang 62 %%
-b) 75Trong thời hạn 10 ngày kể từ ngày nhận được hồ sơ đầy đủ, cơ quan thẩm quyền Công ước Basel tại Việt Nam trực thuộc Bộ Nông nghiệp và Môi trường gửi văn bản thông báo kèm theo thông báo vận chuyển bằng tiếng Anh cho cơ quan thẩm quyền Công ước Basel tại quốc gia nhập khẩu và quá cảnh (nếu có) theo quy định của Công ước Basel; trường hợp hồ sơ không đủ điều kiện để có văn bản thông báo thì Bộ Nông nghiệp và Môi trường phải có văn bản trả lời gửi tổ chức, cá nhân và nêu rõ lý do; ^d38-k3-b
+b) 75Trong thời hạn 10 ngày kể từ ngày nhận được hồ sơ đầy đủ, cơ quan thẩm quyền Công ước Basel tại Việt Nam trực thuộc Bộ Nông nghiệp và Môi trường gửi văn bản thông báo kèm theo thông báo vận chuyển bằng tiếng Anh cho cơ quan thẩm quyền Công ước Basel tại quốc gia nhập khẩu và quá cảnh (nếu có) theo quy định của Công ước Basel; trường hợp hồ sơ không đủ điều kiện để có văn bản thông báo thì Bộ Nông nghiệp và Môi trường phải có văn bản trả lời gửi tổ chức, cá nhân và nêu rõ lý do; ^d38-k3-b
 
 c) 76Trong thời hạn 10 ngày kể từ ngày có văn bản trả lời của cơ quan thẩm quyền Công ước Basel tại quốc gia nhập khẩu và quá cảnh (nếu có), Bộ Nông nghiệp và Môi trường ban hành văn bản chấp thuận theo quy định tại Mẫu số 06 Phụ lục III ban hành kèm theo Thông tư này; trường hợp không chấp thuận, Bộ Nông nghiệp và Môi trường có văn bản trả lời gửi tổ chức, cá nhân và nêu rõ lý do. ^d38-k3-c
 
 4. Việc vận chuyển chất thải nguy hại trong nội địa đến cửa khẩu do tổ chức, cá nhân quy định tại khoản 4 Điều 83 Luật Bảo vệ môi trường thực hiện. ^d38-k4
 
-5. Sau khi có văn bản chấp thuận của Bộ Nông nghiệp và Môi trường77 về việc xuất khẩu chất thải nguy hại, tổ chức, cá nhân lập ít nhất 02 bộ hồ sơ vận chuyển bằng tiếng Anh cho từng chuyến vận chuyển chất thải nguy hại đã được phép xuất khẩu theo mẫu quy định tại địa chỉ: http://www.basel.int/Portals/4/Basel%20Convention/docs/techmatters/for ms-notif-mov/vCOP8.doc. ^d38-k5
+5. Sau khi có văn bản chấp thuận của Bộ Nông nghiệp và Môi trường77 về việc xuất khẩu chất thải nguy hại, tổ chức, cá nhân lập ít nhất 02 bộ hồ sơ vận chuyển bằng tiếng Anh cho từng chuyến vận chuyển chất thải nguy hại đã được phép xuất khẩu theo mẫu quy định tại địa chỉ: http://www.basel.int/Portals/4/Basel%20Convention/docs/techmatters/for ms-notif-mov/vCOP8.doc. ^d38-k5
 
 6. Sau khi việc xử lý chất thải nguy hại hoàn thành, tổ chức, cá nhân được Bộ Nông nghiệp và Môi trường78 chấp thuận việc xuất khẩu chất thải nguy hại lưu 01 bộ hồ sơ vận chuyển và gửi 01 bộ hồ sơ vận chuyển đã có xác nhận của đơn vị xử lý ở nước ngoài cho Bộ Tài nguyên và Môi trường. ^d38-k6
 
-75 Khoản này được sửa đổi theo quy định tại Điều 19 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 76 Khoản này được sửa đổi theo quy định tại Điều 19 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 77 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 78 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026.
+75 Khoản này được sửa đổi theo quy định tại Điều 19 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 76 Khoản này được sửa đổi theo quy định tại Điều 19 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 77 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 78 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026.
 
 %% trang 63 %%
 
@@ -1481,9 +1486,9 @@ c) 76Trong thời hạn 10 ngày kể từ ngày có văn bản trả lời củ
 
 1. Sản phẩm thu được từ quá trình tái chế, xử lý chất thải khi đưa vào lưu thông trên thị trường, phục vụ mục đích tiêu dùng, sử dụng hoặc kinh doanh phải đáp ứng yêu cầu theo quy định của pháp luật về chất lượng sản phẩm, hàng hóa. ^d38a-k1
 
-2. Chất thải vô cơ được xử lý bằng phương pháp ổn định, hóa rắn để sản xuất gạch không nung chỉ được phối trộn với các nguyên liệu, vật liệu khác với tỷ lệ khối lượng chất thải không vượt quá 30% khối lượng hỗn hợp (tính theo khối lượng khô), trừ trường hợp ổn định, hóa rắn để chôn lấp tại bãi chôn lấp chất thải rắn theo quy định của pháp luật. Sản phẩm gạch không nung đáp ứng đồng thời yêu cầu quy định tại QCVN 16:2023/BXD - Quy chuẩn kỹ thuật quốc gia về sản phẩm, hàng hóa vật liệu xây dựng và kết quả thử nghiệm ngâm chiết của các thông số nguy hại không vượt ngưỡng chất thải nguy hại quy định tại QCVN 07:2025/BNNMT - Quy chuẩn kỹ thuật quốc gia về ngưỡng chất thải nguy hại được tận dụng làm vật liệu xây dựng. ^d38a-k2
+2. Chất thải vô cơ được xử lý bằng phương pháp ổn định, hóa rắn để sản xuất gạch không nung chỉ được phối trộn với các nguyên liệu, vật liệu khác với tỷ lệ khối lượng chất thải không vượt quá 30% khối lượng hỗn hợp (tính theo khối lượng khô), trừ trường hợp ổn định, hóa rắn để chôn lấp tại bãi chôn lấp chất thải rắn theo quy định của pháp luật. Sản phẩm gạch không nung đáp ứng đồng thời yêu cầu quy định tại QCVN 16:2023/BXD - Quy chuẩn kỹ thuật quốc gia về sản phẩm, hàng hóa vật liệu xây dựng và kết quả thử nghiệm ngâm chiết của các thông số nguy hại không vượt ngưỡng chất thải nguy hại quy định tại QCVN 07:2025/BNNMT - Quy chuẩn kỹ thuật quốc gia về ngưỡng chất thải nguy hại được tận dụng làm vật liệu xây dựng. ^d38a-k2
 
-3. Chất thải khi xử lý bằng phương pháp đồng xử lý phải bảo đảm đáp ứng đồng thời các yêu cầu sau: ^d38a-k3
+3. Chất thải khi xử lý bằng phương pháp đồng xử lý phải bảo đảm đáp ứng đồng thời các yêu cầu sau: ^d38a-k3
 
 a) Phù hợp với quy trình công nghệ sản xuất; ^d38a-k3-a
 
@@ -1497,7 +1502,7 @@ c) Sản phẩm thu được từ quá trình sản xuất đồng xử lý ch�
 
 a) Công nghệ thuộc danh mục hạn chế chuyển giao theo quy định của pháp luật về chuyển giao công nghệ; ^d39-k1-a
 
-b) Các công nghệ có nguy cơ gây tác động xấu đến môi trường: thiêu hủy; tái chế, thu hồi kim loại, oxit kim loại, muối kim loại bằng nhiệt hoặc hóa học; xử lý nước thải; xử lý, tái chế, thu hồi hóa chất. ^d39-k1-b
+b) Các công nghệ có nguy cơ gây tác động xấu đến môi trường: thiêu hủy; tái chế, thu hồi kim loại, oxit kim loại, muối kim loại bằng nhiệt hoặc hóa học; xử lý nước thải; xử lý, tái chế, thu hồi hóa chất. ^d39-k1-b
 
 2. Tiêu chí về công nghệ: ^d39-k2
 
@@ -1556,15 +1561,15 @@ Các trường hợp sau đây không phải là hoạt động vận chuyển, 
 
 #### Điều 41. Công trình, thiết bị xử lý nước thải, khí thải tại chỗ đối với cơ sở sản xuất, kinh doanh, dịch vụ quy mô hộ gia đình, cá nhân
 
-1. Cơ sở sản xuất, kinh doanh, dịch vụ quy mô hộ gia đình, cá nhân căn cứ vào hướng dẫn về công nghệ, kỹ thuật quy định tại khoản 2 và [[#^d41-k3|khoản 3 Điều này]] để đánh giá sự phù hợp trước khi lắp đặt công trình, thiết bị xử lý nước thải, khí thải tại chỗ. ^d41-k1
+1. Cơ sở sản xuất, kinh doanh, dịch vụ quy mô hộ gia đình, cá nhân căn cứ vào hướng dẫn về công nghệ, kỹ thuật quy định tại khoản 2 và [[#^d41-k3|khoản 3 Điều này]] để đánh giá sự phù hợp trước khi lắp đặt công trình, thiết bị xử lý nước thải, khí thải tại chỗ. ^d41-k1
 
-2. Công trình, thiết bị xử lý nước thải tại chỗ của cơ sở sản xuất, kinh doanh, dịch vụ quy mô hộ gia đình, cá nhân phải đáp ứng các yêu cầu sau: ^d41-k2
+2. Công trình, thiết bị xử lý nước thải tại chỗ của cơ sở sản xuất, kinh doanh, dịch vụ quy mô hộ gia đình, cá nhân phải đáp ứng các yêu cầu sau: ^d41-k2
 
 a) Tách riêng hệ thống thu gom nước mưa và nước thải trước khi đưa nước thải vào công trình, thiết bị xử lý nước thải; ^d41-k2-a
 
 b) Quy mô công suất công trình, thiết bị xử lý nước thải đáp ứng lưu lượng nước thải phát sinh tối đa; ^d41-k2-b
 
-c) Công trình, thiết bị xử lý nước thải tại chỗ phải đáp ứng quy chuẩn kỹ thuật môi trường về công trình, thiết bị xử lý nước thải tại chỗ; ^d41-k2-c
+c) Công trình, thiết bị xử lý nước thải tại chỗ phải đáp ứng quy chuẩn kỹ thuật môi trường về công trình, thiết bị xử lý nước thải tại chỗ; ^d41-k2-c
 
 d) Có các giải pháp thu gom, phân loại, xử lý hoặc chuyển giao bùn thải phát sinh từ công trình, thiết bị xử lý. ^d41-k2-d
 
@@ -1616,7 +1621,7 @@ d) Các vấn đề liên quan khác. ^d42-k5-d
 
 2. Việc xử lý bao gói thuốc bảo vệ thực vật thực hiện theo quy định pháp luật về quản lý chất thải. ^d43-k2
 
-81 Cụm từ “Sở Tài nguyên và Môi trường” được thay thế bằng cụm từ “Sở Nông nghiệp và Môi trường” theo quy định tại khoản 4 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 82 Khoản này được bổ sung theo quy định tại khoản 17 Điều 1 Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 của Bộ trưởng Bộ Tài nguyên và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường, có hiệu lực kể từ ngày 28 tháng 02 năm 2025. 83 Cụm từ “Bộ Nông nghiệp và Phát triển nông thôn” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026.
+81 Cụm từ “Sở Tài nguyên và Môi trường” được thay thế bằng cụm từ “Sở Nông nghiệp và Môi trường” theo quy định tại khoản 4 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 82 Khoản này được bổ sung theo quy định tại khoản 17 Điều 1 Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 của Bộ trưởng Bộ Tài nguyên và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường, có hiệu lực kể từ ngày 28 tháng 02 năm 2025. 83 Cụm từ “Bộ Nông nghiệp và Phát triển nông thôn” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026.
 
 %% trang 68 %%
 
@@ -1628,7 +1633,7 @@ a) Chất thải rắn sinh hoạt, chất thải rắn công nghiệp thông th
 
 b) Nhóm chất thải thực phẩm được thải xuống biển sau khi nghiền đến kích thước nhỏ hơn 25 mm; ^d44-k1-b
 
-c) Chất thải thông thường là gỗ, giấy, bìa được đốt bảo đảm tuân thủ quy định pháp luật về phòng cháy và chữa cháy. Tro sau khi đốt được thải xuống biển; ^d44-k1-c
+c) Chất thải thông thường là gỗ, giấy, bìa được đốt bảo đảm tuân thủ quy định pháp luật về phòng cháy và chữa cháy. Tro sau khi đốt được thải xuống biển; ^d44-k1-c
 
 d) Nhóm phế liệu để thu hồi, tái chế và nhóm chất thải thông thường còn lại phải thu gom và vận chuyển vào bờ. ^d44-k1-d
 
@@ -1671,7 +1676,7 @@ c) Thu gom và thải bỏ xuống biển tại vị trí cách bờ lớn hơn 
 
 1. Quyết định thành lập đoàn đánh giá năng lực của tổ chức đánh giá sự phù hợp quy chuẩn kỹ thuật môi trường đối với phế liệu nhập khẩu từ nước ngoài làm nguyên liệu sản xuất theo quy định tại Mẫu số 07 Phụ lục III ban hành kèm theo Thông tư này. ^d45-k1
 
-2. Bản nhận xét, đánh giá của thành viên đoàn đánh giá năng lực của tổ chức đánh giá sự phù hợp quy chuẩn kỹ thuật môi trường đối với phế liệu nhập khẩu từ nước ngoài làm nguyên liệu sản xuất theo quy định tại Mẫu số 08 Phụ lục 84 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. ^d45-k2
+2. Bản nhận xét, đánh giá của thành viên đoàn đánh giá năng lực của tổ chức đánh giá sự phù hợp quy chuẩn kỹ thuật môi trường đối với phế liệu nhập khẩu từ nước ngoài làm nguyên liệu sản xuất theo quy định tại Mẫu số 08 Phụ lục 84 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. ^d45-k2
 
 %% trang 70 %%
 III ban hành kèm theo Thông tư này.
@@ -1713,7 +1718,7 @@ c) Lấy mẫu để đánh giá sự phù hợp theo quy chuẩn kỹ thuật m
 
 2. Quyết định thành lập đoàn kiểm tra, đánh giá và biên bản kiểm tra, đánh giá sự phù hợp đối với chất ô nhiễm khó phân hủy và nguyên liệu, nhiên liệu, vật liệu, sản phẩm, hàng hóa, thiết bị có chứa chất ô nhiễm khó phân hủy theo quy định tại Mẫu số 12 và Mẫu số 13 Phụ lục III ban hành kèm theo Thông tư này. ^d48-k2
 
-3. Sau khi thực hiện kiểm tra, đánh giá sự phù hợp, Bộ Nông nghiệp và Môi trường88 ban hành văn bản thông báo kết quả kiểm tra, đánh giá sự phù hợp đối 88 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. ^d48-k3
+3. Sau khi thực hiện kiểm tra, đánh giá sự phù hợp, Bộ Nông nghiệp và Môi trường88 ban hành văn bản thông báo kết quả kiểm tra, đánh giá sự phù hợp đối 88 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. ^d48-k3
 
 %% trang 72 %%
 với chất ô nhiễm khó phân hủy và nguyên liệu, nhiên liệu, vật liệu, sản phẩm, hàng hóa, thiết bị có chứa chất ô nhiễm khó phân hủy theo quy định tại Mẫu số 14 Phụ lục III ban hành kèm theo Thông tư này.
@@ -1740,7 +1745,7 @@ Hội đồng thẩm định có nhiệm vụ đánh giá, thẩm định điề
 
 3. Đánh giá, kiểm tra thực tế tại tổ chức: ^d49-k3
 
-89 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026.
+89 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026.
 
 %% trang 73 %%
 a) Nội dung đánh giá, kiểm tra: hội đồng thẩm định có trách nhiệm đánh giá, kiểm tra thực tế tại tổ chức đề nghị cấp giấy chứng nhận về các điều kiện theo quy định tại Điều 91 Nghị định số 08/2022/NĐ-CP và đối chiếu với hồ sơ đề nghị chứng nhận đủ điều kiện hoạt động dịch vụ quan trắc môi trường của tổ chức; ^d49-k3-a
@@ -1761,7 +1766,7 @@ Căn cứ kết quả thẩm định, thủ trưởng cơ quan được giao th�
 
 3. Nghiên cứu, đánh giá hồ sơ của tổ chức đề nghị chứng nhận đủ điều kiện hoạt động dịch vụ quan trắc môi trường; tổ chức lấy ý kiến đánh giá, nhận xét hồ sơ và lập báo cáo đánh giá hồ sơ. ^d50-k3
 
-90 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 91 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026.
+90 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 91 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026.
 
 %% trang 74 %%
 4. Thành lập hội đồng thẩm định điều kiện hoạt động dịch vụ quan trắc môi trường của tổ chức đề nghị chứng nhận đủ điều kiện hoạt động dịch vụ quan trắc môi trường. ^d50-k4
@@ -1780,7 +1785,7 @@ Căn cứ kết quả thẩm định, thủ trưởng cơ quan được giao th�
 
 11. Thực hiện các nhiệm vụ khác liên quan đến quá trình thẩm định, cấp, điều chỉnh nội dung giấy chứng nhận đủ điều kiện hoạt động dịch vụ quan trắc môi trường. ^d50-k11
 
-92 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 93 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026.
+92 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 93 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026.
 
 %% trang 75 %%
 
@@ -1836,7 +1841,7 @@ c) Vị trí, thời gian, tần suất, thông số quan trắc môi trường 
 
 #### Điều 54. Văn bản thông báo miễn quan trắc
 
-định kỳ của dự án, cơ sở; thông báo kết quả quan trắc của dự án, cơ sở vượt quy chuẩn kỹ thuật môi trường
+định kỳ của dự án, cơ sở; thông báo kết quả quan trắc của dự án, cơ sở vượt quy chuẩn kỹ thuật môi trường
 
 1. Văn bản thông báo miễn quan trắc định kỳ của dự án, cơ sở theo quy định tại Mẫu số 09 Phụ lục IV ban hành kèm theo Thông tư này. ^d54-k1
 
@@ -1850,9 +1855,9 @@ c) Vị trí, thời gian, tần suất, thông số quan trắc môi trường 
 
 2. Thực hiện đầy đủ các quy định tại các điều từ Điều 103 đến Điều 107 Nghị định số 08/2022/NĐ-CP. ^d55-k2
 
-3. Đáp ứng mục tiêu cơ bản về quản lý thu nhận, xử lý, lưu trữ và chia sẻ thông tin, dữ liệu môi trường; công bố dữ liệu mở lĩnh vực môi trường; hỗ trợ công tác quản lý điều hành trên môi trường điện tử của cơ quan nhà nước trong lĩnh vực môi trường; có thể mở rộng theo yêu cầu quản lý của địa phương hoặc yêu cầu quản lý của bộ, cơ quan ngang bộ; khuyến khích sử dụng, phát triển hệ thống thông tin môi trường trên các nền tảng số dùng chung của Bộ Nông nghiệp và Môi trường94. ^d55-k3
+3. Đáp ứng mục tiêu cơ bản về quản lý thu nhận, xử lý, lưu trữ và chia sẻ thông tin, dữ liệu môi trường; công bố dữ liệu mở lĩnh vực môi trường; hỗ trợ công tác quản lý điều hành trên môi trường điện tử của cơ quan nhà nước trong lĩnh vực môi trường; có thể mở rộng theo yêu cầu quản lý của địa phương hoặc yêu cầu quản lý của bộ, cơ quan ngang bộ; khuyến khích sử dụng, phát triển hệ thống thông tin môi trường trên các nền tảng số dùng chung của Bộ Nông nghiệp và Môi trường94. ^d55-k3
 
-94 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi
+94 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi
 
 %% trang 78 %%
 4. Bảo đảm khả năng kết nối, chia sẻ dữ liệu giữa các cơ sở dữ liệu môi trường, bao gồm cơ sở dữ liệu môi trường quốc gia, bộ, cơ quan ngang bộ, cấp tỉnh và cơ sở dữ liệu môi trường chuyên ngành. Việc kết nối, liên thông, chia sẻ dữ liệu giữa các hệ thống thông tin thực hiện thông qua nền tảng tích hợp, chia sẻ dữ liệu quốc gia và nền tảng tích hợp, chia sẻ dùng chung cấp bộ, cấp tỉnh (LGSP). ^d55-k4
@@ -1906,7 +1911,7 @@ e) Liên thông, tích hợp giữa hệ thống thông tin môi trường của
 
 2. Việc kết nối, chia sẻ, liên thông giữa cơ sở dữ liệu môi trường của bộ, cơ quan ngang bộ, cấp tỉnh với cơ sở dữ liệu môi trường quốc gia được thực hiện thông qua tài khoản kết nối với hình thức định danh và xác thực phù hợp theo quy định của pháp luật. ^d59-k2
 
-3. Việc tạo mới, sửa đổi và xóa bỏ thông tin, dữ liệu phải được lưu trữ lịch sử với khả năng truy vết gói tin đã được xác thực bằng chữ ký số trên dữ liệu chia sẻ giữa các cơ sở dữ liệu môi trường. ^d59-k3
+3. Việc tạo mới, sửa đổi và xóa bỏ thông tin, dữ liệu phải được lưu trữ lịch sử với khả năng truy vết gói tin đã được xác thực bằng chữ ký số trên dữ liệu chia sẻ giữa các cơ sở dữ liệu môi trường. ^d59-k3
 
 4. Bảo đảm tính toàn vẹn của dữ liệu trong quá trình kết nối chia sẻ giữa cơ sở dữ liệu môi trường của bộ, cơ quan ngang bộ và cấp tỉnh với cơ sở dữ liệu môi trường quốc gia. Trong trường hợp không bảo đảm tính toàn vẹn thì phải cập nhật lại thông tin, dữ liệu từ cơ sở dữ liệu gốc trước khi thực hiện lại quá trình kết nối, chia sẻ. ^d59-k4
 
@@ -1952,10 +1957,10 @@ b) Dữ liệu danh mục dùng chung của ngành tài nguyên và môi trườ
 
 3. Dữ liệu đặc tả (metadata) là dữ liệu mô tả đặc điểm, phạm vi và nguồn gốc của dữ liệu trong cơ sở dữ liệu môi trường. Dữ liệu đặc tả thực hiện theo hướng dẫn kỹ thuật của Bộ Nông nghiệp và Môi trường95 và các hướng dẫn kỹ thuật hiện hành có liên quan về dữ liệu đặc tả. ^d62-k3
 
-4. Cơ quan quản lý và vận hành cơ sở dữ liệu môi trường quốc gia quy định cấu trúc mã định danh của các dữ liệu chủ, sử dụng thống nhất giữa tất cả các cơ sở dữ liệu môi trường các cấp trên phạm vi toàn quốc, bảo đảm tính duy nhất cho 95 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. ^d62-k4
+4. Cơ quan quản lý và vận hành cơ sở dữ liệu môi trường quốc gia quy định cấu trúc mã định danh của các dữ liệu chủ, sử dụng thống nhất giữa tất cả các cơ sở dữ liệu môi trường các cấp trên phạm vi toàn quốc, bảo đảm tính duy nhất cho 95 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. ^d62-k4
 
 %% trang 82 %%
-mỗi đối tượng dữ liệu chủ.
+mỗi đối tượng dữ liệu chủ.
 
 5. Dữ liệu chia sẻ mặc định của cơ sở dữ liệu môi trường các cấp bao gồm dữ liệu danh mục dùng chung được quy định tại [[#Điều 61. Dữ liệu danh mục dùng chung của cơ sở dữ liệu môi trường|Điều 61]] Thông tư này, dữ liệu chủ và dữ liệu chia sẻ mặc định khác theo quy định tại Mẫu số 03 Phụ lục V ban hành kèm theo Thông tư này. ^d62-k5
 
@@ -1973,7 +1978,7 @@ mỗi đối tượng dữ liệu chủ.
 
 5. Bộ Nông nghiệp và Môi trường98 xây dựng báo cáo công tác bảo vệ môi trường trình Chính phủ để báo cáo Quốc hội theo trình tự như sau: ^d63-k5
 
-a) Xây dựng dự thảo báo cáo công tác bảo vệ môi trường trên phạm vi cả nước trên cơ sở đánh giá, tổng hợp kết quả thực hiện công tác bảo vệ môi trường 96 Cụm từ “cấp huyện” được thay thế bằng cụm từ “cấp xã” theo quy định tại khoản 5 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 97 Cụm từ “Sở Tài nguyên và Môi trường” được thay thế bằng cụm từ “Sở Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 98 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. ^d63-k5-a
+a) Xây dựng dự thảo báo cáo công tác bảo vệ môi trường trên phạm vi cả nước trên cơ sở đánh giá, tổng hợp kết quả thực hiện công tác bảo vệ môi trường 96 Cụm từ “cấp huyện” được thay thế bằng cụm từ “cấp xã” theo quy định tại khoản 5 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 97 Cụm từ “Sở Tài nguyên và Môi trường” được thay thế bằng cụm từ “Sở Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 98 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. ^d63-k5-a
 
 %% trang 83 %%
 của các bộ, cơ quan ngang bộ và Ủy ban nhân dân cấp tỉnh;
@@ -1992,7 +1997,7 @@ Mức độ hài lòng của người dân về chất lượng môi trường s
 
 b) Ủy ban nhân dân cấp tỉnh tự đánh giá kết quả công tác bảo vệ môi trường theo bộ chỉ số và tài liệu hướng dẫn đánh giá kết quả công tác bảo vệ môi trường, chịu trách nhiệm về tính chính xác, đầy đủ của thông tin, số liệu và kết quả tự đánh giá; ^d64-k2-b
 
-99 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 100 Điểm này được sửa đổi, bổ sung theo quy định tại khoản 18 Điều 1 Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 của Bộ trưởng Bộ Tài nguyên và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường, có hiệu lực kể từ ngày 28 tháng 02 năm 2025. 101 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026.
+99 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 100 Điểm này được sửa đổi, bổ sung theo quy định tại khoản 18 Điều 1 Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 của Bộ trưởng Bộ Tài nguyên và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường, có hiệu lực kể từ ngày 28 tháng 02 năm 2025. 101 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026.
 
 %% trang 84 %%
 c)102 (được bãi bỏ) ^d64-k2-c
@@ -2003,13 +2008,13 @@ d) Bộ Tài nguyên và Môi trường thành lập hội đồng đánh giá k
 
 #### Điều 65. Hình thức, phương thức gửi báo cáo công tác bảo vệ môi trường
 
-1. Báo cáo công tác bảo vệ môi trường được thể hiện bằng một trong các hình thức sau: ^d65-k1
+1. Báo cáo công tác bảo vệ môi trường được thể hiện bằng một trong các hình thức sau: ^d65-k1
 
-a) Báo cáo bằng văn bản giấy, có chữ ký của người có thẩm quyền, đóng dấu của đơn vị và bản điện tử (file.doc). Các biểu mẫu tổng hợp số liệu kèm theo báo cáo phải được đóng dấu giáp lai. Báo cáo theo hình thức này được gửi theo phương thức quy định tại các điểm c, d, đ, e [[#^d65-k2|khoản 2 Điều này]]; ^d65-k1-a
+a) Báo cáo bằng văn bản giấy, có chữ ký của người có thẩm quyền, đóng dấu của đơn vị và bản điện tử (file.doc). Các biểu mẫu tổng hợp số liệu kèm theo báo cáo phải được đóng dấu giáp lai. Báo cáo theo hình thức này được gửi theo phương thức quy định tại các điểm c, d, đ, e [[#^d65-k2|khoản 2 Điều này]]; ^d65-k1-a
 
-b) Báo cáo bằng văn bản điện tử theo thể thức định dạng do cơ quan nhà nước có thẩm quyền quy định hoặc được số hóa từ văn bản giấy, có chữ ký điện tử của người có thẩm quyền và đóng dấu điện tử của đơn vị. Báo cáo theo hình thức này được gửi theo phương thức quy định tại điểm a và [[#^d65-k2-b|điểm b khoản 2 Điều này]]. ^d65-k1-b
+b) Báo cáo bằng văn bản điện tử theo thể thức định dạng do cơ quan nhà nước có thẩm quyền quy định hoặc được số hóa từ văn bản giấy, có chữ ký điện tử của người có thẩm quyền và đóng dấu điện tử của đơn vị. Báo cáo theo hình thức này được gửi theo phương thức quy định tại điểm a và [[#^d65-k2-b|điểm b khoản 2 Điều này]]. ^d65-k1-b
 
-2. Báo cáo được gửi đến cơ quan nhận báo cáo bằng một trong các phương thức sau: ^d65-k2
+2. Báo cáo được gửi đến cơ quan nhận báo cáo bằng một trong các phương thức sau: ^d65-k2
 
 a) Gửi qua trục liên thông văn bản quốc gia; ^d65-k2-a
 
@@ -2021,7 +2026,7 @@ d) Gửi, nhận qua dịch vụ bưu chính; ^d65-k2-d
 
 đ) Gửi, nhận qua Fax; ^d65-k2-dd
 
-102 Điểm này được bãi bỏ theo quy định tại khoản 1 Điều 3 Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 của Bộ trưởng Bộ Tài nguyên và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TTBTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường, có hiệu lực kể từ ngày 28 tháng 02 năm 2025. 103 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026.
+102 Điểm này được bãi bỏ theo quy định tại khoản 1 Điều 3 Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 của Bộ trưởng Bộ Tài nguyên và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TTBTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường, có hiệu lực kể từ ngày 28 tháng 02 năm 2025. 103 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026.
 
 %% trang 85 %%
 e) Gửi, nhận qua hệ thống thư điện tử; ^d65-k2-e
@@ -2038,16 +2043,16 @@ b) Nội dung báo cáo công tác bảo vệ môi trường của chủ dự á
 
 c) Nội dung báo cáo công tác bảo vệ môi trường của chủ đầu tư xây dựng và kinh doanh hạ tầng khu sản xuất, kinh doanh, dịch vụ tập trung hoặc cụm công nghiệp theo quy định tại Mẫu số 06 Phụ lục VI ban hành kèm theo Thông tư này. ^d66-k1-c
 
-2.104 Thời gian gửi báo cáo công tác bảo vệ môi trường: Chủ dự án đầu tư, cơ sở sản xuất, kinh doanh, dịch vụ báo cáo các cơ quan quy định tại [[#^d66-k5|khoản 5 Điều này]] về công tác bảo vệ môi trường định kỳ hằng năm (kỳ báo cáo tính từ ngày 01 tháng 01 đến hết ngày 31 tháng 12) trước ngày 15 tháng 01 của năm tiếp theo; chủ đầu tư xây dựng và kinh doanh hạ tầng khu sản xuất, kinh doanh, dịch vụ tập trung, cụm công nghiệp báo cáo các cơ quan quy định tại [[#^d66-k5|khoản 5 Điều này]] về công tác bảo vệ môi trường định kỳ hằng năm (kỳ báo cáo tính từ ngày 01 tháng 01 đến hết ngày 31 tháng 12) trước ngày 20 tháng 01 của năm tiếp theo. ^d66-k2
+2.104 Thời gian gửi báo cáo công tác bảo vệ môi trường: Chủ dự án đầu tư, cơ sở sản xuất, kinh doanh, dịch vụ báo cáo các cơ quan quy định tại [[#^d66-k5|khoản 5 Điều này]] về công tác bảo vệ môi trường định kỳ hằng năm (kỳ báo cáo tính từ ngày 01 tháng 01 đến hết ngày 31 tháng 12) trước ngày 15 tháng 01 của năm tiếp theo; chủ đầu tư xây dựng và kinh doanh hạ tầng khu sản xuất, kinh doanh, dịch vụ tập trung, cụm công nghiệp báo cáo các cơ quan quy định tại [[#^d66-k5|khoản 5 Điều này]] về công tác bảo vệ môi trường định kỳ hằng năm (kỳ báo cáo tính từ ngày 01 tháng 01 đến hết ngày 31 tháng 12) trước ngày 20 tháng 01 của năm tiếp theo. ^d66-k2
 
-3. Hình thức báo cáo công tác bảo vệ môi trường: Báo cáo công tác bảo vệ môi trường được thể hiện bằng một trong các hình thức sau: a)105 Báo cáo bằng văn bản giấy, có chữ ký của người có thẩm quyền, đóng dấu của đơn vị. Các biểu mẫu tổng hợp số liệu kèm theo báo cáo phải được đóng dấu giáp lai. Báo cáo theo hình thức này được gửi theo phương thức quy định tại các điểm b, c, và d [[#^d66-k4|khoản 4 Điều này]]; ^d66-k3
+3. Hình thức báo cáo công tác bảo vệ môi trường: Báo cáo công tác bảo vệ môi trường được thể hiện bằng một trong các hình thức sau: a)105 Báo cáo bằng văn bản giấy, có chữ ký của người có thẩm quyền, đóng dấu của đơn vị. Các biểu mẫu tổng hợp số liệu kèm theo báo cáo phải được đóng dấu giáp lai. Báo cáo theo hình thức này được gửi theo phương thức quy định tại các điểm b, c, và d [[#^d66-k4|khoản 4 Điều này]]; ^d66-k3
 
-b) Báo cáo bằng văn bản điện tử theo thể thức định dạng do cơ quan nhà 104 Khoản này được sửa đổi theo quy định tại điểm a khoản 19 Điều 1 Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 của Bộ trưởng Bộ Tài nguyên và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường, có hiệu lực kể từ ngày 28 tháng 02 năm 2025. 105 Điểm này được sửa đổi theo quy định tại điểm b khoản 19 Điều 1 Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 của Bộ trưởng Bộ Tài nguyên và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường, có hiệu lực kể từ ngày 28 tháng 02 năm 2025. ^d66-k3-b
+b) Báo cáo bằng văn bản điện tử theo thể thức định dạng do cơ quan nhà 104 Khoản này được sửa đổi theo quy định tại điểm a khoản 19 Điều 1 Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 của Bộ trưởng Bộ Tài nguyên và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường, có hiệu lực kể từ ngày 28 tháng 02 năm 2025. 105 Điểm này được sửa đổi theo quy định tại điểm b khoản 19 Điều 1 Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 của Bộ trưởng Bộ Tài nguyên và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường, có hiệu lực kể từ ngày 28 tháng 02 năm 2025. ^d66-k3-b
 
 %% trang 86 %%
 nước có thẩm quyền quy định hoặc được số hóa từ văn bản giấy, có chữ ký điện tử của người có thẩm quyền và đóng dấu điện tử của đơn vị. Báo cáo theo hình thức này được gửi theo quy định tại điểm a và [[#^d66-k4-dd|điểm đ khoản 4 Điều này]].
 
-4. Báo cáo được gửi đến cơ quan nhận báo cáo bằng một trong các phương thức sau: ^d66-k4
+4. Báo cáo được gửi đến cơ quan nhận báo cáo bằng một trong các phương thức sau: ^d66-k4
 
 a) Gửi qua hệ thống thông tin môi trường các cấp hoặc hệ thống thông tin khác của địa phương; ^d66-k4-a
 
@@ -2063,7 +2068,7 @@ e) Phương thức khác theo quy định của pháp luật. ^d66-k4-e
 
 5. Gửi báo cáo công tác bảo vệ môi trường: ^d66-k5
 
-a) 106 Chủ dự án đầu tư, cơ sở sản xuất, kinh doanh, dịch vụ gửi báo cáo công tác bảo vệ môi trường đến các cơ quan sau: cơ quan đã phê duyệt kết quả thẩm định báo cáo đánh giá tác động môi trường; cơ quan có thẩm quyền cấp giấy phép môi trường (đối với đối tượng quy định tại [[#^d66-k1-a|điểm a khoản 1 Điều này]]) hoặc cơ quan tiếp nhận đăng ký môi trường (đối với đối tượng quy định tại [[#^d66-k1-b|điểm b khoản 1 Điều này]]); Sở Nông nghiệp và Môi trường (nơi dự án đầu tư, cơ sở có hoạt động sản xuất, kinh doanh, dịch vụ); Ủy ban nhân dân cấp xã; chủ đầu tư xây dựng và kinh doanh hạ tầng kỹ thuật khu sản xuất, kinh doanh, dịch vụ tập trung hoặc cụm công nghiệp (đối với các cơ sở nằm trong khu kinh tế, khu sản xuất, kinh doanh, dịch vụ tập trung hoặc cụm công nghiệp); ^d66-k5-a
+a) 106 Chủ dự án đầu tư, cơ sở sản xuất, kinh doanh, dịch vụ gửi báo cáo công tác bảo vệ môi trường đến các cơ quan sau: cơ quan đã phê duyệt kết quả thẩm định báo cáo đánh giá tác động môi trường; cơ quan có thẩm quyền cấp giấy phép môi trường (đối với đối tượng quy định tại [[#^d66-k1-a|điểm a khoản 1 Điều này]]) hoặc cơ quan tiếp nhận đăng ký môi trường (đối với đối tượng quy định tại [[#^d66-k1-b|điểm b khoản 1 Điều này]]); Sở Nông nghiệp và Môi trường (nơi dự án đầu tư, cơ sở có hoạt động sản xuất, kinh doanh, dịch vụ); Ủy ban nhân dân cấp xã; chủ đầu tư xây dựng và kinh doanh hạ tầng kỹ thuật khu sản xuất, kinh doanh, dịch vụ tập trung hoặc cụm công nghiệp (đối với các cơ sở nằm trong khu kinh tế, khu sản xuất, kinh doanh, dịch vụ tập trung hoặc cụm công nghiệp); ^d66-k5-a
 
 b) Chủ đầu tư xây dựng và kinh doanh hạ tầng kỹ thuật khu sản xuất, kinh doanh, dịch vụ tập trung gửi báo cáo công tác bảo vệ môi trường đến các cơ quan theo quy định tại điểm m khoản 4 Điều 51 Luật Bảo vệ môi trường; ^d66-k5-b
 
@@ -2074,13 +2079,13 @@ c) Chủ đầu tư xây dựng và kinh doanh hạ tầng kỹ thuật cụm c�
 %% trang 87 %%
 thực hiện việc lưu giữ các tài liệu liên quan đến báo cáo tại cơ sở để cơ quan nhà nước có thẩm quyền đối chiếu khi thực hiện công tác thanh tra, kiểm tra.
 
-7. Chủ dự án đầu tư, cơ sở sản xuất, kinh doanh, dịch vụ, chủ đầu tư xây dựng và kinh doanh hạ tầng kỹ thuật khu sản xuất, kinh doanh, dịch vụ tập trung, cụm công nghiệp thực hiện báo cáo công tác bảo vệ môi trường định kỳ hằng năm theo các khoản 1, 2, 3, 4, 5 và 6 Điều này. Báo cáo công tác bảo vệ môi trường đột xuất được thực hiện theo yêu cầu của cơ quan nhà nước có thẩm quyền. ^d66-k7
+7. Chủ dự án đầu tư, cơ sở sản xuất, kinh doanh, dịch vụ, chủ đầu tư xây dựng và kinh doanh hạ tầng kỹ thuật khu sản xuất, kinh doanh, dịch vụ tập trung, cụm công nghiệp thực hiện báo cáo công tác bảo vệ môi trường định kỳ hằng năm theo các khoản 1, 2, 3, 4, 5 và 6 Điều này. Báo cáo công tác bảo vệ môi trường đột xuất được thực hiện theo yêu cầu của cơ quan nhà nước có thẩm quyền. ^d66-k7
 
 ### Mục 4 – BÁO CÁO HIỆN TRẠNG MÔI TRƯỜNG
 
 #### Điều 67. Phương pháp lập báo cáo hiện trạng môi trường
 
-1. Báo cáo hiện trạng môi trường quốc gia và địa phương được lập theo mô hình Động lực - Sức ép - Hiện trạng - Tác động - Đáp ứng (mô hình DPSIR). Mô hình DPSIR là mô hình mô tả mối quan hệ tương hỗ giữa Động lực D (phát triển kinh tế - xã hội, nguyên nhân sâu xa của các biến đổi môi trường) - Sức ép - P (các nguồn thải trực tiếp gây ô nhiễm và suy thoái môi trường) - Hiện trạng - S (hiện trạng chất lượng môi trường) - Tác động - I (tác động của ô nhiễm môi trường đối với sức khỏe cộng đồng, hoạt động phát triển kinh tế - xã hội và môi trường sinh thái) - Đáp ứng - R (các đáp ứng của nhà nước và xã hội để bảo vệ môi trường). ^d67-k1
+1. Báo cáo hiện trạng môi trường quốc gia và địa phương được lập theo mô hình Động lực - Sức ép - Hiện trạng - Tác động - Đáp ứng (mô hình DPSIR). Mô hình DPSIR là mô hình mô tả mối quan hệ tương hỗ giữa Động lực D (phát triển kinh tế - xã hội, nguyên nhân sâu xa của các biến đổi môi trường) - Sức ép - P (các nguồn thải trực tiếp gây ô nhiễm và suy thoái môi trường) - Hiện trạng - S (hiện trạng chất lượng môi trường) - Tác động - I (tác động của ô nhiễm môi trường đối với sức khỏe cộng đồng, hoạt động phát triển kinh tế - xã hội và môi trường sinh thái) - Đáp ứng - R (các đáp ứng của nhà nước và xã hội để bảo vệ môi trường). ^d67-k1
 
 2. Báo cáo hiện trạng môi trường của các bộ, cơ quan ngang bộ được lồng ghép vào báo cáo tình hình thực hiện nhiệm vụ bảo vệ môi trường theo quy định tại [[#^d63-k4|khoản 4 Điều 63]] Thông tư này. ^d67-k2
 
@@ -2092,7 +2097,7 @@ a) Cơ quan được giao lập báo cáo hiện trạng môi trường trực t
 
 b) Sở Nông nghiệp và Môi trường108 giúp Ủy ban nhân dân cấp tỉnh lập báo cáo tổng quan và báo cáo chuyên đề về hiện trạng môi trường của địa phương theo quy định tại khoản 2 Điều 120 Luật Bảo vệ môi trường. ^d68-k1-b
 
-107 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 108 Cụm từ “Sở Tài nguyên và Môi trường” được thay thế bằng cụm từ “Sở Nông nghiệp và Môi trường” theo quy định tại khoản 4 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông
+107 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 108 Cụm từ “Sở Tài nguyên và Môi trường” được thay thế bằng cụm từ “Sở Nông nghiệp và Môi trường” theo quy định tại khoản 4 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông
 
 %% trang 88 %%
 2. Kinh phí lập báo cáo tổng quan và báo cáo chuyên đề về hiện trạng môi trường sử dụng nguồn ngân sách sự nghiệp môi trường theo quy định hiện hành. ^d68-k2
@@ -2115,16 +2120,16 @@ c) Kết quả các chương trình quan trắc môi trường; ^d69-k2-c
 
 d) Thông tin từ các bộ, cơ quan ngang bộ, các sở, ban, ngành liên quan; ^d69-k2-d
 
-đ) Thông tin từ các nguồn khác: kết quả của các chương trình nghiên cứu khoa học hoặc đề tài nghiên cứu khoa học cấp nhà nước, cấp bộ và cấp tỉnh đã được nghiệm thu; nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 109 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 110 Cụm từ “Sở Tài nguyên và Môi trường” được thay thế bằng cụm từ “Sở Nông nghiệp và Môi trường” theo quy định tại khoản 4 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. ^d69-k2-dd
+đ) Thông tin từ các nguồn khác: kết quả của các chương trình nghiên cứu khoa học hoặc đề tài nghiên cứu khoa học cấp nhà nước, cấp bộ và cấp tỉnh đã được nghiệm thu; nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 109 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 110 Cụm từ “Sở Tài nguyên và Môi trường” được thay thế bằng cụm từ “Sở Nông nghiệp và Môi trường” theo quy định tại khoản 4 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. ^d69-k2-dd
 
 %% trang 89 %%
-e) Thông tin từ các chương trình điều tra, khảo sát bổ sung về những vấn đề môi trường chuyên đề nhằm mục đích hỗ trợ dữ liệu cho công tác lập báo cáo hiện trạng môi trường. ^d69-k2-e
+e) Thông tin từ các chương trình điều tra, khảo sát bổ sung về những vấn đề môi trường chuyên đề nhằm mục đích hỗ trợ dữ liệu cho công tác lập báo cáo hiện trạng môi trường. ^d69-k2-e
 
 3. Tham vấn các bên liên quan về dự thảo báo cáo: ^d69-k3
 
-a) Căn cứ tình hình thực tế, cơ quan được giao lập báo cáo hiện trạng môi trường trực thuộc Bộ Nông nghiệp và Môi trường111, Sở Nông nghiệp và Môi trường112 có thể lựa chọn một hoặc nhiều hình thức tham vấn: họp chuyên gia; hội thảo, lấy ý kiến các bên, các cơ quan, tổ chức có liên quan; xin ý kiến bằng văn bản; ^d69-k3-a
+a) Căn cứ tình hình thực tế, cơ quan được giao lập báo cáo hiện trạng môi trường trực thuộc Bộ Nông nghiệp và Môi trường111, Sở Nông nghiệp và Môi trường112 có thể lựa chọn một hoặc nhiều hình thức tham vấn: họp chuyên gia; hội thảo, lấy ý kiến các bên, các cơ quan, tổ chức có liên quan; xin ý kiến bằng văn bản; ^d69-k3-a
 
-b) Việc xin ý kiến bằng văn bản quy định tại điểm a khoản này được thực hiện như sau: dự thảo báo cáo hiện trạng môi trường quốc gia được gửi xin ý kiến các bộ, cơ quan ngang bộ, Ủy ban nhân dân cấp tỉnh và các đơn vị có liên quan; dự thảo báo cáo hiện trạng môi trường địa phương được gửi xin ý kiến các sở, ban ngành và các cơ quan, tổ chức có liên quan tại địa phương. ^d69-k3-b
+b) Việc xin ý kiến bằng văn bản quy định tại điểm a khoản này được thực hiện như sau: dự thảo báo cáo hiện trạng môi trường quốc gia được gửi xin ý kiến các bộ, cơ quan ngang bộ, Ủy ban nhân dân cấp tỉnh và các đơn vị có liên quan; dự thảo báo cáo hiện trạng môi trường địa phương được gửi xin ý kiến các sở, ban ngành và các cơ quan, tổ chức có liên quan tại địa phương. ^d69-k3-b
 
 #### Điều 70. Cấu trúc, nội dung báo cáo hiện trạng môi trường
 
@@ -2134,7 +2139,7 @@ b) Việc xin ý kiến bằng văn bản quy định tại điểm a khoản n
 
 3. Trong quá trình lập báo cáo, trên cơ sở thực tế, áp dụng toàn bộ hoặc lược bỏ những nội dung không liên quan; giữ nguyên hoặc sắp xếp lại trật tự cấu trúc nhưng phải bảo đảm đầy đủ các nội dung quy định tại khoản 3 Điều 120 Luật Bảo vệ môi trường. ^d70-k3
 
-111 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 112 Cụm từ “Sở Tài nguyên và Môi trường” được thay thế bằng cụm từ “Sở Nông nghiệp và Môi trường” theo quy định tại khoản 4 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026.
+111 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 112 Cụm từ “Sở Tài nguyên và Môi trường” được thay thế bằng cụm từ “Sở Nông nghiệp và Môi trường” theo quy định tại khoản 4 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026.
 
 %% trang 90 %%
 
@@ -2152,7 +2157,7 @@ b) Việc xin ý kiến bằng văn bản quy định tại điểm a khoản n
 
 2. 116 Việc lập, phê duyệt kế hoạch phục hồi môi trường đối với sự cố môi trường cấp quốc gia, cấp tỉnh, cấp xã được thực hiện theo quy định tại khoản 2 Điều 126 Luật Bảo vệ môi trường. ^d72-k2
 
-113 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 114 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 115 Cụm từ “Sở Tài nguyên và Môi trường” được thay thế bằng cụm từ “Sở Nông nghiệp và Môi trường” theo quy định tại khoản 4 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 116 Khoản này được sửa đổi theo quy định tại Điều 24 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TTBTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026.
+113 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 114 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 115 Cụm từ “Sở Tài nguyên và Môi trường” được thay thế bằng cụm từ “Sở Nông nghiệp và Môi trường” theo quy định tại khoản 4 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 116 Khoản này được sửa đổi theo quy định tại Điều 24 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TTBTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026.
 
 %% trang 91 %%
 
@@ -2247,21 +2252,21 @@ a) Đăng ký kế hoạch tái chế đối với các sản phẩm, bao bì th
 
 b) Báo cáo kết quả tái chế sản phẩm, bao bì (dành cho nhà sản xuất, nhập khẩu) theo quy định tại Mẫu số 02; Báo cáo kết quả tổ chức thực hiện tái chế sản phẩm, bao bì được ủy quyền (dành cho bên được ủy quyền) theo quy định tại Mẫu số 02a; Báo cáo kết quả tự thực hiện tái chế sản phẩm, bao bì/kết quả thực hiện tái chế sản phẩm, bao bì theo hợp đồng (dành cho nhà sản xuất, nhập khẩu tự thực hiện tái chế và đơn vị tái chế) theo quy định tại Mẫu số 02b Phụ lục IX ban hành kèm theo Thông tư này; ^d78-k2-b
 
-Các đơn vị tự thực hiện tái chế, đơn vị được thuê tái chế theo hợp đồng cập nhật tiến độ thực hiện tái chế hằng tháng trên Hệ thống thông tin EPR quốc gia theo quy định tại Mẫu số 02c Phụ lục IX ban hành kèm theo Thông tư này. Thời điểm cập nhật trước ngày 20 của tháng tiếp theo;
+Các đơn vị tự thực hiện tái chế, đơn vị được thuê tái chế theo hợp đồng cập nhật tiến độ thực hiện tái chế hằng tháng trên Hệ thống thông tin EPR quốc gia theo quy định tại Mẫu số 02c Phụ lục IX ban hành kèm theo Thông tư này. Thời điểm cập nhật trước ngày 20 của tháng tiếp theo;
 
-c) Bản kê khai số tiền đóng góp hỗ trợ tái chế sản phẩm, bao bì theo quy định tại Mẫu số 03 Phụ lục IX ban hành kèm theo Thông tư này; ^d78-k2-c
+c) Bản kê khai số tiền đóng góp hỗ trợ tái chế sản phẩm, bao bì theo quy định tại Mẫu số 03 Phụ lục IX ban hành kèm theo Thông tư này; ^d78-k2-c
 
 d) Bản kê khai danh mục sản phẩm, hàng hóa sản xuất, nhập khẩu đưa ra thị trường theo quy định tại mục I Mẫu số 05 Phụ lục IX ban hành kèm theo Thông tư này; ^d78-k2-d
 
 đ) Bản kê khai quy cách sản phẩm, bao bì phải tái chế quy định tại Mẫu số 06 Phụ lục IX ban hành kèm theo Thông tư này. Bản kê khai này được nộp kèm theo Mẫu số 01 và Mẫu số 03 Phụ lục IX ban hành kèm theo Thông tư này. ^d78-k2-dd
 
-3. Thông tin tiếp nhận đăng ký kế hoạch tái chế, báo cáo kết quả tái chế; bản kê khai đóng góp tài chính hỗ trợ hoạt động tái chế sản phẩm, bao bì và thông tin tài khoản tiếp nhận đóng góp tài chính hỗ trợ hoạt động tái chế sản phẩm, bao bì: ^d78-k3
+3. Thông tin tiếp nhận đăng ký kế hoạch tái chế, báo cáo kết quả tái chế; bản kê khai đóng góp tài chính hỗ trợ hoạt động tái chế sản phẩm, bao bì và thông tin tài khoản tiếp nhận đóng góp tài chính hỗ trợ hoạt động tái chế sản phẩm, bao bì: ^d78-k3
 
-a) Thông tin nơi tiếp nhận đăng ký kế hoạch tái chế, báo cáo kết quả tái chế sản phẩm, bao bì; bản kê khai đóng góp tài chính hỗ trợ hoạt động tái chế sản phẩm, bao bì: gửi về Bộ Nông nghiệp và Môi trường118 bằng đường điện tử thông qua Hệ thống thông tin EPR quốc gia; ^d78-k3-a
+a) Thông tin nơi tiếp nhận đăng ký kế hoạch tái chế, báo cáo kết quả tái chế sản phẩm, bao bì; bản kê khai đóng góp tài chính hỗ trợ hoạt động tái chế sản phẩm, bao bì: gửi về Bộ Nông nghiệp và Môi trường118 bằng đường điện tử thông qua Hệ thống thông tin EPR quốc gia; ^d78-k3-a
 
-b) Quỹ Bảo vệ môi trường Việt Nam cung cấp thông tin tài khoản tiếp nhận và nội dung chuyển tiền đóng góp tài chính hỗ trợ hoạt động tái chế sản phẩm, bao bì theo quy định của pháp luật; ^d78-k3-b
+b) Quỹ Bảo vệ môi trường Việt Nam cung cấp thông tin tài khoản tiếp nhận và nội dung chuyển tiền đóng góp tài chính hỗ trợ hoạt động tái chế sản phẩm, bao bì theo quy định của pháp luật; ^d78-k3-b
 
-c) Tiền đóng góp để hỗ trợ hoạt động tái chế sản phẩm, bao bì khi chưa giải ngân được gửi tại các ngân hàng thương mại, bảo đảm bảo toàn vốn gốc và kịp thời giải ngân cho hoạt động tái chế được hỗ trợ. Quỹ Bảo vệ môi trường Việt 118 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. ^d78-k3-c
+c) Tiền đóng góp để hỗ trợ hoạt động tái chế sản phẩm, bao bì khi chưa giải ngân được gửi tại các ngân hàng thương mại, bảo đảm bảo toàn vốn gốc và kịp thời giải ngân cho hoạt động tái chế được hỗ trợ. Quỹ Bảo vệ môi trường Việt 118 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. ^d78-k3-c
 
 %% trang 95 %%
 Nam tự quyết định, chịu trách nhiệm theo quy định của pháp luật trong việc lựa chọn ngân hàng thương mại để gửi tiền.
@@ -2270,23 +2275,23 @@ Nam tự quyết định, chịu trách nhiệm theo quy định của pháp lu�
 
 1. Mẫu biểu thực hiện trách nhiệm thu gom, xử lý chất thải: ^d79-k1
 
-a) Bản kê khai số tiền đóng góp hỗ trợ xử lý chất thải theo quy định tại Mẫu số 04 Phụ lục IX ban hành kèm theo Thông tư này; ^d79-k1-a
+a) Bản kê khai số tiền đóng góp hỗ trợ xử lý chất thải theo quy định tại Mẫu số 04 Phụ lục IX ban hành kèm theo Thông tư này; ^d79-k1-a
 
 b) Bản kê khai danh mục sản phẩm, hàng hóa sản xuất, nhập khẩu đưa ra thị trường theo quy định tại mục II Mẫu số 05 Phụ lục IX ban hành kèm theo Thông tư này. ^d79-k1-b
 
-2. Thông tin nơi tiếp nhận bản kê khai đóng góp tài chính hỗ trợ hoạt động xử lý chất thải và thông tin tài khoản tiếp nhận tiền đóng góp tài chính hỗ trợ hoạt động xử lý chất thải: ^d79-k2
+2. Thông tin nơi tiếp nhận bản kê khai đóng góp tài chính hỗ trợ hoạt động xử lý chất thải và thông tin tài khoản tiếp nhận tiền đóng góp tài chính hỗ trợ hoạt động xử lý chất thải: ^d79-k2
 
-a) Thông tin tiếp nhận bản kê khai đóng góp tài chính hỗ trợ hoạt động xử lý chất thải: gửi về Bộ Nông nghiệp và Môi trường120 bằng đường điện tử thông qua Hệ thống thông tin EPR quốc gia; ^d79-k2-a
+a) Thông tin tiếp nhận bản kê khai đóng góp tài chính hỗ trợ hoạt động xử lý chất thải: gửi về Bộ Nông nghiệp và Môi trường120 bằng đường điện tử thông qua Hệ thống thông tin EPR quốc gia; ^d79-k2-a
 
-b) Quỹ Bảo vệ môi trường Việt Nam cung cấp thông tin tài khoản tiếp nhận và nội dung chuyển tiền đóng góp tài chính hỗ trợ hoạt động xử lý chất thải theo quy định của pháp luật; ^d79-k2-b
+b) Quỹ Bảo vệ môi trường Việt Nam cung cấp thông tin tài khoản tiếp nhận và nội dung chuyển tiền đóng góp tài chính hỗ trợ hoạt động xử lý chất thải theo quy định của pháp luật; ^d79-k2-b
 
-c) Tiền đóng góp để hỗ trợ hoạt động xử lý chất thải khi chưa giải ngân được gửi tại các ngân hàng thương mại, bảo đảm bảo toàn vốn gốc và kịp thời giải ngân cho hoạt động xử lý chất thải được hỗ trợ. Quỹ Bảo vệ môi trường Việt Nam tự quyết định, chịu trách nhiệm theo quy định của pháp luật trong việc lựa chọn ngân hàng thương mại để gửi tiền. ^d79-k2-c
+c) Tiền đóng góp để hỗ trợ hoạt động xử lý chất thải khi chưa giải ngân được gửi tại các ngân hàng thương mại, bảo đảm bảo toàn vốn gốc và kịp thời giải ngân cho hoạt động xử lý chất thải được hỗ trợ. Quỹ Bảo vệ môi trường Việt Nam tự quyết định, chịu trách nhiệm theo quy định của pháp luật trong việc lựa chọn ngân hàng thương mại để gửi tiền. ^d79-k2-c
 
 #### Điều 80. Mẫu quyết định về kiểm tra việc chấp hành pháp luật về bảo vệ môi trường
 
 Quyết định về kiểm tra việc chấp hành pháp luật về bảo vệ môi trường theo quy định tại Phụ lục X ban hành kèm theo Thông tư này. ^d80-p1
 
-119 Điều này được sửa đổi, bổ sung theo quy định tại khoản 21 Điều 1 Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 của Bộ trưởng Bộ Tài nguyên và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường, có hiệu lực kể từ ngày 28 tháng 02 năm 2025. 120 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. ^d80-p2
+119 Điều này được sửa đổi, bổ sung theo quy định tại khoản 21 Điều 1 Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 của Bộ trưởng Bộ Tài nguyên và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường, có hiệu lực kể từ ngày 28 tháng 02 năm 2025. 120 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. ^d80-p2
 
 %% trang 96 %%
 
@@ -2300,7 +2305,7 @@ Quyết định về kiểm tra việc chấp hành pháp luật về bảo vệ
 
 #### Điều 82
 
-Sửa đổi, bổ sung một số điều của Thông tư số 76/2017/TTBTNMT ngày 29 tháng 12 năm 2017 của Bộ trưởng Bộ Tài nguyên và Môi 121 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 122 1. Điều 4 và Điều 5 Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 của Bộ trưởng Bộ Tài nguyên và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường, có hiệu lực kể từ ngày 28 tháng 02 năm 2025 quy định như sau: "Điều 4. Điều khoản chuyển tiếp Hồ sơ đầy đủ, hợp lệ đã được cơ quan nhà nước có thẩm quyền tiếp nhận để giải quyết trước ngày Thông tư này có hiệu lực thi hành thì được xử lý theo quy định của pháp luật tại thời điểm tiếp nhận, trừ trường hợp tổ chức, cá nhân đề nghị thực hiện theo quy định của Thông tư này.
+Sửa đổi, bổ sung một số điều của Thông tư số 76/2017/TTBTNMT ngày 29 tháng 12 năm 2017 của Bộ trưởng Bộ Tài nguyên và Môi 121 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại khoản 1 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026. 122 1. Điều 4 và Điều 5 Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 của Bộ trưởng Bộ Tài nguyên và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường, có hiệu lực kể từ ngày 28 tháng 02 năm 2025 quy định như sau: "Điều 4. Điều khoản chuyển tiếp Hồ sơ đầy đủ, hợp lệ đã được cơ quan nhà nước có thẩm quyền tiếp nhận để giải quyết trước ngày Thông tư này có hiệu lực thi hành thì được xử lý theo quy định của pháp luật tại thời điểm tiếp nhận, trừ trường hợp tổ chức, cá nhân đề nghị thực hiện theo quy định của Thông tư này.
 
 #### Điều 5
 
@@ -2327,7 +2332,7 @@ trường quy định về đánh giá khả năng tiếp nhận nước thải,
 
 1. Sửa đổi, bổ sung khoản 1 Điều 7 như sau: ^p1-d28-k1
 
-“1. Khả năng tiếp nhận nước thải, sức chịu tải của mỗi đoạn sông, hồ phải được đánh giá đối với từng thông số sau: COD, BOD5, Amoni, tổng Ni-tơ, tổng Phốt-pho và các thông số quy định tại [[#^p1-d28-k2|khoản 2 Điều này]].”
+“1. Khả năng tiếp nhận nước thải, sức chịu tải của mỗi đoạn sông, hồ phải được đánh giá đối với từng thông số sau: COD, BOD5, Amoni, tổng Ni-tơ, tổng Phốt-pho và các thông số quy định tại [[#^p1-d28-k2|khoản 2 Điều này]].”
 
 2. Sửa đổi, bổ sung Điều 9 như sau: ^p1-d28-k2
 
@@ -2407,9 +2412,9 @@ c) Lnn: tải lượng của thông số chất lượng nước hiện có tron
 
 d) Ltt: tải lượng thông số ô nhiễm có trong nguồn nước thải và được xác định theo quy định tại Điều 12 Thông tư này, đơn vị tính là kg/ngày; ^p2-d19-k4-d
 
-đ) NPtđ: tải lượng cực đại của thông số ô nhiễm mất đi do các quá trình biến đổi xảy ra trong đoạn sông, đơn vị tính là kg/ngày. Giá trị NPtđ phụ thuộc vào từng chất ô nhiễm và có thể chọn giá trị bằng 0 đối với chất ô nhiễm có phản ứng làm giảm chất ô nhiễm này. ^p2-d19-k4-dd
+đ) NPtđ: tải lượng cực đại của thông số ô nhiễm mất đi do các quá trình biến đổi xảy ra trong đoạn sông, đơn vị tính là kg/ngày. Giá trị NPtđ phụ thuộc vào từng chất ô nhiễm và có thể chọn giá trị bằng 0 đối với chất ô nhiễm có phản ứng làm giảm chất ô nhiễm này. ^p2-d19-k4-dd
 
-5. Đánh giá bằng phương pháp mô hình: ^p2-d19-k5
+5. Đánh giá bằng phương pháp mô hình: ^p2-d19-k5
 
 Căn cứ đặc điểm về dòng chảy của đoạn sông, dòng sông hoặc của cả hệ thống sông, thông tin số liệu về dòng chảy, chất lượng nước và các nguồn thải thì cơ quan có thẩm quyền phê duyệt khả năng tiếp nhận nước thải, sức chịu tải quy định tại khoản 1 Điều 15 Thông tư này xem xét, quyết định lựa chọn mô hình phù hợp để đánh giá. Mô hình để đánh giá phải được hiệu chỉnh, kiểm định trước khi thực hiện việc đánh giá.
 
@@ -2440,7 +2445,7 @@ c) Giá trị 86,4 là hệ số chuyển đổi thứ nguyên. ^p2-d19-k2-c-r2
 
 5. Trường hợp có nhiều nguồn nước thải xả vào đoạn sông thì việc xác định tải lượng thông số ô nhiễm được thực hiện đối với từng nguồn nước thải. ^p2-d19-k5-r2
 
-6. Các giá trị Ld và Ln được xác định trên cơ sở xem xét gộp dựa vào phương trình cân bằng vật chất tại khoản 1 Điều 9 Thông tư này và tương ứng với lưu lượng nước sông ứng với kịch bản cơ sở như quy định tại khoản 2 Điều 9 Thông tư này. ^p2-d19-k6-r3
+6. Các giá trị Ld và Ln được xác định trên cơ sở xem xét gộp dựa vào phương trình cân bằng vật chất tại khoản 1 Điều 9 Thông tư này và tương ứng với lưu lượng nước sông ứng với kịch bản cơ sở như quy định tại khoản 2 Điều 9 Thông tư này. ^p2-d19-k6-r3
 
 7. Trường hợp quy hoạch phát triển kinh tế - xã hội mà đã xác định được nguồn nước thải, lưu lượng, thông số ô nhiễm dự kiến xả vào đoạn sông đánh giá thì xem xét, xác định thêm tải lượng của từng thông số ô nhiễm. Giá trị của từng thông số ô nhiễm để đánh giá được xác định trên cơ sở giá trị giới hạn quy định tại quy chuẩn kỹ thuật về nước thải.” ^p2-d19-k7-r2
 
@@ -2461,7 +2466,7 @@ c) Theo yêu cầu của cơ quan nhà nước có thẩm quyền.” ^p2-d19-k5
 
 #### Điều 83. Điều khoản chuyển tiếp
 
-1. Các mã chất thải nguy hại số 01 04 07, 02 05 01, 03 01 08, 03 02 08, 03 03 08, 03 04 08, 03 05 08, 03 06 08, 03 07 08, 04 02 04, 10 02 03, 12 06 06, 12 06 07, 12 06 08, 12 07 05 tại Danh mục mã chất thải nguy hại ban hành kèm theo Thông tư số 36/2015/TT-BTNMT ngày 30 tháng 6 năm 2015 của Bộ trưởng Bộ Tài nguyên và Môi trường về quản lý chất thải nguy hại được thay thế bằng mã chất thải nguy hại số 12 06 05 quy định tại Mẫu số 01 Phụ lục III ban hành kèm theo Thông tư này. ^p2-d83-k1
+1. Các mã chất thải nguy hại số 01 04 07, 02 05 01, 03 01 08, 03 02 08, 03 03 08, 03 04 08, 03 05 08, 03 06 08, 03 07 08, 04 02 04, 10 02 03, 12 06 06, 12 06 07, 12 06 08, 12 07 05 tại Danh mục mã chất thải nguy hại ban hành kèm theo Thông tư số 36/2015/TT-BTNMT ngày 30 tháng 6 năm 2015 của Bộ trưởng Bộ Tài nguyên và Môi trường về quản lý chất thải nguy hại được thay thế bằng mã chất thải nguy hại số 12 06 05 quy định tại Mẫu số 01 Phụ lục III ban hành kèm theo Thông tư này. ^p2-d83-k1
 
 2. Cơ sở đã đăng ký chủ nguồn thải chất thải nguy hại có các mã chất thải nguy hại quy định tại [[#^p2-d83-k1|khoản 1 Điều này]] trước ngày Thông tư này có hiệu lực thi hành thì tiếp tục được sử dụng các mã chất thải nguy hại này và được phép chuyển giao cho cơ sở xử lý chất thải nguy hại được cấp phép xử lý mã chất thải nguy hại số 12 06 05 cho đến khi được cấp giấy phép môi trường hoặc đăng ký môi trường. ^p2-d83-k2
 
@@ -2515,7 +2520,7 @@ Số: /VBHN-BNNMT Nơi nhận:
 
 XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày … tháng … năm 2026 KT. BỘ TRƯỞNG THỨ TRƯỞNG Lê Công Thành
 
-123 Cụm từ “Sở Tài nguyên và Môi trường” được thay thế bằng cụm từ “Sở Nông nghiệp và Môi trường” theo quy định tại khoản 4 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026.
+123 Cụm từ “Sở Tài nguyên và Môi trường” được thay thế bằng cụm từ “Sở Nông nghiệp và Môi trường” theo quy định tại khoản 4 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026.
 
 %% trang 104 %%
 
@@ -2668,7 +2673,7 @@ nhiễm khó phân hủy và nguyên liệu, nhiên liệu, vật liệu, sản 
 
 ## Phụ lục IV – MẪU BIỂU VỀ QUAN TRẮC MÔI TRƯỜNG
 
-Mẫu số 01 Quyết định thành lập hội đồng thẩm định điều kiện hoạt động dịch vụ quan trắc môi trường Mẫu số 02 Phiếu đánh giá, kiểm tra của thành viên hội đồng thẩm định điều kiện hoạt động dịch vụ quan trắc môi trường Mẫu số 03 Biên bản đánh giá, kiểm tra tại tổ chức hoạt động dịch vụ quan trắc môi trường Mẫu số 04 Bản nhận xét của thành viên hội đồng thẩm định điều kiện hoạt động dịch vụ quan trắc môi trường Mẫu số 05 Phiếu đánh giá, thẩm định tại phiên họp chính thức của hội đồng thẩm định điều kiện hoạt động dịch vụ quan trắc môi trường Mẫu số 06 Biên bản phiên họp của hội đồng thẩm định điều kiện hoạt động dịch vụ quan trắc môi trường Mẫu số 0757 Báo cáo việc đáp ứng các quy định về năng lực, thiết bị quan trắc, bảo đảm chất lượng số liệu quan trắc Mẫu số 08 Vị trí, thời gian, tần suất, thông số quan trắc môi trường đối với các hoạt động dầu khí ngoài khơi Mẫu số 09 Văn bản thông báo miễn quan trắc định kỳ của dự án, cơ sở Mẫu số 10 Văn bản thông báo kết quả quan trắc của dự án, cơ sở vượt quy chuẩn kỹ thuật môi trường
+Mẫu số 01 Quyết định thành lập hội đồng thẩm định điều kiện hoạt động dịch vụ quan trắc môi trường Mẫu số 02 Phiếu đánh giá, kiểm tra của thành viên hội đồng thẩm định điều kiện hoạt động dịch vụ quan trắc môi trường Mẫu số 03 Biên bản đánh giá, kiểm tra tại tổ chức hoạt động dịch vụ quan trắc môi trường Mẫu số 04 Bản nhận xét của thành viên hội đồng thẩm định điều kiện hoạt động dịch vụ quan trắc môi trường Mẫu số 05 Phiếu đánh giá, thẩm định tại phiên họp chính thức của hội đồng thẩm định điều kiện hoạt động dịch vụ quan trắc môi trường Mẫu số 06 Biên bản phiên họp của hội đồng thẩm định điều kiện hoạt động dịch vụ quan trắc môi trường Mẫu số 0757 Báo cáo việc đáp ứng các quy định về năng lực, thiết bị quan trắc, bảo đảm chất lượng số liệu quan trắc Mẫu số 08 Vị trí, thời gian, tần suất, thông số quan trắc môi trường đối với các hoạt động dầu khí ngoài khơi Mẫu số 09 Văn bản thông báo miễn quan trắc định kỳ của dự án, cơ sở Mẫu số 10 Văn bản thông báo kết quả quan trắc của dự án, cơ sở vượt quy chuẩn kỹ thuật môi trường
 
 ## Phụ lục V – MẪU BIỂU VỀ THÔNG TIN, DỮ LIỆU MÔI TRƯỜNG
 
@@ -3290,7 +3295,7 @@ c) Các biện pháp kiểm soát khu vực bị ô nhiễm sau khi xử lý:
 
 - Thường xuyên tổ chức các hoạt động truyền thông, nâng cao nhận thức cho các tổ chức, cá nhân liên quan, cộng đồng sống xung quanh khu vực bị ô nhiễm để chủ động phòng tránh các tác động do ô nhiễm môi trường gây ra;
 
-- Theo dõi, quan trắc định kỳ chất lượng môi trường xung quanh và công bố thông tin.
+- Theo dõi, quan trắc định kỳ chất lượng môi trường xung quanh và công bố thông tin.
 
 2\. Bảng so sánh các biện pháp kỹ thuật Lập bảng so sánh các biện pháp kỹ thuật để xây dựng, lựa chọn phương án tối ưu cho việc cải tạo và phục hồi môi trường khu vực bị ô nhiễm. Việc xác định các biện pháp kỹ thuật có thể dựa vào các tiêu chí sau:
 
@@ -3352,7 +3357,7 @@ b) Truyền thông, nâng cao nhận thức cho các tổ chức, cá nhân liê
 
 c) Duy tu, bảo dưỡng các công trình xử lý, cải tạo và phục hồi môi trường;
 
-d) Theo dõi, quan trắc định kỳ chất lượng môi trường tại khu vực bị ô nhiễm và môi trường xung quanh; công bố thông tin về chất lượng môi trường.
+d) Theo dõi, quan trắc định kỳ chất lượng môi trường tại khu vực bị ô nhiễm và môi trường xung quanh; công bố thông tin về chất lượng môi trường.
 
 ## Phụ lục
 
@@ -3478,7 +3483,7 @@ I. THÔNG TIN CHUNG VỀ DI SẢN THIÊN NHIÊN
 
 - Mục tiêu: Mục tiêu chung và mục tiêu cụ thể.
 
-- Phạm vi: Phạm vi không gian theo ranh giới diện tích của khu di sản thiên nhiên; phạm vi thời gian (theo kỳ lập Kế hoạch phát triển kinh tế - xã hội).
+- Phạm vi: Phạm vi không gian theo ranh giới diện tích của khu di sản thiên nhiên; phạm vi thời gian (theo kỳ lập Kế hoạch phát triển kinh tế - xã hội).
 
 ## 3. CÁC NHIỆM VỤ CHỦ YẾU
 
@@ -3503,7 +3508,7 @@ sinh học, lâm nghiệp và thủy sản.
 
 - Tổ chức thực hiện: nêu rõ cách thức tổ chức thực hiện kế hoạch; lộ trình thực hiện kế hoạch; thời gian điều chỉnh kế hoạch.
 
-- Kế hoạch giám sát, đánh giá và báo cáo định kỳ về quản lý, bảo vệ môi trường, bảo tồn thiên nhiên và đa dạng sinh học: chỉ số giám sát; chu kỳ và thời gian giám sát; trách nhiệm giám sát; những biện pháp bảo vệ để ngăn chặn các nguy cơ tác động, ảnh hưởng tới di sản thiên nhiên.
+- Kế hoạch giám sát, đánh giá và báo cáo định kỳ về quản lý, bảo vệ môi trường, bảo tồn thiên nhiên và đa dạng sinh học: chỉ số giám sát; chu kỳ và thời gian giám sát; trách nhiệm giám sát; những biện pháp bảo vệ để ngăn chặn các nguy cơ tác động, ảnh hưởng tới di sản thiên nhiên.
 
 PHỤ LỤC (nếu có) Lưu ý: Đối với các di sản thiên nhiên được quốc tế công nhận, cần chú ý tới các yêu cầu mà quốc gia đã cam kết thực hiện đối với các Tổ chức, điều ước quốc tế; các hoạt động điều phối liên ngành tại vùng đệm và vùng chuyển tiếp nhằm giảm các xung đột và tăng cường hiệu quả, đảm bảo hài hòa giữa bảo tồn thiên nhiên, đa dạng sinh học và phát triển kinh tế, xã hội.
 
@@ -3734,7 +3739,7 @@ GIẢI PHÁP DUY TRÌ XU HƯỚNG TÍCH CỰC, GIẢM THIỂU XU HƯỚNG TIÊU 
 
 - Phương án phối hợp giữa các cơ quan liên quan trong quá trình thực hiện.
 
-- Chế độ báo cáo định kỳ đến cơ quan phê duyệt quy hoạch: Báo cáo kết quả thực hiện quy hoạch, thực hiện chương trình quản lý môi trường và kết quả giám sát môi trường đến cơ quan phê duyệt quy hoạch.
+- Chế độ báo cáo định kỳ đến cơ quan phê duyệt quy hoạch: Báo cáo kết quả thực hiện quy hoạch, thực hiện chương trình quản lý môi trường và kết quả giám sát môi trường đến cơ quan phê duyệt quy hoạch.
 
 %% trang 148 %%
 Chương 5
@@ -4182,12 +4187,12 @@ Lĩnh vực, loại hình dự án đầu tư theo quy định tại cột số 
 
 - Nguồn phát sinh, quy mô (lưu lượng tối đa), tính chất (thông số ô nhiễm đặc trưng) của bụi, khí thải.
 
-**5.3.2.2** Chất thải rắn, chất thải nguy hại - Nguồn phát sinh chất thải rắn sinh hoạt. - Nguồn phát sinh, tính chất (loại) của chất thải rắn công nghiệp thông thường. - Nguồn phát sinh, quy mô (khối lượng), tính chất (loại) của chất thải nguy hại. 5.3.2.3. Tiếng ồn, độ rung (nguồn phát sinh và quy chuẩn áp dụng) 5.3.2.4. Các tác động khác (nếu có) - Nêu rõ tác động tới lòng, bờ, bãi sông, hồ đối với dự án thuộc đối tượng phải đánh giá tác động tới lòng, bờ, bãi sông, hồ theo quy định của pháp luật về tài nguyên nước. - Tác động khác (nếu có). (Trường hợp dự án được phân kỳ đầu tư thì nội dung dự báo các tác động môi trường chính, chất thải phát sinh của phân kỳ sau phải kế thừa, cập nhật nội dung nêu trên của các phân kỳ trước đó của dự án). ^qc-5-3-2-2
+**5.3.2.2** Chất thải rắn, chất thải nguy hại - Nguồn phát sinh chất thải rắn sinh hoạt. - Nguồn phát sinh, tính chất (loại) của chất thải rắn công nghiệp thông thường. - Nguồn phát sinh, quy mô (khối lượng), tính chất (loại) của chất thải nguy hại. 5.3.2.3. Tiếng ồn, độ rung (nguồn phát sinh và quy chuẩn áp dụng) 5.3.2.4. Các tác động khác (nếu có) - Nêu rõ tác động tới lòng, bờ, bãi sông, hồ đối với dự án thuộc đối tượng phải đánh giá tác động tới lòng, bờ, bãi sông, hồ theo quy định của pháp luật về tài nguyên nước. - Tác động khác (nếu có). (Trường hợp dự án được phân kỳ đầu tư thì nội dung dự báo các tác động môi trường chính, chất thải phát sinh của phân kỳ sau phải kế thừa, cập nhật nội dung nêu trên của các phân kỳ trước đó của dự án). ^qc-5-3-2-2
 
 ### 5.4 Các công trình và biện pháp bảo vệ môi trường của dự án đầu tư
 
 %% trang 161 %%
-Nêu các công trình và biện pháp bảo vệ môi trường theo các giai đoạn thi công, xây dựng và vận hành của dự án hoặc của từng phân kỳ đầu tư (nếu có), cụ thể như sau:
+Nêu các công trình và biện pháp bảo vệ môi trường theo các giai đoạn thi công, xây dựng và vận hành của dự án hoặc của từng phân kỳ đầu tư (nếu có), cụ thể như sau:
 
 **5.4.1** Các công trình và biện pháp thu gom, xử lý nước thải, khí thải 5.4.1.1. Đối với thu gom và xử lý nước thải: Nêu các hạng mục công trình xử lý nước thải (hệ thống thoát nước; hệ thống thu gom và xử lý nước thải); nguồn tiếp nhận; dòng thải ra môi trường, vị trí xả thải, phương thức xả thải (nếu có); tiêu chuẩn, quy chuẩn kỹ thuật áp dụng với các hệ số áp dụng cho từng nguồn nước thải; mục đích tái sử dụng nước thải sau xử lý (nếu có); thiết bị quan trắc nước thải tự động, liên tục với camera theo dõi, giám sát (nếu có). ^qc-5-4-1
 
@@ -5325,10 +5330,10 @@ CÁC NỘI DUNG, YÊU CẦU VỀ BẢO VỆ MÔI TRƯỜNG CỦA DỰ ÁN (2) (K
 
 **3.2.2** Chất thải rắn, chất thải nguy hại - Nguồn phát sinh chất thải rắn sinh hoạt. - Nguồn phát sinh, tính chất (loại) của chất thải rắn công nghiệp thông thường. - Nguồn phát sinh, quy mô (khối lượng), tính chất (loại) của chất thải nguy hại. ^qc-3-2-2-r2
 
-**3.2.3** Tiếng ồn, độ rung (nguồn phát sinh và quy chuẩn áp dụng) 3.2.4. Các tác động khác (nếu có) - Nêu rõ tác động tới lòng, bờ, bãi sông, hồ đối với dự án thuộc đối tượng phải đánh giá tác động tới lòng, bờ, bãi sông, hồ theo quy định của pháp luật về tài nguyên nước. - Tác động khác (nếu có). (Trường hợp dự án được phân kỳ đầu tư thì nội dung dự báo các tác động môi trường chính, chất thải phát sinh của phân kỳ sau phải kế thừa, cập nhật nội dung nêu trên của các phân kỳ trước đó của dự án). ^qc-3-2-3
+**3.2.3** Tiếng ồn, độ rung (nguồn phát sinh và quy chuẩn áp dụng) 3.2.4. Các tác động khác (nếu có) - Nêu rõ tác động tới lòng, bờ, bãi sông, hồ đối với dự án thuộc đối tượng phải đánh giá tác động tới lòng, bờ, bãi sông, hồ theo quy định của pháp luật về tài nguyên nước. - Tác động khác (nếu có). (Trường hợp dự án được phân kỳ đầu tư thì nội dung dự báo các tác động môi trường chính, chất thải phát sinh của phân kỳ sau phải kế thừa, cập nhật nội dung nêu trên của các phân kỳ trước đó của dự án). ^qc-3-2-3
 
 %% trang 203 %%
-4\. Các công trình và biện pháp bảo vệ môi trường của dự án đầu tư Nêu các công trình và biện pháp bảo vệ môi trường theo các giai đoạn thi công, xây dựng và vận hành của dự án hoặc của từng phân kỳ đầu tư (nếu có), cụ thể như sau:
+4\. Các công trình và biện pháp bảo vệ môi trường của dự án đầu tư Nêu các công trình và biện pháp bảo vệ môi trường theo các giai đoạn thi công, xây dựng và vận hành của dự án hoặc của từng phân kỳ đầu tư (nếu có), cụ thể như sau:
 
 **4.1** Các công trình và biện pháp thu gom, xử lý nước thải, khí thải 4.1.1. Đối với thu gom và xử lý nước thải: Nêu các hạng mục công trình xử lý nước thải (hệ thống thoát nước; hệ thống thu gom và xử lý nước thải); nguồn tiếp nhận; dòng thải ra môi trường, vị trí xả thải, phương thức xả thải (nếu có); tiêu chuẩn, quy chuẩn kỹ thuật áp dụng với các hệ số áp dụng cho từng nguồn nước thải; mục đích tái sử dụng nước thải sau xử lý (nếu có); thiết bị quan trắc nước thải tự động, liên tục với camera theo dõi, giám sát (nếu có). ^qc-4-1
 
@@ -6932,11 +6937,11 @@ Lập danh mục chi tiết kế hoạch vận hành thử nghiệm các công t
 - Tổ chức có đủ điều kiện hoạt động dịch vụ quan trắc môi trường dự kiến phối hợp để thực hiện kế hoạch.
 
 %% trang 252 %%
-2\. Chương trình quan trắc chất thải (tự động, liên tục và định kỳ) theo quy định của pháp luật.
+2\. Chương trình quan trắc chất thải (tự động, liên tục và định kỳ) theo quy định của pháp luật.
 
 ### 2.1 Chương trình quan trắc môi trường
 
-định kỳ: - Quan trắc nước thải: vị trí, tần suất, thông số giám sát, quy chuẩn kỹ thuật áp dụng. - Quan trắc bụi, khí thải: vị trí, tần suất, thông số giám sát, quy chuẩn kỹ thuật áp dụng.
+định kỳ: - Quan trắc nước thải: vị trí, tần suất, thông số giám sát, quy chuẩn kỹ thuật áp dụng. - Quan trắc bụi, khí thải: vị trí, tần suất, thông số giám sát, quy chuẩn kỹ thuật áp dụng.
 
 ### 2.2 Chương trình quan trắc tự
 
@@ -6944,7 +6949,7 @@ Lập danh mục chi tiết kế hoạch vận hành thử nghiệm các công t
 
 ### 2.3 Chương trình quan trắc môi trường
 
-định kỳ, quan trắc môi trường tự động, liên tục khác theo quy định của pháp luật có liên quan hoặc theo đề xuất của chủ dự án.
+định kỳ, quan trắc môi trường tự động, liên tục khác theo quy định của pháp luật có liên quan hoặc theo đề xuất của chủ dự án.
 
 3\. Kinh phí thực hiện quan trắc môi trường hằng năm.
 
@@ -7033,7 +7038,7 @@ b) Danh mục và hiện trạng các loài thực vật, động vật hoang d�
 %% trang 257 %%
 a) Các yếu tố địa lý, địa hình, khí tượng khu vực tiếp nhận nước thải;
 
-b) Hệ thống sông suối, kênh, rạch, hồ ao khu vực tiếp nhận nước thải; chế độ thủy văn/hải văn của nguồn nước: diễn biến dòng chảy mùa lũ, mùa kiệt, thời kỳ kiệt nhất trong năm, lưu lượng dòng chảy kiệt nhất trong năm, chế độ thủy triều, hải văn.
+b) Hệ thống sông suối, kênh, rạch, hồ ao khu vực tiếp nhận nước thải; chế độ thủy văn/hải văn của nguồn nước: diễn biến dòng chảy mùa lũ, mùa kiệt, thời kỳ kiệt nhất trong năm, lưu lượng dòng chảy kiệt nhất trong năm, chế độ thủy triều, hải văn.
 
 **2.2** Mô tả chất lượng nguồn tiếp nhận nước thải: đánh giá chất lượng nguồn nước khu vực tiếp nhận nước thải trên cơ sở kết quả phân tích chất lượng nước nguồn tiếp nhận hoặc kết quả thu thập tài liệu, số liệu liên quan đến diễn biến chất lượng nguồn nước tiếp nhận (chỉ rõ nguồn thu thập tài liệu, số liệu). ^qc-2-2
 
@@ -7373,11 +7378,11 @@ Lập danh mục chi tiết kế hoạch vận hành thử nghiệm các công t
 
 - Tổ chức có đủ điều kiện hoạt động dịch vụ quan trắc môi trường dự kiến phối hợp để thực hiện kế hoạch.
 
-2\. Chương trình quan trắc chất thải (tự động, liên tục và định kỳ) theo quy định của pháp luật.
+2\. Chương trình quan trắc chất thải (tự động, liên tục và định kỳ) theo quy định của pháp luật.
 
 ### 2.1 Chương trình quan trắc môi trường
 
-định kỳ:
+định kỳ:
 
 - Quan trắc nước thải: vị trí, tần suất, thông số giám sát, quy chuẩn kỹ thuật áp dụng.
 
@@ -7393,7 +7398,7 @@ Lập danh mục chi tiết kế hoạch vận hành thử nghiệm các công t
 
 ### 2.3 Chương trình quan trắc môi trường
 
-định kỳ, quan trắc môi trường tự động, liên tục khác theo quy định của pháp luật có liên quan hoặc theo đề xuất của chủ dự án.
+định kỳ, quan trắc môi trường tự động, liên tục khác theo quy định của pháp luật có liên quan hoặc theo đề xuất của chủ dự án.
 
 3\. Kinh phí thực hiện quan trắc môi trường hằng năm.
 
@@ -7680,11 +7685,11 @@ BẢO VỆ MÔI TRƯỜNG CỦA CƠ SỞ
 
 2\. Kết quả hoạt động của công trình xử lý nước thải Tóm tắt các thông tin về kết quả hoạt động của công trình xử lý nước thải trong 02 năm gần nhất, bao gồm:
 
-- Lập bảng tổng hợp các kết quả quan trắc nước thải định kỳ (trường hợp thuộc đối tượng phải quan trắc nước thải định kỳ) của từng năm và đánh giá mức độ đáp ứng với tiêu chuẩn, quy chuẩn kỹ thuật môi trường hoặc giá trị giới hạn cho phép nêu trong giấy phép môi trường.
+- Lập bảng tổng hợp các kết quả quan trắc nước thải định kỳ (trường hợp thuộc đối tượng phải quan trắc nước thải định kỳ) của từng năm và đánh giá mức độ đáp ứng với tiêu chuẩn, quy chuẩn kỹ thuật môi trường hoặc giá trị giới hạn cho phép nêu trong giấy phép môi trường.
 
-- Kết quả quan trắc nước thải bổ sung (trường hợp không thuộc đối tượng phải thực hiện quan trắc nước thải định kỳ theo quy định) và đánh giá mức độ đáp ứng với tiêu chuẩn, quy chuẩn kỹ thuật môi trường hoặc giá trị giới hạn cho phép nêu trong giấy phép môi trường.
+- Kết quả quan trắc nước thải bổ sung (trường hợp không thuộc đối tượng phải thực hiện quan trắc nước thải định kỳ theo quy định) và đánh giá mức độ đáp ứng với tiêu chuẩn, quy chuẩn kỹ thuật môi trường hoặc giá trị giới hạn cho phép nêu trong giấy phép môi trường.
 
-- Các sự cố (nếu có) đối với hệ thống xử lý nước thải, các lần kết quả quan trắc nước thải định kỳ, tự động, liên tục vượt quá (nếu có) giá trị giới hạn cho phép nêu trong giấy phép môi trường, giấy phép môi trường thành phần, tiêu chuẩn, quy chuẩn kỹ thuật môi trường và nguyên nhân, biện pháp đã khắc phục.
+- Các sự cố (nếu có) đối với hệ thống xử lý nước thải, các lần kết quả quan trắc nước thải định kỳ, tự động, liên tục vượt quá (nếu có) giá trị giới hạn cho phép nêu trong giấy phép môi trường, giấy phép môi trường thành phần, tiêu chuẩn, quy chuẩn kỹ thuật môi trường và nguyên nhân, biện pháp đã khắc phục.
 
 - Đánh giá chung về hiện trạng, hiệu quả, mức độ phù hợp, khả năng đáp ứng của công trình xử lý nước thải.
 
@@ -7737,11 +7742,11 @@ Lập danh mục chi tiết kế hoạch vận hành thử nghiệm các công t
 
 - Tổ chức có đủ điều kiện hoạt động dịch vụ quan trắc môi trường dự kiến phối hợp để thực hiện kế hoạch.
 
-2\. Chương trình quan trắc chất thải (tự động, liên tục và định kỳ) theo quy định của pháp luật.
+2\. Chương trình quan trắc chất thải (tự động, liên tục và định kỳ) theo quy định của pháp luật.
 
 ### 2.1 Chương trình quan trắc môi trường
 
-định kỳ:
+định kỳ:
 
 - Quan trắc nước thải: vị trí, tần suất, thông số giám sát, quy chuẩn kỹ thuật áp dụng.
 
@@ -7755,7 +7760,7 @@ Lập danh mục chi tiết kế hoạch vận hành thử nghiệm các công t
 
 - Quan trắc bụi, khí thải công nghiệp: số lượng, thông số giám sát, quy chuẩn kỹ thuật áp dụng.
 
-**2.3** Hoạt động quan trắc môi trường định kỳ, quan trắc môi trường tự động, liên tục khác theo quy định của pháp luật có liên quan hoặc theo đề xuất của chủ cơ sở. 3. Kinh phí thực hiện quan trắc môi trường hàng năm. ^qc-2-3
+**2.3** Hoạt động quan trắc môi trường định kỳ, quan trắc môi trường tự động, liên tục khác theo quy định của pháp luật có liên quan hoặc theo đề xuất của chủ cơ sở. 3. Kinh phí thực hiện quan trắc môi trường hàng năm. ^qc-2-3
 
 %% trang 281 %%
 
@@ -8649,7 +8654,7 @@ A. NỘI DUNG CẤP PHÉP XẢ NƯỚC THẢI
 
 đến vị trí xả vào nguồn nước tiếp nhận và phương thức xả (bơm, tự chảy, xả ngầm, xả mặt, xả ven bờ, xả giữa dòng,…) tại vị trí xả nước thải vào nguồn nước tiếp nhận.
 
-**2.5** Chế độ xả nước thải (là liên tục (24 giờ) hay gián đoạn; chu kỳ xả, thời gian xả trong một chu kỳ; xả theo mùa vụ sản xuất hay theo các thời điểm trong ngày...). ^qc-2-5
+**2.5** Chế độ xả nước thải (là liên tục (24 giờ) hay gián đoạn; chu kỳ xả, thời gian xả trong một chu kỳ; xả theo mùa vụ sản xuất hay theo các thời điểm trong ngày...). ^qc-2-5
 
 ### 2.6 Chất lượng nước thải trước khi xả vào nguồn nước tiếp nhận phải bảo đảm đáp ứng yêu cầu về bảo vệ môi trường và
 
@@ -8722,7 +8727,7 @@ A. NỘI DUNG CẤP PHÉP XẢ KHÍ THẢI:
 
 **2.2** Lưu lượng xả khí thải lớn nhất:……..…… m3/ngày (24 giờ) …....... m3/giờ. ^qc-2-2-r2
 
-**2.2.1** Phương thức xả khí thải (là liên tục (24 giờ) hay gián đoạn; chu kỳ xả, thời gian xả trong một chu kỳ; xả theo mùa vụ sản xuất hay theo các thời điểm trong ngày). ^qc-2-2-1
+**2.2.1** Phương thức xả khí thải (là liên tục (24 giờ) hay gián đoạn; chu kỳ xả, thời gian xả trong một chu kỳ; xả theo mùa vụ sản xuất hay theo các thời điểm trong ngày). ^qc-2-2-1
 
 **2.2.2** Chất lượng khí thải trước khi xả vào môi trường không khí phải bảo đảm đáp ứng yêu cầu về bảo vệ môi trường và Quy chuẩn kỹ thuật môi trường đối với bụi, khí thải (ghi tên quy chuẩn áp dụng), cụ thể như sau: ^qc-2-2-2-r2
 
@@ -9449,7 +9454,7 @@ Nơi nhận: - Như trên; - …; - Lưu: ...
 
 (Ký, ghi rõ họ tên; chức vụ và đóng dấu)
 
-Họ và tên Ghi chú: (1) Chủ dự án đầu tư; (2) Tên cơ quan cấp giấy phép môi trường, người có thẩm quyền cấp giấy phép môi trường; (3) Tên đầy đủ, chính xác của dự án/cơ sở hoặc của hạng mục/phân kỳ đầu tư.
+Họ và tên Ghi chú: (1) Chủ dự án đầu tư; (2) Tên cơ quan cấp giấy phép môi trường, người có thẩm quyền cấp giấy phép môi trường; (3) Tên đầy đủ, chính xác của dự án/cơ sở hoặc của hạng mục/phân kỳ đầu tư.
 
 %% trang 343 %%
 Mẫu số 43. Văn bản thông báo kế hoạch vận hành thử nghiệm các công trình xử lý chất thải của dự án đầu tư
@@ -9477,7 +9482,7 @@ QUYỀN HẠN, CHỨC VỤ CỦA NGƯỜI KÝ
 133 Cụm từ “UBND huyện/quận/thị xã/TP trực thuộc tỉnh (trường hợp UBND tỉnh hoặc Sở TN&MT cấp phép)” được thay thế bằng cụm từ “UBND phường/xã/đặc khu (trường hợp Chủ tịch UBND tỉnh hoặc Sở NN&MT cấp phép)” theo quy định tại điểm d khoản 8 Điều 26 kèm theo Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025, có hiệu lực kể từ ngày 29 tháng 01 năm 2026.
 
 %% trang 344 %%
-Ghi chú: (1) Chủ dự án đầu tư, cơ sở; (2) Cơ quan cấp giấy phép môi trường; (3) Dự án đầu tư, cơ sở hoặc của hạng mục/phân kỳ đầu tư của dự án đầu tư.
+Ghi chú: (1) Chủ dự án đầu tư, cơ sở; (2) Cơ quan cấp giấy phép môi trường; (3) Dự án đầu tư, cơ sở hoặc của hạng mục/phân kỳ đầu tư của dự án đầu tư.
 
 %% trang 345 %%
 Mẫu số 44. Quyết định cử cán bộ, công chức kiểm tra thực tế công trình xử lý chất thải của dự án đầu tư, cơ sở trong quá trình vận hành thử nghiệm đối với các trường hợp không thuộc quy định tại khoản 4 Điều 46 Luật Bảo vệ môi trường
@@ -9832,7 +9837,7 @@ c) Cấp 3 (tương ứng mã đầy đủ 3 cặp chữ số): Tên gọi của
 %% trang 356 %%
 **1.4** Mã Basel (Y): Là cột thể hiện mã đối chiếu Y theo Phụ lục I của Công ước Basel khi thực hiện xuất khẩu CTNH. Đối với những loại chất thải trong Danh mục mà có một số phương án mã đối chiếu Y hoặc không có mã đối chiếu mặc định nào thì cần căn cứ vào từng trường hợp cụ thể (ví dụ theo nguồn phát thải, thành phần và tính chất nguy hại của chất thải) và nội dung Phụ lục nói trên của Công ước Basel để lựa chọn mã phù hợp. ^qc-1-4-r2
 
-**1.5** Tính chất nguy hại chính: Là cột thể hiện các tính chất nguy hại chính mà một chất thải là chất thải nguy hại trong mọi trường hợp hoặc là chất thải công nghiệp phải kiểm soát. Tuỳ vào từng trường hợp, một chất thải có thể có một, một số hoặc tất cả các tính chất được ghi tại cột này. Các tính chất nguy hại được trình bày chi tiết tại bảng sau: ^qc-1-5
+**1.5** Tính chất nguy hại chính: Là cột thể hiện các tính chất nguy hại chính mà một chất thải là chất thải nguy hại trong mọi trường hợp hoặc là chất thải công nghiệp phải kiểm soát. Tuỳ vào từng trường hợp, một chất thải có thể có một, một số hoặc tất cả các tính chất được ghi tại cột này. Các tính chất nguy hại được trình bày chi tiết tại bảng sau: ^qc-1-5
 
 Tính Ký chất hiệu nguy hại
 
@@ -10028,7 +10033,7 @@ gây nhiễm trùng hoặc bệnh tật cho người và
 
 2\. Hướng dẫn quy trình tra cứu, sử dụng Danh mục:
 
-### 2.1 Tra cứu một chất thải bất kỳ căn cứ vào mã chất thải: Nếu
+### 2.1 Tra cứu một chất thải bất kỳ căn cứ vào mã chất thải: Nếu
 
 đã biết mã chất thải, căn cứ vào cột “Mã chất thải” trong Danh mục chi tiết tại Mục C Phụ lục này để tìm ra loại tương ứng.
 
@@ -10070,7 +10075,7 @@ d) Cần phân biệt hỗn hợp chất thải với chất thải có thành p
 
 ### 3.2 Các phương tiện, thiết bị thải (ví dụ phương tiện giao thông, thiết bị
 
-điện, điện tử...): Nếu có bất kỳ một bộ phận hoặc vật liệu cấu thành là CTNH thì phải coi toàn bộ phương tiện hoặc thiết bị đó là CTNH, trừ khi bộ phận hoặc vật liệu này được tách riêng ra.
+điện, điện tử...): Nếu có bất kỳ một bộ phận hoặc vật liệu cấu thành là CTNH thì phải coi toàn bộ phương tiện hoặc thiết bị đó là CTNH, trừ khi bộ phận hoặc vật liệu này được tách riêng ra.
 
 ### 3.3 Thiết bị
 
@@ -10324,7 +10329,7 @@ Tên chất thải (2)
 
 01 04 12 Chất thải phát sinh từ thiết bị làm mát Wastes from cooling columns
 
-01 04 13 Chất thải có thành phần lưu huỳnh từ hoạt động khử lưu huỳnh trong dầu mỏ Sulphur-containing wastes from petroleum desulphurisation
+01 04 13 Chất thải có thành phần lưu huỳnh từ hoạt động khử lưu huỳnh trong dầu mỏ Sulphur-containing wastes from petroleum desulphurisation
 
 01 04 14 Nhựa đường thải (Bitumen) Bitumen
 
@@ -10423,7 +10428,7 @@ TT
 %% trang 365 %%
 Mã CHẤT THẢI (1) 01 05 01 01 05 02 01 06 01 06 01 01 06 02 01 06 03 01 07 01 07 01 01 07 02 01 07 03 01 07 04 01 07 05 01 07 06
 
-Tên chất thải (2) Wastes from the pyrolytic treatment of coal Các loại hắc ín thải Tars Chất thải phát sinh từ thiết bị làm mát Waste from cooling columns Chất thải từ quá trình tinh chế và vận chuyển khí tự nhiên Wastes from natural gas purification and transportation Chất thải có thuỷ ngân Wastes containing mercury Chất thải có chứa lưu huỳnh Wastes containing sulphur Chất thải khác với các loại trên Wastes not otherwise specified Chất thải từ quá trình chế biến khoáng sản phi kim bằng phương pháp hoá-lý Wastes from physical and chemical processing of non-metalliferous minerals Chất thải có các thành phần nguy hại từ quá trình chế biến khoáng sản phi kim bằng phương pháp hoá-lý Wastes containing hazardous substances from physical and chemical processing of non-metalliferous minerals Sỏi, đá vỡ khác với các loại trên Waste gravel and crushed rocks other than those mentioned above Đất sét, cát thải Waste sand and clays Chất thải từ quá trình rửa, làm sạch khoáng sản khác với các loại trên Tailings and other wastes from washing and cleaning of minerals other than those mentioned above Mảnh vụn từ quá trình cắt, xẻ đá khác với các loại trên Wastes from stone cutting and sawing other than those mentioned above Chất thải dạng bột, bụi khác với các loại trên Dusty and powdery wastes other than those mentioned above
+Tên chất thải (2) Wastes from the pyrolytic treatment of coal Các loại hắc ín thải Tars Chất thải phát sinh từ thiết bị làm mát Waste from cooling columns Chất thải từ quá trình tinh chế và vận chuyển khí tự nhiên Wastes from natural gas purification and transportation Chất thải có thuỷ ngân Wastes containing mercury Chất thải có chứa lưu huỳnh Wastes containing sulphur Chất thải khác với các loại trên Wastes not otherwise specified Chất thải từ quá trình chế biến khoáng sản phi kim bằng phương pháp hoá-lý Wastes from physical and chemical processing of non-metalliferous minerals Chất thải có các thành phần nguy hại từ quá trình chế biến khoáng sản phi kim bằng phương pháp hoá-lý Wastes containing hazardous substances from physical and chemical processing of non-metalliferous minerals Sỏi, đá vỡ khác với các loại trên Waste gravel and crushed rocks other than those mentioned above Đất sét, cát thải Waste sand and clays Chất thải từ quá trình rửa, làm sạch khoáng sản khác với các loại trên Tailings and other wastes from washing and cleaning of minerals other than those mentioned above Mảnh vụn từ quá trình cắt, xẻ đá khác với các loại trên Wastes from stone cutting and sawing other than those mentioned above Chất thải dạng bột, bụi khác với các loại trên Dusty and powdery wastes other than those mentioned above
 
 Mã EC (3) 05 06 01 05 06 03 05 06 04 05 07 05 07 01 05 07 02 05 07 99 01 04 01 04 07 01 04 08 01 04 09 01 04 12 01 04 13 01 04 10
 
@@ -11193,7 +11198,7 @@ Mã EC
 
 04 01 07
 
-Chất thải (dạng rắn, bùn) có chứa lưu huỳnh từ quá trình khử lưu huỳnh trong khí thải
+Chất thải (dạng rắn, bùn) có chứa lưu huỳnh từ quá trình khử lưu huỳnh trong khí thải
 
 bằng phản ứng với canxi
 
@@ -13203,7 +13208,7 @@ Ký hiệu phân loại
 %% trang 405 %%
 Mã CHẤT THẢI (1) 12 04 01 12 04 02 12 04 03 12 05 12 05 01 12 05 02 12 05 03 12 05 04 12 05 05 12 05 06 12 05 07 12 06 12 06 01 12 06 02 12 06 03
 
-Tên chất thải (2) Tro bay và các loại chất thải từ quá trình xử lý khí thải Fly ash and other flue-gas treatment wastes Chất thải rắn chưa được thuỷ tinh hoá Non-vitrified solid phase Chất thải rắn đã được thuỷ tinh hoá Vitrified waste Chất thải phát sinh từ quá trình xử lý sinh học chất thải Residuals of waste biological treatment processes Nước rỉ rác có các thành phần nguy hại Landfill leachate containing hazardous substances Bùn từ quá trình xử lý nước rỉ rác khác với các loại trên Sludge from landfill leachate other than those mentioned above Mảnh vụn thải không phân hủy sinh học trong chất thải rắn sinh hoạt và chất thải có tính chất tương tự Non-composted fraction of municipal and similar wastes Mảnh vụn thải không phân hủy sinh học trong chất thải từ động vật và thực vật Non-composted fraction of animal and vegetable waste Compost thải không đáp ứng yêu cầu kỹ thuật Off-specification compost Bùn thải từ quá trình xử lý kỵ khí chất thải rắn sinh hoạt đô thị Digestate from anaerobic treatment of municipal waste Bùn thải từ quá trình xử lý kỵ khí chất thải động vật và thực vật Digestate from anaerobic treatment of animal and vegetable waste Chất thải từ công trình xử lý nước thải chưa nêu tại các mã khác Wastes from waste water treatment plants not otherwise specified Nhựa trao đổi ion đã bão hoà hay đã qua sử dụng Saturated or spent ion exchange resins Dung dịch và bùn thải từ quá trình tái sinh cột trao đổi ion Solutions and sludges from regeneration of ion exchangers Chất thải của hệ thống màng có kim loại nặng
+Tên chất thải (2) Tro bay và các loại chất thải từ quá trình xử lý khí thải Fly ash and other flue-gas treatment wastes Chất thải rắn chưa được thuỷ tinh hoá Non-vitrified solid phase Chất thải rắn đã được thuỷ tinh hoá Vitrified waste Chất thải phát sinh từ quá trình xử lý sinh học chất thải Residuals of waste biological treatment processes Nước rỉ rác có các thành phần nguy hại Landfill leachate containing hazardous substances Bùn từ quá trình xử lý nước rỉ rác khác với các loại trên Sludge from landfill leachate other than those mentioned above Mảnh vụn thải không phân hủy sinh học trong chất thải rắn sinh hoạt và chất thải có tính chất tương tự Non-composted fraction of municipal and similar wastes Mảnh vụn thải không phân hủy sinh học trong chất thải từ động vật và thực vật Non-composted fraction of animal and vegetable waste Compost thải không đáp ứng yêu cầu kỹ thuật Off-specification compost Bùn thải từ quá trình xử lý kỵ khí chất thải rắn sinh hoạt đô thị Digestate from anaerobic treatment of municipal waste Bùn thải từ quá trình xử lý kỵ khí chất thải động vật và thực vật Digestate from anaerobic treatment of animal and vegetable waste Chất thải từ công trình xử lý nước thải chưa nêu tại các mã khác Wastes from waste water treatment plants not otherwise specified Nhựa trao đổi ion đã bão hoà hay đã qua sử dụng Saturated or spent ion exchange resins Dung dịch và bùn thải từ quá trình tái sinh cột trao đổi ion Solutions and sludges from regeneration of ion exchangers Chất thải của hệ thống màng có kim loại nặng
 
 Mã EC (3) 19 04 02 19 04 03 19 04 01 19 07 02 19 07 03 19 05 01 19 05 02 19 05 03 19 06 04 19 06 06 19 08 19 08 06 19 08 07 19 08 08
 
@@ -13912,7 +13917,7 @@ Tên chất thải (2)
 
 KHÁC MUNICIPAL WASTES (HOUSEHOLD WASTE AND SIMILAR COMMERCIAL, INDUSTRIAL AND INSTITUTIONAL WASTES) INCLUDING SEPARATELY COLLECTED FRACTIONS
 
-Các thành phần chất thải đã được thu gom, phân loại (trừ các loại nêu phân nhóm mã 18 01) Separately collected fractions Dung môi thải Solvents Axit thải Acids Kiềm thải Alkalines Chất quang hoá thải Photochemicals Thuốc diệt trừ các loài gây hại thải Pesticides Bóng đèn huỳnh quang và các loại thuỷ tinh hoạt tính thải Fluorescent tubes and other mercury-containing waste Các thiết bị thải bỏ có CFC Discarded equipment containing chlorofluorocarbons Các loại dầu mỡ thải Oil and fat other than those mentioned above Sơn, mực, chất kết dính và nhựa thải có các thành phần nguy hại Paint, inks, adhesives and resins containing hazardous substances Chất tẩy rửa thải có các thành phần nguy hại Detergents containing hazardous substances Các loại dược phẩm gây độc tế bào (cytotoxic và cytostatic) thải Cytotoxic and cytostatic medicines Pin, ắc quy thải
+Các thành phần chất thải đã được thu gom, phân loại (trừ các loại nêu phân nhóm mã 18 01) Separately collected fractions Dung môi thải Solvents Axit thải Acids Kiềm thải Alkalines Chất quang hoá thải Photochemicals Thuốc diệt trừ các loài gây hại thải Pesticides Bóng đèn huỳnh quang và các loại thuỷ tinh hoạt tính thải Fluorescent tubes and other mercury-containing waste Các thiết bị thải bỏ có CFC Discarded equipment containing chlorofluorocarbons Các loại dầu mỡ thải Oil and fat other than those mentioned above Sơn, mực, chất kết dính và nhựa thải có các thành phần nguy hại Paint, inks, adhesives and resins containing hazardous substances Chất tẩy rửa thải có các thành phần nguy hại Detergents containing hazardous substances Các loại dược phẩm gây độc tế bào (cytotoxic và cytostatic) thải Cytotoxic and cytostatic medicines Pin, ắc quy thải
 
 Mã EC (3)
 
@@ -14890,7 +14895,7 @@ g) Mục 7.2: Khi tiếp nhận CTNH từ chủ cơ sở thực hiện dịch v�
 
 h) Mục 8: Người có thẩm quyền thay mặt cho chủ cơ sở thực hiện dịch vụ xử lý chất thải nguy hại thực hiện việc xử lý ký, đóng dấu vào tất cả các liên nhận được sau khi hoàn thành việc xử lý an toàn CTNH. Chủ cơ sở thực hiện dịch vụ xử lý chất thải nguy hại gửi trả liên 4 cho chủ nguồn thải trong thời hạn 10 ngày làm việc kể từ ngày hoàn thành xử lý.
 
-Lưu ý: Có thể xoá hoặc sửa đổi một số thông tin cho phù hợp khi lập chứng từ CTNH tuỳ theo thực tế.
+Lưu ý: Có thể xoá hoặc sửa đổi một số thông tin cho phù hợp khi lập chứng từ CTNH tuỳ theo thực tế.
 
 %% trang 437 %%
 B. Mẫu Chứng từ chất thải nguy hại
@@ -15123,17 +15128,17 @@ KẾ HOẠCH QUẢN LÝ MÔI TRƯỜNG của cơ sở (2)
 
 ### 2.2 An toàn lao
 
-động, vệ sinh lao động a) Bảng tổng hợp danh mục trang bị bảo hộ cá nhân (kèm theo số lượng, mục đích sử dụng). b) Biện pháp bảo vệ sức khỏe, bảo đảm an toàn cho người lao động theo quy định của pháp luật về lao động. c) Kế hoạch khám sức khỏe định kỳ hằng năm theo quy định của pháp luật về lao động.
+động, vệ sinh lao động a) Bảng tổng hợp danh mục trang bị bảo hộ cá nhân (kèm theo số lượng, mục đích sử dụng). b) Biện pháp bảo vệ sức khỏe, bảo đảm an toàn cho người lao động theo quy định của pháp luật về lao động. c) Kế hoạch khám sức khỏe định kỳ hằng năm theo quy định của pháp luật về lao động.
 
 **2.3** Phòng ngừa, ứng phó sự cố môi trường a) Bảng tổng hợp danh mục và số lượng công trình, thiết bị, dụng cụ (kèm theo số lượng, mục đích sử dụng) phục vụ cho công tác phòng ngừa, ứng phó sự cố chất thải (sự cố môi trường do rò rỉ, tràn đổ, phát tán chất thải). b) Sơ đồ tóm tắt, dạng rút gọn (hoặc dạng sơ đồ) quy trình ứng phó sự cố chất thải trước mỗi hệ thống, công trình, thiết bị xử lý chất thải. c) Việc xây dựng, ban hành và công khai kế hoạch ứng phó sự cố chất thải. Nội dung ứng phó sự cố chất thải cấp cơ sở được thực hiện theo quy định; kế hoạch tổ chức diễn tập ứng phó sự cố môi trường theo quy định. ^qc-2-3-r4
 
-### 2.4 Đào tạo, tập huấn định kỳ hằng năm a) Định kỳ đào tạo. b)
+### 2.4 Đào tạo, tập huấn định kỳ hằng năm a) Định kỳ đào tạo. b)
 
 Nội dung đào tạo. c) Đối tượng đào tạo.
 
 ### 2.5 Chương trình giám sát môi trường a) Thời gian, thông số, tần suất quan trắc nước thải, khí thải
 
-định kỳ theo quy định của pháp luật. b) Thông số quan trắc nước thải, khí thải tự động, liên tục và việc kết nối, truyền số liệu, kiểm định, hiệu chuẩn và kiểm soát chất lượng của hệ thống quan trắc nước thải, khí thải tự động, liên tục theo quy định của pháp luật. c) Thời gian, thông số, tần suất phân định chất thải công nghiệp phải kiểm soát (nếu có) theo quy định. d) Giám sát môi trường khác theo quy định của pháp luật. đ) Kinh phí thực hiện quan trắc môi trường hằng năm. e) Kế hoạch tự kiểm toán môi trường (nếu có).
+định kỳ theo quy định của pháp luật. b) Thông số quan trắc nước thải, khí thải tự động, liên tục và việc kết nối, truyền số liệu, kiểm định, hiệu chuẩn và kiểm soát chất lượng của hệ thống quan trắc nước thải, khí thải tự động, liên tục theo quy định của pháp luật. c) Thời gian, thông số, tần suất phân định chất thải công nghiệp phải kiểm soát (nếu có) theo quy định. d) Giám sát môi trường khác theo quy định của pháp luật. đ) Kinh phí thực hiện quan trắc môi trường hằng năm. e) Kế hoạch tự kiểm toán môi trường (nếu có).
 
 %% trang 444 %%
 **2.6** Đánh giá hiệu quả xử lý chất thải nguy hại a) Thông số, chỉ tiêu trong hồ sơ thiết kế (nếu có) và quy chuẩn kỹ thuật môi trường để đánh giá sự phù hợp và hiệu quả xử lý chất thải nguy hại của hệ thống, công trình, thiết bị xử lý chất thải (bao gồm cả nước thải, khí thải). b) Thông số, chỉ tiêu sử dụng để đánh giá sự phù hợp của sản phẩm thu hồi, sản phẩm tái chế so với quy chuẩn, tiêu chuẩn kỹ thuật theo quy định của pháp luật. c) Thông số, chỉ tiêu sử dụng để đánh giá thành phần nguy hại của chất thải sau xử lý (trong trường hợp phải đánh giá theo quy định) so với quy chuẩn kỹ thuật môi trường về ngưỡng chất thải nguy hại. ^qc-2-6
@@ -18078,7 +18083,7 @@ V/v thông báo về việc
 
 trắc nước thải, khí thải
 
-định kỳ
+định kỳ
 
 Kính gửi: (3)
 
@@ -18106,13 +18111,13 @@ Chúng tôi gửi đến (3) hồ sơ gồm:
 
 - Một (01) bản sao Giấy phép môi trường số … ngày … do (3) cấp.
 
-- Một (01) bản sao kết quả quan trắc nước thải, khí thải tự động, liên tục các thông số quan trắc chính đạt quy chuẩn kỹ thuật môi trường trong 03 năm liên tiếp (kèm theo kết quả kiểm định, hiệu chuẩn, đánh giá kiểm soát chất lượng hệ thống quan trắc tự động, liên tục (đánh giá RA) định kỳ theo quy định);
+- Một (01) bản sao kết quả quan trắc nước thải, khí thải tự động, liên tục các thông số quan trắc chính đạt quy chuẩn kỹ thuật môi trường trong 03 năm liên tiếp (kèm theo kết quả kiểm định, hiệu chuẩn, đánh giá kiểm soát chất lượng hệ thống quan trắc tự động, liên tục (đánh giá RA) định kỳ theo quy định);
 
 - Một (01) bản sao kết quả kiểm tra, thanh tra của cơ quan nhà nước có thẩm quyền gần nhất kèm theo kết quả mẫu nước thải, khí thải đạt quy chuẩn kỹ thuật môi trường.
 
 Chúng tôi cam kết bảo đảm về độ trung thực, chính xác của các thông tin, số liệu được nêu trong các tài liệu nêu trên. Nếu có gì sai trái, chúng tôi hoàn toàn chịu trách nhiệm trước pháp luật của Việt Nam.
 
-Chúng tôi thông báo với (3) về việc được miễn thực hiện quan trắc nước thải, khí thải định kỳ của dự án đầu tư, cơ sở (2) theo quy định tại Điều 97 (đối với nước thải) và Điều 98 (đối với khí thải) Nghị định số 08/2022/NĐ-CP ngày 10 tháng 01 năm 2022 của Chính phủ quy định chi tiết một số điều của Luật Bảo vệ môi trường./.
+Chúng tôi thông báo với (3) về việc được miễn thực hiện quan trắc nước thải, khí thải định kỳ của dự án đầu tư, cơ sở (2) theo quy định tại Điều 97 (đối với nước thải) và Điều 98 (đối với khí thải) Nghị định số 08/2022/NĐ-CP ngày 10 tháng 01 năm 2022 của Chính phủ quy định chi tiết một số điều của Luật Bảo vệ môi trường./.
 
 %% trang 511 %%
 Nơi nhận: - Như trên; - ……… - Lưu:
@@ -18140,7 +18145,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
 
-Số: … V/v thông báo kết quả quan trắc (định kỳ hoặc tự động, liên tục) của dự án, cơ sở vượt quy chuẩn kỹ thuật môi trường và yêu cầu khắc phục theo quy định
+Số: … V/v thông báo kết quả quan trắc (định kỳ hoặc tự động, liên tục) của dự án, cơ sở vượt quy chuẩn kỹ thuật môi trường và yêu cầu khắc phục theo quy định
 
 (Địa danh), ngày … tháng … năm … Kính gửi: (2)
 
@@ -18150,7 +18155,7 @@ Căn cứ Giấy phép môi trường số … ngày … tháng … năm … do 
 
 Căn cứ kết quả quan trắc nước thải, khí thải (định kỳ hoặc tự động, liên tục) của dự án, cơ sở (2) nộp về (1) ngày … tháng … năm ….
 
-(1) thông báo với (2) về việc kết quả quan trắc nước thải, khí thải (định kỳ hoặc tự động, liên tục) của dự án, cơ sở (2) vượt quy chuẩn kỹ thuật môi trường đối với các thông số … (1) yêu cầu (2) có biện pháp khắc phục ngay theo quy định và báo cáo kết quả thực hiện.
+(1) thông báo với (2) về việc kết quả quan trắc nước thải, khí thải (định kỳ hoặc tự động, liên tục) của dự án, cơ sở (2) vượt quy chuẩn kỹ thuật môi trường đối với các thông số … (1) yêu cầu (2) có biện pháp khắc phục ngay theo quy định và báo cáo kết quả thực hiện.
 
 Sau ngày … (ban hành thông báo này), nếu kết quả quan trắc vẫn tiếp tục vượt quy chuẩn kỹ thuật môi trường, (1) tổ chức làm việc với (2) và lập biên bản vi phạm hành chính trong lĩnh vực bảo vệ môi trường để xem xét, xử lý theo quy định của pháp luật.
 
@@ -18495,9 +18500,9 @@ NT.2.5.2
 
 5\. Phương thức xả nước thải
 
-6\. Chế độ xả nước thải 7. Giám sát chất lượng nước thải a) Chất ô nhiễm b) Đơn vị đo c) Giá trị giới hạn cho phép d) Tần suất quan trắc định kỳ đ) Quan trắc tự động, liên tục e) QCKTMT áp dụng
+6\. Chế độ xả nước thải 7. Giám sát chất lượng nước thải a) Chất ô nhiễm b) Đơn vị đo c) Giá trị giới hạn cho phép d) Tần suất quan trắc định kỳ đ) Quan trắc tự động, liên tục e) QCKTMT áp dụng
 
-Tên vị trí xả thải; vị trí hành chính (thôn, ấp/tổ, khu phố; xã/phường/đặc khu169; tỉnh/thành phố170); tọa độ vị trí điểm xả (theo hệ toạ độ VN2000) Lưu lượng xả nước thải lớn nhất theo từng nguồn phát sinh Mô Tả hệ thống dẫn nước thải sau xử lý đến vị trí xả vào nguồn nước tiếp nhận; phương thức xả tại vị trí xả nước thải vào nguồn nước là bơm, tự chảy, xả ngầm, xả mặt, xả ven bờ, xả giữa dòng,… Xả nước thải là liên tục (24 giờ) hay gián đoạn; chu kỳ xả, thời gian xả trong một chu kỳ; xả theo mùa vụ sản xuất hay theo các thời điểm trong ngày Các thông số của nước thải. Tham chiếu Danh mục Thông số quan trắc, Mẫu số 02 Phụ lục V Đơn vị đo của từng thông số. Tham chiếu Danh mục Đơn vị đo, Mẫu số 02 Phụ lục V Giá trị giới hạn cho phép của từng chất ô nhiễm theo Quy chuẩn kỹ thuật môi trường (QCKTMT) Tần suất quan trắc định kỳ được yêu cầu đối với từng thông số Có/không yêu cầu quan trắc tự động, liên tục đối với từng thông số Danh mục QCKTMT, Mẫu số 02 Phụ lục V
+Tên vị trí xả thải; vị trí hành chính (thôn, ấp/tổ, khu phố; xã/phường/đặc khu169; tỉnh/thành phố170); tọa độ vị trí điểm xả (theo hệ toạ độ VN2000) Lưu lượng xả nước thải lớn nhất theo từng nguồn phát sinh Mô Tả hệ thống dẫn nước thải sau xử lý đến vị trí xả vào nguồn nước tiếp nhận; phương thức xả tại vị trí xả nước thải vào nguồn nước là bơm, tự chảy, xả ngầm, xả mặt, xả ven bờ, xả giữa dòng,… Xả nước thải là liên tục (24 giờ) hay gián đoạn; chu kỳ xả, thời gian xả trong một chu kỳ; xả theo mùa vụ sản xuất hay theo các thời điểm trong ngày Các thông số của nước thải. Tham chiếu Danh mục Thông số quan trắc, Mẫu số 02 Phụ lục V Đơn vị đo của từng thông số. Tham chiếu Danh mục Đơn vị đo, Mẫu số 02 Phụ lục V Giá trị giới hạn cho phép của từng chất ô nhiễm theo Quy chuẩn kỹ thuật môi trường (QCKTMT) Tần suất quan trắc định kỳ được yêu cầu đối với từng thông số Có/không yêu cầu quan trắc tự động, liên tục đối với từng thông số Danh mục QCKTMT, Mẫu số 02 Phụ lục V
 
 Cấp phép đối với khí thải
 
@@ -18520,9 +18525,9 @@ NT.2.5.3
 
 5\. Giám sát chất lượng khí thải a) Chất ô nhiễm
 
-b) Đơn vị đo c) Giá trị giới hạn cho phép d) Tần suất quan trắc định kỳ đ) Quan trắc tự động, liên tục e) QCKTMT áp dụng
+b) Đơn vị đo c) Giá trị giới hạn cho phép d) Tần suất quan trắc định kỳ đ) Quan trắc tự động, liên tục e) QCKTMT áp dụng
 
-Lưu lượng xả khí thải lớn nhất theo từng nguồn phát sinh Xả khí thải là liên tục (24 giờ) hay gián đoạn; chu kỳ xả, thời gian xả trong một chu kỳ; xả theo mùa vụ sản xuất hay theo các thời điểm trong ngày Các thông số của khí thải. Tham chiếu Danh mục Thông số quan trắc, Mẫu số 02 Phụ lục V Đơn vị đo của từng thông số. Tham chiếu Danh mục Đơn vị đo, Mẫu số 02 Phụ lục V Giá trị giới hạn cho phép của từng chất ô nhiễm theo QCKTMT Tần suất quan trắc định kỳ được yêu cầu đối với từng thông số Có/không yêu cầu quan trắc tự động, liên tục đối với từng thông số Danh mục QCKTMT, Mẫu số 02 Phụ lục V
+Lưu lượng xả khí thải lớn nhất theo từng nguồn phát sinh Xả khí thải là liên tục (24 giờ) hay gián đoạn; chu kỳ xả, thời gian xả trong một chu kỳ; xả theo mùa vụ sản xuất hay theo các thời điểm trong ngày Các thông số của khí thải. Tham chiếu Danh mục Thông số quan trắc, Mẫu số 02 Phụ lục V Đơn vị đo của từng thông số. Tham chiếu Danh mục Đơn vị đo, Mẫu số 02 Phụ lục V Giá trị giới hạn cho phép của từng chất ô nhiễm theo QCKTMT Tần suất quan trắc định kỳ được yêu cầu đối với từng thông số Có/không yêu cầu quan trắc tự động, liên tục đối với từng thông số Danh mục QCKTMT, Mẫu số 02 Phụ lục V
 
 Cấp phép đối với tiếng ồn, độ rung
 
@@ -19016,7 +19021,7 @@ Liệt kê lần lượt nếu có nhiều hơn 1 lần thanh tra, kiểm tra Qu
 
 2\. Thời điểm thanh tra, kiểm tra 3. Chế độ thanh tra
 
-Số quyết định thành lập đoàn thanh tra, ngày tháng ban hành và cơ quan ban hành Thời điểm thanh tra, kiểm tra Chế độ thanh tra (định kỳ, đột xuất)
+Số quyết định thành lập đoàn thanh tra, ngày tháng ban hành và cơ quan ban hành Thời điểm thanh tra, kiểm tra Chế độ thanh tra (định kỳ, đột xuất)
 
 4\. Địa bàn thanh tra
 
@@ -19141,15 +19146,15 @@ Chi tiết tại mã thông tin MT.2.2 và MT.2.3 Thời gian quan trắc (ngày
 %% trang 536 %%
 MT.1.1.3
 
-a) Kết quả quan trắc theo đợt (đối với quan trắc định kỳ)
+a) Kết quả quan trắc theo đợt (đối với quan trắc định kỳ)
 
-b) Kết quả quan trắc trung bình năm (đối với quan trắc định kỳ) c) Kết quả quan trắc trung bình 1 giờ (đối với quan trắc tự động) d) Kết quả quan trắc trung bình 24 giờ (đối với quan trắc tự động) đ) Kết quả quan trắc trung bình năm (đối với quan trắc tự động)
+b) Kết quả quan trắc trung bình năm (đối với quan trắc định kỳ) c) Kết quả quan trắc trung bình 1 giờ (đối với quan trắc tự động) d) Kết quả quan trắc trung bình 24 giờ (đối với quan trắc tự động) đ) Kết quả quan trắc trung bình năm (đối với quan trắc tự động)
 
 7\. Chỉ số chất lượng nước WQI (đợt, năm)
 
 8\. QCKTMT đối chiếu
 
-Kết quả quan trắc theo đợt (đối với quan trắc định kỳ) Kết quả quan trắc trung bình năm (đối với quan trắc định kỳ) Kết quả quan trắc trung bình 1 giờ (đối với quan trắc tự động) Kết quả quan trắc trung bình 24 giờ (đối với quan trắc tự động) Kết quả quan trắc trung bình năm (đối với quan trắc tự động) Chỉ số chất lượng nước WQI (đợt, năm) Danh mục QCKTMT, Mẫu số 02 Phụ lục V
+Kết quả quan trắc theo đợt (đối với quan trắc định kỳ) Kết quả quan trắc trung bình năm (đối với quan trắc định kỳ) Kết quả quan trắc trung bình 1 giờ (đối với quan trắc tự động) Kết quả quan trắc trung bình 24 giờ (đối với quan trắc tự động) Kết quả quan trắc trung bình năm (đối với quan trắc tự động) Chỉ số chất lượng nước WQI (đợt, năm) Danh mục QCKTMT, Mẫu số 02 Phụ lục V
 
 Chất lượng trầm tích
 
@@ -19206,11 +19211,11 @@ MT.1.2
 
 5\. Đơn vị đo
 
-6\. Kết quả quan trắc theo từng thông số quan trắc a) Kết quả quan trắc theo đợt (đối với quan trắc định kỳ) b) Kết quả quan trắc trung bình năm (đối với quan trắc định kỳ) c) Kết quả quan trắc trung bình 1 giờ (đối với quan trắc tự động) d) Kết quả quan trắc trung bình 24 giờ (đối với quan trắc tự động) đ) Kết quả quan trắc trung bình năm (đối với quan trắc tự động)
+6\. Kết quả quan trắc theo từng thông số quan trắc a) Kết quả quan trắc theo đợt (đối với quan trắc định kỳ) b) Kết quả quan trắc trung bình năm (đối với quan trắc định kỳ) c) Kết quả quan trắc trung bình 1 giờ (đối với quan trắc tự động) d) Kết quả quan trắc trung bình 24 giờ (đối với quan trắc tự động) đ) Kết quả quan trắc trung bình năm (đối với quan trắc tự động)
 
 7\. QCKTMT đối chiếu
 
-Chi tiết tại mã thông tin MT.2.2 và MT.2.3 Thời gian quan trắc (ngày, tháng, năm) Danh mục Thông số quan trắc, Mẫu số 02 Phụ lục V Danh mục Đơn vị đo, Mẫu số 02 Phụ lục V Kết quả quan trắc theo từng thông số tại mỗi vị trí quan trắc Kết quả quan trắc theo đợt (đối với quan trắc định kỳ) Kết quả quan trắc trung bình năm (đối với quan trắc định kỳ) Kết quả quan trắc trung bình 1 giờ (đối với quan trắc tự động) Kết quả quan trắc trung bình 24 giờ (đối với quan trắc tự động) Kết quả quan trắc trung bình năm (đối với quan trắc tự động) Danh mục QCKTMT, Mẫu số 02 Phụ lục V
+Chi tiết tại mã thông tin MT.2.2 và MT.2.3 Thời gian quan trắc (ngày, tháng, năm) Danh mục Thông số quan trắc, Mẫu số 02 Phụ lục V Danh mục Đơn vị đo, Mẫu số 02 Phụ lục V Kết quả quan trắc theo từng thông số tại mỗi vị trí quan trắc Kết quả quan trắc theo đợt (đối với quan trắc định kỳ) Kết quả quan trắc trung bình năm (đối với quan trắc định kỳ) Kết quả quan trắc trung bình 1 giờ (đối với quan trắc tự động) Kết quả quan trắc trung bình 24 giờ (đối với quan trắc tự động) Kết quả quan trắc trung bình năm (đối với quan trắc tự động) Danh mục QCKTMT, Mẫu số 02 Phụ lục V
 
 Môi trường không khí, tiếng ồn
 
@@ -19233,11 +19238,11 @@ MT.1.3
 
 5\. Đơn vị đo
 
-6\. Kết quả quan trắc theo từng thông số quan trắc a) Kết quả quan trắc theo đợt (đối với quan trắc định kỳ) b) Kết quả quan trắc trung bình năm (đối với quan trắc định kỳ) c) Kết quả trung bình 01 giờ (đối với quan trắc tự động) d) Kết quả trung bình 24 giờ (đối với quan trắc tự động) đ) Kết quả trung bình năm (đối với quan trắc tự động) 7. Chỉ số chất lượng không khí AQI (trung bình 1 giờ, trung bình 24 giờ)
+6\. Kết quả quan trắc theo từng thông số quan trắc a) Kết quả quan trắc theo đợt (đối với quan trắc định kỳ) b) Kết quả quan trắc trung bình năm (đối với quan trắc định kỳ) c) Kết quả trung bình 01 giờ (đối với quan trắc tự động) d) Kết quả trung bình 24 giờ (đối với quan trắc tự động) đ) Kết quả trung bình năm (đối với quan trắc tự động) 7. Chỉ số chất lượng không khí AQI (trung bình 1 giờ, trung bình 24 giờ)
 
 8\. QCKTMT đối chiếu
 
-Thời gian quan trắc (ngày, tháng, năm) Danh mục Thông số quan trắc, Mẫu số 02 Phụ lục V Danh mục Đơn vị đo, Mẫu số 02 Phụ lục V Kết quả quan trắc theo từng thông số tại mỗi vị trí quan trắc Kết quả quan trắc theo đợt (đối với quan trắc định kỳ) Kết quả quan trắc trung bình năm (đối với quan trắc định kỳ) Kết quả trung bình 01 giờ (đối với quan trắc tự động) Kết quả trung bình 24 giờ (đối với quan trắc tự động) Kết quả trung bình năm (đối với quan trắc tự động) Chỉ số chất lượng không khí AQI (trung bình 1 giờ, trung bình 24 giờ) Danh mục QCKTMT, Mẫu số 02 Phụ lục V
+Thời gian quan trắc (ngày, tháng, năm) Danh mục Thông số quan trắc, Mẫu số 02 Phụ lục V Danh mục Đơn vị đo, Mẫu số 02 Phụ lục V Kết quả quan trắc theo từng thông số tại mỗi vị trí quan trắc Kết quả quan trắc theo đợt (đối với quan trắc định kỳ) Kết quả quan trắc trung bình năm (đối với quan trắc định kỳ) Kết quả trung bình 01 giờ (đối với quan trắc tự động) Kết quả trung bình 24 giờ (đối với quan trắc tự động) Kết quả trung bình năm (đối với quan trắc tự động) Chỉ số chất lượng không khí AQI (trung bình 1 giờ, trung bình 24 giờ) Danh mục QCKTMT, Mẫu số 02 Phụ lục V
 
 Môi trường đất
 
@@ -19454,9 +19459,9 @@ Giá trị theo chỉ thị
 
 Đơn vị báo cáo
 
-5\. Kỳ báo cáo 6. Nguồn dữ liệu
+5\. Kỳ báo cáo 6. Nguồn dữ liệu
 
-Kỳ báo cáo Nguồn dữ liệu
+Kỳ báo cáo Nguồn dữ liệu
 
 Khu bảo tồn thiên nhiên
 
@@ -23626,9 +23631,9 @@ Phần 1. Kết quả thực hiện các công trình, biện pháp bảo vệ m
 
 1\. Về công trình bảo vệ môi trường (BVMT) đối với nước thải 1.1. Xử lý nước thải
 
-- Liệt kê các công trình xử lý nước thải, bao gồm cả các thay đổi so với kỳ báo cáo trước, nếu có.
+- Liệt kê các công trình xử lý nước thải, bao gồm cả các thay đổi so với kỳ báo cáo trước, nếu có.
 
-- Tiến độ xây dựng, hoàn thành các hạng mục công trình xử lý nước thải; công tác quản lý, xử lý nước thải trong kỳ báo cáo.
+- Tiến độ xây dựng, hoàn thành các hạng mục công trình xử lý nước thải; công tác quản lý, xử lý nước thải trong kỳ báo cáo.
 
 - Lưu lượng nước thải trung bình phát sinh và xả thải theo ngày, tổng phát sinh và xả thải trong năm báo cáo và năm gần nhất (m3) đối với từng loại nước thải sinh hoạt, nước thải công nghiệp, nước trao đổi nhiệt (nếu có).
 
@@ -23660,9 +23665,9 @@ Phần 1. Kết quả thực hiện các công trình, biện pháp bảo vệ m
 
 ### 2.1 Xử lý khí thải
 
-- Liệt kê các công trình xử lý khí thải, bao gồm cả các thay đổi so với kỳ báo cáo trước, nếu có.
+- Liệt kê các công trình xử lý khí thải, bao gồm cả các thay đổi so với kỳ báo cáo trước, nếu có.
 
-- Tiến độ xây dựng, hoàn thành các hạng mục công trình xử lý khí thải; biện pháp giảm thiểu bụi phát sinh đã áp dụng trong kỳ báo cáo.
+- Tiến độ xây dựng, hoàn thành các hạng mục công trình xử lý khí thải; biện pháp giảm thiểu bụi phát sinh đã áp dụng trong kỳ báo cáo.
 
 - Lưu lượng khí thải phát sinh theo giờ, tổng lưu lượng phát sinh theo năm của từng dòng thải phát sinh trong năm báo cáo và năm báo cáo gần nhất (đơn vị: m3).
 
@@ -23860,7 +23865,7 @@ Mã CTNH Khối lượng Phương thức tự tái sử dụng, sơ chế, tái 
 
 Tổng khối lượng
 
-- Kế hoạch quản lý CTNH trong kỳ báo cáo tới (trừ trường hợp chủ nguồn thải có thời gian hoạt động dưới 01 năm).
+- Kế hoạch quản lý CTNH trong kỳ báo cáo tới (trừ trường hợp chủ nguồn thải có thời gian hoạt động dưới 01 năm).
 
 5\. Về quản lý chất thải y tế (chỉ áp dụng đối với các cơ sở y tế)
 
@@ -24356,7 +24361,7 @@ Ghi chú
 
 (4)
 
-1 Tổng khối lượng Kết quả giám sát vận hành xử lý và đánh giá hiệu quả xử lý CTRCNTT và các vấn đề khác (Kiểm soát ô nhiễm và BVMT; phòng ngừa và ứng phó sự cố; an toàn lao động và bảo vệ sức khoẻ; đào tạo, tập huấn định kỳ).
+1 Tổng khối lượng Kết quả giám sát vận hành xử lý và đánh giá hiệu quả xử lý CTRCNTT và các vấn đề khác (Kiểm soát ô nhiễm và BVMT; phòng ngừa và ứng phó sự cố; an toàn lao động và bảo vệ sức khoẻ; đào tạo, tập huấn định kỳ).
 
 C. Đối với CTNH
 
@@ -24494,13 +24499,13 @@ Phần 4. Tình hình triển khai công tác cải tạo và phục hồi môi 
 
 chức, cá nhân có hoạt động khai thác khoáng sản)
 
-- Các hạng mục cải tạo, phục hồi môi trường đã thực hiện trong kỳ báo cáo.
+- Các hạng mục cải tạo, phục hồi môi trường đã thực hiện trong kỳ báo cáo.
 
 - Các hạng mục cải tạo, phục hồi môi trường đã được xác nhận hoàn thành
 
-trong kỳ báo cáo.
+trong kỳ báo cáo.
 
-- Số tiền ký quỹ trong kỳ báo cáo và tổng số tiền đã ký quỹ đến thời điểm báo
+- Số tiền ký quỹ trong kỳ báo cáo và tổng số tiền đã ký quỹ đến thời điểm báo
 
 cáo.
 
@@ -24551,9 +24556,9 @@ Kết quả hoạt động bảo vệ môi trường
 
 1\. Về công trình bảo vệ môi trường (BVMT) đối với nước thải
 
-- Liệt kê các công trình xử lý nước thải, bao gồm cả các thay đổi so với kỳ báo cáo trước, nếu có.
+- Liệt kê các công trình xử lý nước thải, bao gồm cả các thay đổi so với kỳ báo cáo trước, nếu có.
 
-- Tiến độ xây dựng, hoàn thành các hạng mục công trình xử lý nước thải; công tác quản lý, xử lý nước thải trong kỳ báo cáo.
+- Tiến độ xây dựng, hoàn thành các hạng mục công trình xử lý nước thải; công tác quản lý, xử lý nước thải trong kỳ báo cáo.
 
 %% trang 620 %%
 - Lưu lượng nước thải trung bình phát sinh và xả thải theo ngày, tổng phát sinh và xả thải trong năm báo cáo và năm gần nhất (m3) đối với từng loại nước thải sinh hoạt, nước thải công nghiệp, nước trao đổi nhiệt (nếu có).
@@ -24562,9 +24567,9 @@ Kết quả hoạt động bảo vệ môi trường
 
 2\. Về công trình bảo vệ môi trường đối với khí thải
 
-- Liệt kê các công trình xử lý khí thải, bao gồm cả các thay đổi so với kỳ báo cáo trước, nếu có.
+- Liệt kê các công trình xử lý khí thải, bao gồm cả các thay đổi so với kỳ báo cáo trước, nếu có.
 
-- Tiến độ xây dựng, hoàn thành các hạng mục công trình xử lý khí thải; biện pháp giảm thiểu bụi phát sinh đã áp dụng trong kỳ báo cáo.
+- Tiến độ xây dựng, hoàn thành các hạng mục công trình xử lý khí thải; biện pháp giảm thiểu bụi phát sinh đã áp dụng trong kỳ báo cáo.
 
 - Lưu lượng khí thải phát sinh theo giờ, tổng lưu lượng phát sinh theo năm của từng dòng thải phát sinh trong năm báo cáo và năm báo cáo gần nhất (đơn vị: m3).
 
@@ -24786,7 +24791,7 @@ Mã CTNH Khối lượng Phương thức tự tái sử dụng, sơ chế, tái 
 
 Tổng khối lượng
 
-- Kế hoạch quản lý CTNH trong kỳ báo cáo tới (trừ trường hợp chủ nguồn thải có thời gian hoạt động dưới 01 năm):
+- Kế hoạch quản lý CTNH trong kỳ báo cáo tới (trừ trường hợp chủ nguồn thải có thời gian hoạt động dưới 01 năm):
 
 5\. Về quản lý chất thải y tế (chỉ áp dụng đối với các cơ sở y tế)
 
@@ -25448,7 +25453,7 @@ Nguy hại (kg/năm) (12)
 Tỷ lệ cây xanh (13)
 
 %% trang 628 %%
-III. TÌNH HÌNH XỬ LÝ NƯỚC THẢI 1. Kết quả đấu nối vào hệ thống xử lý nước thải tập trung (tính đến thời điểm báo cáo): - Số cơ sở đấu nối và tổng lượng nước thải từ các cơ sở này xả vào hệ thống xử lý nước thải tập trung tương ứng. - Số cơ sở được miễn trừ đấu nối và tổng lượng nước thải phát sinh của các cơ sở này. - Số cơ sở không/ chưa đấu nối theo quy định và tổng lượng nước thải phát sinh của các cơ sở này. 2. Vận hành hệ thống xử lý nước thải tập trung của khu sản xuất, kinh doanh, dịch vụ tập trung hoặc cụm công nghiệp: - Liệt kê các công trình xử lý nước thải, bao gồm cả các thay đổi so với kỳ báo cáo trước, nếu có; - Phương thức vận hành hệ thống xử lý nước thải; - Tổng lưu lượng nước thải sinh hoạt phát sinh trong năm báo cáo và năm gần nhất (m3); Tổng lưu lượng theo thiết kế được phê duyệt trong báo cáo đánh giá tác động môi trường hoặc giấy phép môi trường;
+III. TÌNH HÌNH XỬ LÝ NƯỚC THẢI 1. Kết quả đấu nối vào hệ thống xử lý nước thải tập trung (tính đến thời điểm báo cáo): - Số cơ sở đấu nối và tổng lượng nước thải từ các cơ sở này xả vào hệ thống xử lý nước thải tập trung tương ứng. - Số cơ sở được miễn trừ đấu nối và tổng lượng nước thải phát sinh của các cơ sở này. - Số cơ sở không/ chưa đấu nối theo quy định và tổng lượng nước thải phát sinh của các cơ sở này. 2. Vận hành hệ thống xử lý nước thải tập trung của khu sản xuất, kinh doanh, dịch vụ tập trung hoặc cụm công nghiệp: - Liệt kê các công trình xử lý nước thải, bao gồm cả các thay đổi so với kỳ báo cáo trước, nếu có; - Phương thức vận hành hệ thống xử lý nước thải; - Tổng lưu lượng nước thải sinh hoạt phát sinh trong năm báo cáo và năm gần nhất (m3); Tổng lưu lượng theo thiết kế được phê duyệt trong báo cáo đánh giá tác động môi trường hoặc giấy phép môi trường;
 
 - Tổng lưu lượng nước thải công nghiệp phát sinh trong năm báo cáo và năm gần nhất (m3); Tổng lưu lượng theo thiết kế được phê duyệt trong báo cáo đánh giá tác động môi trường hoặc giấy phép môi trường;
 
@@ -25456,7 +25461,7 @@ III. TÌNH HÌNH XỬ LÝ NƯỚC THẢI 1. Kết quả đấu nối vào hệ t
 
 - Số ngày vận hành trong năm/ số ngày dừng vận hành hoặc bảo dưỡng. - Lượng điện tiêu thụ cho việc vận hành hệ thống xử lý nước thải tập trung (KWh/tháng). - Lượng bùn thải phát sinh, biện pháp xử lý.
 
-3\. Kết quả quan trắc nước thải 3.1. Quan trắc định kỳ nước thải a) Quan trắc định kỳ nước thải sinh hoạt - Thời gian quan trắc: - Tần suất quan trắc: - Vị trí các điểm quan trắc: - Tổng số lượng mẫu thực hiện quan trắc: - Quy chuẩn kỹ thuật áp dụng QCVN: - Đơn vị thực hiện quan trắc………….. Số Vimcerts:………………. - Vị trí quan trắc, số lượng mẫu quan trắc vượt quy chuẩn (nếu có) :
+3\. Kết quả quan trắc nước thải 3.1. Quan trắc định kỳ nước thải a) Quan trắc định kỳ nước thải sinh hoạt - Thời gian quan trắc: - Tần suất quan trắc: - Vị trí các điểm quan trắc: - Tổng số lượng mẫu thực hiện quan trắc: - Quy chuẩn kỹ thuật áp dụng QCVN: - Đơn vị thực hiện quan trắc………….. Số Vimcerts:………………. - Vị trí quan trắc, số lượng mẫu quan trắc vượt quy chuẩn (nếu có) :
 
 %% trang 629 %%
 Bảng 02. Thống kê vị trí điểm quan trắc và kết quả quan trắc vượt QCVN
@@ -25798,9 +25803,9 @@ V. CÔNG TÁC BẢO VỆ MÔI TRƯỜNG TRONG QUÁ TRÌNH THI CÔNG XÂY DỰNG 
 
 3\. Tình hình thu hút đầu tư vào khu sản xuất, kinh doanh, dịch vụ tập trung hoặc cụm công nghiệp (đánh giá sự phù hợp với danh mục ngành nghề thu hút đầu tư).
 
-4\. Các công trình, biện pháp thu gom, xử lý nước thải; công trình, biện pháp giảm thiểu bụi, khí thải trong kỳ báo cáo.
+4\. Các công trình, biện pháp thu gom, xử lý nước thải; công trình, biện pháp giảm thiểu bụi, khí thải trong kỳ báo cáo.
 
-5\. Tình hình phát sinh và quản lý CTRSH, CTRCNTT, CTNH trong kỳ báo cáo.
+5\. Tình hình phát sinh và quản lý CTRSH, CTRCNTT, CTNH trong kỳ báo cáo.
 
 VI. KẾT LUẬN VÀ KIẾN NGHỊ
 
@@ -26289,7 +26294,7 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh ph
 
 BẢN KÊ NỘP TIỀN Chi trả dịch vụ hệ sinh thái tự nhiên theo hình thức ủy thác
 
-Kỳ nộp tiền: Quý ……………. năm 20...
+Kỳ nộp tiền: Quý ……………. năm 20...
 
 Bên sử dụng dịch vụ hệ sinh thái tự nhiên: …………………………………
 
@@ -27606,7 +27611,7 @@ Ghi chú:
 
 - Cột (2): Kê khai tên thương mại của sản phẩm, hàng hóa;
 
-- Cột (3), (4): Kê khai tương ứng đơn vị tính, số lượng sản phẩm, hàng hóa bán ra trong kỳ kê khai;
+- Cột (3), (4): Kê khai tương ứng đơn vị tính, số lượng sản phẩm, hàng hóa bán ra trong kỳ kê khai;
 
 - Cột (5): Kê khai doanh thu thuần của sản phẩm, hàng hóa sản xuất, nhập khẩu đưa ra thị trường trong nước.
 
@@ -28082,7 +28087,7 @@ di động
 
 bị điện tử để bàn (không
 
-văn phòng bao gồm màn
+văn phòng bao gồm màn
 
 hình), máy in,
 
@@ -28112,7 +28117,7 @@ photocopy
 
 compact, bóng
 
-đèn huỳnh quang.
+đèn huỳnh quang.
 
 - Bóng đèn 7.600
 
@@ -28128,7 +28133,7 @@ compact
 
 192
 
-huỳnh quang
+huỳnh quang
 
 14 Đ.6. Tấm Đ.6.1.
 

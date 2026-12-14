@@ -138,33 +138,33 @@ b) Nghiên cứu, ứng dụng khoa học công nghệ và chuyển đổi số 
 
 1. Báo cáo cung cấp thông tin tài chính của Bộ Tài chính: ^d4-k1
 
-a) Báo cáo được lập theo Mẫu số C01a/CCTT - Phụ lục I ban hành kèm theo Thông tư này phản ánh thông tin về tiền và các khoản tương đương tiền, thu, chi ngân sách nhà nước và các thông tin tài chính nhà nước khác có liên quan chưa được phản ánh trên Báo cáo cung cấp thông tin tài chính của các đơn vị. ^d4-k1-a
+a) Báo cáo được lập theo Mẫu số C01a/CCTT - Phụ lục I ban hành kèm theo Thông tư này phản ánh thông tin về tiền và các khoản tương đương tiền, thu, chi ngân sách nhà nước và các thông tin tài chính nhà nước khác có liên quan chưa được phản ánh trên Báo cáo cung cấp thông tin tài chính của các đơn vị. ^d4-k1-a
 
-b) Báo cáo được lập theo Mẫu số C01b/CCTT - Phụ lục I ban hành kèm theo Thông tư này phản ánh thông tin về nợ của Chính phủ thông qua phát hành các công cụ nợ tại thị trường trong nước. ^d4-k1-b
+b) Báo cáo được lập theo Mẫu số C01b/CCTT - Phụ lục I ban hành kèm theo Thông tư này phản ánh thông tin về nợ của Chính phủ thông qua phát hành các công cụ nợ tại thị trường trong nước. ^d4-k1-b
 
-c) Báo cáo được lập theo Mẫu số C02/CCTT - Phụ lục I ban hành kèm theo Thông tư này để phản ánh thông tin về vốn nhà nước tại doanh nghiệp do Trung ương quản lý (không bao gồm vốn nhà nước tại các doanh nghiệp đã được hợp nhất vào Báo cáo tài chính hợp nhất của các đơn vị kế toán cấp trên cao nhất thuộc đối tượng cung cấp thông tin để lập Báo cáo tài chính nhà nước toàn quốc, không bao gồm vốn nhà nước tại ngân hàng và các tổ chức tài chính). ^d4-k1-c
+c) Báo cáo được lập theo Mẫu số C02/CCTT - Phụ lục I ban hành kèm theo Thông tư này để phản ánh thông tin về vốn nhà nước tại doanh nghiệp do Trung ương quản lý (không bao gồm vốn nhà nước tại các doanh nghiệp đã được hợp nhất vào Báo cáo tài chính hợp nhất của các đơn vị kế toán cấp trên cao nhất thuộc đối tượng cung cấp thông tin để lập Báo cáo tài chính nhà nước toàn quốc, không bao gồm vốn nhà nước tại ngân hàng và các tổ chức tài chính). ^d4-k1-c
 
-d) Báo cáo được lập theo Mẫu số C03/CCTT - Phụ lục I ban hành kèm theo Thông tư này để phản ánh thông tin về vốn nhà nước tại ngân hàng và các tổ chức tài chính do Trung ương quản lý (không bao gồm vốn nhà nước tại các tổ chức tài chính là đơn vị kế toán độc lập thuộc đối tượng cung cấp thông tin để lập Báo cáo tài chính nhà nước toàn quốc hoặc đơn vị mà Báo cáo tài chính được tổng hợp vào Báo cáo tài chính hợp nhất của đơn vị kế toán cấp trên cao nhất thuộc đối tượng cung cấp thông tin để lập Báo cáo tài chính nhà nước toàn quốc, không bao gồm Quỹ Bảo hiểm xã hội, Bảo hiểm y tế, Bảo hiểm thất nghiệp; Quỹ Tích lũy trả nợ). ^d4-k1-d
+d) Báo cáo được lập theo Mẫu số C03/CCTT - Phụ lục I ban hành kèm theo Thông tư này để phản ánh thông tin về vốn nhà nước tại ngân hàng và các tổ chức tài chính do Trung ương quản lý (không bao gồm vốn nhà nước tại các tổ chức tài chính là đơn vị kế toán độc lập thuộc đối tượng cung cấp thông tin để lập Báo cáo tài chính nhà nước toàn quốc hoặc đơn vị mà Báo cáo tài chính được tổng hợp vào Báo cáo tài chính hợp nhất của đơn vị kế toán cấp trên cao nhất thuộc đối tượng cung cấp thông tin để lập Báo cáo tài chính nhà nước toàn quốc, không bao gồm Quỹ Bảo hiểm xã hội, Bảo hiểm y tế, Bảo hiểm thất nghiệp; Quỹ Tích lũy trả nợ). ^d4-k1-d
 
-đ) Báo cáo được lập theo Mẫu số C04/CCTT - Phụ lục I ban hành kèm theo Thông tư này để phản ánh thông tin về nợ trong nước khác của Chính phủ (không bao gồm nợ theo các công cụ nợ của Chính phủ phát hành tại thị trường trong nước). ^d4-k1-dd
+đ) Báo cáo được lập theo Mẫu số C04/CCTT - Phụ lục I ban hành kèm theo Thông tư này để phản ánh thông tin về nợ trong nước khác của Chính phủ (không bao gồm nợ theo các công cụ nợ của Chính phủ phát hành tại thị trường trong nước). ^d4-k1-dd
 
 e) Báo cáo được lập theo Mẫu số C05/CCTT - Phụ lục I ban hành kèm theo Thông tư này để phản ánh các thông tin về nợ nước ngoài của Chính phủ, nợ được Chính phủ bảo lãnh. ^d4-k1-e
 
-g) Báo cáo được lập theo Mẫu số C06/CCTT - Phụ lục I ban hành kèm theo Thông tư này để phản ánh các thông tin về dự trữ quốc gia. ^d4-k1-g
+g) Báo cáo được lập theo Mẫu số C06/CCTT - Phụ lục I ban hành kèm theo Thông tư này để phản ánh các thông tin về dự trữ quốc gia. ^d4-k1-g
 
-h) Báo cáo được lập theo hướng dẫn tại Chế độ kế toán nghiệp vụ thuế nội địa để phản ánh các thông tin về tiền (nếu có), phải thu, phải trả; số thu thuế và các khoản thu nội địa khác giao cơ quan thuế quản lý. ^d4-k1-h
+h) Báo cáo được lập theo hướng dẫn tại Chế độ kế toán nghiệp vụ thuế nội địa để phản ánh các thông tin về tiền (nếu có), phải thu, phải trả; số thu thuế và các khoản thu nội địa khác giao cơ quan thuế quản lý. ^d4-k1-h
 
-i) Báo cáo được lập theo hướng dẫn tại Chế độ kế toán nghiệp vụ thuế và thu khác đối với hàng hóa xuất khẩu, nhập khẩu để phản ánh các thông tin về tiền (nếu có), phải thu, phải trả, số thu thuế và thu khác đối với hàng hóa xuất khẩu, nhập khẩu. ^d4-k1-i
+i) Báo cáo được lập theo hướng dẫn tại Chế độ kế toán nghiệp vụ thuế và thu khác đối với hàng hóa xuất khẩu, nhập khẩu để phản ánh các thông tin về tiền (nếu có), phải thu, phải trả, số thu thuế và thu khác đối với hàng hóa xuất khẩu, nhập khẩu. ^d4-k1-i
 
 k) Báo cáo tài chính hợp nhất được lập theo hướng dẫn tại [[TT-108-2025-TT-BTC-Sua-che-do-ke-toan|Thông tư số 108/2025/TT-BTC]] ngày 14 tháng 11 năm 2025 của Bộ trưởng Bộ Tài chính hướng dẫn lập Báo cáo tài chính hợp nhất của đơn vị kế toán hành chính, sự nghiệp (sau đây gọi là [[TT-108-2025-TT-BTC-Sua-che-do-ke-toan|Thông tư số 108/2025/TT-BTC]]) và Báo cáo được lập theo Mẫu số C08/CCTT - Phụ lục I ban hành kèm theo Thông tư này để phản ánh thông tin chi tiết về tài sản, chi phí theo lĩnh vực, tài sản cố định đặc thù (nếu có). ^d4-k1-k
 
-2. Báo cáo cung cấp thông tin tài chính của đơn vị kế toán độc lập thuộc Trung ương gồm: ^d4-k2
+2. Báo cáo cung cấp thông tin tài chính của đơn vị kế toán độc lập thuộc Trung ương gồm: ^d4-k2
 
 a) Trường hợp đơn vị áp dụng Chế độ kế toán hành chính sự nghiệp theo hướng dẫn tại [[TT-24-2024-TT-BTC-kem-6-phu-luc-Ban-tra-cuu|Thông tư số 24/2024/TT-BTC]] ngày 17 tháng 4 năm 2024 của Bộ trưởng Bộ Tài chính hướng dẫn Chế độ kế toán hành chính, sự nghiệp (sau đây gọi là [[TT-24-2024-TT-BTC-kem-6-phu-luc-Ban-tra-cuu|Thông tư số 24/2024/TT-BTC]]): Báo cáo tài chính được lập theo hướng dẫn tại [[TT-24-2024-TT-BTC-kem-6-phu-luc-Ban-tra-cuu|Thông tư số 24/2024/TT-BTC]]. ^d4-k2-a
 
 b) Trường hợp đơn vị áp dụng Chế độ kế toán khác (không phải Chế độ kế toán hành chính, sự nghiệp): Báo cáo tài chính được lập theo Chế độ kế toán áp dụng tại đơn vị. ^d4-k2-b
 
-3. Báo cáo cung cấp thông tin tài chính của đơn vị kế toán cấp trên cao nhất thuộc Trung ương (không bao gồm Bộ Tài chính) gồm: ^d4-k3
+3. Báo cáo cung cấp thông tin tài chính của đơn vị kế toán cấp trên cao nhất thuộc Trung ương (không bao gồm Bộ Tài chính) gồm: ^d4-k3
 
 a) Trường hợp đơn vị lập Báo cáo tài chính hợp nhất theo hướng dẫn tại [[TT-108-2025-TT-BTC-Sua-che-do-ke-toan|Thông tư số 108/2025/TT-BTC]]: Báo cáo tài chính hợp nhất được lập theo hướng dẫn tại [[TT-108-2025-TT-BTC-Sua-che-do-ke-toan|Thông tư số 108/2025/TT-BTC]] và Báo cáo lập theo Mẫu số C08/CCTT - Phụ lục I ban hành kèm theo Thông tư này để phản ánh thông tin chi tiết về tài sản, chi phí theo lĩnh vực, tài sản cố định đặc thù (nếu có). ^d4-k3-a
 
@@ -178,23 +178,23 @@ Kho bạc Nhà nước công khai danh sách này trên Trang thông tin điện
 
 #### Điều 5. Biểu mẫu, nội dung Báo cáo cung cấp thông tin tài chính để lập Báo cáo tài chính nhà nước tỉnh
 
-1. Báo cáo cung cấp thông tin tài chính của Kho bạc Nhà nước khu vực: Báo cáo được lập theo Mẫu số C01a/CCTT - Phụ lục I ban hành kèm theo Thông tư này để phản ánh thông tin về tiền và các khoản tương đương tiền, thu, chi ngân sách địa phương và các thông tin tài chính khác của Nhà nước (bao gồm ngân sách cấp tỉnh, cấp xã) chưa được phản ánh trên Báo cáo cung cấp thông tin tài chính của các đơn vị cấp tỉnh, cấp xã. ^d5-k1
+1. Báo cáo cung cấp thông tin tài chính của Kho bạc Nhà nước khu vực: Báo cáo được lập theo Mẫu số C01a/CCTT - Phụ lục I ban hành kèm theo Thông tư này để phản ánh thông tin về tiền và các khoản tương đương tiền, thu, chi ngân sách địa phương và các thông tin tài chính khác của Nhà nước (bao gồm ngân sách cấp tỉnh, cấp xã) chưa được phản ánh trên Báo cáo cung cấp thông tin tài chính của các đơn vị cấp tỉnh, cấp xã. ^d5-k1
 
 2. Báo cáo cung cấp thông tin tài chính của Sở Tài chính ^d5-k2
 
-a) Báo cáo theo Mẫu số C07/CCTT - Phụ lục I ban hành kèm theo Thông tư này để phản ánh thông tin về vốn của Nhà nước tại các doanh nghiệp do địa phương quản lý (không bao gồm các doanh nghiệp, tổ chức tài chính là đơn vị kế toán độc lập thuộc đối tượng cung cấp thông tin để lập Báo cáo tài chính nhà nước tỉnh hoặc đơn vị mà Báo cáo tài chính được tổng hợp vào Báo cáo tài chính hợp nhất của đơn vị kế toán cấp trên cao nhất thuộc đối tượng cung cấp thông tin để lập Báo cáo tài chính nhà nước tỉnh); nợ của chính quyền địa phương. ^d5-k2-a
+a) Báo cáo theo Mẫu số C07/CCTT - Phụ lục I ban hành kèm theo Thông tư này để phản ánh thông tin về vốn của Nhà nước tại các doanh nghiệp do địa phương quản lý (không bao gồm các doanh nghiệp, tổ chức tài chính là đơn vị kế toán độc lập thuộc đối tượng cung cấp thông tin để lập Báo cáo tài chính nhà nước tỉnh hoặc đơn vị mà Báo cáo tài chính được tổng hợp vào Báo cáo tài chính hợp nhất của đơn vị kế toán cấp trên cao nhất thuộc đối tượng cung cấp thông tin để lập Báo cáo tài chính nhà nước tỉnh); nợ của chính quyền địa phương. ^d5-k2-a
 
 b) Báo cáo tài chính được lập theo hướng dẫn tại [[TT-24-2024-TT-BTC-kem-6-phu-luc-Ban-tra-cuu|Thông tư số 24/2024/TT-BTC]] (trường hợp là đơn vị kế toán độc lập) hoặc Báo cáo tài chính hợp nhất theo hướng dẫn [[TT-108-2025-TT-BTC-Sua-che-do-ke-toan|Thông tư số 108/2025/TT-BTC]] và Báo cáo được lập theo Mẫu số C08/CCTT - Phụ lục I ban hành kèm theo Thông tư này để phản ánh thông tin chi tiết về tài sản, chi phí theo lĩnh vực, tài sản cố định đặc thù, nếu có (trường hợp là đơn vị kế toán cấp trên cao nhất). ^d5-k2-b
 
-3. Báo cáo cung cấp thông tin tài chính của cơ quan thuế: Được lập theo hướng dẫn tại Chế độ kế toán nghiệp vụ thuế nội địa để phản ánh thông tin về tiền (nếu có), phải thu, phải trả, số thu thuế và các khoản thu nội địa khác giao cơ quan thuế quản lý. ^d5-k3
+3. Báo cáo cung cấp thông tin tài chính của cơ quan thuế: Được lập theo hướng dẫn tại Chế độ kế toán nghiệp vụ thuế nội địa để phản ánh thông tin về tiền (nếu có), phải thu, phải trả, số thu thuế và các khoản thu nội địa khác giao cơ quan thuế quản lý. ^d5-k3
 
-4. Báo cáo cung cấp thông tin tài chính của đơn vị kế toán độc lập (không bao gồm Sở Tài chính) thuộc cấp tỉnh, cấp xã, gồm: ^d5-k4
+4. Báo cáo cung cấp thông tin tài chính của đơn vị kế toán độc lập (không bao gồm Sở Tài chính) thuộc cấp tỉnh, cấp xã, gồm: ^d5-k4
 
 a) Trường hợp đơn vị áp dụng Chế độ kế toán hành chính, sự nghiệp: Báo cáo tài chính được lập theo hướng dẫn tại [[TT-24-2024-TT-BTC-kem-6-phu-luc-Ban-tra-cuu|Thông tư số 24/2024/TT-BTC]]. ^d5-k4-a
 
 b) Trường hợp đơn vị áp dụng Chế độ kế toán khác (không phải Chế độ kế toán hành chính, sự nghiệp): Báo cáo tài chính được lập theo Chế độ kế toán áp dụng tại đơn vị. ^d5-k4-b
 
-5. Báo cáo cung cấp thông tin tài chính của đơn vị kế toán cấp trên cao nhất (không bao gồm Sở Tài chính) thuộc cấp tỉnh, cấp xã, gồm: ^d5-k5
+5. Báo cáo cung cấp thông tin tài chính của đơn vị kế toán cấp trên cao nhất (không bao gồm Sở Tài chính) thuộc cấp tỉnh, cấp xã, gồm: ^d5-k5
 
 a) Trường hợp đơn vị lập Báo cáo tài chính hợp nhất theo hướng dẫn [[TT-108-2025-TT-BTC-Sua-che-do-ke-toan|Thông tư số 108/2025/TT-BTC]]: Báo cáo tài chính hợp nhất theo hướng dẫn tại [[TT-108-2025-TT-BTC-Sua-che-do-ke-toan|Thông tư số 108/2025/TT-BTC]] và Báo cáo thông tin theo Mẫu số C08/CCTT - Phụ lục I ban hành kèm theo Thông tư này để phản ánh thông tin chi tiết về tài sản, chi phí theo lĩnh vực, tài sản cố định đặc thù (nếu có). ^d5-k5-a
 
@@ -202,19 +202,19 @@ b) Trường hợp đơn vị lập Báo cáo tài chính hợp nhất theo quy 
 
 6. Giám đốc Kho bạc Nhà nước hướng dẫn chi tiết các đối tượng nêu tại khoản 2, [[#^d2-k4|khoản 4 Điều 2]] Thông tư này cung cấp các thông tin bổ sung (trường hợp cần thiết) để tổng hợp, lập Báo cáo tài chính nhà nước tỉnh. ^d5-k6
 
-7. Trước ngày 15 tháng 01 hằng năm, Sở Tài chính lập danh sách đơn vị kế toán cấp trên cao nhất và đơn vị kế toán độc lập thuộc cấp tỉnh của năm trước liền kề, Ủy ban nhân dân cấp xã lập danh sách đơn vị kế toán cấp trên cao nhất và đơn vị kế toán độc lập thuộc cấp xã của năm trước liền kề theo mẫu D01/DS – Phụ lục II ban hành kèm theo Thông tư này. ^d5-k7
+7. Trước ngày 15 tháng 01 hằng năm, Sở Tài chính lập danh sách đơn vị kế toán cấp trên cao nhất và đơn vị kế toán độc lập thuộc cấp tỉnh của năm trước liền kề, Ủy ban nhân dân cấp xã lập danh sách đơn vị kế toán cấp trên cao nhất và đơn vị kế toán độc lập thuộc cấp xã của năm trước liền kề theo mẫu D01/DS – Phụ lục II ban hành kèm theo Thông tư này. ^d5-k7
 
-Danh sách này được gửi trên Trang thông tin điện tử Hệ thống Tổng kế toán nhà nước theo định dạng do Kho bạc Nhà nước thông báo hoặc gửi bằng bản giấy cho Kho bạc Nhà nước được giao quản lý địa bàn. Việc gửi danh sách trên Trang thông tin điện tử Hệ thống Tổng kế toán nhà nước được thực hiện theo quy định của pháp luật hiện hành về giao dịch điện tử, giao dịch điện tử trong hoạt động tài chính và các văn bản hướng dẫn có liên quan. Kho bạc Nhà nước khu vực công khai danh sách này trên Trang thông tin điện tử Hệ thống Tổng kế toán nhà nước.
+Danh sách này được gửi trên Trang thông tin điện tử Hệ thống Tổng kế toán nhà nước theo định dạng do Kho bạc Nhà nước thông báo hoặc gửi bằng bản giấy cho Kho bạc Nhà nước được giao quản lý địa bàn. Việc gửi danh sách trên Trang thông tin điện tử Hệ thống Tổng kế toán nhà nước được thực hiện theo quy định của pháp luật hiện hành về giao dịch điện tử, giao dịch điện tử trong hoạt động tài chính và các văn bản hướng dẫn có liên quan. Kho bạc Nhà nước khu vực công khai danh sách này trên Trang thông tin điện tử Hệ thống Tổng kế toán nhà nước.
 
 #### Điều 6. Gửi Báo cáo cung cấp thông tin tài chính
 
-Báo cáo cung cấp thông tin tài chính được gửi trên Trang thông tin điện tử Hệ thống Tổng kế toán nhà nước (trừ các báo cáo mật) theo định dạng do Kho bạc Nhà nước thông báo trên Trang thông tin điện tử Hệ thống Tổng kế toán nhà nước. Việc gửi Báo cáo cung cấp thông tin tài chính được thực hiện theo quy định của pháp luật hiện hành về giao dịch điện tử, giao dịch điện tử trong hoạt động tài chính và các văn bản hướng dẫn có liên quan. ^d6-p1
+Báo cáo cung cấp thông tin tài chính được gửi trên Trang thông tin điện tử Hệ thống Tổng kế toán nhà nước (trừ các báo cáo mật) theo định dạng do Kho bạc Nhà nước thông báo trên Trang thông tin điện tử Hệ thống Tổng kế toán nhà nước. Việc gửi Báo cáo cung cấp thông tin tài chính được thực hiện theo quy định của pháp luật hiện hành về giao dịch điện tử, giao dịch điện tử trong hoạt động tài chính và các văn bản hướng dẫn có liên quan. ^d6-p1
 
 Hình thức gửi báo cáo giấy chỉ được áp dụng trong trường hợp đơn vị cung cấp báo cáo mật hoặc chưa có chữ ký số, chưa có kết nối Internet để thực hiện giao dịch điện tử với Kho bạc Nhà nước theo quy định. Kho bạc Nhà nước các cấp tiếp nhận, lưu trữ các báo cáo theo quy định của pháp luật. Việc tiếp nhận, lưu trữ các báo cáo mật được thực hiện theo quy định của pháp luật về bảo vệ bí mật nhà nước. ^d6-p2
 
-#### Điều 7. Tiếp nhận, kiểm tra Báo cáo cung cấp thông tin tài chính
+#### Điều 7. Tiếp nhận, kiểm tra Báo cáo cung cấp thông tin tài chính
 
-1. Sau khi tiếp nhận Báo cáo cung cấp thông tin tài chính, trong vòng 03 ngày làm việc kể từ ngày tiếp nhận báo cáo, Kho bạc Nhà nước các cấp kiểm tra báo cáo, đảm bảo: ^d7-k1
+1. Sau khi tiếp nhận Báo cáo cung cấp thông tin tài chính, trong vòng 03 ngày làm việc kể từ ngày tiếp nhận báo cáo, Kho bạc Nhà nước các cấp kiểm tra báo cáo, đảm bảo: ^d7-k1
 
 a) Báo cáo được tiếp nhận là báo cáo của các đơn vị có trách nhiệm cung cấp thông tin tài chính để lập Báo cáo tài chính nhà nước. ^d7-k1-a
 
@@ -228,19 +228,19 @@ d) Số liệu chỉ tiêu tổng hợp bằng tổng số liệu chỉ tiêu ch
 
 e) Chỉ tiêu được trình bày trên các biểu mẫu báo cáo khác nhau phải có giá trị tuyệt đối bằng nhau. ^d7-k1-e
 
-g) Số liệu so sánh trên Báo cáo cung cấp thông tin tài chính năm nay khớp với số liệu trên Báo cáo cung cấp thông tin tài chính năm trước, trường hợp có sự khác biệt phải thuyết minh, giải trình chênh lệch. ^d7-k1-g
+g) Số liệu so sánh trên Báo cáo cung cấp thông tin tài chính năm nay khớp với số liệu trên Báo cáo cung cấp thông tin tài chính năm trước, trường hợp có sự khác biệt phải thuyết minh, giải trình chênh lệch. ^d7-k1-g
 
 2. Trường hợp báo cáo đảm bảo các nội dung kiểm tra: Kho bạc Nhà nước các cấp thông báo tiếp nhận báo cáo thành công. ^d7-k2
 
-3. Trường hợp báo cáo không đảm bảo các nội dung kiểm tra: Kho bạc Nhà nước các cấp từ chối báo cáo, đồng thời, thông báo rõ lý do. Các cơ quan, đơn vị, tổ chức có trách nhiệm phối hợp, giải trình và gửi lại báo cáo trong vòng 05 ngày làm việc kể từ ngày nhận được yêu cầu của Kho bạc Nhà nước các cấp. ^d7-k3
+3. Trường hợp báo cáo không đảm bảo các nội dung kiểm tra: Kho bạc Nhà nước các cấp từ chối báo cáo, đồng thời, thông báo rõ lý do. Các cơ quan, đơn vị, tổ chức có trách nhiệm phối hợp, giải trình và gửi lại báo cáo trong vòng 05 ngày làm việc kể từ ngày nhận được yêu cầu của Kho bạc Nhà nước các cấp. ^d7-k3
 
 ### Mục 2 – BÁO CÁO TÀI CHÍNH NHÀ NƯỚC
 
-#### Điều 8. Kỳ lập Báo cáo tài chính nhà nước
+#### Điều 8. Kỳ lập Báo cáo tài chính nhà nước
 
 Báo cáo tài chính nhà nước được lập theo kỳ kế toán năm tính từ đầu ngày 01 tháng 01 đến hết ngày 31 tháng 12 năm dương lịch. ^d8-p1
 
-Trường hợp Báo cáo tài chính nhà nước tỉnh có kỳ kế toán năm không bắt đầu từ ngày 01 tháng 01, cần nêu rõ lý do và Báo cáo tài chính nhà nước tỉnh không trình bày số liệu so sánh các khoản mục năm trước. ^d8-p2
+Trường hợp Báo cáo tài chính nhà nước tỉnh có kỳ kế toán năm không bắt đầu từ ngày 01 tháng 01, cần nêu rõ lý do và Báo cáo tài chính nhà nước tỉnh không trình bày số liệu so sánh các khoản mục năm trước. ^d8-p2
 
 #### Điều 9. Nội dung, phương pháp lập các chỉ tiêu trên Báo cáo tài chính nhà nước
 
@@ -250,9 +250,9 @@ Nội dung các chỉ tiêu trên Báo cáo tài chính nhà nước được h�
 
 2. Phương pháp lập ^d9-k2
 
-a) Báo cáo tình hình tài chính nhà nước, Báo cáo kết quả hoạt động tài chính nhà nước được lập theo các bước sau: ^d9-k2-a
+a) Báo cáo tình hình tài chính nhà nước, Báo cáo kết quả hoạt động tài chính nhà nước được lập theo các bước sau: ^d9-k2-a
 
-Bước 1: Tổng hợp, rà soát xác định số liệu các giao dịch nội bộ phải loại trừ, điều chỉnh theo Bảng B01/THCT - Phụ lục IV ban hành kèm theo Thông tư này.
+Bước 1: Tổng hợp, rà soát xác định số liệu các giao dịch nội bộ phải loại trừ, điều chỉnh theo Bảng B01/THCT - Phụ lục IV ban hành kèm theo Thông tư này.
 
 Bước 2: Hợp cộng, loại trừ, điều chỉnh (nếu có) các chỉ tiêu trên Báo cáo tình hình tài chính nhà nước, Báo cáo kết quả hoạt động tài chính nhà nước được hướng dẫn tại Bảng B02/THCT – Phụ lục IV ban hành kèm theo Thông tư này.
 
@@ -272,9 +272,9 @@ Báo cáo lưu chuyển tiền tệ được lập theo phương pháp gián ti�
 
 c) Thuyết minh Báo cáo tài chính nhà nước ^d9-k2-c
 
-- Căn cứ Báo cáo tình hình tài chính nhà nước, Báo cáo kết quả hoạt động tài chính nhà nước, Báo cáo lưu chuyển tiền tệ, Báo cáo cung cấp thông tin tài chính và tình hình kinh tế - xã hội của cả nước, của địa phương để tổng hợp thông tin trên Thuyết minh Báo cáo tài chính nhà nước.
+- Căn cứ Báo cáo tình hình tài chính nhà nước, Báo cáo kết quả hoạt động tài chính nhà nước, Báo cáo lưu chuyển tiền tệ, Báo cáo cung cấp thông tin tài chính và tình hình kinh tế - xã hội của cả nước, của địa phương để tổng hợp thông tin trên Thuyết minh Báo cáo tài chính nhà nước.
 
-- Các chỉ tiêu trên Thuyết minh Báo cáo tài chính nhà nước được tổng hợp theo hướng dẫn tại Phụ lục VII ban hành kèm theo Thông tư này.
+- Các chỉ tiêu trên Thuyết minh Báo cáo tài chính nhà nước được tổng hợp theo hướng dẫn tại Phụ lục VII ban hành kèm theo Thông tư này.
 
 #### Điều 10. Giao dịch nội bộ được loại trừ
 
@@ -282,17 +282,17 @@ c) Thuyết minh Báo cáo tài chính nhà nước ^d9-k2-c
 
 a) Bổ sung cân đối ngân sách, bổ sung có mục tiêu, thu hồi, hoàn trả kinh phí giữa ngân sách cấp Trung ương và ngân sách cấp tỉnh. ^d10-k1-a
 
-b) Ngân sách trung ương vay các quỹ tài chính nhà nước ngoài ngân sách; ngân sách trung ương, ngân sách cấp tỉnh vay ngân quỹ nhà nước. ^d10-k1-b
+b) Ngân sách trung ương vay các quỹ tài chính nhà nước ngoài ngân sách; ngân sách trung ương, ngân sách cấp tỉnh vay ngân quỹ nhà nước. ^d10-k1-b
 
-c) Chính phủ cho địa phương vay lại từ nguồn vốn vay ODA, vốn vay ưu đãi nước ngoài. ^d10-k1-c
+c) Chính phủ cho địa phương vay lại từ nguồn vốn vay ODA, vốn vay ưu đãi nước ngoài. ^d10-k1-c
 
-d) Chi, tạm ứng kinh phí hoạt động; chi, tạm ứng, ứng trước kinh phí chương trình dự án, kinh phí đầu tư xây dựng cơ bản,... từ nguồn ngân sách nhà nước cho các cơ quan, đơn vị, tổ chức cấp Trung ương thuộc đối tượng mà Báo cáo tài chính/Báo cáo tài chính hợp nhất của các cơ quan, đơn vị, tổ chức đó được tổng hợp vào Báo cáo tài chính nhà nước toàn quốc. ^d10-k1-d
+d) Chi, tạm ứng kinh phí hoạt động; chi, tạm ứng, ứng trước kinh phí chương trình dự án, kinh phí đầu tư xây dựng cơ bản,... từ nguồn ngân sách nhà nước cho các cơ quan, đơn vị, tổ chức cấp Trung ương thuộc đối tượng mà Báo cáo tài chính/Báo cáo tài chính hợp nhất của các cơ quan, đơn vị, tổ chức đó được tổng hợp vào Báo cáo tài chính nhà nước toàn quốc. ^d10-k1-d
 
 2. Các giao dịch nội bộ loại trừ khi lập Báo cáo tài chính nhà nước tỉnh gồm: ^d10-k2
 
 a) Bổ sung cân đối ngân sách, bổ sung có mục tiêu, thu hồi, hoàn trả kinh phí giữa ngân sách cấp tỉnh và ngân sách cấp xã. ^d10-k2-a
 
-b) Chi, tạm ứng kinh phí hoạt động; chi, tạm ứng, ứng trước kinh phí chương trình dự án, kinh phí đầu tư xây dựng cơ bản,... từ nguồn ngân sách nhà nước địa phương cho các cơ quan, đơn vị, tổ chức địa phương thuộc đối tượng mà Báo cáo tài chính/Báo cáo tài chính hợp nhất của các cơ quan, đơn vị, tổ chức đó được tổng hợp vào Báo cáo tài chính nhà nước tỉnh. ^d10-k2-b
+b) Chi, tạm ứng kinh phí hoạt động; chi, tạm ứng, ứng trước kinh phí chương trình dự án, kinh phí đầu tư xây dựng cơ bản,... từ nguồn ngân sách nhà nước địa phương cho các cơ quan, đơn vị, tổ chức địa phương thuộc đối tượng mà Báo cáo tài chính/Báo cáo tài chính hợp nhất của các cơ quan, đơn vị, tổ chức đó được tổng hợp vào Báo cáo tài chính nhà nước tỉnh. ^d10-k2-b
 
 #### Điều 11. Điều chỉnh Báo cáo tài chính nhà nước
 
@@ -304,11 +304,11 @@ Các sai sót của kỳ hiện tại được phát hiện trong kỳ phải đ
 
 Các sai sót của kỳ hiện tại được phát hiện trong kỳ phải được sửa chữa trước khi Báo cáo tài chính nhà nước tỉnh được báo cáo Hội đồng nhân dân tỉnh. Trường hợp phát hiện sai sót trọng yếu trên Báo cáo tài chính nhà nước tỉnh (sai sót dẫn đến sai lệch thông tin, ảnh hưởng đến quyết định của người đọc báo cáo) của các kỳ báo cáo trước sau khi đã được báo cáo Hội đồng nhân dân tỉnh thì thực hiện điều chỉnh số dư đầu kỳ của tài sản, nợ phải trả, tài sản thuần trên báo cáo năm đầu tiên sau khi phát hiện sai sót.
 
-#### Điều 12. Kiểm tra việc lập Báo cáo tài chính nhà nước
+#### Điều 12. Kiểm tra việc lập Báo cáo tài chính nhà nước
 
 1. Nội dung kiểm tra ^d12-k1
 
-a) Kiểm tra việc thực hiện tiếp nhận Báo cáo cung cấp thông tin tài chính: Đảm bảo tiếp nhận đầy đủ Báo cáo cung cấp thông tin tài chính của các cơ quan, đơn vị, tổ chức nêu tại [[#Điều 4. Biểu mẫu, nội dung Báo cáo cung cấp thông tin tài chính để lập Báo cáo tài chính nhà nước toàn quốc|Điều 4]], [[#Điều 5. Biểu mẫu, nội dung Báo cáo cung cấp thông tin tài chính để lập Báo cáo tài chính nhà nước tỉnh|Điều 5]] Thông tư này. ^d12-k1-a
+a) Kiểm tra việc thực hiện tiếp nhận Báo cáo cung cấp thông tin tài chính: Đảm bảo tiếp nhận đầy đủ Báo cáo cung cấp thông tin tài chính của các cơ quan, đơn vị, tổ chức nêu tại [[#Điều 4. Biểu mẫu, nội dung Báo cáo cung cấp thông tin tài chính để lập Báo cáo tài chính nhà nước toàn quốc|Điều 4]], [[#Điều 5. Biểu mẫu, nội dung Báo cáo cung cấp thông tin tài chính để lập Báo cáo tài chính nhà nước tỉnh|Điều 5]] Thông tư này. ^d12-k1-a
 
 b) Kiểm tra việc tổng hợp, điều chỉnh Báo cáo tài chính nhà nước đảm bảo báo cáo được hợp cộng đầy đủ từ Báo cáo cung cấp thông tin tài chính của các cơ quan, đơn vị, tổ chức, các giao dịch nội bộ được loại trừ đầy đủ trong phạm vi lập Báo cáo tài chính nhà nước theo quy định tại Thông tư này. ^d12-k1-b
 
@@ -326,7 +326,7 @@ b) Kho bạc Nhà nước kiểm tra Báo cáo tài chính nhà nước tỉnh. 
 
 #### Điều 13. Hiệu lực thi hành
 
-1. Thông tư này có hiệu lực từ ngày 13 tháng 5 năm 2026 và được áp dụng đối với việc lập Báo cáo tài chính nhà nước năm 2025 trở đi. ^d13-k1
+1. Thông tư này có hiệu lực từ ngày 13 tháng 5 năm 2026 và được áp dụng đối với việc lập Báo cáo tài chính nhà nước năm 2025 trở đi. ^d13-k1
 
 Riêng quy định về việc lập và gửi danh sách đơn vị kế toán cấp trên cao nhất và đơn vị kế toán độc lập thuộc Trung ương, cấp tỉnh, cấp xã có trách nhiệm cung cấp thông tin để lập Báo cáo tài chính nhà nước của năm trước liền kề được áp dụng từ Báo cáo tài chính nhà nước năm 2026 trở đi.
 
@@ -377,7 +377,7 @@ ngày 13 tháng 5 năm 2026 của Bộ trưởng Bộ Tài chính)
 
 | ĐƠN VỊ CẤP TRÊN TRỰC TIẾP | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM |
 | --- | --- |
-| KHO BẠC NHÀ NƯỚC/KBNN KHU VỰC <br> Số: /BC-...... | Độc lập - Tự do - Hạnh phúc <br> ..........., ngày ... tháng ... năm 20... |
+| KHO BẠC NHÀ NƯỚC/KBNN KHU VỰC <br> Số: /BC-...... | Độc lập - Tự do - Hạnh phúc <br> ..........., ngày ... tháng ... năm 20... |
 
 BÁO CÁO(1)
 
@@ -403,7 +403,7 @@ B. Thu, chi ngân sách nhà nước và thông tin tài chính nhà nước kh�
 | TT | Chỉ tiêu | Mã số | 20X2(2) | 20X1(2) |
 | --- | --- | --- | --- | --- |
 | I | Thu ngân sách nhà nước |  |  |  |
-| 1 | Thu từ viện trợ không hoàn lại hỗ trợ ngân sách nhà nước (không bao gồm thu viện trợ theo hình thức ghi thu ghi chi) | 05 |  |  |
+| 1 | Thu từ viện trợ không hoàn lại hỗ trợ ngân sách nhà nước (không bao gồm thu viện trợ theo hình thức ghi thu ghi chi) | 05 |  |  |
 | 2 | Thu khác của ngân sách nhà nước | 06 |  |  |
 |  | Trong đó: |  |  |  |
 |  | - Thu bổ sung cân đối ngân sách; bổ sung có mục tiêu từ ngân sách cấp trên cho ngân sách cấp dưới | 07 |  |  |
@@ -424,7 +424,7 @@ B. Thu, chi ngân sách nhà nước và thông tin tài chính nhà nước kh�
 | 1 | Tiền thu hồi vốn của Nhà nước | 25 |  |  |
 | 2 | Tiền thu từ bán, thanh lý tài sản của Nhà nước | 26 |  |  |
 | 3 | Tiền thu cổ tức, lợi nhuận được chia từ phần vốn Nhà nước đầu tư tại doanh nghiệp, lợi nhuận sau thuế còn lại sau khi trích lập các quỹ | 27 |  |  |
-| 4 | Tiền thu từ các khoản vay phát sinh trong năm (không bao gồm vay theo hình thức ghi thu ghi chi) | 28 |  |  |
+| 4 | Tiền thu từ các khoản vay phát sinh trong năm (không bao gồm vay theo hình thức ghi thu ghi chi) | 28 |  |  |
 |  | - Nước ngoài | 29 |  |  |
 |  | - Trong nước | 30 |  |  |
 | 5 | Tiền chi ngân sách nhà nước mua sắm, xây dựng tài sản cố định (không gồm các khoản chi theo hình thức ghi thu ghi chi) | 31 |  |  |
@@ -445,11 +445,11 @@ Phần II: Phân tích, đánh giá(4)
 
 Ghi chú:
 
-(1) Báo cáo này do Kho bạc Nhà nước/Kho bạc Nhà nước khu vực lập để phản ánh thông tin về tiền và các khoản tương đương tiền, thu, chi ngân sách trung ương, địa phương và thông tin tài chính khác của Nhà nước tại Trung ương, địa phương chưa được phản ánh trên Báo cáo CCTTTC của các đơn vị khác trong phạm vi tổng hợp Báo cáo TCNN.
+(1) Báo cáo này do Kho bạc Nhà nước/Kho bạc Nhà nước khu vực lập để phản ánh thông tin về tiền và các khoản tương đương tiền, thu, chi ngân sách trung ương, địa phương và thông tin tài chính khác của Nhà nước tại Trung ương, địa phương chưa được phản ánh trên Báo cáo CCTTTC của các đơn vị khác trong phạm vi tổng hợp Báo cáo TCNN.
 
 (2) Năm 20X2: Năm báo cáo; Năm 20X1: Năm liền kề trước năm báo cáo.
 
-(3) Số liệu tại mục này là số liệu thông tin tài chính khác bằng tiền phát sinh trong năm đã được kế toán tại Kho bạc Nhà nước/Kho bạc Nhà nước khu vực.
+(3) Số liệu tại mục này là số liệu thông tin tài chính khác bằng tiền phát sinh trong năm đã được kế toán tại Kho bạc Nhà nước/Kho bạc Nhà nước khu vực.
 
 (4) Phân tích, đánh giá: Phân tích, đánh giá những biến động (tăng, giảm) lớn trong năm, nguyên nhân khách quan, chủ quan nhằm giúp người dùng báo cáo hiểu rõ hơn về thông tin tài chính có liên quan.
 
@@ -461,7 +461,7 @@ ngày 13 tháng 5 năm 2026 của Bộ trưởng Bộ Tài chính)
 
 | BỘ TÀI CHÍNH | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM |
 | --- | --- |
-| KHO BẠC NHÀ NƯỚC <br> Số: /BC-...... | Độc lập - Tự do - Hạnh phúc <br> Hà Nội, ngày ... tháng ... năm 20... |
+| KHO BẠC NHÀ NƯỚC <br> Số: /BC-...... | Độc lập - Tự do - Hạnh phúc <br> Hà Nội, ngày ... tháng ... năm 20... |
 
 BÁO CÁO
 
@@ -502,7 +502,7 @@ Ghi chú:
 
 (2) Năm 20X2: Năm báo cáo; Năm 20X1: Năm liền kề trước năm báo cáo.
 
-(3) Nợ ngắn hạn: Số dư nợ trong nước của Chính phủ tại ngày 31/12 các năm 20X2, năm 20X1 và thời hạn trả nợ còn lại trong vòng 12 tháng kể từ thời điểm nêu trên.
+(3) Nợ ngắn hạn: Số dư nợ trong nước của Chính phủ tại ngày 31/12 các năm 20X2, năm 20X1 và thời hạn trả nợ còn lại trong vòng 12 tháng kể từ thời điểm nêu trên.
 
 (4) Nợ dài hạn: Số dư nợ trong nước của Chính phủ tại ngày 31/12 các năm 20X2, năm 20X1 và thời hạn trả nợ còn lại trên 12 tháng kể từ thời điểm nêu trên.
 
@@ -705,7 +705,7 @@ Ghi chú:
 
 (2) Năm 20X2: Năm báo cáo; Năm 20X1: Năm liền kề trước năm báo cáo.
 
-(3) Nợ ngắn hạn: Số dư nợ trong nước của Chính phủ tại ngày 31/12 các năm 20X2, năm 20X1 có thời hạn trả nợ còn lại trong vòng 12 tháng kể từ thời điểm nêu trên.
+(3) Nợ ngắn hạn: Số dư nợ trong nước của Chính phủ tại ngày 31/12 các năm 20X2, năm 20X1 có thời hạn trả nợ còn lại trong vòng 12 tháng kể từ thời điểm nêu trên.
 
 (4) Nợ dài hạn: Số dư nợ trong nước của Chính phủ tại ngày 31/12 các năm 20X2, năm 20X1 có thời hạn trả nợ còn lại trên 12 tháng kể từ thời điểm nêu trên.
 
@@ -774,7 +774,7 @@ Ghi chú:
 
 (2) Năm 20X2: Năm báo cáo; Năm 20X1: Năm liền kề trước năm báo cáo.
 
-(3) Nợ ngắn hạn: Số dư nợ nước ngoài của Chính phủ tại ngày 31/12 các năm 20X2, năm 20X1 có thời hạn trả nợ còn lại trong vòng 12 tháng kể từ thời điểm nêu trên.
+(3) Nợ ngắn hạn: Số dư nợ nước ngoài của Chính phủ tại ngày 31/12 các năm 20X2, năm 20X1 có thời hạn trả nợ còn lại trong vòng 12 tháng kể từ thời điểm nêu trên.
 
 (4) Nợ dài hạn: Số dư nợ nước ngoài của Chính phủ tại ngày 31/12 các năm 02X2, năm 20X1 có thời hạn trả nợ còn lại trên 12 tháng kể từ thời điểm nêu trên.
 
@@ -1004,7 +1004,7 @@ Ghi chú:
 | --- | --- | --- |
 | ĐƠN VỊ BÁO CÁO <br> Số: /BC-...... | Độc lập - Tự do - Hạnh phúc <br> ..., ngày ... tháng ... năm 20... |  |
 
-DANH SÁCH CÁC ĐƠN VỊ LẬP BÁO CÁO CUNG CẤP THÔNG TIN TÀI CHÍNH(1)
+DANH SÁCH CÁC ĐƠN VỊ LẬP BÁO CÁO CUNG CẤP THÔNG TIN TÀI CHÍNH(1)
 
 ( Năm …)
 
@@ -1038,7 +1038,7 @@ Trong đó:
 
 “YY”,“XXXXX” là mã số đơn vị hành chính tương ứng của cấp tỉnh, cấp xã ban hành kèm theo Quyết định số 19/2025/QĐ-TTg ngày 30/6/2025 của Thủ tướng Chính phủ.
 
-- Mã ĐVQHNS là mã đơn vị quan hệ ngân sách của đơn vị (trường hợp đơn vị không thuộc đối tượng được cơ quan tài chính cấp mã ĐVQHNS, KBNN cấp mã ĐVQHNS đầu 9 cho đơn vị). Trường hợp đơn vị kế toán cấp trên cao nhất thuộc Trung ương/cấp tỉnh/cấp xã: Mã ĐVQHNS được mặc định là 0000000.
+- Mã ĐVQHNS là mã đơn vị quan hệ ngân sách của đơn vị (trường hợp đơn vị không thuộc đối tượng được cơ quan tài chính cấp mã ĐVQHNS, KBNN cấp mã ĐVQHNS đầu 9 cho đơn vị). Trường hợp đơn vị kế toán cấp trên cao nhất thuộc Trung ương/cấp tỉnh/cấp xã: Mã ĐVQHNS được mặc định là 0000000.
 
 (3) Trường hợp Danh sách này do Sở Tài chính các tỉnh, thành phố; Ủy ban nhân dân cấp xã lập.
 
@@ -1052,9 +1052,9 @@ NỘI DUNG PHẢN ÁNH CỦA CÁC CHỈ TIÊU
 | --- | --- | --- | --- |
 | PHẦN I: BÁO CÁO TÌNH HÌNH TÀI CHÍNH NHÀ NƯỚC |  |  |  |
 | A | TÀI SẢN |  |  |
-| I | TÀI SẢN NGẮN HẠN | 100 | Phản ánh tổng giá trị tài sản tại thời điểm kết thúc năm báo cáo của các khoản tiền và tương đương tiền, đầu tư tài chính, các khoản phải thu, hàng tồn kho, cho vay và tài sản khác của Nhà nước trên phạm vi toàn quốc hoặc từng địa phương có thời hạn sử dụng/thu hồi còn lại không quá 12 tháng kể từ ngày kết thúc kỳ báo cáo. |
+| I | TÀI SẢN NGẮN HẠN | 100 | Phản ánh tổng giá trị tài sản tại thời điểm kết thúc năm báo cáo của các khoản tiền và tương đương tiền, đầu tư tài chính, các khoản phải thu, hàng tồn kho, cho vay và tài sản khác của Nhà nước trên phạm vi toàn quốc hoặc từng địa phương có thời hạn sử dụng/thu hồi còn lại không quá 12 tháng kể từ ngày kết thúc kỳ báo cáo. |
 | 1 | Tiền và các khoản tương đương tiền | 110 | Phản ánh toàn bộ giá trị tiền và các khoản tương đương tiền hiện có của Nhà nước trên phạm vi toàn quốc hoặc từng địa phương tại thời điểm kết thúc kỳ báo cáo, gồm: Tiền mặt tại quỹ, tiền gửi không kỳ hạn tại ngân hàng, tiền đang chuyển và các khoản đầu tư tài chính có kỳ hạn không quá 03 tháng kể từ ngày đầu tư. |
-| 2 | Đầu tư tài chính ngắn hạn | 120 | Phản ánh tổng giá trị của các khoản đầu tư tài chính ngắn hạn của Nhà nước trên phạm vi toàn quốc hoặc từng địa phương, có thời hạn thu hồi còn lại không quá 12 tháng kể từ ngày kết thúc kỳ báo cáo (đã bao gồm dự phòng tổn thất đầu tư tài chính ngắn hạn, không bao gồm khoản đầu tư được phân loại là tương đương tiền). |
+| 2 | Đầu tư tài chính ngắn hạn | 120 | Phản ánh tổng giá trị của các khoản đầu tư tài chính ngắn hạn của Nhà nước trên phạm vi toàn quốc hoặc từng địa phương, có thời hạn thu hồi còn lại không quá 12 tháng kể từ ngày kết thúc kỳ báo cáo (đã bao gồm dự phòng tổn thất đầu tư tài chính ngắn hạn, không bao gồm khoản đầu tư được phân loại là tương đương tiền). |
 | 3 | Các khoản phải thu ngắn hạn | 130 | Phản ánh toàn bộ giá trị các khoản phải thu của Nhà nước trên phạm vi toàn quốc hoặc từng địa phương có thời hạn thu hồi còn lại không quá 12 tháng kể từ ngày kết thúc kỳ báo cáo, bao gồm: Phải thu các khoản lãi cho vay; phải thu cổ tức, lợi nhuận được chia từ vốn góp và các khoản đầu tư của Nhà nước; phải thu thuế, phí, lệ phí; phải thu khách hàng ngắn hạn (đã bao gồm dự phòng các khoản phải thu ngắn hạn khó đòi); trả trước cho người bán ngắn hạn và các khoản phải thu ngắn hạn khác (đã bao gồm dự phòng các khoản phải thu ngắn hạn khó đòi). |
 | 4 | Hàng tồn kho | 140 | Phản ánh toàn bộ giá trị hiện có của các loại hàng tồn kho của Nhà nước trong phạm vi toàn quốc hoặc từng địa phương tại thời điểm kết thúc kỳ báo cáo (đã bao gồm dự phòng giảm giá hàng tồn kho). |
 | 5 | Cho vay ngắn hạn | 150 | Phản ánh tổng giá trị của các khoản cho vay của Nhà nước trên phạm vi toàn quốc hoặc từng địa phương có thời hạn thu hồi còn lại từ 12 tháng trở xuống tại thời điểm kết thúc kỳ báo cáo. |
@@ -1079,7 +1079,7 @@ NỘI DUNG PHẢN ÁNH CỦA CÁC CHỈ TIÊU
 |  | 1.1. Nợ vay ngắn hạn | 291 | Phản ánh tổng giá trị các khoản nợ của Chính phủ, chính quyền địa phương, các khoản đi vay của các đơn vị trong khu vực nhà nước trên phạm vi toàn quốc hoặc từng địa phương có thời hạn trả nợ còn lại từ 12 tháng trở xuống tại thời điểm kết thúc kỳ báo cáo. |
 |  | - Nợ trong nước của Chính phủ | 292 | Phản ánh giá trị các khoản nợ trong nước của Chính phủ có thời hạn trả nợ còn lại từ 12 tháng trở xuống tại thời điểm kết thúc kỳ báo cáo. |
 |  | - Nợ nước ngoài của Chính phủ | 293 | Phản ánh giá trị các khoản nợ nước ngoài của Chính phủ có thời hạn trả nợ còn lại từ 12 tháng trở xuống tại thời điểm kết thúc kỳ báo cáo. |
-|  | - Nợ chính quyền địa phương | 294 | Phản ánh giá trị các khoản nợ của Chính quyền địa phương có thời hạn trả nợ còn lại từ 12 tháng trở xuống tại thời điểm kết thúc kỳ báo cáo. |
+|  | - Nợ chính quyền địa phương | 294 | Phản ánh giá trị các khoản nợ của Chính quyền địa phương có thời hạn trả nợ còn lại từ 12 tháng trở xuống tại thời điểm kết thúc kỳ báo cáo. |
 |  | - Nợ vay của đơn vị | 295 | Phản ánh giá trị các khoản nợ vay có thời hạn trả nợ còn lại từ 12 tháng trở xuống tại thời điểm kết thúc kỳ báo cáo của các đơn vị trong khu vực nhà nước trên phạm vi toàn quốc hoặc từng địa phương. |
 |  | 1.2. Các khoản phải trả ngắn hạn khác | 297 | Phản ánh toàn bộ giá trị các khoản phải trả khác có thời hạn thanh toán còn lại từ 12 tháng trở xuống tại thời điểm kết thúc kỳ báo cáo của các đơn vị thuộc khu vực nhà nước trên phạm vi toàn quốc hoặc từng địa phương. |
 | 2 | Nợ phải trả dài hạn | 300 | Phản ánh tổng giá trị các khoản nợ của Chính phủ, chính quyền địa phương, các khoản đi vay của các đơn vị trong khu vực nhà nước trên phạm vi toàn quốc hoặc từng địa phương có thời hạn trả nợ còn lại trên 12 tháng tại thời điểm kết thúc kỳ báo cáo. |
@@ -1159,7 +1159,7 @@ BẢNG TỔNG HỢP SỐ LIỆU
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ĐƠN VỊ CHỦ QUẢN: … |  |  |  |  |  |  |  |  |  |  |  |  |
 | ĐƠN VỊ LẬP: … |  |  |  |  |  |  |  |  |  |  |  |  |
-| BẢNG TỔNG HỢP GIAO DỊCH NỘI BỘ, SỐ LIỆU ĐIỀU CHỈNH <br> Đơn vị tính: Đồng |  |  |  |  |  |  |  |  |  |  |  |  |
+| BẢNG TỔNG HỢP GIAO DỊCH NỘI BỘ, SỐ LIỆU ĐIỀU CHỈNH <br> Đơn vị tính: Đồng |  |  |  |  |  |  |  |  |  |  |  |  |
 | TT | Chỉ tiêu | Mã số | Quỹ TCNN ngoài ngân sách (Quỹ BHXH, QHYT, BHTN, TLTN) | KBNN | Cục Quản lý nợ và Kinh tế đối ngoại/Vụ NSNN | Sở Tài chính | KBNN khu vực (cung cấp thông tin tài chính của cấp xã, cấp tỉnh, toàn tỉnh) |  |  | Đơn vị kế toán thuộc TW/Địa phương | Chênh lệch | Số loại trừ |
 | 〃 | 〃 | 〃 | 〃 | 〃 | 〃 | 〃 | Cấp tỉnh | Cấp xã | Toàn tỉnh | 〃 |  |  |
 | I | Các giao dịch nội bộ | 01 |  |  |  |  |  |  |  |  |  |  |
@@ -1170,7 +1170,7 @@ BẢNG TỔNG HỢP SỐ LIỆU
 |  | - Ngắn hạn | 06 | x |  | x |  |  |  |  |  | x | x |
 |  | - Dài hạn | 07 | x |  | x |  |  |  |  |  | x | x |
 | 3 | Phải trả/Phải thu kinh phí được cấp | 08 |  | x |  |  |  |  | x | x | x | x |
-| 4 | Chính phủ cho địa phương vay lại từ nguồn vốn vay ODA, vốn vay ưu đãi nước ngoài | 09 |  |  | x | x |  |  |  |  | x | x |
+| 4 | Chính phủ cho địa phương vay lại từ nguồn vốn vay ODA, vốn vay ưu đãi nước ngoài | 09 |  |  | x | x |  |  |  |  | x | x |
 |  | - Ngắn hạn | 10 |  |  | x | x |  |  |  |  | x | x |
 |  | - Dài hạn | 11 |  |  | x | x |  |  |  |  | x | x |
 | 5 | Tạm ứng ngân quỹ cho NSTW | 12 |  | x | x |  |  |  |  |  | x | x |
@@ -1199,7 +1199,7 @@ BẢNG TỔNG HỢP SỐ LIỆU
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ĐƠN VỊ CHỦ QUẢN: … |  |  |  |  |  |  |  |  |  |  |
 | ĐƠN VỊ LẬP: … |  |  |  |  |  |  |  |  |  |  |
-| BẢNG TỔNG CÁC CHỈ TIÊU <br> Đơn vị tính: Đồng |  |  |  |  |  |  |  |  |  |  |
+| BẢNG TỔNG CÁC CHỈ TIÊU <br> Đơn vị tính: Đồng |  |  |  |  |  |  |  |  |  |  |
 | TT | Chỉ tiêu | Mã số | Số hợp cộng: Năm 20X2 | Số trên Báo cáo: Năm 20X1 | Số loại trừ | Số điều chỉnh |  | Số lên báo cáo |  |  |
 | 〃 | 〃 | 〃 | 〃 | 〃 | Năm 20X2 | Năm 20X2 | Năm 20X1 | Năm 20X2 | Năm 20X1 |  |
 | PHẦN I: CÁC CHỈ TIÊU TRÊN BÁO CÁO TÌNH HÌNH TÀI CHÍNH NHÀ NƯỚC |  |  |  |  |  |  |  |  |  |  |
@@ -1305,14 +1305,14 @@ VÀ BÁO CÁO KẾT QUẢ HOẠT ĐỘNG TÀI CHÍNH NHÀ NƯỚC
 | 1 | Nợ phải trả ngắn hạn | 290 | = MS 291 + MS 297. |
 |  | 1.1. Nợ vay ngắn hạn | 291 | = MS 292 + MS 293 + MS 294 + MS 295. |
 |  | - Nợ trong nước của Chính phủ | 292 | Số liệu của chỉ tiêu này được tổng hợp từ các chỉ tiêu: <br> + "Nợ trong nước của Chính phủ" (ngắn hạn) trên Báo cáo CCTTTC của KBNN. <br> + "Nợ trong nước của Chính phủ" (ngắn hạn) trên Báo cáo CCTTTC của Vụ NSNN. |
-|  | - Nợ nước ngoài của Chính phủ | 293 | Số liệu được tổng hợp từ chỉ tiêu "Nợ nước ngoài của Chính phủ" (ngắn hạn) trên Báo cáo CCTTTC của Cục QLN&KTĐN. |
-|  | - Nợ chính quyền địa phương | 294 | Số liệu được tổng hợp từ chỉ tiêu "Nợ chính quyền địa phương" trên Báo cáo TCNN tỉnh (MS 294). |
+|  | - Nợ nước ngoài của Chính phủ | 293 | Số liệu được tổng hợp từ chỉ tiêu "Nợ nước ngoài của Chính phủ" (ngắn hạn) trên Báo cáo CCTTTC của Cục QLN&KTĐN. |
+|  | - Nợ chính quyền địa phương | 294 | Số liệu được tổng hợp từ chỉ tiêu "Nợ chính quyền địa phương" trên Báo cáo TCNN tỉnh (MS 294). |
 |  | - Nợ vay của đơn vị | 295 | Số liệu của chỉ tiêu này được tổng hợp từ các chỉ tiêu: <br> + "Nợ vay của đơn vị" (MS 295) trên Báo cáo TCNN tỉnh. <br> + "Phải trả nợ vay ngắn hạn" (MS 254) trên Báo cáo tình hình tài chính hợp nhất/Báo cáo tình hình tài chính của đơn kế toán cấp trên cao nhất, đơn vị kế toán độc lập thuộc Trung ương. |
 |  | 1.2. Các khoản phải trả ngắn hạn khác | 297 | Số liệu của chỉ tiêu này được tổng hợp từ các chỉ tiêu: <br> + "Các khoản phải trả ngắn hạn khác" (MS 297) trên Báo cáo TCNN tỉnh. <br> + "Phải trả người bán ngắn hạn" (MS 251), "Các khoản nhận trước của khách hàng ngắn hạn" (MS 252), "Các khoản nhận trước kinh phí được cấp" (MS 253), "Dự phòng phải trả ngắn hạn" (MS 255), "Các quỹ phải trả" (MS 256), "Các khoản Nợ phải trả ngắn hạn khác" (MS 257) trên Báo cáo tình hình tài chính hợp nhất/Báo cáo tình hình tài chính của các đơn vị kế toán cấp trên cao nhất, đơn vị kế toán độc lập thuộc Trung ương. <br> + "Nợ phải trả" trên Báo cáo CCTTTC của CHQ. <br> + "Nợ phải trả" trên Báo cáo CCTTTC của cơ quan thuế (phần điều tiết về Trung ương được xác định trên cơ sở số phải trả trên Báo cáo CCTTTC của cơ quan thuế và tỷ lệ điều tiết theo quy định). <br> + "Nợ phải trả ngắn hạn" (nếu có) trên Báo cáo CCTTTC của Quỹ BHXH, Quỹ Tích lũy trả nợ. <br> + Các khoản phải trả của NSNN từ việc cấp kinh phí cho đơn vị kế toán cấp trên cao nhất, đơn vị kế toán độc lập thuộc Trung ương. |
 | 2 | Nợ phải trả dài hạn | 300 | = MS 301 + MS 307. |
 |  | 2.1. Nợ dài hạn | 301 | = MS 302 + MS 303 + MS 304 + MS 305. |
 |  | - Nợ trong nước của Chính phủ | 302 | Số liệu của chỉ tiêu này được tổng hợp từ các chỉ tiêu: <br> + "Nợ trong nước của Chính phủ" (dài hạn) trên Báo cáo CCTTTC của KBNN. <br> + "Nợ trong nước của Chính phủ" (dài hạn) trên Báo cáo CCTTTC của Vụ NSNN. |
-|  | - Nợ nước ngoài của Chính phủ | 303 | Số liệu được tổng hợp từ chỉ tiêu "Nợ nước ngoài của Chính phủ" (dài hạn) trên Báo cáo CCTTTC của Cục QLN&KTĐN. |
+|  | - Nợ nước ngoài của Chính phủ | 303 | Số liệu được tổng hợp từ chỉ tiêu "Nợ nước ngoài của Chính phủ" (dài hạn) trên Báo cáo CCTTTC của Cục QLN&KTĐN. |
 |  | - Nợ chính quyền địa phương | 304 | Số liệu được tổng hợp từ chỉ tiêu "Nợ chính quyền địa phương" (MS 304) trên Báo cáo TCNN tỉnh. |
 |  | - Nợ vay của đơn vị | 305 | Số liệu của chỉ tiêu này được tổng hợp từ các chỉ tiêu: <br> + "Nợ phải trả của đơn vị" (MS 305) trên Báo cáo TCNN tỉnh. <br> + "Phải trả nợ vay dài hạn" (MS 263) trên Báo cáo tình hình tài chính hợp nhất/Báo cáo tình hình tài chính của đơn vị kế toán cấp trên cao nhất, đơn vị kế toán độc lập thuộc Trung ương. |
 |  | 2.2. Các khoản phải trả dài hạn khác | 307 | Số liệu của chỉ tiêu này được tổng hợp từ các chỉ tiêu: <br> + "Các khoản phải trả dài hạn khác" (MS 307) trên Báo cáo TCNN tỉnh. <br> + "Phải trả người bán dài hạn" (MS 261), "Các khoản nhận trước của khách hàng dài hạn" (MS 262), "Dự phòng phải trả dài hạn" (MS 264), "Các khoản nợ phải trả dài hạn khác" (MS 265) trên Báo cáo tình hình tài chính hợp nhất/Báo cáo tình hình tài chính của các đơn vị kế toán cấp trên cao nhất, đơn vị kế toán độc lập thuộc Trung ương. |
@@ -1327,7 +1327,7 @@ VÀ BÁO CÁO KẾT QUẢ HOẠT ĐỘNG TÀI CHÍNH NHÀ NƯỚC
 | 2 | Doanh thu từ phí, lệ phí | 402 | Số liệu của chỉ tiêu này được tổng hợp từ các chỉ tiêu: <br> + "Doanh thu phí, lệ phí" (MS 402) trên Báo cáo TCNN tỉnh. <br> + Khoản thu từ phí, lệ phí thuộc Trung ương (được xác định trên cơ sở "Số thu" từ phí, lệ phí phát sinh trong năm trên Báo cáo CCTTTC của cơ quan Thuế và bộ tỷ lệ điều tiết theo quy định). <br> + Số thu phí, lệ phí đối với hàng hóa xuất khẩu, nhập khẩu trên Báo cáo CCTTTC của CHQ. <br> + "Doanh thu từ phí được khấu trừ để lại" (MS 413) trên Báo cáo kết quả hoạt động hợp nhất/Báo cáo kết quả hoạt động của đơn vị kế toán cấp cao nhất, đơn vị kế toán độc lập thuộc Trung ương. |
 | 3 | Doanh thu từ dầu thô và khí thiên nhiên | 403 | Số liệu của chỉ tiêu này được tổng hợp từ chỉ tiêu "Số thu" từ dầu thô và khí thiên nhiên phát sinh trong năm trên Báo cáo CCTTTC của cơ quan thuế. |
 | 4 | Doanh thu từ vốn góp và các khoản đầu tư của Nhà nước | 404 | Số liệu của chỉ tiêu này được tổng hợp từ các chỉ tiêu: <br> + "Doanh thu từ vốn góp và các khoản đầu tư của Nhà nước" (MS 404) trên Báo cáo TCNN tỉnh. <br> + Số thu từ cổ tức, lợi nhuận được chia, lợi nhuận sau thuế còn lại sau khi trích lập các quỹ thuộc Trung ương (được xác định trên cơ sở số thu từ cổ tức, lợi nhuận được chia, lợi nhuận sau thuế còn lại sau khi trích lập các quỹ trên Báo cáo CCTTTC của cơ quan thuế và bộ tỷ lệ điều tiết theo quy định). |
-| 5 | Doanh thu từ viện trợ không hoàn lại | 405 | Số liệu của chỉ tiêu này được tổng hợp từ các chỉ tiêu: <br> + Chỉ tiêu "Doanh thu từ viện trợ không hoàn lại" (MS 405) trên Báo cáo TCNN tỉnh. <br> + "Thu từ viện trợ không hoàn lại hỗ trợ NSNN (không bao gồm thu viện trợ theo hình thức GTGC)" trên Báo cáo CCTTTC của KBNN. <br> + "Doanh thu từ nguồn viện trợ nước ngoài" trên Thuyết minh báo cáo tài chính hợp nhất/Thuyết minh báo cáo tài chính của đơn vị kế toán cấp trên cao nhất, đơn vị kế toán độc lập thuộc Trung ương. |
+| 5 | Doanh thu từ viện trợ không hoàn lại | 405 | Số liệu của chỉ tiêu này được tổng hợp từ các chỉ tiêu: <br> + Chỉ tiêu "Doanh thu từ viện trợ không hoàn lại" (MS 405) trên Báo cáo TCNN tỉnh. <br> + "Thu từ viện trợ không hoàn lại hỗ trợ NSNN (không bao gồm thu viện trợ theo hình thức GTGC)" trên Báo cáo CCTTTC của KBNN. <br> + "Doanh thu từ nguồn viện trợ nước ngoài" trên Thuyết minh báo cáo tài chính hợp nhất/Thuyết minh báo cáo tài chính của đơn vị kế toán cấp trên cao nhất, đơn vị kế toán độc lập thuộc Trung ương. |
 | 6 | Doanh thu từ hoạt động sản xuất kinh doanh, dịch vụ | 406 | Số liệu của chỉ tiêu này được tổng hợp từ các chỉ tiêu: <br> + "Doanh thu từ hoạt động sản xuất kinh doanh, dịch vụ" (MS 406) trên Báo cáo TCNN tỉnh. <br> + "Doanh thu hoạt động sản xuất kinh doanh, dịch vụ" (MS 416) trên Báo cáo kết quả hoạt động hợp nhất/Báo cáo kết quả hoạt động của các đơn vị kế toán cấp trên cao nhất, đơn vị kế toán độc lập thuộc Trung ương. |
 | 7 | Doanh thu khác | 407 | Số liệu của chỉ tiêu này được tổng hợp từ các chỉ tiêu: <br> + "Doanh thu khác" (MS 407) trên Báo cáo TCNN tỉnh. <br> + Doanh thu khác trên Báo cáo CCTTTC của cơ quan thuế (phần điều tiết về Trung ương, được xác định từ số thu khác trên Báo cáo CCTTTC của cơ quan thuế và bộ tỷ lệ điều tiết theo quy định) <br> + Số thu khác đối với hàng hóa xuất, nhập khẩu trên Báo cáo CCTTTC của CHQ. <br> + Thu khác của NSNN trên Báo cáo CCTTTC của KBNN. <br> + "Doanh thu tài chính" (MS 414), "Doanh thu từ hoạt động nghiệp vụ" (MS 415), "Thu nhập khác" (MS 419) trên Báo cáo kết quả hoạt động hợp nhất/Báo cáo kết quả hoạt động của đơn vị kế toán cấp trên cao nhất, đơn vị kế toán độc lập thuộc Trung ương. <br> + Chỉ tiêu "Doanh thu từ kinh phí NSNN cấp (MS 411), "Doanh thu từ nguồn vốn vay nợ nước ngoài" trên Báo cáo CCTTTC của đơn vị kế toán cấp trên cao nhất, đơn vị kế toán độc lập thuộc Trung ương. <br> + Tổng chênh lệch thu nhập, chi phí sau dự phòng trên Báo cáo CCTTTC của NHNN. <br> + Thu hoạt động quỹ, thu quản lý quỹ (không bao gồm thu hồi nợ từ khoản vay về cho vay lại) trên Báo cáo CCTTTC của Quỹ Tích lũy trả nợ. <br> + "Doanh thu các quỹ bảo hiểm", "Doanh thu tài chính" trên Báo cáo CCTTC của BHXH. <br> + Lợi nhuận sau thuế hoặc chênh lệch thu chi (trường hợp chênh lệch >=0) trên Báo cáo CCTTTC của đơn vị kế toán cấp trên cao nhất, đơn vị kế toán độc lập áp dụng Chế độ kế toán khác thuộc Trung ương. |
 | II | CHI PHÍ | 410 |  |
@@ -1386,7 +1386,7 @@ VÀ BÁO CÁO KẾT QUẢ HOẠT ĐỘNG TÀI CHÍNH NHÀ NƯỚC
 | 2 | Doanh thu từ phí, lệ phí | 402 | Số liệu của chỉ tiêu này được tổng hợp từ các chỉ tiêu: <br> + Khoản thu từ phí, lệ phí thuộc địa phương (được xác định trên cơ sở số thu từ phí, lệ phí phát sinh trong năm trên Báo cáo CCTTTC của cơ quan thuế và bộ tỷ lệ điều tiết theo quy định). <br> + "Doanh thu từ phí được khấu trừ để lại" (MS 413) trên Báo cáo kết quả hoạt động hợp nhất/Báo cáo kết quả hoạt động của đơn vị kế toán cấp trên cao nhất, đơn vị kế toán độc lập thuộc cấp tỉnh, cấp xã. |
 | 3 | Doanh thu từ dầu thô và khí thiên nhiên | 403 | Không phát sinh số liệu của chỉ tiêu này trên Báo cáo TCNN tỉnh. |
 | 4 | Doanh thu từ vốn góp và các khoản đầu tư của Nhà nước | 404 | Số liệu của chỉ tiêu này được xác định bằng số cổ tức, lợi nhuận được chia, lợi nhuận sau thuế còn lại sau khi trích lập các quỹ thuộc địa phương (được xác định trên cơ sở số thu từ cổ tức, lợi nhuận được chia, lợi nhuận sau thuế còn lại sau khi trích lập các quỹ trên Báo cáo CCTTTC của cơ quan thuế và bộ tỷ lệ điều tiết theo quy định). |
-| 5 | Doanh thu từ viện trợ không hoàn lại | 405 | Số liệu của chỉ tiêu này được tổng hợp từ các chỉ tiêu: <br> + "Thu từ viện trợ không hoàn lại hỗ trợ NSNN (không bao gồm thu viện trợ theo hình thức GTGC)" trên Báo cáo CCTTTC của KBNN được giao quản lý địa bàn tỉnh. <br> + "Doanh thu từ nguồn viện trợ nước ngoài" trên Thuyết minh báo cáo tài chính hợp nhất/Thuyết minh báo cáo tài chính của đơn vị kế toán cấp trên cao nhất, đơn vị kế toán độc lập thuộc cấp tỉnh, cấp xã. |
+| 5 | Doanh thu từ viện trợ không hoàn lại | 405 | Số liệu của chỉ tiêu này được tổng hợp từ các chỉ tiêu: <br> + "Thu từ viện trợ không hoàn lại hỗ trợ NSNN (không bao gồm thu viện trợ theo hình thức GTGC)" trên Báo cáo CCTTTC của KBNN được giao quản lý địa bàn tỉnh. <br> + "Doanh thu từ nguồn viện trợ nước ngoài" trên Thuyết minh báo cáo tài chính hợp nhất/Thuyết minh báo cáo tài chính của đơn vị kế toán cấp trên cao nhất, đơn vị kế toán độc lập thuộc cấp tỉnh, cấp xã. |
 | 6 | Doanh thu từ hoạt động sản xuất kinh doanh, dịch vụ | 406 | Số liệu của chỉ tiêu này được xác định bằng tổng giá trị của chỉ tiêu "Doanh thu hoạt động sản xuất kinh doanh, dịch vụ" (MS 416) trên Báo cáo kết quả hoạt động hợp nhất/Báo cáo kết quả hoạt động của các đơn vị kế toán cấp trên cao nhất, đơn vị kế toán độc lập thuộc cấp tỉnh, cấp xã. |
 | 7 | Doanh thu khác | 407 | Số liệu của chỉ tiêu này được tổng hợp từ các chỉ tiêu: <br> + Doanh thu khác trên Báo cáo CCTTTC của cơ quan thuế (phần được điều tiết về địa phương, được xác định trên cơ sở số thu khác trên báo cáo của cơ quan thuế và bộ điều tiết theo quy định). <br> + "Thu khác của NSNN" trên Báo cáo CCTTTC của KBNN được giao quản lý địa bàn tỉnh. <br> + Chỉ tiêu "Doanh thu từ kinh phí NSNN cấp (MS 411), "Doanh thu tài chính" (MS 414), "Doanh thu từ hoạt động nghiệp vụ" (MS 415), "Thu nhập khác" (MS 419) trên Báo cáo kết quả hoạt động hợp nhất/Báo cáo kết quả hoạt động của đơn vị dự toán kế toán cấp trên cao nhất, đơn vị kế toán độc lập thuộc cấp tỉnh, cấp xã. <br> + "Doanh thu từ nguồn vốn vay nợ nước ngoài" trên Thuyết minh báo cáo tài chính hợp nhất/Báo cáo tài chính của đơn vị kế toán cấp trên cao nhất, đơn vị kế toán độc lập thuộc cấp tỉnh, cấp xã. <br> + Lợi nhuận sau thuế hoặc chênh lệch thu chi (trường hợp chênh lệch >=0) trên Báo cáo CCTTTC của đơn vị kế toán cấp trên cao nhất, đơn vị kế toán độc lập áp dụng Chế độ kế toán khác thuộc cấp tỉnh, cấp xã. |
 | II | CHI PHÍ | 410 |  |
@@ -1647,7 +1647,7 @@ Phần I: Thuyết minh Báo cáo tài chính nhà nước toàn quốc
 | 11. Thay đổi Tài sản thuần |
 | --- |
 
-| 1 | Số dư tại ngày 31/12/20X1 | Số liệu chỉ tiêu này được xác định bằng số dư tại ngày 31/12/20X1. |
+| 1 | Số dư tại ngày 31/12/20X1 | Số liệu chỉ tiêu này được xác định bằng số dư tại ngày 31/12/20X1. |
 | --- | --- | --- |
 | 2 | Các khoản điều chỉnh | Số liệu chỉ tiêu này bằng tổng các khoản "Điều chỉnh do thay đổi chính sách kế toán" + "Điều chỉnh sai sót kỳ trước". |
 |  | Điều chỉnh do thay đổi chính sách kế toán | Bao gồm điều chỉnh do thay đổi chính sách kế toán của đơn vị cung cấp thông tin tài chính và thay đổi chính sách kế toán về Báo cáo TCNN. |
@@ -1866,7 +1866,7 @@ Phần II: Thuyết minh Báo cáo tài chính nhà nước tỉnh
 | 11. Thay đổi Tài sản thuần |
 | --- |
 
-| 1 | Số dư tại ngày 31/12/20X1 | Số liệu chỉ tiêu này được xác định bằng số dư tại ngày 31/12/20X1. |
+| 1 | Số dư tại ngày 31/12/20X1 | Số liệu chỉ tiêu này được xác định bằng số dư tại ngày 31/12/20X1. |
 | --- | --- | --- |
 | 2 | Các khoản điều chỉnh | Số liệu chỉ tiêu này bằng tổng các khoản "Điều chỉnh do thay đổi chính sách kế toán" + "Điều chỉnh sai sót kỳ trước". |
 |  | Điều chỉnh do thay đổi chính sách kế toán | Bao gồm điều chỉnh do thay đổi chính sách kế toán của đơn vị cung cấp thông tin tài chính và thay đổi chính sách kế toán về Báo cáo TCNN. |

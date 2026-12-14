@@ -18,7 +18,7 @@ do_tin_cay: "Văn bản gốc – PDF Công báo (lớp chữ gốc)"
 so_dieu: 47
 ten_file_pdf: "ND-258-2025-Cong-vien-cay-xanh-mat-nuoc.pdf"
 duong_dan_goc: "01. Xây dựng – Quản lý dự án đầu tư công\\01 · Luật, nghị định, thông tư\\ND-258-2025-Cong-vien-cay-xanh-mat-nuoc.pdf"
-ngay_cap_nhat: 2026-12-08
+ngay_cap_nhat: 2026-12-14
 co_quan_ban_hanh: "Chính phủ"
 trich_yeu_nguyen_van: "Về quản lý công viên, cây xanh, mặt nước"
 ma_linh_vuc: "01"
@@ -91,7 +91,9 @@ Nghị định này quy định về các hoạt động liên quan đến quả
 
 Nghị định này áp dụng đối với các cơ quan, tổ chức, cá nhân có hoạt động liên quan đến công viên, cây xanh, mặt nước thuộc phạm vi điều chỉnh của Nghị định này. ^d2
 
-#### Điều 3. Giải thích từ ngữ Trong Nghị định này, các từ ngữ dưới đây được hiểu như sau:
+#### Điều 3. Giải thích từ ngữ
+
+Trong Nghị định này, các từ ngữ dưới đây được hiểu như sau:
 
 %% trang 2 %%
 48
@@ -373,7 +375,9 @@ b) Công trình thương mại bao gồm: Chợ hoa - cây cảnh, cửa hàng v
 
 ### Mục 2 – QUẢN LÝ, VẬN HÀNH CÔNG VIÊN TẠI ĐÔ THỊ
 
-#### Điều 15. Yêu cầu đối với quản lý, vận hành công viên tại đô thị Quản lý, vận hành công viên tại đô thị phải đáp ứng yêu cầu theo quy định tại Điều 11 của
+#### Điều 15. Yêu cầu đối với quản lý, vận hành công viên tại đô thị
+
+Quản lý, vận hành công viên tại đô thị phải đáp ứng yêu cầu theo quy định tại Điều 11 của
 
 Nghị định này và các yêu cầu sau:
 

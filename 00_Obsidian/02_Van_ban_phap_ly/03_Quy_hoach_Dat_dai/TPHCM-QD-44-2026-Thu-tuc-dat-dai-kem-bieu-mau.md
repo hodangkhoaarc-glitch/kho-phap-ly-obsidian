@@ -17,7 +17,7 @@ do_tin_cay: "Văn bản gốc – PDF có lớp chữ (bản lưu máy)"
 so_dieu: 7
 ten_file_pdf: "TPHCM-QD-44-2026-Thu-tuc-dat-dai-kem-bieu-mau.pdf"
 duong_dan_goc: "03. Quy hoạch – Đất đai\\TPHCM-QD-44-2026-Thu-tuc-dat-dai-kem-bieu-mau.pdf"
-ngay_cap_nhat: 2026-12-08
+ngay_cap_nhat: 2026-12-14
 ma_linh_vuc: "03"
 trich_yeu_nguyen_van: "Ban hành quy định trình tự, thủ tục hành chính về đất đai trên địa bàn Thành phố Hồ Chí Minh"
 tags:
@@ -515,7 +515,7 @@ hữu tài sản gắn liền với đất, người có quyền lợi và nghĩ
 
 16\. Quản lý quỹ đất đã được thu hồi Ủy ban nhân dân cấp xã có trách nhiệm quản lý đất đã được thu hồi để bàn giao cho chủ đầu tư dự án; ngăn chặn, xử lý kịp thời hành vi vi phạm pháp luật về đất đai.
 
-V. Trình tự, thủ tục bồi thường, hỗ trợ, tái định cư, thu hồi đât đối với phần diệ• n tích còn lạ• i khônog thỏa thuậ• n đượ• c của dự• án sử dụ• nog đât thônog q1ua thỏa thuận về nhận quyền sử dụng đât quy định tại điểm b khoản 2 và điểm d khoản 13 Điều 3 của [[NQ-254-2025-QH15-Co-che-thi-hanh-Luat-Dat-dai|Nghị quyết số 254/2025/QH15]] ngày 11 tháng 12 năm 2025
+V. Trình tự, thủ tục bồi thường, hỗ trợ, tái định cư, thu hồi đất đối với phần diện tích còn lại không thỏa thuận được của dự án sử dụng đất thông qua thỏa thuận về nhận quyền sử dụng đất quy định tại điểm b khoản 2 và điểm d khoản 13 Điều 3 của [[NQ-254-2025-QH15-Co-che-thi-hanh-Luat-Dat-dai|Nghị quyết số 254/2025/QH15]] ngày 11 tháng 12 năm 2025
 
 1\. Trình tự thực hiện 1.1. Bước 1:
 
@@ -574,7 +574,7 @@ PHỤ LỤC II TRÌNH TỰ, THỦ TỤC GIAO ĐẤT; CHO THUÊ ĐẤT; CHO PHÉP
 
 PHÉP CHUYỂN MỤC ĐÍCH SỬ DỤNG ĐẤT (Kèm Quyết định số 44/2026/QĐ-UBND ngày 30 tháng 6 năm 2026 của Ủy ban nhân dân Thành phố)
 
-I. Trình tự, thủ tục giao đât, cho thuê đât đối với trường hợp giao đât, cho thuê đât không đâu giá quyền sử dụng đât, không đâu thầu lựa chọn nhà đầu tư thực hiện dự án có sử dụng đât và trường hợp giao đât, cho thuê đât thông qua đâu thầu lự• a chọ• n nhà đầu tư thự• c hiệ•n dự• án có sử dụ• nog đât;' ogiao đât và ogiao rừng; cho thuê đât và cho thuê rừng; giao đât, cho thuê đât đồng thời giao khu vực biển để thực hiện hoạt động lân biển
+I. Trình tự, thủ tục giao đất, cho thuê đất đối với trường hợp giao đất, cho thuê đất không đấu giá quyền sử dụng đất, không đấu thầu lựa chọn nhà đầu tư thực hiện dự án có sử dụng đất và trường hợp giao đất, cho thuê đất thông qua đấu thầu lựa chọn nhà đầu tư thực hiện dự án có sử dụng đất; giao đất và giao rừng; cho thuê đất và cho thuê rừng; giao đất, cho thuê đất đồng thời giao khu vực biển để thực hiện hoạt động lấn biển
 
 1\. Thành phần hồ sơ Hồ sơ gồm: Đơn theo Mẫu số 01 ban hành kèm theo Quyết định này; bản trích lục bản đồ địa chính hoặc Phiếu đo đạc chỉnh lý thửa đất và một trong các loại giấy tờ sau đây:
 
@@ -758,7 +758,7 @@ giao đất, cho thuê đất, cho phép chuyển mục đích sử dụng đấ
 
 3\. Thời gian thực hiện: Không quá 07 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ.
 
-IV. Trình tự, thủ tục giao đất ở có thu tiên sử dụng đất không thông qua đấu goiá,' khôngo đấu thầu lự• a chọ• n nhà đầu tư thự• c hiệ•n dự• án có sử dụ• nog đất đối với cá nhân là cán bộ, công chức, viên chức, sĩ quan tại ngũ, quân nhân chuyên nghiệp, công chức quốc phòng, công nhân và viên chức quốc phòng, sĩ quan, hạ sĩ quan, công nhân công an, người làm công tác cơ yếu và người làm công tác khác trong tổ chức cơ yếu hưởng lương từ ngân sách nhà nước mà chưa được giao đất ở, nhà ở; giáo viên, nhân viên y tế đang công tác tại các xã biên giới, hải đảo thuộc vùng có điêu kiện kinh tế - xã hội khó khăn, vùng có điêu kiện kinh tế - xã hộ•i đặ• c biệ•t khó khăn nhưngo chưa có đất ở,' nhà ở tạ• i nơi côngo tác hoặ• c chưa được hưởng chính sách hô trợ vê nhà ở theo quy định của pháp luật vê nhà ở; cá nhân thường trú tại xã mà không có đất ở và chưa được Nhà nước giao đất ở hoặc chưa được hưởng chính sách hô trợ vê nhà ở theo quy định của pháp luật vê nhà ở
+IV. Trình tự, thủ tục giao đất ở có thu tiền sử dụng đất không thông qua đấu giá, không đấu thầu lựa chọn nhà đầu tư thực hiện dự án có sử dụng đất đối với cá nhân là cán bộ, công chức, viên chức, sĩ quan tại ngũ, quân nhân chuyên nghiệp, công chức quốc phòng, công nhân và viên chức quốc phòng, sĩ quan, hạ sĩ quan, công nhân công an, người làm công tác cơ yếu và người làm công tác khác trong tổ chức cơ yếu hưởng lương từ ngân sách nhà nước mà chưa được giao đất ở, nhà ở; giáo viên, nhân viên y tế đang công tác tại các xã biên giới, hải đảo thuộc vùng có điều kiện kinh tế - xã hội khó khăn, vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn nhưng chưa có đất ở, nhà ở tại nơi công tác hoặc chưa được hưởng chính sách hỗ trợ về nhà ở theo quy định của pháp luật về nhà ở; cá nhân thường trú tại xã mà không có đất ở và chưa được Nhà nước giao đất ở hoặc chưa được hưởng chính sách hỗ trợ về nhà ở theo quy định của pháp luật về nhà ở
 
 %% trang 34 %%
 35
@@ -823,7 +823,7 @@ d) Tổ chức kinh tế thực hiện việc nhận chuyển nhượng, thuê q
 
 3\. Thời gian thực hiện trình tự, thủ tục: Không quá 23 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ.
 
-II. Trình tự• ,' thủ tụ• c goia hạ• n sử dụ• ngo đất khi hết thời hạ• n sử dụ• nog đất đối với trường hợp sử dụng đất không thuộc diện chấp thuận chủ trương đầu tư theo pháp luật về đầu tư
+II. Trình tự, thủ tục gia hạn sử dụng đất khi hết thời hạn sử dụng đất đối với trường hợp sử dụng đất không thuộc diện chấp thuận chủ trương đầu tư theo pháp luật về đầu tư
 
 1\. Thành phần hồ sơ
 

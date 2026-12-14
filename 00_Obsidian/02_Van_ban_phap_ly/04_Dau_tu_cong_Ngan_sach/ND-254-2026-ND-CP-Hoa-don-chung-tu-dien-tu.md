@@ -232,13 +232,13 @@ Hộ kinh doanh, cá nhân kinh doanh không thuộc trường hợp sử dụng
 
 a) Cấp hóa đơn điện tử có mã của cơ quan thuế theo từng lần phát sinh là hóa đơn bán hàng trong các trường hợp: ^d6-k2-a
 
-a.1) Tổ chức không kinh doanh nhưng có phát sinh giao dịch bán hàng hóa, cung cấp dịch vụ thuộc đối tượng chịu thuế theo quy định của pháp luật thuế giá trị gia tăng, thuế thu nhập doanh nghiệp và các loại thuế khác (nếu có);
+a.1) Tổ chức không kinh doanh nhưng có phát sinh giao dịch bán hàng hóa, cung cấp dịch vụ thuộc đối tượng chịu thuế theo quy định của pháp luật thuế giá trị gia tăng, thuế thu nhập doanh nghiệp và các loại thuế khác (nếu có);
 
 a.2) Tổ chức kinh tế, tổ chức khác, hộ kinh doanh, cá nhân kinh doanh thuộc diện nộp thuế giá trị gia tăng theo phương pháp trực tiếp thuộc các trường hợp sau:
 
-a.2.1) Ngừng hoạt động kinh doanh nhưng chưa hoàn thành thủ tục chấm dứt hiệu lực mã số thuế có phát sinh thanh lý tài sản, hàng hóa cần có hóa đơn để giao cho người mua;
+a.2.1) Ngừng hoạt động kinh doanh nhưng chưa hoàn thành thủ tục chấm dứt hiệu lực mã số thuế có phát sinh thanh lý tài sản, hàng hóa cần có hóa đơn để giao cho người mua;
 
-a.2.2) Tạm ngừng hoạt động kinh doanh nhưng cần có hóa đơn giao cho khách hàng để thực hiện các hợp đồng đã ký trước ngày cơ quan thuế thông báo tạm ngừng kinh doanh;
+a.2.2) Tạm ngừng hoạt động kinh doanh nhưng cần có hóa đơn giao cho khách hàng để thực hiện các hợp đồng đã ký trước ngày cơ quan thuế thông báo tạm ngừng kinh doanh;
 
 a.2.3) Bị cơ quan thuế cưỡng chế bằng biện pháp ngừng sử dụng hóa đơn;
 
@@ -250,9 +250,9 @@ b) Cấp hóa đơn điện tử có mã của cơ quan thuế theo từng lần
 
 b.1) Tổ chức kinh tế, tổ chức khác thuộc diện nộp thuế giá trị gia tăng theo phương pháp khấu trừ thuộc các trường hợp sau:
 
-b.1.1) Ngừng hoạt động kinh doanh nhưng chưa hoàn thành thủ tục chấm dứt hiệu lực mã số thuế có phát sinh thanh lý tài sản, hàng hóa cần có hóa đơn để giao cho người mua;
+b.1.1) Ngừng hoạt động kinh doanh nhưng chưa hoàn thành thủ tục chấm dứt hiệu lực mã số thuế có phát sinh thanh lý tài sản, hàng hóa cần có hóa đơn để giao cho người mua;
 
-b.1.2) Tạm ngừng hoạt động kinh doanh cần có hóa đơn giao cho khách hàng để thực hiện các hợp đồng đã ký trước ngày cơ quan nhà nước có thẩm quyền thông báo tạm ngừng kinh doanh;
+b.1.2) Tạm ngừng hoạt động kinh doanh cần có hóa đơn giao cho khách hàng để thực hiện các hợp đồng đã ký trước ngày cơ quan nhà nước có thẩm quyền thông báo tạm ngừng kinh doanh;
 
 b.1.3) Bị cơ quan thuế cưỡng chế bằng biện pháp ngừng sử dụng hóa đơn;
 
@@ -332,7 +332,7 @@ h.2) Trường hợp các bên tham gia hợp đồng hợp tác kinh doanh theo
 
 6. Tài sản điều chuyển từ công ty mẹ đến các đơn vị thành viên hạch toán phụ thuộc và ngược lại, giữa các đơn vị thành viên hạch toán phụ thuộc trong cơ sở kinh doanh; tài sản điều chuyển khi chia, tách, hợp nhất, sáp nhập, chuyển đổi loại hình doanh nghiệp. ^d7-k6
 
-7. Máy móc, thiết bị cho mượn là tài sản cố định và công cụ, dụng cụ phục vụ gia công hàng hóa của bên cho mượn, không thu tiền, không chuyển quyền sở hữu. ^d7-k7
+7. Máy móc, thiết bị cho mượn là tài sản cố định và công cụ, dụng cụ phục vụ gia công hàng hóa của bên cho mượn, không thu tiền, không chuyển quyền sở hữu. ^d7-k7
 
 8. Các trường hợp theo quy định tại điểm a, điểm b khoản 1 Điều 6, điểm b khoản 1 Điều 14 Nghị định số 181/2025/NĐ-CP của Chính phủ quy định chi tiết thi hành một số điều của Luật Thuế giá trị gia tăng, bao gồm: ^d7-k8
 
@@ -504,11 +504,11 @@ d) Thời điểm lập hóa đơn; ^d10-k4-d
 
 Người bán gửi hóa đơn điện tử cho người mua bằng hình thức điện tử (tin nhắn, thư điện tử và các hình thức khác) hoặc cung cấp đường dẫn hoặc mã QR để người mua tra cứu, tải hóa đơn điện tử.
 
-5. Nội dung khác trên hóa đơn ^d10-k5
+5. Nội dung khác trên hóa đơn ^d10-k5
 
 Đối với hóa đơn bán hàng của hộ kinh doanh, cá nhân kinh doanh, khuyến khích người bán thể hiện thông tin nhóm ngành nghề tương ứng với hàng hóa, dịch vụ trên dữ liệu hóa đơn điện tử theo định dạng XML gửi cơ quan thuế. Trường hợp hàng hóa, dịch vụ thuộc đối tượng không chịu thuế thì thể hiện tương ứng trên hóa đơn. Thông tin nhóm ngành nghề (nếu có) được hiển thị trên bản thể hiện hóa đơn điện tử.
 
-Ngoài các nội dung hướng dẫn từ khoản 1 đến khoản 3 Điều này, tổ chức kinh tế, tổ chức, hộ kinh doanh, cá nhân kinh doanh có thể tạo thêm thông tin về biểu trưng hay lo-go để thể hiện nhãn hiệu, thương hiệu hay hình ảnh đại diện của người bán. Tùy theo đặc điểm, tính chất giao dịch và yêu cầu quản lý, trên hóa đơn có thể thể hiện thông tin về hợp đồng mua bán, lệnh vận chuyển, mã khách hàng và các thông tin khác.
+Ngoài các nội dung hướng dẫn từ khoản 1 đến khoản 3 Điều này, tổ chức kinh tế, tổ chức, hộ kinh doanh, cá nhân kinh doanh có thể tạo thêm thông tin về biểu trưng hay lo-go để thể hiện nhãn hiệu, thương hiệu hay hình ảnh đại diện của người bán. Tùy theo đặc điểm, tính chất giao dịch và yêu cầu quản lý, trên hóa đơn có thể thể hiện thông tin về hợp đồng mua bán, lệnh vận chuyển, mã khách hàng và các thông tin khác.
 
 6. Nội dung hóa đơn bán tài sản công thực hiện theo Mẫu số 07/TSC-HĐ ban hành kèm theo [[ND-186-2025-ND-CP-kem-phu-luc|Nghị định số 186/2025/NĐ-CP]] của Chính phủ quy định chi tiết một số điều của Luật Quản lý, sử dụng tài sản công. ^d10-k6
 
@@ -564,7 +564,7 @@ Doanh nghiệp sử dụng phần mềm để lập hóa đơn điện tử khi 
 
 Trường hợp hệ thống cấp mã hóa đơn điện tử của cơ quan thuế gặp sự cố kỹ thuật dẫn đến gián đoạn việc cấp mã, Cục Thuế có trách nhiệm: kích hoạt hệ thống dự phòng để bảo đảm hoạt động cấp mã; thông báo công khai trên Trang thông tin điện tử của Cục Thuế về phạm vi ảnh hưởng, thời điểm bắt đầu và dự kiến thời gian khắc phục; trường hợp cần thiết, ủy quyền cho tổ chức cung cấp dịch vụ hóa đơn điện tử đủ điều kiện thực hiện cấp mã theo quy định.
 
-3. Trường hợp do lỗi hệ thống hạ tầng kỹ thuật của tổ chức cung cấp dịch vụ hóa đơn điện tử thì tổ chức cung cấp dịch vụ hóa đơn điện tử có trách nhiệm thông báo cho người bán được biết, phối hợp với Cục Thuế để được hỗ trợ kịp thời. Tổ chức cung cấp dịch vụ hóa đơn điện tử phải khắc phục nhanh nhất sự cố, có biện pháp hỗ trợ người bán lập hóa đơn điện tử để gửi cơ quan thuế cấp mã trong thời gian ngắn nhất. ^d14-k3
+3. Trường hợp do lỗi hệ thống hạ tầng kỹ thuật của tổ chức cung cấp dịch vụ hóa đơn điện tử thì tổ chức cung cấp dịch vụ hóa đơn điện tử có trách nhiệm thông báo cho người bán được biết, phối hợp với Cục Thuế để được hỗ trợ kịp thời. Tổ chức cung cấp dịch vụ hóa đơn điện tử phải khắc phục nhanh nhất sự cố, có biện pháp hỗ trợ người bán lập hóa đơn điện tử để gửi cơ quan thuế cấp mã trong thời gian ngắn nhất. ^d14-k3
 
 4. Trường hợp Hệ thống thông tin quản lý thuế gặp lỗi kỹ thuật chưa tiếp nhận được dữ liệu hóa đơn điện tử không có mã, Cục Thuế có trách nhiệm thông báo trên Trang thông tin điện tử của Cục Thuế. Trong thời gian này tổ chức kinh tế, tổ chức khác, tổ chức cung cấp dịch vụ hoá đơn điện tử tạm thời chưa chuyển dữ liệu hóa đơn không có mã đến cơ quan thuế. ^d14-k4
 
@@ -904,7 +904,7 @@ Cục Thuế thực hiện hoặc ủy thác cho tổ chức cung cấp dịch v
 
 a) Chuyển dữ liệu chứng từ khấu trừ thuế thu nhập cá nhân điện tử ^d29-k3-a
 
-Tổ chức, cá nhân khấu trừ thuế sau khi lập đầy đủ các nội dung trên chứng từ khấu trừ thuế thu nhập cá nhân điện tử gửi cho người bị khấu trừ thuế, đồng thời gửi cho cơ quan thuế ngay trong ngày lập chứng từ.
+Tổ chức, cá nhân khấu trừ thuế sau khi lập đầy đủ các nội dung trên chứng từ khấu trừ thuế thu nhập cá nhân điện tử gửi cho người bị khấu trừ thuế, đồng thời gửi cho cơ quan thuế ngay trong ngày lập chứng từ.
 
 Tổ chức, cá nhân khấu trừ thuế, thực hiện chuyển dữ liệu chứng từ khấu trừ thuế thu nhập cá nhân điện tử đến cơ quan thuế theo định dạng chuẩn dữ liệu qua tổ chức cung cấp dịch vụ hóa đơn điện tử; tổ chức khấu trừ thuế thu nhập cá nhân là tổ chức kết nối chuyển dữ liệu hóa đơn điện tử theo hình thức gửi trực tiếp đến cơ quan thuế thì chuyển dữ liệu chứng từ khấu trừ thuế thu nhập cá nhân qua Hệ thống thông tin quản lý thuế; tổ chức, cá nhân trả thu nhập không thuộc đối tượng áp dụng hóa đơn điện tử và tổ chức, cá nhân trả thu nhập sử dụng hóa đơn điện tử có mã của cơ quan thuế sử dụng miễn phí dịch vụ theo quy định tại [[#Điều 11. Trường hợp sử dụng hóa đơn điện tử được miễn phí dịch vụ|Điều 11]] Nghị định này thì được lựa chọn chuyển dữ liệu chứng từ khấu trừ thuế thu nhập cá nhân điện tử thông qua Hệ thống thông tin quản lý thuế hoặc tổ chức cung cấp dịch vụ hóa đơn điện tử được Cục Thuế ủy thác cung cấp dịch vụ chứng từ khấu trừ thuế thu nhập cá nhân điện tử;
 
@@ -962,11 +962,11 @@ c) Theo dõi, kiểm tra hoạt động hủy chứng từ theo quy định củ
 
 a) Cơ sở dữ liệu hóa đơn, chứng từ là tập hợp các dữ liệu thông tin hóa đơn, chứng từ được sắp xếp, tổ chức để truy cập, khai thác, quản lý và cập nhật thông qua phương tiện điện tử; ^d33-k1-a
 
-b) Cơ sở dữ liệu hóa đơn, chứng từ do cơ quan thuế quản lý được Cục Thuế, Kho bạc Nhà nước phối hợp với các đơn vị có liên quan xây dựng phù hợp với khung kiến trúc Chính phủ điện tử Việt Nam và bao gồm các thành phần nội dung: đăng ký sử dụng thông tin; thông báo hủy hóa đơn, chứng từ; thông tin về hóa đơn điện tử người bán có trách nhiệm gửi cho cơ quan thuế, thông tin về chứng từ gửi cơ quan thuế; thông tin khai thuế liên quan đến hóa đơn, chứng từ. ^d33-k1-b
+b) Cơ sở dữ liệu hóa đơn, chứng từ do cơ quan thuế quản lý được Cục Thuế, Kho bạc Nhà nước phối hợp với các đơn vị có liên quan xây dựng phù hợp với khung kiến trúc Chính phủ điện tử Việt Nam và bao gồm các thành phần nội dung: đăng ký sử dụng thông tin; thông báo hủy hóa đơn, chứng từ; thông tin về hóa đơn điện tử người bán có trách nhiệm gửi cho cơ quan thuế, thông tin về chứng từ gửi cơ quan thuế; thông tin khai thuế liên quan đến hóa đơn, chứng từ. ^d33-k1-b
 
 2. Thu thập, cập nhật thông tin về hóa đơn, chứng từ ^d33-k2
 
-Thông tin về hóa đơn, chứng từ được thu thập dựa trên các thông tin mà người bán, người sử dụng có trách nhiệm gửi cho cơ quan thuế, thông tin từ các cơ quan khác gửi đến có liên quan đến hóa đơn điện tử, chứng từ điện tử, thông tin thu được từ công tác quản lý thuế của cơ quan thuế.
+Thông tin về hóa đơn, chứng từ được thu thập dựa trên các thông tin mà người bán, người sử dụng có trách nhiệm gửi cho cơ quan thuế, thông tin từ các cơ quan khác gửi đến có liên quan đến hóa đơn điện tử, chứng từ điện tử, thông tin thu được từ công tác quản lý thuế của cơ quan thuế.
 
 3. Xử lý thông tin về hóa đơn, chứng từ ^d33-k3
 
@@ -1173,7 +1173,7 @@ b) Ký hiệu mẫu số hóa đơn, ký hiệu hóa đơn thực hiện theo qu
 
 2. Số hóa đơn ^d45-k2-r2
 
-a) Số hóa đơn là số thứ tự được thể hiện trên hóa đơn khi người bán lập hóa đơn. Số hóa đơn được ghi bằng chữ số Ả-rập có tối đa 8 chữ số, bắt đầu từ số 1 vào ngày 01/01 hoặc ngày bắt đầu sử dụng hóa đơn và kết thúc vào ngày 31/12 hàng năm có tối đa đến số 99 999 999. Hóa đơn được lập theo thứ tự liên tục từ số nhỏ đến số lớn trong cùng một ký hiệu hóa đơn và ký hiệu mẫu số hóa đơn. ^d45-k2-a
+a) Số hóa đơn là số thứ tự được thể hiện trên hóa đơn khi người bán lập hóa đơn. Số hóa đơn được ghi bằng chữ số Ả-rập có tối đa 8 chữ số, bắt đầu từ số 1 vào ngày 01/01 hoặc ngày bắt đầu sử dụng hóa đơn và kết thúc vào ngày 31/12 hàng năm có tối đa đến số 99 999 999. Hóa đơn được lập theo thứ tự liên tục từ số nhỏ đến số lớn trong cùng một ký hiệu hóa đơn và ký hiệu mẫu số hóa đơn. ^d45-k2-a
 
 Trường hợp tổ chức kinh doanh có nhiều cơ sở bán hàng hoặc nhiều cơ sở được đồng thời cùng sử dụng một loại hóa đơn điện tử có cùng ký hiệu theo phương thức truy xuất ngẫu nhiên từ một hệ thống lập hóa đơn điện tử thì hóa đơn được lập theo thứ tự liên tục từ số nhỏ đến số lớn theo thời điểm người bán ký số, ký điện tử trên hóa đơn;
 
@@ -1213,7 +1213,7 @@ Trường hợp người bán ô tô, xe máy lập hóa đơn điện tử có 
 
 a.1.2) Trường hợp kinh doanh dịch vụ vận tải đường bộ trong nước thì trên hoá đơn phải thể hiện biển số phương tiện vận tải, hành trình (điểm đi - điểm đến). Đối với doanh nghiệp kinh doanh vận tải cung cấp dịch vụ vận tải hàng hóa trên nền tảng số, hoạt động thương mại điện tử thì phải thể hiện tên hàng hóa vận chuyển, thông tin tên, địa chỉ, mã số thuế hoặc số định danh cá nhân của người gửi hàng. Đối với doanh nghiệp cung cấp dịch vụ vận tải, cho thuê xe có ký hợp đồng với đối tác theo tuyến cố định thì trên hóa đơn không cần thể hiện biển số phương tiện vận tải, hành trình (điểm đi - điểm đến).
 
-Trường hợp cần ghi thêm chữ nước ngoài thì chữ nước ngoài được đặt bên phải trong ngoặc đơn “( )” hoặc đặt ngay dưới dòng tiếng Việt và có cỡ chữ nhỏ hơn chữ tiếng Việt. Trường hợp hàng hóa, dịch vụ được giao dịch có quy định về mã hàng hóa, dịch vụ thì trên hóa đơn phải ghi cả tên và mã hàng hóa, dịch vụ;
+Trường hợp cần ghi thêm chữ nước ngoài thì chữ nước ngoài được đặt bên phải trong ngoặc đơn “( )” hoặc đặt ngay dưới dòng tiếng Việt và có cỡ chữ nhỏ hơn chữ tiếng Việt. Trường hợp hàng hóa, dịch vụ được giao dịch có quy định về mã hàng hóa, dịch vụ thì trên hóa đơn phải ghi cả tên và mã hàng hóa, dịch vụ;
 
 a.2) Đơn vị tính: Người bán căn cứ vào tính chất, đặc điểm của hàng hóa để xác định tên đơn vị tính của hàng hóa thể hiện trên hóa đơn theo đơn vị tính là đơn vị đo lường theo quy định pháp luật về đo lường (ví dụ như: tấn, tạ, yến, kg, g, mg hoặc lượng, lạng, cái, con, chiếc, hộp, can, thùng, bao, gói, tuýp, m3, m2, m). Đối với dịch vụ thì trên hóa đơn không nhất thiết phải có tiêu thức “đơn vị tính” mà đơn vị tính xác định theo từng lần cung cấp dịch vụ và nội dung dịch vụ cung cấp;
 
@@ -1249,17 +1249,17 @@ Trường hợp hóa đơn điện tử không nhất thiết phải có chữ k
 
 8. Chữ viết, chữ số và đồng tiền thể hiện trên hóa đơn ^d45-k8
 
-a) Chữ viết hiển thị trên hóa đơn là tiếng Việt. Trường hợp cần ghi thêm chữ nước ngoài thì chữ nước ngoài được đặt bên phải trong ngoặc đơn “( )” hoặc đặt ngay dưới dòng tiếng Việt và có cỡ chữ nhỏ hơn chữ tiếng Việt. Trường hợp chữ trên hóa đơn là chữ tiếng Việt không dấu thì các chữ viết không dấu trên hóa đơn phải đảm bảo không dẫn tới cách hiểu sai lệch nội dung của hóa đơn; ^d45-k8-a
+a) Chữ viết hiển thị trên hóa đơn là tiếng Việt. Trường hợp cần ghi thêm chữ nước ngoài thì chữ nước ngoài được đặt bên phải trong ngoặc đơn “( )” hoặc đặt ngay dưới dòng tiếng Việt và có cỡ chữ nhỏ hơn chữ tiếng Việt. Trường hợp chữ trên hóa đơn là chữ tiếng Việt không dấu thì các chữ viết không dấu trên hóa đơn phải đảm bảo không dẫn tới cách hiểu sai lệch nội dung của hóa đơn; ^d45-k8-a
 
-b) Chữ số hiển thị trên hóa đơn là chữ số Ả-rập: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9. Người bán được lựa chọn: sau chữ số hàng nghìn, triệu, tỷ, nghìn tỷ, triệu tỷ, tỷ tỷ đặt dấu chấm (.), nếu có ghi chữ số sau chữ số hàng đơn vị đặt dấu phẩy (,) sau chữ số hàng đơn vị hoặc sử dụng dấu phân cách số tự nhiên là dấu phẩy (,) sau chữ số hàng nghìn, triệu, tỷ, nghìn tỷ, triệu tỷ, tỷ tỷ và sử dụng dấu chấm (.) sau chữ số hàng đơn vị trên chứng từ kế toán; ^d45-k8-b
+b) Chữ số hiển thị trên hóa đơn là chữ số Ả-rập: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9. Người bán được lựa chọn: sau chữ số hàng nghìn, triệu, tỷ, nghìn tỷ, triệu tỷ, tỷ tỷ đặt dấu chấm (.), nếu có ghi chữ số sau chữ số hàng đơn vị đặt dấu phẩy (,) sau chữ số hàng đơn vị hoặc sử dụng dấu phân cách số tự nhiên là dấu phẩy (,) sau chữ số hàng nghìn, triệu, tỷ, nghìn tỷ, triệu tỷ, tỷ tỷ và sử dụng dấu chấm (.) sau chữ số hàng đơn vị trên chứng từ kế toán; ^d45-k8-b
 
-c) Đồng tiền ghi trên hóa đơn là đồng Việt Nam, ký hiệu quốc gia là “đ”. ^d45-k8-c
+c) Đồng tiền ghi trên hóa đơn là đồng Việt Nam, ký hiệu quốc gia là “đ”. ^d45-k8-c
 
-c.1) Trường hợp nghiệp vụ kinh tế, tài chính phát sinh bằng ngoại tệ theo quy định của pháp luật về ngoại hối thì đơn giá, thành tiền, tổng số tiền thuế giá trị gia tăng theo từng loại thuế suất, tổng cộng tiền thuế giá trị gia tăng, tổng số tiền thanh toán được ghi bằng ngoại tệ, đơn vị tiền tệ ghi tên ngoại tệ. Người bán đồng thời thể hiện trên hóa đơn tỷ giá ngoại tệ với đồng Việt Nam theo tỷ giá theo quy định của Luật Quản lý thuế và các văn bản hướng dẫn thi hành;
+c.1) Trường hợp nghiệp vụ kinh tế, tài chính phát sinh bằng ngoại tệ theo quy định của pháp luật về ngoại hối thì đơn giá, thành tiền, tổng số tiền thuế giá trị gia tăng theo từng loại thuế suất, tổng cộng tiền thuế giá trị gia tăng, tổng số tiền thanh toán được ghi bằng ngoại tệ, đơn vị tiền tệ ghi tên ngoại tệ. Người bán đồng thời thể hiện trên hóa đơn tỷ giá ngoại tệ với đồng Việt Nam theo tỷ giá theo quy định của Luật Quản lý thuế và các văn bản hướng dẫn thi hành;
 
-c.2) Mã ký hiệu ngoại tệ theo tiêu chuẩn quốc tế (ví dụ: 13.800,25 USD - Mười ba nghìn tám trăm đô la Mỹ và hai mươi nhăm xu, ví dụ: 5.000,50 EUR- Năm nghìn ơ-rô và năm mươi xu);
+c.2) Mã ký hiệu ngoại tệ theo tiêu chuẩn quốc tế (ví dụ: 13.800,25 USD - Mười ba nghìn tám trăm đô la Mỹ và hai mươi nhăm xu, ví dụ: 5.000,50 EUR- Năm nghìn ơ-rô và năm mươi xu);
 
-c.3) Trường hợp bán hàng hóa phát sinh bằng ngoại tệ theo quy định của pháp luật về ngoại hối và được nộp thuế bằng ngoại tệ thì tổng số tiền thanh toán thể hiện trên hóa đơn theo ngoại tệ, không phải quy đổi ra đồng Việt Nam.
+c.3) Trường hợp bán hàng hóa phát sinh bằng ngoại tệ theo quy định của pháp luật về ngoại hối và được nộp thuế bằng ngoại tệ thì tổng số tiền thanh toán thể hiện trên hóa đơn theo ngoại tệ, không phải quy đổi ra đồng Việt Nam.
 
 9. Một số trường hợp hóa đơn điện tử không nhất thiết có đầy đủ các nội dung ^d45-k9
 
@@ -1277,7 +1277,7 @@ d) Đối với hóa đơn điện tử là tem, vé, thẻ thì trên hóa đơ
 
 Trường hợp tổ chức kinh doanh hoặc tổ chức không kinh doanh mua dịch vụ vận tải hàng không thì chứng từ điện tử dịch vụ vận tải hàng không xuất qua website và hệ thống thương mại điện tử được lập theo thông lệ quốc tế cho các cá nhân của tổ chức kinh doanh, cá nhân của tổ chức không kinh doanh thì không được xác định là hóa đơn điện tử. Doanh nghiệp kinh doanh dịch vụ vận tải hàng không phải lập hóa đơn điện tử có đầy đủ các nội dung theo quy định giao cho tổ chức có cá nhân sử dụng dịch vụ vận tải hàng không;
 
-e) Đối với hóa đơn của hoạt động xây dựng, lắp đặt; hoạt động xây nhà để bán có thu tiền theo tiến độ theo hợp đồng thì trên hóa đơn không nhất thiết phải có đơn vị tính, số lượng, đơn giá; ^d45-k9-e
+e) Đối với hóa đơn của hoạt động xây dựng, lắp đặt; hoạt động xây nhà để bán có thu tiền theo tiến độ theo hợp đồng thì trên hóa đơn không nhất thiết phải có đơn vị tính, số lượng, đơn giá; ^d45-k9-e
 
 g) Đối với phiếu xuất kho kiêm vận chuyển nội bộ thì trên phiếu xuất kho kiêm vận chuyển nội bộ thể hiện các thông tin liên quan lệnh điều động nội bộ, người nhận hàng, người xuất hàng, địa điểm kho xuất, địa điểm nhận hàng, phương tiện vận chuyển. Cụ thể: tên người mua thể hiện người nhận hàng, địa chỉ người mua thể hiện địa điểm kho nhận hàng; tên người bán thể hiện người xuất hàng, địa chỉ người bán thể hiện địa điểm kho xuất hàng và phương tiện vận chuyển; không thể hiện tiền thuế, thuế suất, tổng số tiền thanh toán. ^d45-k9-g
 

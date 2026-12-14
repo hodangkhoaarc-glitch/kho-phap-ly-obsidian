@@ -29,6 +29,7 @@ tags:
   - nam/y2024
   - nguon/soat-thu-cong
 aliases:
+  - "103/2024/NĐ-CP"
   - "07/VBHN-BTC-Tien-su-dung-dat-tien-thue-dat"
   - "07/VBHN-BTC"
 ---

@@ -30,6 +30,7 @@ tags:
   - nam/y2025
   - nguon/cong-bao-docx
 aliases:
+  - "41/2024/TT-BGTVT"
   - "27/VBHN-BXD"
   - "27-VBHN-BXD-Quan-ly-khai-thac-bao-tri-duong-bo"
 ---

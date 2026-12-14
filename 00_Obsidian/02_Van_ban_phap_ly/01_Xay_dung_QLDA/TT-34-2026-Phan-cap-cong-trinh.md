@@ -93,7 +93,7 @@ Bộ trưởng Bộ Xây dựng ban hành Thông tư quy định chi tiết về
 
 1. Phạm vi điều chỉnh ^d1-k1
 
-Thông tư này quy định chi tiết về cấp công trình xây dựng phục vụ quản lý hoạt động xây dựng theo quy định tại điểm a khoản 2 Điều 6 Luật Xây dựng số 135/2025/QH15.
+Thông tư này quy định chi tiết về cấp công trình xây dựng phục vụ quản lý hoạt động xây dựng theo quy định tại điểm a khoản 2 Điều 6 Luật Xây dựng số 135/2025/QH15.
 
 2. Đối tượng áp dụng ^d1-k2
 
@@ -218,9 +218,9 @@ b) Việc điều chỉnh thiết kế xây dựng làm thay đổi về mức �
 
 Bảng 1.1 Phân cấp công trình sử dụng cho mục đích dân dụng (công trình dân dụng)
 
-| STT | Loại công trình | Tiêu chí phân cấp | Cấp công trình |  |  |  |  |
+| STT | Loại công trình | Tiêu chí phân cấp | Cấp công trình |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 〃 | 〃 | 〃 | Đặc biệt | I | II | III | IV |
+| 〃 | 〃 | 〃 | Đặc biệt | I | II | III | IV |
 | 1.1.1 | Công trình giáo dục, đào tạo |  |  |  |  |  |  |
 | 〃 | 1.1.1.1 Nhà trẻ, trường mẫu giáo, trường mầm non | Mức độ quan trọng | Cấp III với mọi quy mô |  |  |  |  |
 | 〃 | 1.1.1.2 Trường tiểu học | Tổng số học sinh toàn trường |  |  | ≥700 | <700 |  |
@@ -230,12 +230,12 @@ Bảng 1.1 Phân cấp công trình sử dụng cho mục đích dân dụng (c�
 | 〃 | 1.1.2.1 Bệnh viện đa khoa, bệnh viện chuyên khoa từ trung ương đến địa phương (Bệnh viện trung ương không thấp hơn cấp I) | Tổng số giường bệnh lưu trú | >1.000 | 500 ÷ 1.000 | 250 ÷ <500 | <250 |  |
 | 〃 | 1.1.2.2 Trung tâm thí nghiệm an toàn sinh học (Cấp độ an toàn sinh học xác định theo quy định của ngành y tế) | Cấp độ an toàn sinh học (ATSH) |  | ATSH cấp độ 4 | ATSH cấp độ 3 | ATSH cấp độ 1 và cấp độ 2 |  |
 | 1.1.3 | Công trình thể thao |  |  |  |  |  |  |
-| 〃 | 1.1.3.1 Sân vận động, sân thi đấu các môn thể thao ngoài trời có khán đài (Sân vận động quốc gia, sân thi đấu quốc gia không thấp hơn cấp I) | Sức chứa của khán đài (nghìn chỗ) | >40 | >20 ÷ 40 | 5 ÷ 20 | <5 |  |
-| 〃 | 1.1.3.2 Nhà thi đấu, tập luyện các môn thể thao có khán đài (Nhà thi đấu thể thao quốc gia không thấp hơn cấp I) | Sức chứa của khán đài (nghìn chỗ) | >7,5 | 5 ÷ 7,5 | 2 ÷ <5 | <2 |  |
+| 〃 | 1.1.3.1 Sân vận động, sân thi đấu các môn thể thao ngoài trời có khán đài (Sân vận động quốc gia, sân thi đấu quốc gia không thấp hơn cấp I) | Sức chứa của khán đài (nghìn chỗ) | >40 | >20 ÷ 40 | 5 ÷ 20 | <5 |  |
+| 〃 | 1.1.3.2 Nhà thi đấu, tập luyện các môn thể thao có khán đài (Nhà thi đấu thể thao quốc gia không thấp hơn cấp I) | Sức chứa của khán đài (nghìn chỗ) | >7,5 | 5 ÷ 7,5 | 2 ÷ <5 | <2 |  |
 | 〃 | 1.1.3.3 Sân gôn | Số lỗ |  |  | ≥18 | <18 |  |
 | 〃 | 1.1.3.4 Bể bơi, sân thể thao ngoài trời | Mức độ quan trọng |  |  |  | Đạt chuẩn thi đấu thể thao cấp quốc gia | Hoạt động thể thao phong trào |
 | 1.1.4 | Công trình văn hóa |  |  |  |  |  |  |
-| 〃 | 1.1.4.1 Trung tâm hội nghị, nhà văn hóa, câu lạc bộ, vũ trường và các công trình văn hóa tập trung đông người khác (Trung tâm hội nghị quốc gia không thấp hơn cấp I) | Tổng sức chứa (nghìn người) | >3 | >1,2 ÷ 3 | >0,3 ÷ 1,2 | ≤0,3 |  |
+| 〃 | 1.1.4.1 Trung tâm hội nghị, nhà văn hóa, câu lạc bộ, vũ trường và các công trình văn hóa tập trung đông người khác (Trung tâm hội nghị quốc gia không thấp hơn cấp I) | Tổng sức chứa (nghìn người) | >3 | >1,2 ÷ 3 | >0,3 ÷ 1,2 | ≤0,3 |  |
 | 〃 | 1.1.4.2 Nhà hát, rạp chiếu phim, rạp xiếc | Tổng sức chứa khán giả (nghìn người) | >3 | >1,2 ÷ 3 | >0,3 ÷ 1,2 | ≤0,3 |  |
 | 〃 | 1.1.4.3 Bảo tàng, thư viện, triển lãm, nhà trưng bày | Mức độ quan trọng |  | Quốc gia | Tỉnh, Ngành | Các trường hợp còn lại |  |
 | 1.1.5 | Chợ | Số điểm kinh doanh |  |  |  | >400 | ≤400 |
@@ -259,22 +259,22 @@ Bảng 1.2 Phân cấp công trình sử dụng cho mục đích sản xuất c�
 | 〃 | a) Công trình có sử dụng vật liệu nổ | Mức độ quan trọng | Cấp II với mọi quy mô |  |  |  |  |
 | 〃 | b) Công trình không sử dụng vật liệu nổ | TCS (triệu m3 sản phẩm/năm) |  |  | ≥1 | <1 |  |
 | 〃 | 1.2.1.2 Nhà máy sản xuất clinker, xi măng; trạm nghiền, trạm phân phối xi măng | TCS (triệu tấn/năm) |  | ≥2 | <2 |  |  |
-| 〃 | 1.2.1.3 Nhà máy sản xuất sản phẩm, cấu kiện bê tông thông thường; nhà máy sản xuất gạch bê tông | TCS (nghìn m3 thành phẩm/năm) |  |  | >150 | ≤150 |  |
-| 〃 | 1.2.1.4 Nhà máy sản xuất cấu kiện bê tông ly tâm, cấu kiện bê tông ứng lực trước, tấm tường bê tông rỗng đúc sẵn | TCS (nghìn m3 thành phẩm/năm) |  | >150 | 30 ÷ 150 | <30 |  |
-| 〃 | 1.2.1.5 Nhà máy sản xuất gạch bê tông nhẹ, tấm tường sử dụng bê tông nhẹ | TCS (nghìn m3 thành phẩm/năm) |  | >200 | 100 ÷ 200 | <100 |  |
-| 〃 | 1.2.1.6 Nhà máy sản xuất gạch, ngói đất sét nung | TCS (triệu viên gạch QTC/năm) |  | >40 | 20 ÷ 40 | <20 |  |
-| 〃 | 1.2.1.7 Nhà máy sản xuất sản phẩm ốp, lát |  |  |  |  |  |  |
-| 〃 | a) Nhà máy sản xuất gạch gốm ốp lát | TCS (triệu m2 sản phẩm/năm) |  | >5 | 3 ÷ 5 | <3 |  |
-| 〃 | b) Nhà máy sản xuất đá ốp lát nhân tạo | TCS (triệu m2 sản phẩm/năm) |  | >1 | 0,5 ÷ 1 | <0,5 |  |
-| 〃 | c) Nhà máy sản xuất đá ốp lát tự nhiên | TCS (triệu m2 sản phẩm/năm) |  | >0,3 | 0,1 ÷ 0,3 | <0,1 |  |
-| 〃 | 1.2.1.8 Nhà máy sản xuất sứ vệ sinh | TCS (triệu sản phẩm/năm) |  | >1 | 0,3 ÷ 1 | <0,3 |  |
-| 〃 | 1.2.1.9 Nhà máy sản xuất kính xây dựng | TCS (triệu m2 sản phẩm/năm) |  | ≥20 | <20 |  |  |
-| 〃 | 1.2.1.10 Nhà máy sản xuất sản phẩm từ kính (kính tôi, kính hộp, kính nhiều lớp...) | TCS (triệu m2 sản phẩm/năm) |  |  | ≥0,2 | <0,2 |  |
-| 〃 | 1.2.1.11 Nhà máy sản xuất vôi công nghiệp và các sản phẩm sau vôi | TCS (nghìn tấn sản phẩm/năm) |  |  | ≥60 | <60 |  |
-| 〃 | 1.2.1.12 Nhà máy sản xuất vật liệu chịu lửa | TCS (nghìn tấn sản phẩm/năm |  | >10 | 5 ÷ 10 | <5 |  |
-| 〃 | 1.2.1.13 Nhà máy sản xuất tấm lợp xi măng cốt sợi | TCS (triệu m2 sản phẩm/năm) |  |  | ≥0,3 | <0,3 |  |
-| 〃 | 1.2.1.14 Nhà máy sản xuất vữa khô | TCS (triệu tấn sản phẩm/năm) |  |  | ≥0,3 | <0,3 |  |
-| 〃 | 1.2.1.15 Nhà máy sản xuất tấm thạch cao | TCS (triệu m2 sản phẩm/năm) |  | >20 | 10 ÷ 20 | <10 |  |
+| 〃 | 1.2.1.3 Nhà máy sản xuất sản phẩm, cấu kiện bê tông thông thường; nhà máy sản xuất gạch bê tông | TCS (nghìn m3 thành phẩm/năm) |  |  | >150 | ≤150 |  |
+| 〃 | 1.2.1.4 Nhà máy sản xuất cấu kiện bê tông ly tâm, cấu kiện bê tông ứng lực trước, tấm tường bê tông rỗng đúc sẵn | TCS (nghìn m3 thành phẩm/năm) |  | >150 | 30 ÷ 150 | <30 |  |
+| 〃 | 1.2.1.5 Nhà máy sản xuất gạch bê tông nhẹ, tấm tường sử dụng bê tông nhẹ | TCS (nghìn m3 thành phẩm/năm) |  | >200 | 100 ÷ 200 | <100 |  |
+| 〃 | 1.2.1.6 Nhà máy sản xuất gạch, ngói đất sét nung | TCS (triệu viên gạch QTC/năm) |  | >40 | 20 ÷ 40 | <20 |  |
+| 〃 | 1.2.1.7 Nhà máy sản xuất sản phẩm ốp, lát |  |  |  |  |  |  |
+| 〃 | a) Nhà máy sản xuất gạch gốm ốp lát | TCS (triệu m2 sản phẩm/năm) |  | >5 | 3 ÷ 5 | <3 |  |
+| 〃 | b) Nhà máy sản xuất đá ốp lát nhân tạo | TCS (triệu m2 sản phẩm/năm) |  | >1 | 0,5 ÷ 1 | <0,5 |  |
+| 〃 | c) Nhà máy sản xuất đá ốp lát tự nhiên | TCS (triệu m2 sản phẩm/năm) |  | >0,3 | 0,1 ÷ 0,3 | <0,1 |  |
+| 〃 | 1.2.1.8 Nhà máy sản xuất sứ vệ sinh | TCS (triệu sản phẩm/năm) |  | >1 | 0,3 ÷ 1 | <0,3 |  |
+| 〃 | 1.2.1.9 Nhà máy sản xuất kính xây dựng | TCS (triệu m2 sản phẩm/năm) |  | ≥20 | <20 |  |  |
+| 〃 | 1.2.1.10 Nhà máy sản xuất sản phẩm từ kính (kính tôi, kính hộp, kính nhiều lớp...) | TCS (triệu m2 sản phẩm/năm) |  |  | ≥0,2 | <0,2 |  |
+| 〃 | 1.2.1.11 Nhà máy sản xuất vôi công nghiệp và các sản phẩm sau vôi | TCS (nghìn tấn sản phẩm/năm) |  |  | ≥60 | <60 |  |
+| 〃 | 1.2.1.12 Nhà máy sản xuất vật liệu chịu lửa | TCS (nghìn tấn sản phẩm/năm |  | >10 | 5 ÷ 10 | <5 |  |
+| 〃 | 1.2.1.13 Nhà máy sản xuất tấm lợp xi măng cốt sợi | TCS (triệu m2 sản phẩm/năm) |  |  | ≥0,3 | <0,3 |  |
+| 〃 | 1.2.1.14 Nhà máy sản xuất vữa khô | TCS (triệu tấn sản phẩm/năm) |  |  | ≥0,3 | <0,3 |  |
+| 〃 | 1.2.1.15 Nhà máy sản xuất tấm thạch cao | TCS (triệu m2 sản phẩm/năm) |  | >20 | 10 ÷ 20 | <10 |  |
 | 1.2.2 | Công trình luyện kim và cơ khí chế tạo |  |  |  |  |  |  |
 | 〃 | 1.2.2.1 Nhà máy luyện kim |  |  |  |  |  |  |
 | 〃 | a) Nhà máy luyện kim mầu | TSL (triệu tấn thành phẩm/năm) |  | >0,5 | 0,1 ÷ 0,5 | <0,1 |  |
@@ -408,9 +408,9 @@ Tham khảo các ví dụ xác định cấp công trình công nghiệp trong P
 
 Bảng 1.3 Phân cấp công trình cung cấp cơ sở, tiện ích hạ tầng kỹ thuật (công trình hạ tầng kỹ thuật)
 
-| STT | Loại công trình | Tiêu chí phân cấp | Cấp công trình |  |  |  |  |
+| STT | Loại công trình | Tiêu chí phân cấp | Cấp công trình |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 〃 | 〃 | 〃 | Đặc biệt | I | II | III | IV |
+| 〃 | 〃 | 〃 | Đặc biệt | I | II | III | IV |
 | 1.3.1 | Công trình cấp nước |  |  |  |  |  |  |
 | 〃 | 1.3.1.1 Nhà máy nước, công trình xử lý nước sạch (bao gồm cả công trình xử lý bùn cặn) | TCS (nghìn m3/ngày đêm) | ≥150 | 30 ÷ <150 | 10 ÷ <30 | <10 |  |
 | 〃 | 1.3.1.2 Trạm bơm nước thô, nước sạch hoặc tăng áp (bao gồm cả bể chứa nước nếu có) | TCS (nghìn m3/ngày đêm) | ≥180 | 40 ÷ <180 | 12 ÷ <40 | <12 |  |
@@ -452,7 +452,7 @@ Bảng 1.4 Phân cấp công trình phục vụ giao thông vận tải (công t
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 〃 | 〃 | 〃 | Đặc biệt | I | II | III | IV |
 | 1.4.1 | Công trình đường bộ |  |  |  |  |  |  |
-| 〃 | 1.4.1.1 Đường ô tô, đường ô tô cao tốc <br> - Đường ô tô cao tốc không thấp hơn cấp II. <br> - Đối với đường ô tô, đường ô tô cao tốc trên cao (dạng cầu cạn) xét theo tiêu chí tại mục này và quy mô kết cấu tại mục 2.5.1 Bảng 2 Phụ lục II. | Tốc độ thiết kế (km/h) | >100 | 100 | 80 | 60 | ≤40 |
+| 〃 | 1.4.1.1 Đường ô tô, đường ô tô cao tốc <br> - Đường ô tô cao tốc không thấp hơn cấp II. <br> - Đối với đường ô tô, đường ô tô cao tốc trên cao (dạng cầu cạn) xét theo tiêu chí tại mục này và quy mô kết cấu tại mục 2.5.1 Bảng 2 Phụ lục II. | Tốc độ thiết kế (km/h) | >100 | 100 | 80 | 60 | ≤40 |
 | 〃 | 1.4.1.2 Đường đô thị: <br> - Xác định cấp công trình theo tất cả các tiêu chí phân cấp, lấy cấp cao nhất xác định được làm cấp công trình. <br> - Đối với đường đô thị có tổng chiều dài ≤1.000 m: Sau khi xác định cấp công trình theo mục này thì hạ xuống một cấp nhưng không thấp hơn cấp IV. <br> - Đường đô thị trên cao xét theo các tiêu chí tại mục này và quy mô kết cấu tại mục 2.5.1 Bảng 2 Phụ lục II. <br> - Đối với đường tương tự (trừ đường quốc lộ qua đô thị) được thiết kế với công năng và các tiêu chí kỹ thuật theo tiêu chuẩn thiết kế đường đô thị thì áp dụng các quy định tại mục này để xác định cấp công trình. | a) Số làn xe |  | ≥8 | 6 | 2; 4 | 1 |
 | 〃 | 〃 | b) Tốc độ thiết kế (km/h) | >80 | 80 | 60; 50 | 40 | 20 ÷ 30 |
 | 〃 | 1.4.1.3 Nút giao thông (đồng mức, khác mức) | Lưu lượng xe thiết kế quy đổi (nghìn xe/ngày đêm) | ≥30 | 10 ÷ <30 | 3 ÷ <10 | <3 |  |
@@ -508,9 +508,9 @@ Bảng 1.5 Phân cấp công trình phục vụ nông nghiệp và môi trườn
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 〃 | 〃 | 〃 | Đặc biệt | I | II | III | IV |
 | 1.5.1 | Công trình thủy lợi |  |  |  |  |  |  |
-| 〃 | 1.5.1.1 Công trình cấp nước (cho diện tích được tưới) hoặc tiêu thoát (cho diện tích tự nhiên khu tiêu) | Diện tích (nghìn ha) |  | >50 | >10 ÷ 50 | >2 ÷ 10 | ≤2 |
+| 〃 | 1.5.1.1 Công trình cấp nước (cho diện tích được tưới) hoặc tiêu thoát (cho diện tích tự nhiên khu tiêu) | Diện tích (nghìn ha) |  | >50 | >10 ÷ 50 | >2 ÷ 10 | ≤2 |
 | 〃 | 1.5.1.2 Hồ chứa nước ứng với mực nước dâng bình thường | Dung tích (triệu m3) | >1.000 | >200 ÷ 1.000 | >20 ÷ 200 | ≥3 ÷ 20 | <3 |
-| 〃 | 1.5.1.3 Công trình cấp nguồn nước chưa xử lý cho các ngành sử dụng nước khác | Lưu lượng (m3/s) | >20 | >10 ÷ 20 | >2 ÷ 10 | ≤2 |  |
+| 〃 | 1.5.1.3 Công trình cấp nguồn nước chưa xử lý cho các ngành sử dụng nước khác | Lưu lượng (m3/s) | >20 | >10 ÷ 20 | >2 ÷ 10 | ≤2 |  |
 | 〃 | 1.5.1.4 Trạm bơm |  |  |  |  |  |  |
 | 〃 | a) Trạm bơm tiêu, trạm bơm tưới tiêu kết hợp | Tổng lưu lượng (nghìn m3/h) | ≥360 | 180 ÷ <360 | 72 ÷ <180 | 3,6 ÷ <72 | <3,6 |
 | 〃 | b) Trạm bơm tưới | Tổng lưu lượng (nghìn m3/h) |  |  | ≥12 | 2 ÷ <12 | <2 |
@@ -557,7 +557,7 @@ Bảng 2. Phân cấp công trình xây dựng theo quy mô kết cấu
 | 〃 | 2.2.3 Đèn biển, đăng tiêu | Chiều cao của kết cấu (m) |  | ≥58 | 26,5 ÷ <58 | 7,5 ÷ <26,5 | <7,5 |
 | 2.3 | Tuyến cáp treo | a) Chiều cao trụ đỡ (m) hoặc Độ cao so với mặt đất, mặt nước (m) | >200 | >75 ÷ 200 | >28 ÷ 75 | >6 ÷ 28 | ≤6 |
 | 〃 | 〃 | b) Khoảng cách lớn nhất (m) giữa hai trụ cáp | ≥1.000 | 500 ÷ <1.000 | 200 ÷ <500 | 50 ÷ <200 | <50 |
-| 2.4 | Kết cấu dạng bể chứa, si lô (Bể bơi, bể/giếng chứa các chất lỏng, chất khí, vật liệu rời; các loại bể kỹ thuật lắp đặt máy móc/thiết bị; Si lô; Tháp nước và các kết cấu chứa tương tự khác) <br> Đối với kết cấu chứa các hóa chất nguy hiểm, chất độc theo quy định của pháp luật về hóa chất: Sau khi xác định cấp công trình theo mục này thì tăng lên một cấp, nhưng không thấp hơn cấp II và không có cấp đặc biệt. | a) Dung tích chứa (nghìn m3) |  | >15 | 5 ÷ 15 | 1 ÷ <5 | <1 |
+| 2.4 | Kết cấu dạng bể chứa, si lô (Bể bơi, bể/giếng chứa các chất lỏng, chất khí, vật liệu rời; các loại bể kỹ thuật lắp đặt máy móc/thiết bị; Si lô; Tháp nước và các kết cấu chứa tương tự khác) <br> Đối với kết cấu chứa các hóa chất nguy hiểm, chất độc theo quy định của pháp luật về hóa chất: Sau khi xác định cấp công trình theo mục này thì tăng lên một cấp, nhưng không thấp hơn cấp II và không có cấp đặc biệt. | a) Dung tích chứa (nghìn m3) |  | >15 | 5 ÷ 15 | 1 ÷ <5 | <1 |
 | 〃 | 〃 | b) Chiều cao kết cấu chứa (m) |  | ≥75 | >28 ÷ <75 | 6 ÷ 28 | <6 |
 | 〃 | 〃 | c) Độ sâu ngầm (m) |  | >18 | >6 ÷ 18 | >3 ÷ 6 | ≤3 |
 | 2.5 | Cầu (trong công trình giao thông) |  |  |  |  |  |  |
@@ -572,21 +572,21 @@ Bảng 2. Phân cấp công trình xây dựng theo quy mô kết cấu
 | 〃 | 2.6.2 Bán hầm phục vụ cho giao thông đường bộ, đường sắt và để chống đất, đá rơi | Tổng chiều dài (m) |  | >1.500 | 500 ÷ 1.500 | 100 ÷ <500 | <100 |
 | 2.7 | Tường chắn, kè, kết cấu bảo vệ bờ <br> Đối với tường chắn, kè, kết cấu bảo vệ bờ có tổng chiều dài ≤500 m: Sau khi xác định cấp công trình theo mục này thì hạ xuống một cấp nhưng không thấp hơn cấp IV. |  |  |  |  |  |  |
 | 〃 | 2.7.1 Tường chắn (Tường chắn đất, đá, trên cạn, không bao gồm kết cấu mục 2.9) <br> Tường chắn sử dụng trong công trình chỉnh trị thuộc mục 2.11 và 2.12 thì xét thêm các tiêu chí của kết cấu tại các mục này. |  |  |  |  |  |  |
-| 〃 | a) Nền là đá | Chiều cao tường (m) |  | >25 ÷ 40 | >15 ÷ 25 | >8 ÷ 15 | ≤8 |
-| 〃 | b) Nền là đất cát, đất hòn thô, đất sét ở trạng thái cứng và nửa cứng | 〃 |  |  | >12 ÷ 20 | >5 ÷ 12 | ≤5 |
-| 〃 | c) Nền là đất sét bão hòa nước ở trạng thái dẻo | 〃 |  |  | >10 ÷ 15 | >4 ÷ 10 | ≤4 |
+| 〃 | a) Nền là đá | Chiều cao tường (m) |  | >25 ÷ 40 | >15 ÷ 25 | >8 ÷ 15 | ≤8 |
+| 〃 | b) Nền là đất cát, đất hòn thô, đất sét ở trạng thái cứng và nửa cứng | 〃 |  |  | >12 ÷ 20 | >5 ÷ 12 | ≤5 |
+| 〃 | c) Nền là đất sét bão hòa nước ở trạng thái dẻo | 〃 |  |  | >10 ÷ 15 | >4 ÷ 10 | ≤4 |
 | 〃 | 2.7.2 Kè, kết cấu bảo vệ bờ sử dụng trong các loại dự án đầu tư xây dựng (không bao gồm các kết cấu mục 2.9 và 2.11.2) |  |  |  |  |  |  |
 | 〃 | a) Kè, kết cấu bảo vệ bờ sông, hồ | Chiều cao lớn nhất của công trình (m) |  | >8 | >5 ÷ 8 | >3 ÷ 5 | ≤3 |
 | 〃 | b) Kè, kết cấu bảo vệ bờ biển | Chiều cao lớn nhất của công trình (m) | >16 | >12 ÷ 16 | >8 ÷ 12 | >5 ÷ 8 | ≤5 |
-| 2.8 | Đập và các công trình thủy lợi, thủy điện chịu áp khác |  |  |  |  |  |  |
-| 〃 | 2.8.1 Đập đất, đập đất - đá các loại |  |  |  |  |  |  |
-| 〃 | a) Nền là đá | Chiều cao đập (m) | >100 | >70 ÷ 100 | >25 ÷ 70 | >10 ÷ 25 | ≤10 |
-| 〃 | b) Nền là đất cát, đất hòn thô, đất sét ở trạng thái cứng và nửa cứng | 〃 |  | >35 ÷ 75 | >15 ÷ 35 | >8 ÷ 15 | ≤8 |
-| 〃 | c) Nền là đất sét bão hòa nước ở trạng thái dẻo | 〃 |  |  | >15 ÷ 25 | >5 ÷ 15 | ≤5 |
-| 〃 | 2.8.2 Đập bê tông, bê tông cốt thép các loại và các công trình thủy lợi, thủy điện chịu áp khác |  |  |  |  |  |  |
-| 〃 | a) Nền là đá | Chiều cao đập (m) | >100 | >60 ÷ 100 | >25 ÷ 60 | >10 ÷ 25 | ≤10 |
-| 〃 | b) Nền là đất cát, đất hòn thô, đất sét ở trạng thái cứng và nửa cứng | 〃 |  | >25 ÷ 50 | >10 ÷ 25 | >5 ÷ 10 | ≤5 |
-| 〃 | c) Nền là đất sét bão hòa nước ở trạng thái dẻo | 〃 |  |  | >10 ÷ 20 | >5 ÷ 10 | ≤5 |
+| 2.8 | Đập và các công trình thủy lợi, thủy điện chịu áp khác |  |  |  |  |  |  |
+| 〃 | 2.8.1 Đập đất, đập đất - đá các loại |  |  |  |  |  |  |
+| 〃 | a) Nền là đá | Chiều cao đập (m) | >100 | >70 ÷ 100 | >25 ÷ 70 | >10 ÷ 25 | ≤10 |
+| 〃 | b) Nền là đất cát, đất hòn thô, đất sét ở trạng thái cứng và nửa cứng | 〃 |  | >35 ÷ 75 | >15 ÷ 35 | >8 ÷ 15 | ≤8 |
+| 〃 | c) Nền là đất sét bão hòa nước ở trạng thái dẻo | 〃 |  |  | >15 ÷ 25 | >5 ÷ 15 | ≤5 |
+| 〃 | 2.8.2 Đập bê tông, bê tông cốt thép các loại và các công trình thủy lợi, thủy điện chịu áp khác |  |  |  |  |  |  |
+| 〃 | a) Nền là đá | Chiều cao đập (m) | >100 | >60 ÷ 100 | >25 ÷ 60 | >10 ÷ 25 | ≤10 |
+| 〃 | b) Nền là đất cát, đất hòn thô, đất sét ở trạng thái cứng và nửa cứng | 〃 |  | >25 ÷ 50 | >10 ÷ 25 | >5 ÷ 10 | ≤5 |
+| 〃 | c) Nền là đất sét bão hòa nước ở trạng thái dẻo | 〃 |  |  | >10 ÷ 20 | >5 ÷ 10 | ≤5 |
 | 2.9 | Kết cấu gia cố bề mặt mái dốc (không bao gồm mục 2.7): xây ốp gạch/đá, đổ bê tông hoặc các giải pháp khác | Chiều cao tính từ chân tới đỉnh mái dốc (m) |  |  |  | >30 | ≤30 |
 | 2.10 | Đường ống/cống <br> Đối với đường ống/cống có tổng chiều dài ≤1.000 m: Sau khi xác định cấp công trình theo mục này thì hạ xuống một cấp nhưng không thấp hơn cấp IV. |  |  |  |  |  |  |
 | 〃 | 2.10.1 Đường ống cấp nước (nước thô hoặc nước sạch) <br> Không áp dụng đối với công trình thủy lợi | Đường kính trong của ống (mm) <br> hoặc <br> Diện tích mặt cắt ngang bên trong ống (m2) |  | ≥800 <br> hoặc <br> ≥0,51 | 400 ÷ <800 <br> hoặc <br> 0,13 ÷ <0,51 | 150 ÷ <400 <br> hoặc <br> 0,02 ÷ <0,13 | <150 <br> hoặc <br> <0,02 |
@@ -621,7 +621,7 @@ b) Xác định cấp công trình theo tất cả các tiêu chí phân cấp q
 
 2\. Một số thuật ngữ sử dụng trong tiêu chí phân cấp của Bảng 2 được hiểu như sau:
 
-a) Nhà, Kết cấu dạng nhà: Công trình xây dựng dạng hình khối, có phần nổi trên mặt đất, được cấu tạo từ kết cấu chịu lực, bao che (có thể có hoặc không) và mái.
+a) Nhà, Kết cấu dạng nhà: Công trình xây dựng dạng hình khối, có phần nổi trên mặt đất, được cấu tạo từ kết cấu chịu lực, bao che (có thể có hoặc không) và mái.
 
 b) Cao độ mặt đất hoặc cao độ mặt đất đặt công trình: Cao độ lấy theo quy hoạch được duyệt (tại những khu vực chưa có quy hoạch, lấy theo cao độ thiết kế hoặc cao độ mặt đất hiện trạng với công trình hiện hữu).
 
@@ -639,17 +639,17 @@ h) Tầng tum hoặc tầng mái tum: Tầng trên cùng của tòa nhà sử d�
 
 i) Tầng kỹ thuật: Tầng sử dụng để bố trí các thiết bị kỹ thuật của tòa nhà (có thể kết hợp bố trí gian lánh nạn trong tầng kỹ thuật).
 
-k) Độ sâu ngầm: Chiều sâu tính từ cốt mặt đất đặt công trình tới mặt trên của sàn tầng hầm sâu nhất.
+k) Độ sâu ngầm: Chiều sâu tính từ cốt mặt đất đặt công trình tới mặt trên của sàn tầng hầm sâu nhất.
 
-l) Nhịp kết cấu lớn nhất của nhà/công trình: Khoảng cách lớn nhất giữa tim của các trụ (cột, tường) liền kề, được dùng để đỡ kết cấu nằm ngang (dầm, sàn không dầm, giàn mái, giàn cầu, cáp treo…). Riêng đối với kết cấu công xôn, lấy giá trị nhịp bằng 50% giá trị quy định trong Bảng 2.
+l) Nhịp kết cấu lớn nhất của nhà/công trình: Khoảng cách lớn nhất giữa tim của các trụ (cột, tường) liền kề, được dùng để đỡ kết cấu nằm ngang (dầm, sàn không dầm, giàn mái, giàn cầu, cáp treo…). Riêng đối với kết cấu công xôn, lấy giá trị nhịp bằng 50% giá trị quy định trong Bảng 2.
 
-m) Tổng diện tích sàn của nhà/công trình: Tổng diện tích sàn của tất cả các tầng, bao gồm cả các tầng hầm, tầng nửa hầm, tầng lửng, tầng kỹ thuật, tầng áp mái và tầng tum. Diện tích sàn của một tầng là diện tích sàn xây dựng của tầng đó, gồm cả tường bao (hoặc phần tường chung thuộc về nhà) và diện tích mặt bằng của lôgia, ban công, cầu thang, giếng thang máy, hộp kỹ thuật, ống khói.
+m) Tổng diện tích sàn của nhà/công trình: Tổng diện tích sàn của tất cả các tầng, bao gồm cả các tầng hầm, tầng nửa hầm, tầng lửng, tầng kỹ thuật, tầng áp mái và tầng tum. Diện tích sàn của một tầng là diện tích sàn xây dựng của tầng đó, gồm cả tường bao (hoặc phần tường chung thuộc về nhà) và diện tích mặt bằng của lôgia, ban công, cầu thang, giếng thang máy, hộp kỹ thuật, ống khói.
 
 3\. Cách xác định Chiều cao của công trình/kết cấu:
 
-a) Đối với công trình/kết cấu thuộc mục 2.1: Chiều cao được tính từ cao độ mặt đất đặt công trình tới điểm cao nhất của công trình (kể cả tầng tum hoặc mái dốc). Đối với công trình/kết cấu đặt trên mặt đất có các cao độ mặt đất khác nhau thì chiều cao tính từ cao độ mặt đất thấp nhất. Nếu trên đỉnh công trình có các thiết bị kỹ thuật như cột ăng ten, cột thu sét, thiết bị sử dụng năng lượng mặt trời, bể nước kim loại,… thì chiều cao của các thiết bị này không tính vào chiều cao công trình.
+a) Đối với công trình/kết cấu thuộc mục 2.1: Chiều cao được tính từ cao độ mặt đất đặt công trình tới điểm cao nhất của công trình (kể cả tầng tum hoặc mái dốc). Đối với công trình/kết cấu đặt trên mặt đất có các cao độ mặt đất khác nhau thì chiều cao tính từ cao độ mặt đất thấp nhất. Nếu trên đỉnh công trình có các thiết bị kỹ thuật như cột ăng ten, cột thu sét, thiết bị sử dụng năng lượng mặt trời, bể nước kim loại,… thì chiều cao của các thiết bị này không tính vào chiều cao công trình.
 
-b) Đối với kết cấu thuộc mục 2.2: Chiều cao của kết cấu được tính từ cao độ mặt đất tới điểm cao nhất của công trình. Đối với công trình có cao độ mặt đất khác nhau thì chiều cao tính từ cao độ mặt đất thấp nhất.
+b) Đối với kết cấu thuộc mục 2.2: Chiều cao của kết cấu được tính từ cao độ mặt đất tới điểm cao nhất của công trình. Đối với công trình có cao độ mặt đất khác nhau thì chiều cao tính từ cao độ mặt đất thấp nhất.
 
 Chiều cao của kết cấu trong một số trường hợp riêng được quy định như sau:
 
@@ -659,11 +659,11 @@ Chiều cao của kết cấu trong một số trường hợp riêng được q
 
 c) Đối với kết cấu thuộc mục 2.3:
 
-- Chiều cao trụ đỡ: Khoảng cách từ mặt trên của bệ đỡ (móng đỡ) trụ đến đỉnh trụ.
+- Chiều cao trụ đỡ: Khoảng cách từ mặt trên của bệ đỡ (móng đỡ) trụ đến đỉnh trụ.
 
 - Độ cao so với mặt đất, mặt nước: Khoảng cách từ cáp treo tới mặt đất hoặc mặt nước (mực nước trung bình năm) bên dưới.
 
-d) Đối với kết cấu chứa thuộc mục 2.4: Chiều cao kết cấu chứa xác định tương tự với mục 2.1.
+d) Đối với kết cấu chứa thuộc mục 2.4: Chiều cao kết cấu chứa xác định tương tự với mục 2.1.
 
 đ) Đối với kết cấu thuộc mục 2.5: Chiều cao trụ cầu là khoảng cách từ điểm thấp nhất của trụ hoặc điểm thấp nhất của bệ trụ (nếu có) đến đỉnh trụ hoặc đỉnh xà mũ (nếu có); trường hợp kết hợp sử dụng móng cọc sâu làm trụ cầu thì chiều cao trụ cầu được tính từ cao độ mặt đất tự nhiên tại vị trí đặt trụ đến đỉnh trụ. Tùy theo thiết kế mà kết cấu trụ cầu có thể nằm dưới bản mặt cầu hoặc kéo dài vượt trên bản mặt cầu (như cầu dây văng, cầu treo).
 
@@ -1093,15 +1093,15 @@ Dự án đầu tư xây dựng “Nhà máy nước A” có công suất 50.00
 
 - A2 (Bể chứa và xử lý nước): Dung tích 12.000 m3, đặt nửa nổi nửa ngầm, độ sâu ngầm 5 m, chiều cao 3 m;
 
-- A3 (Bể chứa nước sạch dự phòng): Dung tích 3.000 m3, đặt nửa nổi nửa ngầm, độ sâu ngầm 5 m, chiều cao 3 m;
+- A3 (Bể chứa nước sạch dự phòng): Dung tích 3.000 m3, đặt nửa nổi nửa ngầm, độ sâu ngầm 5 m, chiều cao 3 m;
 
-- A4 (Trạm bơm nước sạch): Công suất 70.000 m3/ngày đêm đặt trong Nhà cao 1 tầng, chiều cao 8 m, tổng diện tích sàn 1.000 m2;
+- A4 (Trạm bơm nước sạch): Công suất 70.000 m3/ngày đêm đặt trong Nhà cao 1 tầng, chiều cao 8 m, tổng diện tích sàn 1.000 m2;
 
-- A5 (Đường ống cấp nước chính): Đường kính trong D = 800 mm, dài 10.000 m;
+- A5 (Đường ống cấp nước chính): Đường kính trong D = 800 mm, dài 10.000 m;
 
-- A6 (Tuyến ống cấp nước nhánh): Đường kính trong D = 600 mm, dài 15.000 m;
+- A6 (Tuyến ống cấp nước nhánh): Đường kính trong D = 600 mm, dài 15.000 m;
 
-- A7 (Tuyến ống phân phối nước): Đường kính D = 125 mm;
+- A7 (Tuyến ống phân phối nước): Đường kính D = 125 mm;
 
 và các công trình phụ trợ khác phục vụ vận hành dự án như nhà điều hành, nhà bảo vệ, sân vườn, tường rào của nhà máy.
 
@@ -1143,7 +1143,7 @@ c) Áp dụng cấp công trình trong quản lý các hoạt động xây dựn
 
 a) Dự án đầu tư xây dựng Nhà để xe A (nhà để xe ngầm, không có tầng nổi):
 
-Dự án Nhà để xe A có một công trình độc lập là Nhà để xe A có 3 tầng ngầm, độ sâu 18 m (từ mặt đất đến mặt sàn tầng ngầm 3), tổng diện tích sàn 5.000 m2, số chỗ để xe: 400 xe ô tô. Cấp công trình này xác định theo quy định tại [[#^d2-k2|khoản 2 Điều 2]] Thông tư này như sau:
+Dự án Nhà để xe A có một công trình độc lập là Nhà để xe A có 3 tầng ngầm, độ sâu 18 m (từ mặt đất đến mặt sàn tầng ngầm 3), tổng diện tích sàn 5.000 m2, số chỗ để xe: 400 xe ô tô. Cấp công trình này xác định theo quy định tại [[#^d2-k2|khoản 2 Điều 2]] Thông tư này như sau:
 
 - Xác định cấp theo quy mô công suất: Tương ứng với mục 1.3.8.1 Bảng 1.3 Phụ lục I, cấp công trình được xác định theo số chỗ để xe là cấp II;
 
@@ -1153,7 +1153,7 @@ Như vậy, cấp công trình Nhà để xe A là cấp II (cấp cao nhất x�
 
 b) Dự án đầu tư xây dựng Nhà để xe B (có tầng nổi và tầng ngầm):
 
-Dự án Nhà để xe B có một công trình độc lập là Nhà để xe B có 3 tầng cao và 2 tầng ngầm với tổng diện tích sàn là 12.000 m2 (diện tích tầng ngầm: 4.500 m2, diện tích tầng nổi: 7.500 m2), số chỗ để xe: 400 xe (150 chỗ để xe dưới hầm và 250 chỗ để xe phần nổi). Cấp công trình này xác định theo quy định tại [[#^d2-k2|khoản 2 Điều 2]] Thông tư này như sau:
+Dự án Nhà để xe B có một công trình độc lập là Nhà để xe B có 3 tầng cao và 2 tầng ngầm với tổng diện tích sàn là 12.000 m2 (diện tích tầng ngầm: 4.500 m2, diện tích tầng nổi: 7.500 m2), số chỗ để xe: 400 xe (150 chỗ để xe dưới hầm và 250 chỗ để xe phần nổi). Cấp công trình này xác định theo quy định tại [[#^d2-k2|khoản 2 Điều 2]] Thông tư này như sau:
 
 - Xác định cấp theo quy mô công suất: Tương ứng với các mục 1.3.8.1 và 1.3.8.2 Bảng 1.3 Phụ lục I, cấp công trình xác định được theo số chỗ để xe cho phần ngầm: Cấp III, theo số chỗ để xe cho phần nổi: Cấp III. Cấp công trình cao nhất xác định được theo quy mô công suất là cấp III;
 
@@ -1161,7 +1161,7 @@ Dự án Nhà để xe B có một công trình độc lập là Nhà để 
 
 Như vậy, cấp công trình Nhà để xe B là cấp II (cấp cao nhất xác định được được từ quy mô công suất và quy mô kết cấu).
 
-c) Dự án đầu tư xây dựng Bãi đỗ xe C không có nhà để xe:
+c) Dự án đầu tư xây dựng Bãi đỗ xe C không có nhà để xe:
 
 Dự án Bãi đỗ xe C được đầu tư xây dựng mới Sân bê tông cốt thép diện tích 10.000 m2 và không có nhà để xe. Cấp công trình này xác định theo quy định tại [[#^d2-k2|khoản 2 Điều 2]] Thông tư này như sau: Công trình tương ứng với mục 1.3.8.3 Bảng 1.3 Phụ lục I, cấp công trình xác định được theo tổng diện tích là cấp IV.
 

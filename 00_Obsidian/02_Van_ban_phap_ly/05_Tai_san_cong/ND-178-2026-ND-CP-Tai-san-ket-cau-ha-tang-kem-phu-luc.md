@@ -127,7 +127,7 @@ c) Cơ quan quản lý chuyên ngành hạ tầng cấp xã là Ủy ban nhân d
 
 4. Đối tượng thực hiện kế toán, quản lý, lưu trữ hồ sơ, bảo trì, báo cáo kê khai, đăng nhập thông tin vào Cơ sở dữ liệu về tài sản kết cấu hạ tầng và các nội dung khác theo phân cấp, ủy quyền, giao của cơ quan, người có thẩm quyền theo quy định tại Nghị định này. ^d2-k4
 
-5. Tổ chức, cá nhân nhận chuyển nhượng quyền thu phí, thuê quyền khai thác, nhận chuyển nhượng có thời hạn quyền khai thác tài sản và các phương thức chuyển giao quyền khai thác khác đối với tài sản kết cấu hạ tầng theo quy định của pháp luật. ^d2-k5
+5. Tổ chức, cá nhân nhận chuyển nhượng quyền thu phí, thuê quyền khai thác, nhận chuyển nhượng có thời hạn quyền khai thác tài sản và các phương thức chuyển giao quyền khai thác khác đối với tài sản kết cấu hạ tầng theo quy định của pháp luật. ^d2-k5
 
 6. Các đối tượng khác liên quan đến việc quản lý, sử dụng và khai thác tài sản kết cấu hạ tầng. ^d2-k6
 
@@ -489,7 +489,7 @@ c) Thực hiện báo cáo kê khai, báo cáo tình hình quản lý, sử dụ
 
 3. Trình tự, thủ tục lập, phê duyệt kế hoạch và dự toán kinh phí bảo trì công trình thuộc tài sản kết cấu hạ tầng đối với trường hợp bố trí kinh phí bảo trì từ ngân sách nhà nước thực hiện theo quy định của pháp luật về ngân sách nhà nước và pháp luật khác có liên quan. ^d14-k3
 
-4. Việc tổ chức thực hiện bảo trì công trình thuộc tài sản kết cấu hạ tầng thực hiện theo quy định của pháp luật chuyên ngành về hạ tầng, pháp luật về quản lý chất lượng và bảo trì công trình xây dựng, pháp luật khác có liên quan. ^d14-k4
+4. Việc tổ chức thực hiện bảo trì công trình thuộc tài sản kết cấu hạ tầng thực hiện theo quy định của pháp luật chuyên ngành về hạ tầng, pháp luật về quản lý chất lượng và bảo trì công trình xây dựng, pháp luật khác có liên quan. ^d14-k4
 
 5. Trong quá trình bảo trì công trình thuộc tài sản kết cấu hạ tầng, trường hợp phát sinh vật liệu, vật tư thu hồi từ việc bảo trì thì việc xử lý vật liệu, vật tư thu hồi được thực hiện theo quy định về xử lý vật liệu, vật tư thu hồi từ thanh lý tài sản tại Nghị định này. ^d14-k5
 
@@ -553,7 +553,7 @@ d) Trường hợp cần thiết sử dụng một phần tài sản kết cấu
 
 #### Điều 17. Khai thác tài sản kết cấu hạ tầng theo phương thức cơ quan, đơn vị quản lý tài sản trực tiếp tổ chức khai thác
 
-1. Cơ quan, đơn vị quản lý tài sản trực tiếp tổ chức khai thác tài sản thông qua việc cung cấp dịch vụ sử dụng tài sản kết cấu hạ tầng, các dịch vụ liên quan đến tài sản kết cấu hạ tầng, các dịch vụ hỗ trợ, phụ trợ cho các tổ chức, cá nhân theo quy định của pháp luật chuyên ngành về hạ tầng tương ứng với từng loại tài sản kết cấu hạ tầng tại các khoản 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 và 12 Điều này; không phải lập đề án khai thác tài sản. ^d17-k1
+1. Cơ quan, đơn vị quản lý tài sản trực tiếp tổ chức khai thác tài sản thông qua việc cung cấp dịch vụ sử dụng tài sản kết cấu hạ tầng, các dịch vụ liên quan đến tài sản kết cấu hạ tầng, các dịch vụ hỗ trợ, phụ trợ cho các tổ chức, cá nhân theo quy định của pháp luật chuyên ngành về hạ tầng tương ứng với từng loại tài sản kết cấu hạ tầng tại các khoản 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 và 12 Điều này; không phải lập đề án khai thác tài sản. ^d17-k1
 
 2. Đối với tài sản kết cấu hạ tầng cụm công nghiệp, khu công nghiệp, khu kinh tế, khu chế xuất: ^d17-k2
 
@@ -1297,7 +1297,7 @@ b) Nội dung chủ yếu của Quyết định thu hồi, xử lý tài sản s
 
 #### Điều 25. Điều chuyển tài sản kết cấu hạ tầng
 
-1. Việc điều chuyển tài sản kết cấu hạ tầng được thực hiện trong các trường hợp sau đây: ^d25-k1
+1. Việc điều chuyển tài sản kết cấu hạ tầng được thực hiện trong các trường hợp sau đây: ^d25-k1
 
 a) Khi có sự thay đổi về cơ quan quản lý, phân cấp quản lý, phân loại tài sản (bao gồm phân loại tài sản làm tài sản kết cấu hạ tầng khác). ^d25-k1-a
 
@@ -1431,7 +1431,7 @@ e) Cơ quan chuyên môn về tài chính (trong trường hợp xử lý theo q
 
 1. Tài sản kết cấu hạ tầng được bán trong các trường hợp sau đây: ^d27-k1
 
-a) Tài sản bị thu hồi theo quy định tại [[#Điều 24. Thu hồi tài sản kết cấu hạ tầng|Điều 24]] Nghị định này. ^d27-k1-a
+a) Tài sản bị thu hồi theo quy định tại [[#Điều 24. Thu hồi tài sản kết cấu hạ tầng|Điều 24]] Nghị định này. ^d27-k1-a
 
 b) Trường hợp khác theo quy định của pháp luật. ^d27-k1-b
 
@@ -1501,7 +1501,7 @@ b) Phá dỡ tài sản kết cấu hạ tầng cũ để đầu tư xây dựng
 
 c) Cơ quan nhà nước có thẩm quyền điều chỉnh quy hoạch làm cho một phần hoặc toàn bộ tài sản kết cấu hạ tầng không sử dụng được theo công năng của tài sản; ^d28-k1-c
 
-d) Trường hợp khác theo quy định của pháp luật. ^d28-k1-d
+d) Trường hợp khác theo quy định của pháp luật. ^d28-k1-d
 
 2. Thẩm quyền quyết định thanh lý tài sản kết cấu hạ tầng: ^d28-k2
 
@@ -1657,7 +1657,7 @@ Căn cứ danh mục và thực trạng tài sản dự kiến giao, căn cứ k
 
 5. Cơ quan, đơn vị quản lý tài sản thực hiện kế toán giảm tài sản theo quy định của pháp luật về kế toán, báo cáo kê khai biến động tài sản theo quy định tại Nghị định này. ^d30-k5
 
-6. Việc quản lý, sử dụng và khai thác đối với tài sản kết cấu hạ tầng sau khi giao cho doanh nghiệp và chế độ báo cáo được thực hiện theo quy định của pháp luật về quản lý và đầu tư vốn nhà nước tại doanh nghiệp, pháp luật chuyên ngành về hạ tầng, pháp luật khác có liên quan và quy định tại [[#^d37-k8|khoản 8 Điều 37]] Nghị định này. ^d30-k6
+6. Việc quản lý, sử dụng và khai thác đối với tài sản kết cấu hạ tầng sau khi giao cho doanh nghiệp và chế độ báo cáo được thực hiện theo quy định của pháp luật về quản lý và đầu tư vốn nhà nước tại doanh nghiệp, pháp luật chuyên ngành về hạ tầng, pháp luật khác có liên quan và quy định tại [[#^d37-k8|khoản 8 Điều 37]] Nghị định này. ^d30-k6
 
 #### Điều 31. Quản lý, sử dụng số tiền thu được từ xử lý tài sản kết cấu hạ tầng
 
@@ -1829,7 +1829,7 @@ Bộ quản lý chuyên ngành hướng dẫn về loại tài sản, danh mục
 
 Thẩm quyền, trình tự, thủ tục giao tài sản kết cấu hạ tầng hiện có cho doanh nghiệp quản lý tài sản được thực hiện theo quy định tại [[#Điều 36. Thẩm quyền, trình tự, thủ tục giao tài sản kết cấu hạ tầng theo hình thức không tính thành phần vốn nhà nước tại doanh nghiệp đối với các trường hợp quy định tại điểm a khoản 1, khoản 5 Điều 35 Nghị định này|Điều 36]], [[#Điều 37. Thẩm quyền, trình tự, thủ tục giao tài sản kết cấu hạ tầng theo hình thức tính thành phần vốn nhà nước tại doanh nghiệp đối với các trường hợp quy định tại điểm b khoản 1, khoản 5 Điều 35 Nghị định này|Điều 37]] Nghị định này.
 
-2. Đối với tài sản kết cấu hạ tầng là tài sản được xác lập quyền sở hữu toàn dân được xử lý theo hình thức giao hoặc điều chuyển cho doanh nghiệp quản lý tài sản thì thẩm quyền, trình tự, thủ tục giao, điều chuyển tài sản được thực hiện theo quy định của pháp luật về xử lý tài sản được xác lập quyền sở hữu toàn dân; không phải thực hiện lại thủ tục giao tài sản theo quy định tại Nghị định này. ^d35-k2
+2. Đối với tài sản kết cấu hạ tầng là tài sản được xác lập quyền sở hữu toàn dân được xử lý theo hình thức giao hoặc điều chuyển cho doanh nghiệp quản lý tài sản thì thẩm quyền, trình tự, thủ tục giao, điều chuyển tài sản được thực hiện theo quy định của pháp luật về xử lý tài sản được xác lập quyền sở hữu toàn dân; không phải thực hiện lại thủ tục giao tài sản theo quy định tại Nghị định này. ^d35-k2
 
 3. Đối với tài sản kết cấu hạ tầng là kết quả của quá trình thực hiện dự án sử dụng vốn nhà nước: ^d35-k3
 
@@ -1843,9 +1843,9 @@ Nếu đối tượng thụ hưởng không phải là cơ quan nhà nước, đ
 
 c) Trường hợp trong dự án đầu tư được cơ quan, người có thẩm quyền phê duyệt không xác định đối tượng thụ hưởng tài sản là kết quả của quá trình thực hiện dự án thì thẩm quyền, trình tự, thủ tục giao cho doanh nghiệp quản lý tài sản hoặc điều chuyển tài sản kết cấu hạ tầng về bộ, cơ quan trung ương, Ủy ban nhân dân cấp tỉnh để giao cho doanh nghiệp quản lý tài sản được thực hiện theo quy định về xử lý tài sản là kết quả của dự án sử dụng vốn nhà nước tại pháp luật về quản lý, sử dụng tài sản công; không phải thực hiện lại thủ tục giao tài sản theo quy định tại Nghị định này. ^d35-k3-c
 
-4. Đối với tài sản kết cấu hạ tầng do các đối tượng không phải là doanh nghiệp quản lý tài sản quản lý quy định tại [[#^d4-k3|khoản 3 Điều 4]] Nghị định này mà đối tượng đang quản lý có nhu cầu điều chuyển tài sản về bộ, cơ quan trung ương, Ủy ban nhân dân cấp tỉnh để giao cho doanh nghiệp quản lý tài sản thì thẩm quyền, trình tự, thủ tục điều chuyển tài sản được thực hiện theo quy định của pháp luật có liên quan; không phải thực hiện lại thủ tục giao tài sản theo quy định tại Nghị định này. ^d35-k4
+4. Đối với tài sản kết cấu hạ tầng do các đối tượng không phải là doanh nghiệp quản lý tài sản quản lý quy định tại [[#^d4-k3|khoản 3 Điều 4]] Nghị định này mà đối tượng đang quản lý có nhu cầu điều chuyển tài sản về bộ, cơ quan trung ương, Ủy ban nhân dân cấp tỉnh để giao cho doanh nghiệp quản lý tài sản thì thẩm quyền, trình tự, thủ tục điều chuyển tài sản được thực hiện theo quy định của pháp luật có liên quan; không phải thực hiện lại thủ tục giao tài sản theo quy định tại Nghị định này. ^d35-k4
 
-Trường hợp pháp luật có liên quan chưa có quy định về thẩm quyền, trình tự, thủ tục điều chuyển tài sản thì được áp dụng thẩm quyền, trình tự, thủ tục quy định tại [[#^d44-k3|khoản 3 Điều 44]] Nghị định này để quyết định và thực hiện việc điều chuyển tài sản.
+Trường hợp pháp luật có liên quan chưa có quy định về thẩm quyền, trình tự, thủ tục điều chuyển tài sản thì được áp dụng thẩm quyền, trình tự, thủ tục quy định tại [[#^d44-k3|khoản 3 Điều 44]] Nghị định này để quyết định và thực hiện việc điều chuyển tài sản.
 
 5. Việc giao tài sản kết cấu hạ tầng đã được điều chuyển về bộ, cơ quan trung ương, Ủy ban nhân dân cấp tỉnh theo quy định tại điểm b, điểm c khoản 3, [[#^d35-k4|khoản 4 Điều này]] để cơ quan, người có thẩm quyền giao cho doanh nghiệp quản lý tài sản được thực hiện theo quy định tại [[#Điều 36. Thẩm quyền, trình tự, thủ tục giao tài sản kết cấu hạ tầng theo hình thức không tính thành phần vốn nhà nước tại doanh nghiệp đối với các trường hợp quy định tại điểm a khoản 1, khoản 5 Điều 35 Nghị định này|Điều 36]], [[#Điều 37. Thẩm quyền, trình tự, thủ tục giao tài sản kết cấu hạ tầng theo hình thức tính thành phần vốn nhà nước tại doanh nghiệp đối với các trường hợp quy định tại điểm b khoản 1, khoản 5 Điều 35 Nghị định này|Điều 37]] Nghị định này. ^d35-k5
 
@@ -1875,11 +1875,11 @@ d) Tài sản kết cấu hạ tầng thuộc loại tài sản, danh mục tài
 
 a) Văn bản của cơ quan quản lý chuyên ngành về hạ tầng ở trung ương (đối với tài sản của bộ quản lý chuyên ngành quản lý), cơ quan được bộ, cơ quan trung ương giao nhiệm vụ (đối với tài sản của bộ, cơ quan trung ương không phải là bộ quản lý chuyên ngành quản lý), cơ quan quản lý chuyên ngành về hạ tầng cấp tỉnh (đối với tài sản thuộc địa phương quản lý) về việc đề nghị giao tài sản cho doanh nghiệp quản lý tài sản: bản chính. ^d36-k3-a
 
-b) Ý kiến bằng văn bản về việc giao tài sản của: Cơ quan, đơn vị có liên quan của bộ, cơ quan trung ương, Ủy ban nhân dân cấp tỉnh; cơ quan, tổ chức, đơn vị, doanh nghiệp đang quản lý, tạm quản lý tài sản và cơ quan quản lý cấp trên (nếu có) của cơ quan, tổ chức, đơn vị, doanh nghiệp đó; doanh nghiệp quản lý tài sản được đề nghị giao quản lý tài sản: bản chính. ^d36-k3-b
+b) Ý kiến bằng văn bản về việc giao tài sản của: Cơ quan, đơn vị có liên quan của bộ, cơ quan trung ương, Ủy ban nhân dân cấp tỉnh; cơ quan, tổ chức, đơn vị, doanh nghiệp đang quản lý, tạm quản lý tài sản và cơ quan quản lý cấp trên (nếu có) của cơ quan, tổ chức, đơn vị, doanh nghiệp đó; doanh nghiệp quản lý tài sản được đề nghị giao quản lý tài sản: bản chính. ^d36-k3-b
 
 c) Danh mục tài sản đề nghị giao theo Mẫu số 01B tại Phụ lục ban hành kèm theo Nghị định này do cơ quan quản lý chuyên ngành về hạ tầng ở trung ương, cơ quan được bộ, cơ quan trung ương giao nhiệm vụ, cơ quan quản lý chuyên ngành về hạ tầng cấp tỉnh chủ trì lập: bản chính. ^d36-k3-c
 
-d) Hồ sơ pháp lý về tài sản (Quyết định giao, điều chuyển tài sản, Biên bản giao, tiếp nhận tài sản hoặc các giấy tờ, tài liệu khác chứng minh quyền quản lý, sử dụng, tạm quản lý tài sản - nếu có): bản sao. Trường hợp không có hồ sơ pháp lý về tài sản hoặc có hồ sơ pháp lý về tài sản nhưng bị mất hoặc thất lạc, cơ quan, tổ chức, đơn vị, doanh nghiệp đang quản lý, tạm quản lý tài sản có văn bản xác nhận về tình trạng hồ sơ của tài sản và chịu trách nhiệm về việc xác nhận của mình trong trường hợp này: bản chính. ^d36-k3-d
+d) Hồ sơ pháp lý về tài sản (Quyết định giao, điều chuyển tài sản, Biên bản giao, tiếp nhận tài sản hoặc các giấy tờ, tài liệu khác chứng minh quyền quản lý, sử dụng, tạm quản lý tài sản - nếu có): bản sao. Trường hợp không có hồ sơ pháp lý về tài sản hoặc có hồ sơ pháp lý về tài sản nhưng bị mất hoặc thất lạc, cơ quan, tổ chức, đơn vị, doanh nghiệp đang quản lý, tạm quản lý tài sản có văn bản xác nhận về tình trạng hồ sơ của tài sản và chịu trách nhiệm về việc xác nhận của mình trong trường hợp này: bản chính. ^d36-k3-d
 
 đ) Giấy tờ khác có liên quan (nếu có): bản sao. ^d36-k3-dd
 
@@ -1963,19 +1963,19 @@ Trường hợp doanh nghiệp quản lý tài sản là doanh nghiệp do Nhà 
 
 Trường hợp doanh nghiệp quản lý tài sản là công ty cổ phần có vốn nhà nước, người đại diện phần vốn nhà nước tại doanh nghiệp có trách nhiệm báo cáo cơ quan, người có thẩm quyền thực hiện thủ tục đầu tư bổ sung vốn nhà nước tại doanh nghiệp theo thủ tục đầu tư bổ sung vốn điều lệ theo quy định của pháp luật về quản lý và đầu tư vốn nhà nước tại doanh nghiệp và phải được Đại hội đồng cổ đông chấp thuận. Giá trị vốn nhà nước đầu tư vào doanh nghiệp làm tăng phần vốn nhà nước là giá trị tài sản được xác định, quyết định theo quy định tại [[#^d37-k4|khoản 4 Điều này]] được Đại hội đồng cổ đông chấp thuận.
 
-Doanh nghiệp quản lý tài sản thực hiện việc quản lý, sử dụng và khai thác tài sản theo quy định của pháp luật về quản lý và đầu tư vốn nhà nước tại doanh nghiệp, pháp luật chuyên ngành về hạ tầng, pháp luật khác có liên quan và các quy định tại [[#^d37-k8|khoản 8 Điều này]].
+Doanh nghiệp quản lý tài sản thực hiện việc quản lý, sử dụng và khai thác tài sản theo quy định của pháp luật về quản lý và đầu tư vốn nhà nước tại doanh nghiệp, pháp luật chuyên ngành về hạ tầng, pháp luật khác có liên quan và các quy định tại [[#^d37-k8|khoản 8 Điều này]].
 
-8. Các quy định áp dụng cho doanh nghiệp quản lý tài sản theo hình thức tính thành phần vốn nhà nước tại doanh nghiệp: ^d37-k8
+8. Các quy định áp dụng cho doanh nghiệp quản lý tài sản theo hình thức tính thành phần vốn nhà nước tại doanh nghiệp: ^d37-k8
 
-a) Việc thực hiện các quyền và nghĩa vụ của doanh nghiệp liên quan đến tài sản kết cấu hạ tầng phải bảo đảm quyền sở hữu của Nhà nước đối với tài sản kết cấu hạ tầng giao cho doanh nghiệp quản lý theo quy định của pháp luật về quản lý và đầu tư vốn nhà nước tại doanh nghiệp và pháp luật khác có liên quan. ^d37-k8-a
+a) Việc thực hiện các quyền và nghĩa vụ của doanh nghiệp liên quan đến tài sản kết cấu hạ tầng phải bảo đảm quyền sở hữu của Nhà nước đối với tài sản kết cấu hạ tầng giao cho doanh nghiệp quản lý theo quy định của pháp luật về quản lý và đầu tư vốn nhà nước tại doanh nghiệp và pháp luật khác có liên quan. ^d37-k8-a
 
-b) Doanh nghiệp quản lý tài sản có trách nhiệm thực hiện chế độ báo cáo kế toán đối với tài sản theo quy định của pháp luật về kế toán và pháp luật khác có liên quan. ^d37-k8-b
+b) Doanh nghiệp quản lý tài sản có trách nhiệm thực hiện chế độ báo cáo kế toán đối với tài sản theo quy định của pháp luật về kế toán và pháp luật khác có liên quan. ^d37-k8-b
 
 c) Đối với công trình hoặc hạng mục công trình kết cấu hạ tầng không còn nhu cầu sử dụng vào mục đích làm tài sản kết cấu hạ tầng mà doanh nghiệp tự nguyện trả lại đất gắn với công trình, hạng mục công trình đó cho Nhà nước và các trường hợp khác phải thu hồi đất gắn với công trình, hạng mục công trình kết cấu hạ tầng theo quy định của pháp luật về đất đai thì việc thu hồi đất, bồi thường, hỗ trợ khi Nhà nước thu hồi đất và xử lý đất, tài sản sau khi thu hồi thực hiện theo quy định của pháp luật về đất đai và pháp luật có liên quan. ^d37-k8-c
 
-d) Doanh nghiệp quản lý tài sản có trách nhiệm đăng ký đất đai, thực hiện quản lý, sử dụng và thực hiện nghĩa vụ tài chính về đất đai (nếu có) đối với đất gắn với công trình kết cấu hạ tầng theo quy định của pháp luật về đất đai, pháp luật chuyên ngành về hạ tầng và pháp luật có liên quan. ^d37-k8-d
+d) Doanh nghiệp quản lý tài sản có trách nhiệm đăng ký đất đai, thực hiện quản lý, sử dụng và thực hiện nghĩa vụ tài chính về đất đai (nếu có) đối với đất gắn với công trình kết cấu hạ tầng theo quy định của pháp luật về đất đai, pháp luật chuyên ngành về hạ tầng và pháp luật có liên quan. ^d37-k8-d
 
-đ) Doanh nghiệp quản lý tài sản không phải thực hiện việc quản lý, sử dụng và khai thác đối với tài sản kết cấu hạ tầng theo quy định tại Chương II Nghị định này. ^d37-k8-dd
+đ) Doanh nghiệp quản lý tài sản không phải thực hiện việc quản lý, sử dụng và khai thác đối với tài sản kết cấu hạ tầng theo quy định tại Chương II Nghị định này. ^d37-k8-dd
 
 #### Điều 38. Thẩm quyền, trình tự, thủ tục chuyển từ hình thức giao tài sản kết cấu hạ tầng từ không tính thành phần vốn nhà nước tại doanh nghiệp sang tính thành phần vốn nhà nước tại doanh nghiệp quy định tại khoản 6 Điều 35 Nghị định này
 
@@ -1993,7 +1993,7 @@ b) Danh mục tài sản đề nghị chuyển theo Mẫu số 01B tại Phụ l
 
 c) Phương án đầu tư bổ sung vốn điều lệ tại doanh nghiệp bằng giá trị tài sản kết cấu hạ tầng được cơ quan, người có thẩm quyền phê duyệt theo quy định của pháp luật về quản lý và đầu tư vốn nhà nước tại doanh nghiệp: bản sao. ^d38-k2-c
 
-d) Hồ sơ pháp lý về tài sản (Quyết định giao, điều chuyển tài sản, Biên bản giao, tiếp nhận tài sản hoặc các giấy tờ, tài liệu khác chứng minh quyền quản lý, sử dụng tài sản): bản sao. ^d38-k2-d
+d) Hồ sơ pháp lý về tài sản (Quyết định giao, điều chuyển tài sản, Biên bản giao, tiếp nhận tài sản hoặc các giấy tờ, tài liệu khác chứng minh quyền quản lý, sử dụng tài sản): bản sao. ^d38-k2-d
 
 đ) Giấy tờ khác có liên quan (nếu có): bản sao. ^d38-k2-dd
 
@@ -2021,9 +2021,9 @@ c) Giá trị tài sản tính thành phần vốn nhà nước tại doanh nghi
 
 d) Trách nhiệm tổ chức thực hiện. ^d38-k5-d
 
-6. Căn cứ Quyết định của cơ quan, người có thẩm quyền quy định tại [[#^d38-k1|khoản 1 Điều này]], doanh nghiệp quản lý tài sản thực hiện việc điều chỉnh danh mục tài sản (gồm: Danh mục tài sản giao theo hình thức không tính thành phần vốn nhà nước tại doanh nghiệp và danh mục tài sản giao theo hình thức tính thành phần vốn nhà nước tại doanh nghiệp), kế toán tài sản theo quy định của pháp luật về kế toán. ^d38-k6
+6. Căn cứ Quyết định của cơ quan, người có thẩm quyền quy định tại [[#^d38-k1|khoản 1 Điều này]], doanh nghiệp quản lý tài sản thực hiện việc điều chỉnh danh mục tài sản (gồm: Danh mục tài sản giao theo hình thức không tính thành phần vốn nhà nước tại doanh nghiệp và danh mục tài sản giao theo hình thức tính thành phần vốn nhà nước tại doanh nghiệp), kế toán tài sản theo quy định của pháp luật về kế toán. ^d38-k6
 
-7. Việc quản lý, sử dụng và khai thác đối với tài sản kết cấu hạ tầng sau khi chuyển từ hình thức giao tài sản không tính thành phần vốn nhà nước tại doanh nghiệp sang tính thành phần vốn nhà nước tại doanh nghiệp được thực hiện theo quy định của pháp luật về doanh nghiệp, pháp luật về quản lý và đầu tư vốn nhà nước tại doanh nghiệp, pháp luật chuyên ngành về hạ tầng, pháp luật khác có liên quan và các quy định tại [[#^d37-k8|khoản 8 Điều 37]] Nghị định này. ^d38-k7
+7. Việc quản lý, sử dụng và khai thác đối với tài sản kết cấu hạ tầng sau khi chuyển từ hình thức giao tài sản không tính thành phần vốn nhà nước tại doanh nghiệp sang tính thành phần vốn nhà nước tại doanh nghiệp được thực hiện theo quy định của pháp luật về doanh nghiệp, pháp luật về quản lý và đầu tư vốn nhà nước tại doanh nghiệp, pháp luật chuyên ngành về hạ tầng, pháp luật khác có liên quan và các quy định tại [[#^d37-k8|khoản 8 Điều 37]] Nghị định này. ^d38-k7
 
 ### Mục 2 – QUẢN LÝ, SỬ DỤNG VÀ KHAI THÁC TÀI SẢN KẾT CẤU HẠ TẦNG GIAO CHO DOANH NGHIỆP QUẢN LÝ THEO HÌNH THỨC KHÔNG TÍNH THÀNH PHẦN VỐN NHÀ NƯỚC TẠI DOANH NGHIỆP
 
@@ -2037,7 +2037,7 @@ d) Trách nhiệm tổ chức thực hiện. ^d38-k5-d
 
 #### Điều 40. Quản lý, bảo trì kết cấu hạ tầng
 
-1. Hình thức, tổ chức quản lý, bảo trì kết cấu hạ tầng thực hiện theo quy định của pháp luật chuyên ngành về hạ tầng, pháp luật về quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng và pháp luật khác có liên quan. ^d40-k1
+1. Hình thức, tổ chức quản lý, bảo trì kết cấu hạ tầng thực hiện theo quy định của pháp luật chuyên ngành về hạ tầng, pháp luật về quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng và pháp luật khác có liên quan. ^d40-k1
 
 2. Nguồn kinh phí bảo trì tài sản kết cấu hạ tầng bao gồm kinh phí từ ngân sách nhà nước theo quy định của pháp luật về ngân sách nhà nước, nguồn kinh phí khác theo quy định của pháp luật. ^d40-k2
 
@@ -2183,7 +2183,7 @@ Bản chính bản tổng hợp, giải trình, tiếp thu ý kiến của các 
 
 #### Điều 48. Điều khoản chuyển tiếp
 
-1. Bộ, cơ quan trung ương, Ủy ban nhân dân cấp tỉnh chỉ đạo thực hiện rà soát, thống kê, phân loại và giao tài sản kết cấu hạ tầng theo quy định tại Nghị định này trong thời hạn 02 năm kể từ ngày Nghị định này có hiệu lực thi hành đối với tài sản kết cấu hạ tầng hiện có tại thời điểm Nghị định này có hiệu lực thi hành. ^d48-k1
+1. Bộ, cơ quan trung ương, Ủy ban nhân dân cấp tỉnh chỉ đạo thực hiện rà soát, thống kê, phân loại và giao tài sản kết cấu hạ tầng theo quy định tại Nghị định này trong thời hạn 02 năm kể từ ngày Nghị định này có hiệu lực thi hành đối với tài sản kết cấu hạ tầng hiện có tại thời điểm Nghị định này có hiệu lực thi hành. ^d48-k1
 
 2. Đối với các hợp đồng khai thác tài sản kết cấu hạ tầng đã được cơ quan, người có thẩm quyền ký kết theo đúng quy định của pháp luật trước ngày Nghị định này có hiệu lực thi hành thì tiếp tục thực hiện theo quy định đến hết thời hạn của hợp đồng ký kết. ^d48-k2
 
@@ -2226,17 +2226,17 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 ____________________________________
 
-BIÊN BẢN BÀN GIAO, TIẾP NHẬN
+BIÊN BẢN BÀN GIAO, TIẾP NHẬN
 
 TÀI SẢN KẾT CẤU HẠ TẦNG
 
-Căn cứ Nghị định số 178/2026/NĐ-CP ngày 20 tháng 5 năm 2026 của Chính phủ quy định việc quản lý, sử dụng và khai thác tài sản kết cấu hạ tầng do Nhà nước đầu tư, quản lý;
+Căn cứ Nghị định số 178/2026/NĐ-CP ngày 20 tháng 5 năm 2026 của Chính phủ quy định việc quản lý, sử dụng và khai thác tài sản kết cấu hạ tầng do Nhà nước đầu tư, quản lý;
 
-Căn cứ Quyết định số ……….. ngày …/…/… của ….. về việc …..;
+Căn cứ Quyết định số ……….. ngày …/…/… của ….. về việc …..;
 
 Hôm nay, ngày … tháng … năm…., tại ......, việc bàn giao, tiếp nhận tài sản kết cấu hạ tầng được thực hiện như sau:
 
-A. THÀNH PHẦN THAM GIA BÀN GIAO, TIẾP NHẬN
+A. THÀNH PHẦN THAM GIA BÀN GIAO, TIẾP NHẬN
 
 1\. Đại diện Bên giao:…………………………………………………….
 
@@ -2250,44 +2250,44 @@ A. THÀNH PHẦN THAM GIA BÀN GIAO, TIẾP NHẬN
 
 Ông (Bà): …………………………Chức vụ:………………………….…
 
-3\. Đại diện Cơ quan chứng kiến (nếu có):……………………………….
+3\. Đại diện Cơ quan chứng kiến (nếu có):……………………………….
 
 Ông (Bà): …………………………Chức vụ:………………………….…
 
 Ông (Bà): …………………………Chức vụ:………………………….…
 
-B. NỘI DUNG BÀN GIAO, TIẾP NHẬN
+B. NỘI DUNG BÀN GIAO, TIẾP NHẬN
 
 Bên giao đã tiến hành bàn giao cho Bên nhận các tài sản và hồ sơ tài sản như sau:
 
-1\. Danh mục tài sản bàn giao, tiếp nhận:
+1\. Danh mục tài sản bàn giao, tiếp nhận:
 
 | STT | Tên tài sản <br> (Chi tiết theo từng tài sản) | Địa chỉ | Năm đưa vào sử dụng | Thông số cơ bản của tài sản | Diện tích <br> (m2) |  | Giá trị tài sản (đồng) |  | Tình trạng sử dụng của tài sản | Cơ quan, <br> tổ chức, đơn vị, doanh nghiệp đang quản lý/tạm quản lý tài sản |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 〃 | 〃 | 〃 | 〃 | 〃 | Đất | Sàn sử dụng | Nguyên giá | Giá trị còn lại | 〃 | 〃 |
+| 〃 | 〃 | 〃 | 〃 | 〃 | Đất | Sàn sử dụng | Nguyên giá | Giá trị còn lại | 〃 | 〃 |
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
 |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |
 |  | Tổng cộng |  |  |  |  |  |  |  |  |  |
 
-2\. Các hồ sơ liên quan đến việc quản lý, sử dụng tài sản bàn giao, tiếp nhận:
+2\. Các hồ sơ liên quan đến việc quản lý, sử dụng tài sản bàn giao, tiếp nhận:
 
 ......................................................................................................................
 
-3\. Trách nhiệm của các bên giao nhận:
+3\. Trách nhiệm của các bên giao nhận:
 
-a) Trách nhiệm của Bên giao: ....................................................................... ^d49-k3-a
+a) Trách nhiệm của Bên giao: ....................................................................... ^d49-k3-a
 
-b) Trách nhiệm của Bên nhận: ..................................................................... ^d49-k3-b
+b) Trách nhiệm của Bên nhận: ..................................................................... ^d49-k3-b
 
-4\. Ý kiến của các bên tham gia bàn giao, tiếp nhận: ..............................
+4\. Ý kiến của các bên tham gia bàn giao, tiếp nhận: ..............................
 
-| ĐẠI DIỆN BÊN NHẬN <br> (Ký, ghi rõ họ tên, đóng dấu) | ĐẠI DIỆN BÊN GIAO <br> (Ký, ghi rõ họ tên, đóng dấu) |
+| ĐẠI DIỆN BÊN NHẬN <br> (Ký, ghi rõ họ tên, đóng dấu) | ĐẠI DIỆN BÊN GIAO <br> (Ký, ghi rõ họ tên, đóng dấu) |
 | --- | --- |
 
-ĐẠI DIỆN CƠ QUAN CHỨNG KIẾN (nếu có)
+ĐẠI DIỆN CƠ QUAN CHỨNG KIẾN (nếu có)
 
-(Ký, ghi rõ họ tên)
+(Ký, ghi rõ họ tên)
 
 (*) Các cơ quan, đơn vị, doanh nghiệp và các đối tượng khác có liên quan được nộp hồ sơ điện tử trong trường hợp đã có chữ ký số.
 
@@ -2307,15 +2307,15 @@ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 _______________________________________
 
-BIÊN BẢN TẠM BÀN GIAO
+BIÊN BẢN TẠM BÀN GIAO
 
 TÀI SẢN KẾT CẤU HẠ TẦNG DO NHÀ NƯỚC ĐẦU TƯ, QUẢN LÝ
 
-Căn cứ Nghị định số 178/2026/NĐ-CP ngày 20 tháng 5 năm 2026 của Chính phủ quy định việc quản lý, sử dụng và khai thác tài sản kết cấu hạ tầng do Nhà nước đầu tư, quản lý;
+Căn cứ Nghị định số 178/2026/NĐ-CP ngày 20 tháng 5 năm 2026 của Chính phủ quy định việc quản lý, sử dụng và khai thác tài sản kết cấu hạ tầng do Nhà nước đầu tư, quản lý;
 
 Hôm nay, ngày … tháng … năm…., tại ......, việc tạm bàn giao tài sản kết cấu hạ tầng do Nhà nước đầu tư, quản lý trong thời gian nâng cấp, cải tạo, mở rộng tài sản theo dự án sử dụng vốn nhà nước được cơ quan, người có thẩm quyền phê duyệt được thực hiện như sau:
 
-A. THÀNH PHẦN THAM GIA TẠM BÀN GIAO TÀI SẢN
+A. THÀNH PHẦN THAM GIA TẠM BÀN GIAO TÀI SẢN
 
 1\. Đại diện Bên tạm bàn giao (cơ quan quản lý tài sản):……………..
 
@@ -2329,19 +2329,19 @@ A. THÀNH PHẦN THAM GIA TẠM BÀN GIAO TÀI SẢN
 
 Ông (Bà): …………………………Chức vụ:………………………….…
 
-3\. Đại diện Cơ quan chứng kiến (nếu có):……………………………..
+3\. Đại diện Cơ quan chứng kiến (nếu có):……………………………..
 
 Ông (Bà): …………………………Chức vụ:………………………….…
 
 Ông (Bà): …………………………Chức vụ:………………………….…
 
-B. NỘI DUNG TẠM BÀN GIAO TÀI SẢN
+B. NỘI DUNG TẠM BÀN GIAO TÀI SẢN
 
 1\. Danh mục tài sản tạm bàn giao cho chủ đầu tư dự án:
 
 | STT | Tên tài sản (Chi tiết theo từng tài sản) | Địa chỉ | Năm đưa vào sử dụng | Thông số cơ bản của tài sản | Diện tích <br> (m2) |  | Giá trị tài sản (đồng) |  | Tình trạng sử dụng của tài sản | Ghi chú |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 〃 | 〃 | 〃 | 〃 | 〃 | Đất | Sàn sử dụng | Nguyên giá | Giá trị còn lại | 〃 | 〃 |
+| 〃 | 〃 | 〃 | 〃 | 〃 | Đất | Sàn sử dụng | Nguyên giá | Giá trị còn lại | 〃 | 〃 |
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
 |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |
@@ -2351,26 +2351,26 @@ B. NỘI DUNG TẠM BÀN GIAO TÀI SẢN
 
 2\. Thời gian tạm bàn giao tài sản cho chủ đầu tư dự án:
 
-3\. Các hồ sơ liên quan đến việc tạm bàn giao tài sản cho chủ đầu tư:
+3\. Các hồ sơ liên quan đến việc tạm bàn giao tài sản cho chủ đầu tư:
 
 .........................................................................................................................
 
-4\. Trách nhiệm của các bên:
+4\. Trách nhiệm của các bên:
 
-a) Trách nhiệm của Bên tạm bàn giao tài sản:.............................................
+a) Trách nhiệm của Bên tạm bàn giao tài sản:.............................................
 
-b) Trách nhiệm của Bên nhận (chủ đầu tư dự án): ......................................
+b) Trách nhiệm của Bên nhận (chủ đầu tư dự án): ......................................
 
 (Trong đó nêu rõ: Trách nhiệm của các bên trong việc xử lý các vấn đề phát sinh trong thời gian tạm bàn giao tài sản cho chủ đầu tư dự án, sau khi dự án hoàn thành và nội dung liên quan khác - nếu có).
 
-5\. Ý kiến của các bên tham gia tạm bàn giao tài sản: ............................
+5\. Ý kiến của các bên tham gia tạm bàn giao tài sản: ............................
 
-| ĐẠI DIỆN BÊN NHẬN <br> (CHỦ ĐẦU TƯ DỰ ÁN) <br> (Ký, ghi rõ họ tên, đóng dấu) | ĐẠI DIỆN BÊN TẠM BÀN GIAO <br> (Ký, ghi rõ họ tên, đóng dấu) |
+| ĐẠI DIỆN BÊN NHẬN <br> (CHỦ ĐẦU TƯ DỰ ÁN) <br> (Ký, ghi rõ họ tên, đóng dấu) | ĐẠI DIỆN BÊN TẠM BÀN GIAO <br> (Ký, ghi rõ họ tên, đóng dấu) |
 | --- | --- |
 
-ĐẠI DIỆN CƠ QUAN CHỨNG KIẾN (nếu có)
+ĐẠI DIỆN CƠ QUAN CHỨNG KIẾN (nếu có)
 
-(Ký, ghi rõ họ tên)
+(Ký, ghi rõ họ tên)
 
 (*) Các cơ quan, đơn vị, doanh nghiệp và các đối tượng khác có liên quan được nộp hồ sơ điện tử trong trường hợp đã có chữ ký số.
 
@@ -2398,14 +2398,14 @@ NHÀ NƯỚC TẠI DOANH NGHIỆP SANG TÍNH THÀNH PHẦN VỐN NHÀ NƯỚC T�
 
 | STT | Tên tài sản (Chi tiết theo từng tài sản) | Địa chỉ | Năm đưa vào sử dụng | Thông số cơ bản của tài sản | Diện tích <br> (m2) |  | Giá trị tài sản (đồng) |  | Tình trạng sử dụng của tài sản | Phương thức khai thác/ Hình thức xử lý | Lý do <br> xử lý, <br> sử dụng tài sản để tham gia dự án đầu tư theo phương thức đối tác công tư |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 〃 | 〃 | 〃 | 〃 | 〃 | Đất | Sàn sử dụng | Nguyên giá | Giá trị còn lại | 〃 | 〃 | 〃 |
+| 〃 | 〃 | 〃 | 〃 | 〃 | Đất | Sàn sử dụng | Nguyên giá | Giá trị còn lại | 〃 | 〃 | 〃 |
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
 |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |
 |  | Tổng cộng |  |  |  |  |  |  |  |  |  |  |
 
-2\. Các hồ sơ liên quan đến việc đề nghị hoặc quyết định giao/khai thác/xử lý/sử dụng tài sản để tham gia dự án đầu tư theo phương thức đối tác công tư/ chuyển từ hình thức giao tài sản kết cấu hạ tầng từ không tính thành phần vốn nhà nước tại doanh nghiệp sang tính thành phần vốn nhà nước tại doanh nghiệp
+2\. Các hồ sơ liên quan đến việc đề nghị hoặc quyết định giao/khai thác/xử lý/sử dụng tài sản để tham gia dự án đầu tư theo phương thức đối tác công tư/ chuyển từ hình thức giao tài sản kết cấu hạ tầng từ không tính thành phần vốn nhà nước tại doanh nghiệp sang tính thành phần vốn nhà nước tại doanh nghiệp
 
 ......................................................................................................................
 
@@ -2444,7 +2444,7 @@ I. SỰ CẦN THIẾT THỰC HIỆN ĐỀ ÁN
 
 - Căn cứ Luật Quản lý, sử dụng tài sản công số 15/2017/QH14 được sửa đổi, bổ sung một số điều bởi Luật số 64/2020/QH14, Luật số 07/2022/QH15, Luật số 24/2023/QH15, Luật số 31/2024/QH15, Luật số 43/2024/QH15, Luật số 56/2024/QH15 và Luật số 90/2025/QH15;
 
-- Nghị định số 178/2026/NĐ-CP ngày 20 tháng 5 năm 2026 của Chính phủ quy định việc quản lý, sử dụng và khai thác tài sản kết cấu hạ tầng do Nhà nước đầu tư, quản lý.
+- Nghị định số 178/2026/NĐ-CP ngày 20 tháng 5 năm 2026 của Chính phủ quy định việc quản lý, sử dụng và khai thác tài sản kết cấu hạ tầng do Nhà nước đầu tư, quản lý.
 
 2\. Cơ sở thực tiễn
 
@@ -2466,7 +2466,7 @@ II. NỘI DUNG CHỦ YẾU CỦA ĐỀ ÁN
 
 1\. Thông tin chủ yếu về tài sản (một phần hoặc toàn bộ tài sản kết cấu hạ tầng), gồm: tên tài sản; địa chỉ; năm đưa vào sử dụng; chỉ tiêu, thông số cơ bản; diện tích, nguyên giá, giá trị còn lại (nếu có); tình trạng sử dụng của tài sản.
 
-Trường hợp khai thác một phần của từng tài sản thì phải đảm bảo không làm ảnh hưởng đến việc quản lý, sử dụng và khai thác đối với phần tài sản còn lại, không làm ảnh hưởng tới tính liên tục, chất lượng của việc cung cấp sản phẩm, dịch vụ công của tài sản kết cấu hạ tầng.
+Trường hợp khai thác một phần của từng tài sản thì phải đảm bảo không làm ảnh hưởng đến việc quản lý, sử dụng và khai thác đối với phần tài sản còn lại, không làm ảnh hưởng tới tính liên tục, chất lượng của việc cung cấp sản phẩm, dịch vụ công của tài sản kết cấu hạ tầng.
 
 2\. Thời hạn chuyển nhượng quyền thu phí sử dụng tài sản.
 
@@ -2517,7 +2517,7 @@ I. SỰ CẦN THIẾT THỰC HIỆN ĐỀ ÁN
 
 - Căn cứ Luật Quản lý, sử dụng tài sản công số 15/2017/QH14 được sửa đổi, bổ sung một số điều bởi Luật số 64/2020/QH14, Luật số 07/2022/QH15, Luật số 24/2023/QH15, Luật số 31/2024/QH15, Luật số 43/2024/QH15, Luật số 56/2024/QH15 và Luật số 90/2025/QH15;
 
-- Nghị định số 178/2026/NĐ-CP ngày 20 tháng 5 năm 2026 của Chính phủ quy định việc quản lý, sử dụng và khai thác tài sản kết cấu hạ tầng do Nhà nước đầu tư, quản lý.
+- Nghị định số 178/2026/NĐ-CP ngày 20 tháng 5 năm 2026 của Chính phủ quy định việc quản lý, sử dụng và khai thác tài sản kết cấu hạ tầng do Nhà nước đầu tư, quản lý.
 
 2\. Cơ sở thực tiễn
 
@@ -2539,7 +2539,7 @@ II. NỘI DUNG CHỦ YẾU CỦA ĐỀ ÁN
 
 1\. Thông tin chủ yếu về tài sản (một phần hoặc toàn bộ tài sản kết cấu hạ tầng), gồm: tên tài sản; địa chỉ; năm đưa vào sử dụng; chỉ tiêu, thông số cơ bản; diện tích, nguyên giá, giá trị còn lại (nếu có); tình trạng sử dụng của tài sản.
 
-Trường hợp khai thác một phần của từng tài sản thì phải đảm bảo không làm ảnh hưởng đến việc quản lý, sử dụng và khai thác đối với phần tài sản còn lại, không làm ảnh hưởng tới tính liên tục, chất lượng của việc cung cấp sản phẩm, dịch vụ công của tài sản kết cấu hạ tầng.
+Trường hợp khai thác một phần của từng tài sản thì phải đảm bảo không làm ảnh hưởng đến việc quản lý, sử dụng và khai thác đối với phần tài sản còn lại, không làm ảnh hưởng tới tính liên tục, chất lượng của việc cung cấp sản phẩm, dịch vụ công của tài sản kết cấu hạ tầng.
 
 2\. Thời hạn cho thuê quyền khai thác tài sản.
 
@@ -2590,7 +2590,7 @@ I. SỰ CẦN THIẾT THỰC HIỆN ĐỀ ÁN
 
 - Căn cứ Luật Quản lý, sử dụng tài sản công số 15/2017/QH14 được sửa đổi, bổ sung một số điều bởi Luật số 64/2020/QH14, Luật số 07/2022/QH15, Luật số 24/2023/QH15, Luật số 31/2024/QH15, Luật số 43/2024/QH15, Luật số 56/2024/QH15 và Luật số 90/2025/QH15;
 
-- Nghị định số 178/2026/NĐ-CP ngày 20 tháng 5 năm 2026 của Chính phủ quy định việc quản lý, sử dụng và khai thác tài sản kết cấu hạ tầng do Nhà nước đầu tư, quản lý.
+- Nghị định số 178/2026/NĐ-CP ngày 20 tháng 5 năm 2026 của Chính phủ quy định việc quản lý, sử dụng và khai thác tài sản kết cấu hạ tầng do Nhà nước đầu tư, quản lý.
 
 2\. Cơ sở thực tiễn
 
@@ -2612,7 +2612,7 @@ II. NỘI DUNG CHỦ YẾU CỦA ĐỀ ÁN
 
 1\. Thông tin chủ yếu về tài sản (một phần hoặc toàn bộ tài sản kết cấu hạ tầng), gồm: tên tài sản; địa chỉ; năm đưa vào sử dụng; chỉ tiêu, thông số cơ bản; diện tích, nguyên giá, giá trị còn lại (nếu có); tình trạng sử dụng của tài sản.
 
-Trường hợp khai thác một phần của từng tài sản thì phải đảm bảo không làm ảnh hưởng đến việc quản lý, sử dụng và khai thác đối với phần tài sản còn lại, không làm ảnh hưởng tới tính liên tục, chất lượng của việc cung cấp sản phẩm, dịch vụ công của tài sản kết cấu hạ tầng.
+Trường hợp khai thác một phần của từng tài sản thì phải đảm bảo không làm ảnh hưởng đến việc quản lý, sử dụng và khai thác đối với phần tài sản còn lại, không làm ảnh hưởng tới tính liên tục, chất lượng của việc cung cấp sản phẩm, dịch vụ công của tài sản kết cấu hạ tầng.
 
 2\. Nội dung cơ bản của Dự án đầu tư nâng cấp, mở rộng tài sản được cơ quan, người có thẩm quyền phê duyệt.
 

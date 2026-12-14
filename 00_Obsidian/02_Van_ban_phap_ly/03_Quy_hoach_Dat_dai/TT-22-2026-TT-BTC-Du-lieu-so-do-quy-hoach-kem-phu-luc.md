@@ -270,7 +270,7 @@ I. NỘI DUNG CHỦ YẾU CỦA SƠ ĐỒ QUY HOẠCH TỔNG THỂ QUỐC GIA
 
 3\. Về sơ đồ đánh giá tổng hợp đất đai theo các mục đích sử dụng, thể hiện các nội dung chủ yếu sau: Phân vùng phát triển kinh tế - xã hội; sự phân bố không gian của kết quả đánh giá tổng hợp đất đai theo các mục đích sử dụng; các nội dung được thể hiện trên nền bản đồ địa hình quốc gia ở tỷ lệ tương ứng với tỷ lệ thành lập sơ đồ quy hoạch.
 
-4\. Về sơ đồ định hướng tổ chức không gian phát triển, thể hiện các nội dung chủ yếu sau: Phân vùng phát triển kinh tế - xã hội; sự phân bố không gian các vùng động lực, cực tăng trưởng quốc gia; các hành lang kinh tế; khu vực lãnh thổ cần bảo tồn, hạn chế phát triển; các nội dung được thể hiện trên nền bản đồ địa hình quốc gia ở tỷ lệ tương ứng với tỷ lệ thành lập sơ đồ quy hoạch.
+4\. Về sơ đồ định hướng tổ chức không gian phát triển, thể hiện các nội dung chủ yếu sau: Phân vùng phát triển kinh tế - xã hội; sự phân bố không gian các vùng động lực, cực tăng trưởng quốc gia; các hành lang kinh tế; khu vực lãnh thổ cần bảo tồn, hạn chế phát triển; các nội dung được thể hiện trên nền bản đồ địa hình quốc gia ở tỷ lệ tương ứng với tỷ lệ thành lập sơ đồ quy hoạch.
 
 5\. Về sơ đồ định hướng phát triển các ngành, lĩnh vực quan trọng quốc gia, thể hiện các nội dung chủ yếu sau: Định hướng phân bố không gian các ngành, lĩnh vực quan trọng quốc gia; định hướng phát triển hệ thống cửa khẩu. Các nội dung được thể hiện trên nền bản đồ địa hình quốc gia ở tỷ lệ tương ứng với tỷ lệ thành lập sơ đồ quy hoạch.
 
@@ -346,9 +346,9 @@ IV.5. Quy hoạch tổng thể kết cấu hạ tầng đường thuỷ nội đ
 
 1\. Về sơ đồ vị trí địa lý và mối quan hệ về kết cấu hạ tầng đường thủy nội địa giữa Việt Nam với khu vực và quốc tế, thể hiện vị trí địa lý và mối quan hệ về hệ thống kết cấu hạ tầng đường thuỷ nội địa giữa Việt Nam với các quốc gia trong khu vực và quốc tế; các nội dung được thể hiện trên sơ đồ ở tỷ lệ theo quy định của pháp luật về quy hoạch.
 
-2\. Về sơ đồ hiện trạng phát triển kết cấu hạ tầng đường thuỷ nội địa, thể hiện hiện trạng phân bố không gian phát triển kết cấu hạ tầng đường thủy nội địa có tầm quan trọng của quốc gia, mang tính liên vùng và liên tỉnh; quy mô, mạng lưới luồng, tuyến của hệ thống kết cấu hạ tầng đường thủy nội địa; loại hình, vai trò, vị trí, quy mô kết cấu hạ tầng đường thủy nội địa; các nội dung được thể hiện trên nền bản đồ địa hình quốc gia ở tỷ lệ tương ứng với tỷ lệ thành lập sơ đồ quy hoạch.
+2\. Về sơ đồ hiện trạng phát triển kết cấu hạ tầng đường thuỷ nội địa, thể hiện hiện trạng phân bố không gian phát triển kết cấu hạ tầng đường thủy nội địa có tầm quan trọng của quốc gia, mang tính liên vùng và liên tỉnh; quy mô, mạng lưới luồng, tuyến của hệ thống kết cấu hạ tầng đường thủy nội địa; loại hình, vai trò, vị trí, quy mô kết cấu hạ tầng đường thủy nội địa; các nội dung được thể hiện trên nền bản đồ địa hình quốc gia ở tỷ lệ tương ứng với tỷ lệ thành lập sơ đồ quy hoạch.
 
-3\. Về sơ đồ định hướng phát triển kết cấu hạ tầng đường thuỷ nội địa, thể hiện định hướng phân bố không gian phát triển kết cấu hạ tầng đường thủy nội địa có tầm quan trọng của quốc gia, mang tính liên vùng và liên tỉnh; dự kiến quy mô, mạng lưới luồng, tuyến của hệ thống kết cấu hạ tầng đường thủy nội địa; loại hình, vai trò, vị trí dự kiến, quy mô, định hướng khai thác, sử dụng kết cấu hạ tầng đường thủy nội địa; định hướng kết nối giữa các phương thức vận tải, giữa kết cấu hạ tầng đường thủy nội địa trong nước và quốc tế; định hướng kết nối kết cấu hạ tầng đường thủy nội địa với các hệ thống kết cấu hạ tầng khác; các nội dung được thể hiện trên nền bản đồ địa hình quốc gia ở tỷ lệ tương ứng với tỷ lệ thành lập sơ đồ quy hoạch.
+3\. Về sơ đồ định hướng phát triển kết cấu hạ tầng đường thuỷ nội địa, thể hiện định hướng phân bố không gian phát triển kết cấu hạ tầng đường thủy nội địa có tầm quan trọng của quốc gia, mang tính liên vùng và liên tỉnh; dự kiến quy mô, mạng lưới luồng, tuyến của hệ thống kết cấu hạ tầng đường thủy nội địa; loại hình, vai trò, vị trí dự kiến, quy mô, định hướng khai thác, sử dụng kết cấu hạ tầng đường thủy nội địa; định hướng kết nối giữa các phương thức vận tải, giữa kết cấu hạ tầng đường thủy nội địa trong nước và quốc tế; định hướng kết nối kết cấu hạ tầng đường thủy nội địa với các hệ thống kết cấu hạ tầng khác; các nội dung được thể hiện trên nền bản đồ địa hình quốc gia ở tỷ lệ tương ứng với tỷ lệ thành lập sơ đồ quy hoạch.
 
 IV.6. Quy hoạch tổng thể về năng lượng
 
@@ -418,7 +418,7 @@ IV.14. Quy hoạch hệ thống cảng cá, khu neo đậu tránh trú bão cho 
 
 1\. Về sơ đồ vị trí địa lý và mối quan hệ vệ hệ thống cảng cá, khu neo đậu tránh trú bão cho tàu cá giữa Việt Nam với khu vực và quốc tế, thể hiện vị trí địa lý và mối quan hệ về hệ thống cảng cá, khu neo đậu tránh trú bão cho tàu cá giữa Việt Nam với các quốc gia trong khu vực và quốc tế; các nội dung được thể hiện trên sơ đồ ở tỷ lệ theo quy định của pháp luật về quy hoạch.
 
-2\. Về sơ đồ hiện trạng phát triển hệ thống cảng cá, khu neo đậu tránh trú bão cho tàu cá, thể hiện hiện trạng phân bố, sử dụng không gian hệ thống cảng cá, khu neo đậu tránh trú bão cho tàu cá có tầm quan trọng của quốc gia, mang tính liên vùng và liên tỉnh, trong phạm vi cả nước về quy mô, mạng lưới luồng, tuyến; sự liên kết giữa hệ thống cảng cá, khu neo đậu tránh trú bão cho tàu cá với hệ thống kết cấu hạ tầng kỹ thuật của các ngành, lĩnh vực khác có liên quan trong phạm vi vùng lãnh thổ; các nội dung được thể hiện trên nền bản đồ địa hình quốc gia ở tỷ lệ tương ứng với tỷ lệ thành lập sơ đồ quy hoạch.
+2\. Về sơ đồ hiện trạng phát triển hệ thống cảng cá, khu neo đậu tránh trú bão cho tàu cá, thể hiện hiện trạng phân bố, sử dụng không gian hệ thống cảng cá, khu neo đậu tránh trú bão cho tàu cá có tầm quan trọng của quốc gia, mang tính liên vùng và liên tỉnh, trong phạm vi cả nước về quy mô, mạng lưới luồng, tuyến; sự liên kết giữa hệ thống cảng cá, khu neo đậu tránh trú bão cho tàu cá với hệ thống kết cấu hạ tầng kỹ thuật của các ngành, lĩnh vực khác có liên quan trong phạm vi vùng lãnh thổ; các nội dung được thể hiện trên nền bản đồ địa hình quốc gia ở tỷ lệ tương ứng với tỷ lệ thành lập sơ đồ quy hoạch.
 
 3\. Về sơ đồ định hướng phát triển giữa hệ thống cảng cá, khu neo đậu tránh trú bão cho tàu cá, thể hiện định hướng phân bố và tổ chức không gian phát triển hệ thống cảng cá, khu neo đậu tránh trú bão cho tàu cá về quy mô, mạng lưới luồng, tuyến; phương án kết nối giữa hệ thống cảng cá, khu neo đậu tránh trú bão cho tàu cá với hệ thống kết cấu hạ tầng kỹ thuật của các ngành, lĩnh vực khác có liên quan trong phạm vi vùng lãnh thổ; các nội dung được thể hiện trên nền bản đồ địa hình quốc gia ở tỷ lệ tương ứng với tỷ lệ thành lập sơ đồ quy hoạch.
 
@@ -426,7 +426,7 @@ IV.15. Quy hoạch mạng lưới cơ sở y tế công lập
 
 1\. Về sơ đồ vị trí địa lý và mối quan hệ về mạng lưới cơ sở y tế công lập giữa Việt Nam với khu vực và quốc tế, thể hiện vị trí địa lý và mối quan hệ về mạng lưới cơ sở y tế công lập giữa Việt Nam với các quốc gia trong khu vực và quốc tế; các nội dung được thể hiện trên sơ đồ ở tỷ lệ theo quy định của pháp luật về quy hoạch.
 
-2\. Về sơ đồ hiện trạng phát triển mạng lưới cơ sở y tế công lập, thể hiện hiện trạng phân bố, sử dụng không gian mạng lưới cơ sở y tế công lập có tầm quan trọng của quốc gia, mang tính liên vùng và liên tỉnh, trong phạm vi cả nước về số lượng, quy mô phát triển của các cơ sở trong mạng lưới; các nội dung được thể hiện trên nền bản đồ địa hình quốc gia ở tỷ lệ tương ứng với tỷ lệ thành lập sơ đồ quy hoạch.
+2\. Về sơ đồ hiện trạng phát triển mạng lưới cơ sở y tế công lập, thể hiện hiện trạng phân bố, sử dụng không gian mạng lưới cơ sở y tế công lập có tầm quan trọng của quốc gia, mang tính liên vùng và liên tỉnh, trong phạm vi cả nước về số lượng, quy mô phát triển của các cơ sở trong mạng lưới; các nội dung được thể hiện trên nền bản đồ địa hình quốc gia ở tỷ lệ tương ứng với tỷ lệ thành lập sơ đồ quy hoạch.
 
 3\. Về sơ đồ định hướng phát triển mạng lưới cơ sở y tế công lập, thể hiện định hướng phân bố không gian các cơ sở y tế công lập theo vùng và theo đơn vị hành chính cấp tỉnh; định hướng phát triển mạng lưới cơ sở y tế công lập về dự kiến số lượng, quy mô phát triển của các cơ sở trong mạng lưới; các nội dung được thể hiện trên nền bản đồ địa hình quốc gia ở tỷ lệ tương ứng với tỷ lệ thành lập sơ đồ quy hoạch.
 
@@ -434,31 +434,31 @@ IV.16. Quy hoạch tổng thể hệ thống kho dự trữ quốc gia
 
 1\. Về sơ đồ vị trí địa lý và mối quan hệ về hệ thống kho dự trữ quốc gia giữa Việt Nam với khu vực và quốc tế, thể hiện vị trí địa lý và mối quan hệ về hệ thống kho dự trữ quốc gia giữa Việt Nam với các quốc gia trong khu vực và quốc tế; các nội dung được thể hiện trên sơ đồ ở tỷ lệ theo quy định của pháp luật về quy hoạch.
 
-2\. Về sơ đồ hiện trạng phát triển hệ thống kho dự trữ quốc gia, thể hiện hiện trạng phân bố, sử dụng không gian hệ thống kho dự trữ quốc gia trong phạm vi cả nước; về số lượng, quy mô phát triển; các nội dung được thể hiện trên nền bản đồ địa hình quốc gia ở tỷ lệ tương ứng với tỷ lệ thành lập sơ đồ quy hoạch.
+2\. Về sơ đồ hiện trạng phát triển hệ thống kho dự trữ quốc gia, thể hiện hiện trạng phân bố, sử dụng không gian hệ thống kho dự trữ quốc gia trong phạm vi cả nước; về số lượng, quy mô phát triển; các nội dung được thể hiện trên nền bản đồ địa hình quốc gia ở tỷ lệ tương ứng với tỷ lệ thành lập sơ đồ quy hoạch.
 
 3\. Về sơ đồ định hướng phát triển hệ thống kho dự trữ quốc gia, thể hiện định hướng phân bố không gian hệ thống kho dự trữ quốc gia theo vùng và theo đơn vị hành chính cấp tỉnh; định hướng phát triển hệ thống kho dự trữ quốc gia về dự kiến số lượng các điểm kho, quy mô công suất các điểm kho; các nội dung được thể hiện trên nền bản đồ địa hình quốc gia ở tỷ lệ tương ứng với tỷ lệ thành lập sơ đồ quy hoạch.
 
 IV.17. Quy hoạch hệ thống các công trình quốc phòng, khu quân sự, kho đạn dược
 
-1\. Về sơ đồ hiện trạng phát triển hệ thống các công trình quốc phòng, khu quân sự, kho đạn dược, thể hiện hiện trạng phân bố, sử dụng không gian hệ thống các công trình quốc phòng, khu quân sự, kho đạn dược trong phạm vi cả nước; về số lượng, quy mô phát triển; các nội dung được thể hiện trên nền bản đồ địa hình quốc gia ở tỷ lệ tương ứng với tỷ lệ thành lập sơ đồ quy hoạch.
+1\. Về sơ đồ hiện trạng phát triển hệ thống các công trình quốc phòng, khu quân sự, kho đạn dược, thể hiện hiện trạng phân bố, sử dụng không gian hệ thống các công trình quốc phòng, khu quân sự, kho đạn dược trong phạm vi cả nước; về số lượng, quy mô phát triển; các nội dung được thể hiện trên nền bản đồ địa hình quốc gia ở tỷ lệ tương ứng với tỷ lệ thành lập sơ đồ quy hoạch.
 
 2\. Về sơ đồ định hướng phát triển hệ thống các công trình quốc phòng, khu quân sự, kho đạn dược, thể hiện định hướng phát triển hệ thống các công trình quốc phòng, khu quân sự, kho đạn dược và định hướng phân bố không gian các công trình quốc phòng, khu quân sự, kho đạn dược theo vùng và theo đơn vị hành chính cấp tỉnh; các nội dung được thể hiện trên nền bản đồ địa hình quốc gia ở tỷ lệ tương ứng với tỷ lệ thành lập sơ đồ quy hoạch.
 
 IV.18. Quy hoạch công nghiệp quốc phòng
 
-1\. Về sơ đồ hiện trạng phát triển hệ thống công nghiệp quốc phòng, thể hiện hiện trạng phân bố, sử dụng không gian hiện trạng phát triển hệ thống cơ sở công nghiệp quốc phòng trong phạm vi cả nước; các nội dung được thể hiện trên nền bản đồ địa hình quốc gia ở tỷ lệ tương ứng với tỷ lệ thành lập sơ đồ quy hoạch.
+1\. Về sơ đồ hiện trạng phát triển hệ thống công nghiệp quốc phòng, thể hiện hiện trạng phân bố, sử dụng không gian hiện trạng phát triển hệ thống cơ sở công nghiệp quốc phòng trong phạm vi cả nước; các nội dung được thể hiện trên nền bản đồ địa hình quốc gia ở tỷ lệ tương ứng với tỷ lệ thành lập sơ đồ quy hoạch.
 
 2\. Về sơ đồ định hướng phát triển hệ thống công nghiệp quốc phòng, thể hiện định hướng phát triển hệ thống cơ sở công nghiệp quốc phòng và định hướng phân bố không gian các cơ sở công nghiệp quốc phòng theo vùng và theo đơn vị hành chính cấp tỉnh; các nội dung được thể hiện trên nền bản đồ địa hình quốc gia ở tỷ lệ tương ứng với tỷ lệ thành lập sơ đồ quy hoạch.
 
 IV.19. Quy hoạch công nghiệp an ninh
 
-1\. Về sơ đồ hiện trạng phát triển hệ thống công nghiệp an ninh, thể hiện hiện trạng phân bố, sử dụng không gian hiện trạng phát triển hệ thống cơ sở công nghiệp an ninh trong phạm vi cả nước; các nội dung được thể hiện trên nền bản đồ địa hình quốc gia ở tỷ lệ tương ứng với tỷ lệ thành lập sơ đồ quy hoạch.
+1\. Về sơ đồ hiện trạng phát triển hệ thống công nghiệp an ninh, thể hiện hiện trạng phân bố, sử dụng không gian hiện trạng phát triển hệ thống cơ sở công nghiệp an ninh trong phạm vi cả nước; các nội dung được thể hiện trên nền bản đồ địa hình quốc gia ở tỷ lệ tương ứng với tỷ lệ thành lập sơ đồ quy hoạch.
 
 2\. Về sơ đồ định hướng phát triển hệ thống công nghiệp an ninh, thể hiện định hướng phát triển hệ thống cơ sở công nghiệp an ninh và định hướng phân bố không gian các cơ sở công nghiệp an ninh theo vùng và theo đơn vị hành chính cấp tỉnh; các nội dung được thể hiện trên nền bản đồ địa hình quốc gia ở tỷ lệ tương ứng với tỷ lệ thành lập sơ đồ quy hoạch.
 
 IV.20. Quy hoạch hạ tầng phòng cháy và chữa cháy
 
-1\. Về sơ đồ hiện trạng phát triển hệ thống phòng cháy và chữa cháy, thể hiện hiện trạng phân bố, sử dụng không gian hiện trạng phát triển hệ thống phòng cháy và chữa cháy có tầm quan trọng của quốc gia, mang tính liên vùng và liên tỉnh trong phạm vi cả nước, bao gồm mạng lưới trụ sở, doanh trại, công trình phục vụ phòng cháy và chữa cháy; hệ thống cung cấp nước phục vụ phòng cháy và chữa cháy; hệ thống giao thông phục vụ phòng cháy và chữa cháy; hệ thống thông tin liên lạc phục vụ phòng cháy và chữa cháy; các nội dung được thể hiện trên nền bản đồ địa hình quốc gia ở tỷ lệ tương ứng với tỷ lệ thành lập sơ đồ quy hoạch.
+1\. Về sơ đồ hiện trạng phát triển hệ thống phòng cháy và chữa cháy, thể hiện hiện trạng phân bố, sử dụng không gian hiện trạng phát triển hệ thống phòng cháy và chữa cháy có tầm quan trọng của quốc gia, mang tính liên vùng và liên tỉnh trong phạm vi cả nước, bao gồm mạng lưới trụ sở, doanh trại, công trình phục vụ phòng cháy và chữa cháy; hệ thống cung cấp nước phục vụ phòng cháy và chữa cháy; hệ thống giao thông phục vụ phòng cháy và chữa cháy; hệ thống thông tin liên lạc phục vụ phòng cháy và chữa cháy; các nội dung được thể hiện trên nền bản đồ địa hình quốc gia ở tỷ lệ tương ứng với tỷ lệ thành lập sơ đồ quy hoạch.
 
 2\. Về sơ đồ định hướng phát triển hệ thống phòng cháy và chữa cháy, thể hiện định hướng phân bố không gian của hệ thống phòng cháy và chữa cháy có tầm quan trọng của quốc gia, mang tính liên vùng và liên tỉnh trong phạm vi cả nước, bao gồm: phân vùng hạ tầng phòng cháy và chữa cháy; định hướng phân bố không gian mạng lưới trụ sở, doanh trại, công trình phục vụ phòng cháy và chữa cháy; định hướng phát triển hệ thống cung cấp nước phục vụ phòng cháy và chữa cháy; định hướng phát triển hệ thống giao thông phục vụ phòng cháy và chữa cháy; định hướng phát triển hệ thống thông tin liên lạc phục vụ phòng cháy và chữa cháy; các nội dung được thể hiện trên nền bản đồ địa hình quốc gia ở tỷ lệ tương ứng với tỷ lệ thành lập sơ đồ quy hoạch.
 
@@ -472,7 +472,7 @@ IV.21. Quy hoạch tổng thể hệ thống đô thị và nông thôn
 
 IV.22. Quy hoạch hệ thống trung tâm giáo dục quốc phòng và an ninh
 
-1\. Về sơ đồ hiện trạng phát triển hệ thống trung tâm giáo dục quốc phòng và an ninh, thể hiện hiện trạng phân bố, sử dụng không gian phát triển hệ thống trung tâm giáo dục quốc phòng và an ninh có tầm quan trọng của quốc gia, mang tính liên vùng và liên tỉnh trong phạm vi cả nước; các nội dung được thể hiện trên nền bản đồ địa hình quốc gia ở tỷ lệ tương ứng với tỷ lệ thành lập sơ đồ quy hoạch.
+1\. Về sơ đồ hiện trạng phát triển hệ thống trung tâm giáo dục quốc phòng và an ninh, thể hiện hiện trạng phân bố, sử dụng không gian phát triển hệ thống trung tâm giáo dục quốc phòng và an ninh có tầm quan trọng của quốc gia, mang tính liên vùng và liên tỉnh trong phạm vi cả nước; các nội dung được thể hiện trên nền bản đồ địa hình quốc gia ở tỷ lệ tương ứng với tỷ lệ thành lập sơ đồ quy hoạch.
 
 2\. Về sơ đồ định hướng phát triển hệ thống trung tâm giáo dục quốc phòng và an ninh, thể hiện định hướng phân bố không gian của hệ thống trung tâm giáo dục quốc phòng và an ninh theo vùng; định hướng về cơ cấu và quy mô đào tạo của hệ thống trung tâm giáo dục quốc phòng và an ninh trong thời kỳ quy hoạch; các nội dung được thể hiện trên nền bản đồ địa hình quốc gia ở tỷ lệ tương ứng với tỷ lệ thành lập sơ đồ quy hoạch.
 
@@ -480,7 +480,7 @@ IV.23. Quy hoạch tổng thể khai thác, sử dụng bền vững tài nguyê
 
 1\. Về sơ đồ tổng hợp điều kiện tự nhiên, hiện trạng kinh tế xã hội, hiện trạng tài nguyên và môi trường vùng bờ, thể hiện sự phân bố không gian về hiện trạng điều kiện tự nhiên, hiện trạng kinh tế xã hội, hiện trạng tài nguyên và môi trường vùng bờ; các nội dung được thể hiện trên nền bản đồ địa hình quốc gia ở tỷ lệ tương ứng với tỷ lệ thành lập sơ đồ quy hoạch.
 
-2\. Về sơ đồ hiện trạng và nhu cầu khai thác, sử dụng tài nguyên vùng bờ, thể hiện hiện trạng phân bố, sử dụng không gian khai thác, sử dụng tài nguyên vùng bờ; các nội dung được thể hiện trên nền bản đồ địa hình quốc gia ở tỷ lệ tương ứng với tỷ lệ thành lập sơ đồ quy hoạch.
+2\. Về sơ đồ hiện trạng và nhu cầu khai thác, sử dụng tài nguyên vùng bờ, thể hiện hiện trạng phân bố, sử dụng không gian khai thác, sử dụng tài nguyên vùng bờ; các nội dung được thể hiện trên nền bản đồ địa hình quốc gia ở tỷ lệ tương ứng với tỷ lệ thành lập sơ đồ quy hoạch.
 
 3\. Về sơ đồ phân vùng chức năng vùng bờ, thể hiện sự phân bố không gian của vùng có các hệ sinh thái quan trọng, có tính đa dạng sinh học cần được bảo vệ, bảo tồn; vùng giàu tiềm năng, lợi thế cho khai thác phát triển các ngành kinh tế biển: du lịch, công nghiệp, thủy sản, giao thông vận tải, cảng và dịch vụ cảng, năng lượng, các hoạt động khác; các nội dung được thể hiện trên nền bản đồ địa hình quốc gia ở tỷ lệ tương ứng với tỷ lệ thành lập sơ đồ quy hoạch.
 
@@ -576,9 +576,9 @@ IV.32. Quy hoạch mạng lưới trạm khí tượng thủy văn
 
 IV.33. Quy hoạch tài nguyên nước, thuỷ lợi và phòng, chống thiên tai
 
-1\. Về sơ đồ hiện trạng tài nguyên nước, thuỷ lợi và phòng, chống thiên tai, thể hiện hiện trạng phân bố không gian khai thác, sử dụng tài nguyên nước; hiện trạng thuỷ lợi và phòng, chống thiên tai trên địa bàn cả nước; các nội dung được thể hiện trên nền bản đồ địa hình quốc gia ở tỷ lệ tương ứng với tỷ lệ thành lập sơ đồ quy hoạch.
+1\. Về sơ đồ hiện trạng tài nguyên nước, thuỷ lợi và phòng, chống thiên tai, thể hiện hiện trạng phân bố không gian khai thác, sử dụng tài nguyên nước; hiện trạng thuỷ lợi và phòng, chống thiên tai trên địa bàn cả nước; các nội dung được thể hiện trên nền bản đồ địa hình quốc gia ở tỷ lệ tương ứng với tỷ lệ thành lập sơ đồ quy hoạch.
 
-2\. Về sơ đồ định hướng điều hòa, phân phối, khai thác, sử dụng, bảo vệ tài nguyên nước và phòng chống khắc phục hậu quả tác hại do nước gây ra, các nội dung được thể hiện trên nền bản đồ địa hình quốc gia ở tỷ lệ tương ứng với tỷ lệ thành lập sơ đồ quy hoạch.
+2\. Về sơ đồ định hướng điều hòa, phân phối, khai thác, sử dụng, bảo vệ tài nguyên nước và phòng chống khắc phục hậu quả tác hại do nước gây ra, các nội dung được thể hiện trên nền bản đồ địa hình quốc gia ở tỷ lệ tương ứng với tỷ lệ thành lập sơ đồ quy hoạch.
 
 3\. Về sơ đồ định hướng phát triển kết cấu hạ tầng thủy lợi và phòng, chống thiên tai, thể hiện định hướng phân bố không gian phát triển kết cấu hạ tầng thủy lợi và phòng, chống thiên tai trên phạm vi cả nước và các vùng; các nội dung được thể hiện trên nền bản đồ địa hình quốc gia ở tỷ lệ tương ứng với tỷ lệ thành lập sơ đồ quy hoạch.
 
@@ -620,7 +620,7 @@ d) Phương hướng phát triển khu vực nông thôn bao gồm: Phương hư
 
 4\. Về sơ đồ phương hướng tổ chức không gian và phân vùng chức năng, thể hiện phương hướng phân bố không gian của các nội dung sau:
 
-a) Định hướng tổ chức không gian phát triển kinh tế - xã hội của vùng, bao gồm: xác định khu vực động lực, cực tăng trưởng, hành lang kinh tế của vùng; khu vực lãnh thổ cần bảo tồn; khu vực hạn chế phát triển;
+a) Định hướng tổ chức không gian phát triển kinh tế - xã hội của vùng, bao gồm: xác định khu vực động lực, cực tăng trưởng, hành lang kinh tế của vùng; khu vực lãnh thổ cần bảo tồn; khu vực hạn chế phát triển;
 
 b) Phương hướng tổ chức liên kết không gian phát triển của vùng;
 
@@ -628,7 +628,7 @@ c) Phương hướng phát triển các khu chức năng, bao gồm: hệ thốn
 
 d) Các nội dung được thể hiện trên nền bản đồ địa hình quốc gia ở tỷ lệ tương ứng với tỷ lệ thành lập sơ đồ quy hoạch (tùy theo hình dạng và diện tích của vùng).
 
-5\. Về sơ đồ phương hướng phát triển kết cấu hạ tầng kỹ thuật, thể hiện phương hướng phân bố không gian của kết cấu hạ tầng kỹ thuật trên lãnh thổ vùng đã được xác định trong quy hoạch cấp quốc gia; phương hướng phân bố không gian của phát triển kết cấu hạ tầng kỹ thuật kết nối liên tỉnh, bao gồm: đường nối liền các trung tâm hành chính cấp tỉnh, đường có vị trí quan trọng đối với sự phát triển kinh tế - xã hội, bảo đảm quốc phòng, an ninh của vùng; cảng biển phục vụ cho việc phát triển kinh tế - xã hội của vùng; đường sắt liên tỉnh; tuyến đường thủy nội địa liên tỉnh; hạ tầng viễn thông có phạm vi liên tỉnh; công trình thủy lợi, hệ thống cấp nước có phạm vi liên tỉnh và các hạ tầng kỹ thuật kết nối liên tỉnh khác; các nội dung được thể hiện trên nền bản đồ địa hình quốc gia ở tỷ lệ tương ứng với tỷ lệ thành lập sơ đồ quy hoạch (tùy theo hình dạng và diện tích của vùng). Tùy vào điều kiện riêng biệt của từng vùng có thể lập các sơ đồ riêng cho các đối tượng của ngành để đảm bảo thể hiện được nội dung quy hoạch trên sơ đồ.
+5\. Về sơ đồ phương hướng phát triển kết cấu hạ tầng kỹ thuật, thể hiện phương hướng phân bố không gian của kết cấu hạ tầng kỹ thuật trên lãnh thổ vùng đã được xác định trong quy hoạch cấp quốc gia; phương hướng phân bố không gian của phát triển kết cấu hạ tầng kỹ thuật kết nối liên tỉnh, bao gồm: đường nối liền các trung tâm hành chính cấp tỉnh, đường có vị trí quan trọng đối với sự phát triển kinh tế - xã hội, bảo đảm quốc phòng, an ninh của vùng; cảng biển phục vụ cho việc phát triển kinh tế - xã hội của vùng; đường sắt liên tỉnh; tuyến đường thủy nội địa liên tỉnh; hạ tầng viễn thông có phạm vi liên tỉnh; công trình thủy lợi, hệ thống cấp nước có phạm vi liên tỉnh và các hạ tầng kỹ thuật kết nối liên tỉnh khác; các nội dung được thể hiện trên nền bản đồ địa hình quốc gia ở tỷ lệ tương ứng với tỷ lệ thành lập sơ đồ quy hoạch (tùy theo hình dạng và diện tích của vùng). Tùy vào điều kiện riêng biệt của từng vùng có thể lập các sơ đồ riêng cho các đối tượng của ngành để đảm bảo thể hiện được nội dung quy hoạch trên sơ đồ.
 
 6\. Về sơ đồ phương hướng khai thác, sử dụng và bảo vệ tài nguyên, thể hiện phương hướng phát triển bền vững rừng đặc dụng, rừng phòng hộ, rừng sản xuất liên tỉnh; phương hướng phân vùng chức năng của nguồn nước; định hướng ưu tiên phân bổ trong trường hợp bình thường và hạn hán, thiếu nước; các nội dung khác có liên quan; các nội dung được thể hiện trên nền bản đồ địa hình quốc gia ở tỷ lệ tương ứng với tỷ lệ thành lập sơ đồ quy hoạch (tùy theo hình dạng và diện tích của vùng). Tùy vào điều kiện riêng biệt của từng vùng có thể lập các sơ đồ riêng cho các đối tượng của ngành hoặc loại tài nguyên để đảm bảo thể hiện được nội dung quy hoạch trên sơ đồ.
 
@@ -702,7 +702,7 @@ a) Phương hướng phát triển mạng lưới giao thông, bao gồm: phươ
 
 b) Phương hướng phát triển mạng lưới cấp điện, hạ tầng năng lượng bao gồm: định hướng phát triển nguồn điện, lưới điện, hạ tầng năng lượng trên địa bàn tỉnh đã được xác định trong quy hoạch cấp quốc gia; phương hướng phát triển mạng lưới cấp điện từ cấp điện áp 110kV trở lên, phát triển nguồn điện nguồn điện vừa và nhỏ, hạ tầng năng lượng của tỉnh;
 
-c) Phương hướng phát triển hạ tầng viễn thông, bao gồm: các tuyến viễn thông quốc tế, quốc gia, liên tỉnh trên địa bàn tỉnh đã được xác định trong quy hoạch cấp quốc gia, quy hoạch vùng; phương án phát triển công trình viễn thông quan trọng liên quan đến an ninh quốc gia; phương án phát triển hạ tầng kỹ thuật viễn thông thụ động; phương án phát triển công trình viễn thông thụ động của tỉnh;
+c) Phương hướng phát triển hạ tầng viễn thông, bao gồm: các tuyến viễn thông quốc tế, quốc gia, liên tỉnh trên địa bàn tỉnh đã được xác định trong quy hoạch cấp quốc gia, quy hoạch vùng; phương án phát triển công trình viễn thông quan trọng liên quan đến an ninh quốc gia; phương án phát triển hạ tầng kỹ thuật viễn thông thụ động; phương án phát triển công trình viễn thông thụ động của tỉnh;
 
 d) Phương hướng phát triển hệ thống thủy lợi, hệ thống cấp nước, thoát nước bao gồm công trình thủy lợi, hệ thống cấp nước, thoát nước trên địa bàn tỉnh đã được xác định trong quy hoạch cấp quốc gia, quy hoạch vùng; hệ thống thủy lợi và hệ thống cấp nước, thoát nước cấp tỉnh, liên xã; các đập, hồ chứa, công trình điều tiết, tích trữ nước, phát triển nguồn nước có quy mô vừa và nhỏ;
 
@@ -782,7 +782,7 @@ Thể thức sơ đồ quy hoạch cấp quốc gia, quy hoạch vùng, quy ho�
 | 1 | Tên sơ đồ quy hoạch đặt cân giữa tờ sơ đồ |
 | 2 | Tỷ lệ sơ đồ kèm theo thước tỷ lệ tương ứng đặt cân giữa tờ sơ đồ |
 | B. Khung và các thành phần bên trong khung |  |
-| 3 | Khung, lưới tọa độ và tọa độ địa lý: <br> - Khung có thể bố trí theo chiều dọc hoặc theo chiều ngang của tờ giấy. <br> - Lưới tọa độ và tọa độ địa lý tương ứng với bản đồ địa hình quốc gia cùng tỷ lệ. Lưới tọa độ và tọa độ địa lý không thể hiện trong các sơ đồ về vị trí và các mối quan hệ. |
+| 3 | Khung, lưới tọa độ và tọa độ địa lý: <br> - Khung có thể bố trí theo chiều dọc hoặc theo chiều ngang của tờ giấy. <br> - Lưới tọa độ và tọa độ địa lý tương ứng với bản đồ địa hình quốc gia cùng tỷ lệ. Lưới tọa độ và tọa độ địa lý không thể hiện trong các sơ đồ về vị trí và các mối quan hệ. |
 | 4 | Chỉ hướng Bắc: đặt ở góc trên bên phải hoặc góc trên bên trái, tùy vào hình dạng đặc thù của phạm vi ranh giới lập quy hoạch để bảo đảm thể hiện nội dung sơ đồ quy hoạch. |
 | 5 | Chú giải và ký hiệu của sơ đồ quy hoạch: Tuỳ vào hình dạng đặc thù của phạm vi ranh giới lập quy hoạch, nội dung này có thể đặt vị trí khác nằm ngoài phạm vi ranh giới lập quy hoạch để bảo đảm thể hiện nội dung sơ đồ quy hoạch. |
 | 6 | Phần ký xác nhận của cơ quan, tổ chức có liên quan đặt ở góc dưới bên phải. Tùy vào hình dạng đặc thù của phạm vi ranh giới lập quy hoạch, nội dung này có thể đặt ở góc dưới bên trái để bảo đảm thể hiện nội dung sơ đồ quy hoạch. |
@@ -1043,8 +1043,8 @@ I. MÃ CƠ SỞ DỮ LIỆU ĐỊA LÝ QUY HOẠCH
 | 06 | Quy hoạch tổng thể kết cấu hạ tầng hàng hải |
 | 07 | Quy hoạch hệ thống cảng hàng không toàn quốc |
 | 08 | Quy hoạch tổng thể kết cấu hạ tầng đường thủy nội địa |
-| 09 | Quy hoạch tổng thể về năng lượng |
-| 10 | Quy hoạch phát triển điện lực |
+| 09 | Quy hoạch tổng thể về năng lượng |
+| 10 | Quy hoạch phát triển điện lực |
 | 11 | Quy hoạch hạ tầng dự trữ, cung ứng xăng dầu, khí đốt |
 | 12 | Quy hoạch hạ tầng thông tin và truyền thông |
 | 13 | Quy hoạch hệ thống du lịch |
@@ -1053,7 +1053,7 @@ I. MÃ CƠ SỞ DỮ LIỆU ĐỊA LÝ QUY HOẠCH
 | 16 | Quy hoạch mạng lưới cơ sở trợ giúp xã hội công lập |
 | 17 | Quy hoạch hệ thống cảng cá, khu neo đậu tránh trú bão cho tàu cá |
 | 18 | Quy hoạch mạng lưới cơ sở y tế công lập |
-| 19 | Quy hoạch tổng thể hệ thống kho dự trữ quốc gia |
+| 19 | Quy hoạch tổng thể hệ thống kho dự trữ quốc gia |
 | 20 | Quy hoạch hệ thống các công trình quốc phòng, khu quân sự, kho đạn dược |
 | 21 | Quy hoạch công nghiệp quốc phòng |
 | 22 | Quy hoạch công nghiệp an ninh |

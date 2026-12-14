@@ -444,7 +444,7 @@ b) Cơ quan nhà nước, đơn vị sự nghiệp công lập được giao qu�
 
 c) Đơn vị thuộc ngân sách cấp dưới trong trường hợp có ủy quyền thực hiện nhiệm vụ chi của mình theo quy định tại khoản 6 Điều 9 của Luật Ngân sách nhà nước. ^d19-k1-c
 
-2. Dự toán giao cho các đơn vị sử dụng ngân sách phải chi tiết theo từng lĩnh vực, nhiệm vụ chi, đảm bảo tính thống nhất từ khâu tổng hợp dự toán đến khâu phân bổ, giao dự toán. Trường hợp nhiệm vụ chi thực hiện quản lý ngân sách theo kết quả thực hiện nhiệm vụ thì dự toán phải chi tiết theo từng nhiệm vụ, dịch vụ, sản phẩm; các nhiệm vụ chi ủy quyền thì dự toán phải chi tiết theo từng nhiệm vụ được ủy quyền. ^d19-k2
+2. Dự toán giao cho các đơn vị sử dụng ngân sách phải chi tiết theo từng lĩnh vực, nhiệm vụ chi, đảm bảo tính thống nhất từ khâu tổng hợp dự toán đến khâu phân bổ, giao dự toán. Trường hợp nhiệm vụ chi thực hiện quản lý ngân sách theo kết quả thực hiện nhiệm vụ thì dự toán phải chi tiết theo từng nhiệm vụ, dịch vụ, sản phẩm; các nhiệm vụ chi ủy quyền thì dự toán phải chi tiết theo từng nhiệm vụ được ủy quyền. ^d19-k2
 
 3. Sau khi nhận được báo cáo kèm theo thuyết minh phân bổ dự toán của đơn vị dự toán cấp I, cơ quan tài chính cùng cấp thực hiện kiểm tra, có ý kiến đối với dự toán đơn vị dự toán cấp I đã giao cho đơn vị sử dụng ngân sách theo quy định tại khoản 2 Điều 51 của Luật Ngân sách nhà nước. ^d19-k3
 
@@ -704,7 +704,7 @@ Số dư trên tài khoản tiền gửi không thuộc ngân sách nhà nước
 
 a) Các khoản dự toán được Thủ tướng Chính phủ, Ủy ban nhân dân các cấp bổ sung sau ngày 30 tháng 9 năm thực hiện dự toán, trừ trường hợp đã hết nhiệm vụ chi; ^d31-k1-a
 
-b) Chi đầu tư phát triển thực hiện chuyển nguồn sang năm sau đối với kế hoạch vốn đầu tư công được kéo dài thời gian thực hiện và giải ngân theo quy định của Luật Đầu tư công; ^d31-k1-b
+b) Chi đầu tư phát triển thực hiện chuyển nguồn sang năm sau đối với kế hoạch vốn đầu tư công được kéo dài thời gian thực hiện và giải ngân theo quy định của Luật Đầu tư công; ^d31-k1-b
 
 c) Các chương trình mục tiêu quốc gia đang trong thời gian thực hiện theo nghị quyết của Quốc hội nhưng không quá ngày 31 tháng 12 năm sau; ^d31-k1-c
 
@@ -996,9 +996,9 @@ d) Quy định của pháp luật về tài chính - ngân sách; bao gồm cả
 
 1. Phù hợp với mục tiêu, nhiệm vụ và giải pháp đề ra trong Chiến lược quốc gia về phát triển kinh tế - xã hội; các chiến lược về tài chính, nợ công, cải cách hệ thống thuế; dự kiến mục tiêu, chỉ tiêu, định hướng phát triển kinh tế - xã hội 05 năm kế hoạch của quốc gia, ngành, lĩnh vực và địa phương. ^d46-k1
 
-2. Phù hợp với dự báo tình hình kinh tế - xã hội, khả năng cân đối nguồn thu ngân sách nhà nước, huy động và trả nợ, các yêu cầu bảo đảm an toàn tài chính quốc gia trong thời gian 05 năm kế hoạch; phù hợp với các nguyên tắc cân đối, quản lý, phân cấp nguồn thu, nhiệm vụ chi ngân sách nhà nước, nguyên tắc quản lý an toàn nợ công. ^d46-k2
+2. Phù hợp với dự báo tình hình kinh tế - xã hội, khả năng cân đối nguồn thu ngân sách nhà nước, huy động và trả nợ, các yêu cầu bảo đảm an toàn tài chính quốc gia trong thời gian 05 năm kế hoạch; phù hợp với các nguyên tắc cân đối, quản lý, phân cấp nguồn thu, nhiệm vụ chi ngân sách nhà nước, nguyên tắc quản lý an toàn nợ công. ^d46-k2
 
-3. Ưu tiên bố trí ngân sách nhà nước để thực hiện các chủ trương, chính sách lớn của Đảng, Nhà nước trong từng thời kỳ. ^d46-k3
+3. Ưu tiên bố trí ngân sách nhà nước để thực hiện các chủ trương, chính sách lớn của Đảng, Nhà nước trong từng thời kỳ. ^d46-k3
 
 4. Công khai, minh bạch, hiệu quả. ^d46-k4
 

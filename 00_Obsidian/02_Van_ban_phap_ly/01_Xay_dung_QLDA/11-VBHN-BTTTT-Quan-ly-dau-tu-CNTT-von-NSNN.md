@@ -31,6 +31,7 @@ tags:
   - nam/y2024
   - nguon/cong-bao-docx
 aliases:
+  - "73/2019/NĐ-CP"
   - "11/VBHN-BTTTT"
   - "11-VBHN-BTTTT-Quan-ly-dau-tu-CNTT-von-NSNN"
 ---

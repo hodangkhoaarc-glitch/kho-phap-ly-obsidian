@@ -29,6 +29,7 @@ tags:
   - nam/y2026
   - nguon/soat-thu-cong
 aliases:
+  - "32/2019/NĐ-CP"
   - "63/2026/VBHN-ND-BTC-Dat-hang-dich-vu-cong-chi-thuong-xuyen"
   - "63/2026/VBHN-NĐ-BTC"
 ---

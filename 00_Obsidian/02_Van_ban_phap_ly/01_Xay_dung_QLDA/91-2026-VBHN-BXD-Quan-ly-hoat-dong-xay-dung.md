@@ -16,7 +16,7 @@ do_tin_cay: "Văn bản gốc – PDF có lớp chữ (bản lưu máy)"
 so_dieu: 89
 ten_file_pdf: "91-2026-VBHN-BXD-Quan-ly-hoat-dong-xay-dung.pdf"
 duong_dan_goc: "01. Xây dựng – Quản lý dự án đầu tư công\\01 · Luật, nghị định, thông tư\\91-2026-VBHN-BXD-Quan-ly-hoat-dong-xay-dung.pdf"
-ngay_cap_nhat: 2026-12-08
+ngay_cap_nhat: 2026-12-14
 ngay_hieu_luc: "2026-07-01"
 thay_the: "NĐ 15/2021/NĐ-CP, NĐ 35/2023/NĐ-CP"
 bi_sua_doi_boi: "[[ND-347-2026-PCCC-kem-phu-luc-Ban-tra-cuu]] (đã hợp nhất; bãi bỏ Đ74)"
@@ -37,6 +37,7 @@ tags:
   - nam/y2025
   - nguon/pdf-ban-luu
 aliases:
+  - "217/2026/NĐ-CP"
   - "91/2026/VBHN-BXD-Quan-ly-hoat-dong-xay-dung"
   - "91/2026/VBHN-NĐ-BXD"
 ---
@@ -123,7 +124,7 @@ Chính phủ ban hành Nghị định quy định chi tiết một số điều 
 
 Nghị định này quy định chi tiết một số điều của Luật Xây dựng số 135/2025/QH15 (sau đây gọi là Luật Xây dựng năm 2025), bao gồm:
 
-1. Khoản 19 [[#Điều 3. Giải thích từ ngữ Trong Nghị định này, các từ ngữ dưới đây được hiểu như sau:|Điều 3]] về cơ quan chuyên môn về xây dựng. ^d1-k1
+1. Khoản 19 [[#Điều 3. Giải thích từ ngữ|Điều 3]] về cơ quan chuyên môn về xây dựng. ^d1-k1
 
 2. [[#Điều 7. Nguyên tắc thực hiện các thủ tục hành chính|Điều 7]] về tiêu chuẩn, quy chuẩn kỹ thuật, ứng dụng mô hình thông tin công trình trong hoạt động xây dựng. ^d1-k2
 
@@ -154,7 +155,7 @@ Nghị định này quy định chi tiết một số điều của Luật Xây 
 
 15. Khoản 2 [[#Điều 30. Nội dung Báo cáo kinh tế - kỹ thuật|Điều 30]] về nội dung thẩm định đối với công trình xây dựng thuộc dự án PPP, dự án đầu tư kinh doanh. ^d1-k15
 
-16. Khoản 3 [[#Điều 31. Thẩm định Báo cáo nghiên cứu khả thi, Báo cáo kinh tế - kỹ thuật của người quyết định đầu tư|Điều 31]] về lập, thẩm định, phê duyệt, điều chỉnh thiết kế xây dựng triển khai sau khi dự án được phê duyệt. ^d1-k16
+16. Khoản 3 [[#Điều 31. Thẩm định Báo cáo nghiên cứu khả thi, Báo cáo kinh tế - kỹ thuật của người quyết định đầu tư|Điều 31]] về lập, thẩm định, phê duyệt, điều chỉnh thiết kế xây dựng triển khai sau khi dự án được phê duyệt. ^d1-k16
 
 17. [[#Điều 32. Thẩm quyền thẩm định Báo cáo nghiên cứu khả thi của cơ quan chuyên môn về xây dựng|Điều 32]] về hình thức tổ chức quản lý dự án đầu tư xây dựng. ^d1-k17
 
@@ -166,7 +167,9 @@ Nghị định này quy định chi tiết một số điều của Luật Xây 
 
 21. Khoản 2 [[#Điều 70. Quản lý đầu tư xây dựng dự án, công trình cấp bách|Điều 70]] về trình tự thực hiện xây dựng công trình cấp bách. ^d1-k21
 
-#### Điều 2. Đối tượng áp dụng Nghị định này áp dụng đối với:
+#### Điều 2. Đối tượng áp dụng
+
+Nghị định này áp dụng đối với:
 
 1. Cơ quan, tổ chức, cá nhân tham gia hoạt động xây dựng trên lãnh thổ Việt Nam. ^d2-k1
 
@@ -176,7 +179,9 @@ Nghị định này quy định chi tiết một số điều của Luật Xây 
 
 4. Cơ quan quản lý nhà nước có liên quan đến hoạt động xây dựng. ^d2-k4
 
-#### Điều 3. Giải thích từ ngữ Trong Nghị định này, các từ ngữ dưới đây được hiểu như sau:
+#### Điều 3. Giải thích từ ngữ
+
+Trong Nghị định này, các từ ngữ dưới đây được hiểu như sau:
 
 1. Công trình chính của dự án đầu tư xây dựng là công trình có công năng, quy mô quyết định đến mục tiêu, quy mô đầu tư của dự án. ^d3-k1
 
@@ -857,7 +862,7 @@ q) Các nội dung cần thiết khác. ^d30-k1-q
 
 3. Nội dung thiết kế bản vẽ thi công tại Báo cáo kinh tế - kỹ thuật thực hiện theo quy định tại [[#Điều 23. Nội dung thiết kế bản vẽ thi công|Điều 23]] Nghị định này. ^d30-k3
 
-#### Điều 31. Thẩm định Báo cáo nghiên cứu khả thi, Báo cáo kinh tế - kỹ thuật của người quyết định đầu tư
+#### Điều 31. Thẩm định Báo cáo nghiên cứu khả thi, Báo cáo kinh tế - kỹ thuật của người quyết định đầu tư
 
 1. Đối với dự án đầu tư công là dự án quan trọng quốc gia, bộ hoặc Ủy ban nhân dân cấp tỉnh được thành lập Hội đồng thẩm định để thực hiện thẩm định dự án. Trường hợp Bộ trưởng bộ quản lý công trình xây dựng chuyên ngành hoặc Chủ tịch Ủy ban nhân dân cấp tỉnh là người quyết định đầu tư, Hội đồng thẩm định thực hiện đồng thời việc thẩm định của người quyết định đầu tư và của cơ quan chuyên môn về xây dựng. ^d31-k1
 
@@ -1087,7 +1092,7 @@ b) Các bản vẽ đã đóng dấu thẩm định được giao lại cho cơ 
 
 10. Cơ quan chuẩn bị dự án có trách nhiệm nộp phí thẩm định theo quy định khi thực hiện các thủ tục này. ^d36-k10
 
-#### Điều 37. Thời gian thẩm định Báo cáo nghiên cứu khả thi của cơ quan chuyên môn về xây dựng, Hội đồng thẩm định
+#### Điều 37. Thời gian thẩm định Báo cáo nghiên cứu khả thi của cơ quan chuyên môn về xây dựng, Hội đồng thẩm định
 
 1. Thời gian thẩm định Báo cáo nghiên cứu khả thi được tính từ ngày cơ quan thẩm định nhận đủ hồ sơ hợp lệ, cụ thể như sau: ^d37-k1
 
@@ -1433,7 +1438,7 @@ Công trình xây dựng ảnh hưởng lớn đến an toàn, lợi ích cộng
 
 5. Hồ sơ đề nghị cấp giấy phép xây dựng phù hợp với từng loại công trình theo quy định tại [[#Điều 57. Hồ sơ đề nghị cấp giấy phép xây dựng mới|Điều 57]] Nghị định này. ^d50-k5
 
-#### Điều 51. Điều kiện cấp giấy phép xây dựng sửa chữa, cải tạo, di dời công trình
+#### Điều 51. Điều kiện cấp giấy phép xây dựng sửa chữa, cải tạo, di dời công trình
 
 1. Phù hợp điều kiện để cấp giấy phép xây dựng theo quy định tại các khoản 1, 2, 3 và 4 [[#Điều 50. Điều kiện cấp giấy phép xây dựng mới|Điều 50]] Nghị định này; riêng trường hợp sửa chữa, cải tạo giữ nguyên quy mô, chức năng hiện hữu của công trình cần đảm bảo quy định tại các khoản 1, 3 và 4 [[#Điều 50. Điều kiện cấp giấy phép xây dựng mới|Điều 50]] Nghị định này. ^d51-k1
 
@@ -1441,7 +1446,7 @@ Công trình xây dựng ảnh hưởng lớn đến an toàn, lợi ích cộng
 
 3. Hồ sơ đề nghị cấp giấy phép xây dựng sửa chữa, cải tạo, di dời công trình theo quy định tại [[#Điều 61. Hồ sơ đề nghị cấp giấy phép sửa chữa, cải tạo, di dời công trình|Điều 61]] Nghị định này. ^d51-k3
 
-#### Điều 52. Điều kiện cấp giấy phép xây dựng có thời hạn
+#### Điều 52. Điều kiện cấp giấy phép xây dựng có thời hạn
 
 1. Điều kiện chung cấp giấy phép xây dựng có thời hạn gồm: ^d52-k1
 
@@ -1465,7 +1470,7 @@ Trường hợp sau 02 năm liên tục kể từ ngày kế hoạch sử dụng
 5. Ủy ban nhân dân cấp tỉnh ban hành quy định cụ thể về quy mô, chiều cao đối với công trình xây dựng mới và công trình đề nghị cấp giấy phép sửa chữa, cải tạo; thời hạn tồn tại của công trình để làm căn cứ cấp giấy phép xây dựng có thời hạn. ^d52-k5
 
 %% trang 56 %%
-6. Hồ sơ đề nghị cấp giấy phép xây dựng có thời hạn theo quy định tại [[#Điều 62. Hồ sơ đề nghị cấp giấy phép xây dựng có thời hạn|Điều 62]] Nghị định này. ^d52-k6
+6. Hồ sơ đề nghị cấp giấy phép xây dựng có thời hạn theo quy định tại [[#Điều 62. Hồ sơ đề nghị cấp giấy phép xây dựng có thời hạn|Điều 62]] Nghị định này. ^d52-k6
 
 #### Điều 53. Thẩm quyền cấp giấy phép xây dựng
 
@@ -1678,7 +1683,7 @@ c) Báo cáo kết quả khảo sát đánh giá chất lượng hiện trạng 
 
 d) Phương án di dời do tổ chức có chức năng về thiết kế hoặc kiểm định thực hiện gồm phần thuyết minh về hiện trạng công trình và khu vực công trình sẽ được di dời đến; giải pháp di dời, phương án bố trí sử dụng phương tiện, thiết bị, nhân lực; giải pháp bảo đảm an toàn cho công trình, người, máy móc, thiết bị và công trình lân cận; bảo đảm vệ sinh môi trường; tiến độ di dời; tổ chức, cá nhân thực hiện di dời công trình; bản vẽ biện pháp thi công di dời công trình. ^d61-k3-d
 
-#### Điều 62. Hồ sơ đề nghị cấp giấy phép xây dựng có thời hạn
+#### Điều 62. Hồ sơ đề nghị cấp giấy phép xây dựng có thời hạn
 
 1. Trên cơ sở kế hoạch thực hiện quy hoạch đô thị và nông thôn, vị trí xây dựng công trình, Ủy ban nhân dân cấp tỉnh ban hành quy định cụ thể về quy mô, chiều cao đối với công trình xây dựng mới và công trình đề nghị cấp giấy phép sửa chữa, cải tạo; thời hạn tồn tại của công trình để làm căn cứ cấp giấy phép xây dựng có thời hạn. ^d62-k1
 

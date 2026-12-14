@@ -29,6 +29,7 @@ tags:
   - nam/y2026
   - nguon/pdf-ban-luu
 aliases:
+  - "04/2023/TT-BXD"
   - "138/VBHN-TT-BXD-QCVN-"
   - "138/2026/VBHN-TT-BXD"
 ---

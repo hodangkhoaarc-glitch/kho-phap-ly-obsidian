@@ -130,7 +130,7 @@ Thông tư này áp dụng cho cơ quan, tổ chức, cá nhân có liên quan �
 
 4. Nội dung đề xuất cơ sở là nội dung được quy định tại Thông tư này làm cơ sở để tham chiếu xây dựng định mức cho hoạt động trực tiếp xây dựng nội dung đề xuất đưa vào quy hoạch tỉnh. ^d3-k4
 
-5. Mức chuyên gia là mức chuyên gia thực hiện nội dung công việc để thực hiện hoạt động quy hoạch được quy định tại Thông tư này; bao gồm 4 mức theo quy định tại Thông tư số 004/2025/TT-BNV ngày 07 tháng 5 năm 2025 của Bộ trưởng Bộ Nội vụ quy định mức lương của chuyên gia tư vấn trong nước làm cơ sở cho việc xác định giá gói thầu và được ký hiệu: chuyên gia tư vấn mức 1 (CG1), chuyên gia tư vấn mức 2 (CG2), chuyên gia tư vấn mức 3 (CG3), chuyên gia tư vấn mức 4 (CG4). ^d3-k5
+5. Mức chuyên gia là mức chuyên gia thực hiện nội dung công việc để thực hiện hoạt động quy hoạch được quy định tại Thông tư này; bao gồm 4 mức theo quy định tại Thông tư số 004/2025/TT-BNV ngày 07 tháng 5 năm 2025 của Bộ trưởng Bộ Nội vụ quy định mức lương của chuyên gia tư vấn trong nước làm cơ sở cho việc xác định giá gói thầu và được ký hiệu: chuyên gia tư vấn mức 1 (CG1), chuyên gia tư vấn mức 2 (CG2), chuyên gia tư vấn mức 3 (CG3), chuyên gia tư vấn mức 4 (CG4). ^d3-k5
 
 6. Ngày công thực hiện là số ngày công của mức chuyên gia được quy định tại Thông tư này để hoàn thành nội dung công việc để thực hiện hoạt động quy hoạch. ^d3-k6
 
@@ -254,7 +254,7 @@ Mức chi cho một số hoạt động cụ thể để thực hiện hoạt đ
 
 4. Chi kiểm tra, giám sát và đánh giá thực hiện theo quy định tại Thông tư số 06/2007/TT-BTC ngày 26 tháng 01 năm 2007 của Bộ trưởng Bộ Tài chính hướng dẫn lập dự toán, quản lý, sử dụng chi phí đảm bảo cho công tác kiểm tra việc thực hiện chính sách, chiến lược, quy hoạch, kế hoạch; Thông tư số 40/2017/TT-BTC ngày 28 tháng 4 năm 2017 của Bộ trưởng Bộ Tài chính quy định chế độ công tác phí, chế độ chi hội nghị đã được sửa đổi, bổ sung một số điều theo Thông tư số 12/2025/TT-BTC ngày 19 tháng 3 năm 2025 của Bộ trưởng Bộ Tài chính. ^d8-k4
 
-5. Chi thuê chuyên gia trong nước thực hiện theo quy định tại Thông tư số 004/2025/TT-BNV ngày 07 tháng 5 năm 2025 của Bộ trưởng Bộ Nội vụ quy định mức lương của chuyên gia tư vấn trong nước làm cơ sở cho việc xác định giá gói thầu. ^d8-k5
+5. Chi thuê chuyên gia trong nước thực hiện theo quy định tại Thông tư số 004/2025/TT-BNV ngày 07 tháng 5 năm 2025 của Bộ trưởng Bộ Nội vụ quy định mức lương của chuyên gia tư vấn trong nước làm cơ sở cho việc xác định giá gói thầu. ^d8-k5
 
 6. Chi ứng dụng công nghệ thông tin thực hiện theo quy định của pháp luật về quản lý đầu tư ứng dụng công nghệ thông tin sử dụng nguồn vốn ngân sách nhà nước và quy định của pháp luật có liên quan; các định mức trong lĩnh vực thông tin và truyền thông. ^d8-k6
 
@@ -497,7 +497,7 @@ của Bộ trưởng Bộ Tài chính)
 | 9 | Xác định các nhiệm vụ trọng tâm và đột phá phát triển trong thời kỳ quy hoạch | CG1 | 250 |
 | 10 | Định hướng tổ chức không gian phát triển |  |  |
 | a | Xác định các vùng động lực, cực tăng trưởng quốc gia; các hành lang kinh tế | CG1 | 350 |
-| b | Xác định khu vực lãnh thổ cần bảo tồn, hạn chế phát triển | CG1 | 200 |
+| b | Xác định khu vực lãnh thổ cần bảo tồn, hạn chế phát triển | CG1 | 200 |
 | 11 | Định hướng phát triển các ngành, lĩnh vực quan trọng quốc gia và định hướng phát triển hệ thống cửa khẩu | CG1 | 550 |
 | 12 | Định hướng phát triển không gian biển |  |  |
 | a | Định hướng phát triển đối với vùng biển và vùng đất ven biển | CG1 | 200 |
@@ -533,13 +533,13 @@ của Bộ trưởng Bộ Tài chính)
 | đ | Phân bố và tổ chức không gian phát triển hệ thống du lịch quốc gia | CG1 | 150 |
 | e | Phân bố và tổ chức không gian phát triển hệ thống trung tâm giáo dục quốc phòng và an ninh | CG1 | 150 |
 | g | Phân bố và tổ chức không gian phát triển hệ thống kho dự trữ quốc gia | CG1 | 150 |
-| 18 | Định hướng bảo vệ môi trường và bảo tồn đa dạng sinh học; khai thác, sử dụng và bảo vệ tài nguyên; phòng, chống thiên tai và ứng phó với biến đổi khí hậu |  |  |
+| 18 | Định hướng bảo vệ môi trường và bảo tồn đa dạng sinh học; khai thác, sử dụng và bảo vệ tài nguyên; phòng, chống thiên tai và ứng phó với biến đổi khí hậu |  |  |
 | a | Định hướng bảo vệ môi trường; định hướng cải thiện, phục hồi chất lượng môi trường | CG1 | 215 |
-| b | Định hướng khai thác, sử dụng và bảo vệ tài nguyên nước, tài nguyên rừng, tài nguyên địa chất, khoáng sản, tài nguyên thủy sản |  |  |
-| b.1 | Định hướng khai thác, sử dụng và bảo vệ tài nguyên nước | CG1 | 95 |
-| b.2 | Định hướng khai thác, sử dụng và bảo vệ tài nguyên rừng | CG1 | 80 |
-| b.3 | Định hướng khai thác, sử dụng và bảo vệ tài nguyên địa chất, khoáng sản | CG1 | 95 |
-| b.4 | Định hướng khai thác, sử dụng và bảo vệ tài nguyên thủy sản | CG1 | 80 |
+| b | Định hướng khai thác, sử dụng và bảo vệ tài nguyên nước, tài nguyên rừng, tài nguyên địa chất, khoáng sản, tài nguyên thủy sản |  |  |
+| b.1 | Định hướng khai thác, sử dụng và bảo vệ tài nguyên nước | CG1 | 95 |
+| b.2 | Định hướng khai thác, sử dụng và bảo vệ tài nguyên rừng | CG1 | 80 |
+| b.3 | Định hướng khai thác, sử dụng và bảo vệ tài nguyên địa chất, khoáng sản | CG1 | 95 |
+| b.4 | Định hướng khai thác, sử dụng và bảo vệ tài nguyên thủy sản | CG1 | 80 |
 | c | Định hướng phát triển các khu xử lý chất thải tập trung, phát triển hạ tầng thu, gom xử lý chất thải | CG1 | 215 |
 | d | Định hướng bảo tồn thiên nhiên và đa dạng sinh học | CG1 | 215 |
 | đ | Định hướng phát triển mạng lưới trạm khí tượng thủy văn | CG1 | 110 |
@@ -660,17 +660,17 @@ của Bộ trưởng Bộ Tài chính)
 | c.6 | Phân tích, đánh giá dự báo nhu cầu khai thác, sử dụng tài nguyên, không gian biển cho phát triển đô thị và hạ tầng đô thị | CG1 | 155 |
 | c.7 | Phân tích, đánh giá dự báo nhu cầu khai thác, sử dụng tài nguyên, không gian biển cho việc bảo tồn, bảo vệ các hệ sinh thái, tài nguyên sinh vật và các giá trị tự nhiên, văn hóa – lịch sử | CG1 | 125 |
 | c.8 | Phân tích, đánh giá dự báo nhu cầu khai thác, sử dụng tài nguyên, không gian biển cho các mục đích quốc phòng – an ninh, nghiên cứu khoa học và các hoạt động khác | CG1 | 115 |
-| 4 | Dự báo bối cảnh và các kịch bản phát triển; đánh giá các cơ hội và thách thức đối với các hoạt động sử dụng tài nguyên biển và hải đảo |  |  |
-| a | Dự báo xu thế phát triển kinh tế - xã hội, khoa học, công nghệ, quan hệ quốc tế trên thế giới và khu vực tác động tới các hoạt động sử dụng tài nguyên biển và hải đảo | CG1 | 125 |
+| 4 | Dự báo bối cảnh và các kịch bản phát triển; đánh giá các cơ hội và thách thức đối với các hoạt động sử dụng tài nguyên biển và hải đảo |  |  |
+| a | Dự báo xu thế phát triển kinh tế - xã hội, khoa học, công nghệ, quan hệ quốc tế trên thế giới và khu vực tác động tới các hoạt động sử dụng tài nguyên biển và hải đảo | CG1 | 125 |
 | b | Phân tích, đánh giá các yếu tố về bảo đảm quốc phòng, an ninh | CG1 | 60 |
-| c | Phân tích, đánh giá điểm mạnh, điểm yếu, cơ hội và thách thức đối với các hoạt động sử dụng tài nguyên biển và hải đảo | CG1 | 160 |
+| c | Phân tích, đánh giá điểm mạnh, điểm yếu, cơ hội và thách thức đối với các hoạt động sử dụng tài nguyên biển và hải đảo | CG1 | 160 |
 | d | Xây dựng các kịch bản phát triển và lựa chọn kịch bản phát triển tối ưu | CG1 | 250 |
 | 5 | Xác định quan điểm, tầm nhìn và mục tiêu phát triển |  |  |
 | a | Xây dựng quan điểm sử dụng không gian biển, khai thác và sử dụng bền vững tài nguyên biển, bảo vệ môi trường vùng bờ | CG1 | 150 |
 | b | Xác định mục tiêu tổng quát trong thời kỳ quy hoạch 10 năm và cho tầm nhìn 30 năm | CG1 | 130 |
 | c | Xác định các mục tiêu cụ thể về sử dụng không gian biển; mục tiêu khai thác, sử dụng tài nguyên trong phạm vi không gian biển trong thời kỳ quy hoạch theo giai đoạn 05 năm | CG1 | 160 |
 | d | Xác định những vấn đề trọng tâm cần giải quyết và các khâu đột phá trong việc khai thác, sử dụng không gian biển trong thời kỳ quy hoạch | CG1 | 290 |
-| 6 | Phân vùng sử dụng vùng đất ven biển, hải đảo, vùng biển thuộc chủ quyền, quyền chủ quyền, quyền tài phán quốc gia của Việt Nam |  |  |
+| 6 | Phân vùng sử dụng vùng đất ven biển, hải đảo, vùng biển thuộc chủ quyền, quyền chủ quyền, quyền tài phán quốc gia của Việt Nam |  |  |
 | a | Xác định các vùng cấm khai thác, vùng khai thác có điều kiện, vùng cần bảo vệ đặc biệt cho mục đích quốc phòng, an ninh, bảo vệ môi trường và bảo tồn hệ sinh thái trong vùng đất ven biển, các đặc khu, vùng biển thuộc chủ quyền, quyền chủ quyền, quyền tài phán quốc gia của Việt Nam |  |  |
 | a.1 | Xác định các vùng cấm khai thác, vùng khai thác có điều kiện, vùng cần bảo vệ đặc biệt cho mục đích quốc phòng, an ninh | CG1 | 125 |
 | a.2 | Xác định các vùng cấm khai thác, vùng khai thác có điều kiện, vùng cần bảo vệ đặc biệt cho bảo vệ môi trường và bảo tồn hệ sinh thái | CG1 | 250 |
@@ -797,7 +797,7 @@ VI.1. QUY HOẠCH MẠNG LƯỚI ĐƯỜNG BỘ
 | 5 | Phân tích, dự báo xu thế phát triển trong nước và quốc tế; phân tích, dự báo các nguồn lực phát triển |  |  |
 | a | Phân tích, dự báo xu thế phát triển trong nước và quốc tế tác động đến việc phát triển mạng lưới đường bộ; | CG1 | 200 |
 | b | Phân tích, dự báo các nguồn lực phát triển trong thời kỳ quy hoạch | CG1 | 88 |
-| 6 | Xác định yêu cầu của phát triển kinh tế - xã hội đối với việc phát triển mạng lưới đường bộ; những cơ hội và thách thức trong phát triển mạng lưới đường bộ | CG1 | 147 |
+| 6 | Xác định yêu cầu của phát triển kinh tế - xã hội đối với việc phát triển mạng lưới đường bộ; những cơ hội và thách thức trong phát triển mạng lưới đường bộ | CG1 | 147 |
 | 7 | Xác định quan điểm, tầm nhìn, mục tiêu phát triển |  |  |
 | a | Xác định quan điểm phát triển mạng lưới đường bộ | CG1 | 105 |
 | b | Xây dựng mục tiêu tổng quát trong thời kỳ quy hoạch 10 năm, mục tiêu cho tầm nhìn 30 năm | CG1 | 63 |
@@ -850,14 +850,14 @@ IV.2. QUY HOẠCH MẠNG LƯỚI ĐƯỜNG SẮT
 | c | Xử lý, tổng hợp các thông tin, tài liệu, dữ liệu theo từng đầu mục nội dung | CG2 | 82 |
 | 2 | Phân tích, đánh giá các yếu tố, điều kiện tự nhiên có ảnh hưởng đến mạng lưới đường sắt | CG2 | 83 |
 | 3 | Phân tích, đánh giá hiện trạng phát triển mạng lưới đường sắt quốc gia và việc ứng dụng khoa học, công nghệ trong phát triển mạng lưới đường sắt | CG1 | 125 |
-| 4 | Đánh giá hiện trạng phân bố, sử dụng mạng lưới đường sắt |  |  |
+| 4 | Đánh giá hiện trạng phân bố, sử dụng mạng lưới đường sắt |  |  |
 | a | Phân tích, đánh giá sự liên kết, đồng bộ của mạng lưới đường sắt với các phương thức vận tải khác trong phạm vi cả nước và của từng vùng; | CG1 | 33 |
 | b | Phân tích đánh giá sự liên kết, đồng bộ giữa mạng lưới đường sắt trong nước với quốc tế; giữa mạng lưới đường sắt quốc gia với hệ thống đường sắt đô thị của các đô thị trực thuộc trung ương, các tỉnh, thành phố (nếu có); | CG1 | 33 |
 | c | Phân tích, đánh giá sự liên kết giữa mạng lưới đường sắt với kết cấu hạ tầng của các ngành, lĩnh vực khác trong phạm vi cả nước và của từng vùng | CG1 | 66 |
 | 5 | Phân tích, dự báo xu thế phát triển trong nước và quốc tế; phân tích, dự báo các nguồn lực phát triển |  |  |
 | a | Phân tích, dự báo xu thế phát triển trong nước và quốc tế tác động đến việc phát triển mạng lưới đường sắt | CG1 | 200 |
 | b | Phân tích, dự báo các nguồn lực phát triển trong thời kỳ quy hoạch | CG1 | 88 |
-| 6 | Xác định yêu cầu của phát triển kinh tế- xã hội đối với việc phát triển mạng lưới đường bộ; những cơ hội và thách thức trong phát triển mạng lưới đường sắt | CG1 | 147 |
+| 6 | Xác định yêu cầu của phát triển kinh tế- xã hội đối với việc phát triển mạng lưới đường bộ; những cơ hội và thách thức trong phát triển mạng lưới đường sắt | CG1 | 147 |
 | 7 | Xác định quan điểm, tầm nhìn, mục tiêu phát triển |  |  |
 | a | Xác định quan điểm phát triển mạng lưới đường sắt | CG1 | 105 |
 | b | Xây dựng mục tiêu tổng quát trong thời kỳ quy hoạch 10 năm, mục tiêu cho tầm nhìn 30 năm | CG1 | 63 |
@@ -918,7 +918,7 @@ IV.3. QUY HOẠCH TỔNG THỂ KẾT CẤU HẠ TẦNG HÀNG HẢI
 | 5 | Phân tích, dự báo xu thế phát triển trong nước và quốc tế; phân tích, dự báo các nguồn lực phát triển |  |  |
 | a | Phân tích, dự báo xu thế phát triển trong nước và quốc tế tác động đến việc phát triển hệ thống cảng biển | CG1 | 200 |
 | b | Phân tích, dự báo các nguồn lực phát triển trong thời kỳ quy hoạch | CG1 | 88 |
-| 6 | Xác định yêu cầu của phát triển kinh tế- xã hội đối với việc phát triển hệ thống cảng biển; những cơ hội và thách thức trong phát triển hệ thống cảng biển | CG1 | 147 |
+| 6 | Xác định yêu cầu của phát triển kinh tế- xã hội đối với việc phát triển hệ thống cảng biển; những cơ hội và thách thức trong phát triển hệ thống cảng biển | CG1 | 147 |
 | 7 | Xác định quan điểm, tầm nhìn, mục tiêu phát triển |  |  |
 | a | Xác định quan điểm phát triển hệ thống cảng biển | CG1 | 105 |
 | b | Xây dựng mục tiêu tổng quát trong thời kỳ quy hoạch 10 năm, mục tiêu cho tầm nhìn 30 năm | CG1 | 63 |
@@ -974,14 +974,14 @@ IV.4. QUY HOẠCH HỆ THỐNG CẢNG HÀNG KHÔNG TOÀN QUỐC (KHÔNG BAO GỒ
 | c | Xử lý, tổng hợp các thông tin, tài liệu, dữ liệu theo từng đầu mục nội dung | CG2 | 82 |
 | 2 | Phân tích đánh giá về các yếu tố, điều kiện tự nhiên có ảnh hưởng đến hệ thống cảng hàng không toàn quốc | CG2 | 83 |
 | 3 | Phân tích, đánh giá hiện trạng phát triển hệ thống cảng hàng không toàn quốc | CG1 | 125 |
-| 4 | Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian hệ thống cảng hàng không toàn quốc |  |  |
+| 4 | Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian hệ thống cảng hàng không toàn quốc |  |  |
 | a | Hiện trạng phân bố và sử dụng không gian hệ thống cảng hàng không và từng cảng hàng không | CG1 | 66 |
 | b | Phân tích, đánh giá sự liên kết, đồng bộ của hệ thống cảng hàng không toàn quốc với các phương thức vận tải khác trong phạm vi cả nước và của từng vùng | CG1 | 33 |
 | c | Phân tích, đánh giá sự liên kết giữa hệ thống cảng hàng không toàn quốc với kết cấu hạ tầng của các ngành, lĩnh vực khác trong phạm vi cả nước và của từng vùng | CG1 | 33 |
 | 5 | Phân tích, dự báo xu thế phát triển trong nước và quốc tế và nguồn lực phát triển ảnh hưởng trực tiếp đến phát triển hệ thống cảng hàng không toàn quốc trong thời kỳ quy hoạch |  |  |
 | a | Dự báo xu thế phát triển của ngành hàng không trên thế giới | CG1 | 120 |
 | b | Dự báo xu thế phát triển của ngành hàng không Việt Nam | CG1 | 168 |
-| 6 | Xác định yêu cầu của phát triển kinh tế - xã hội đối với việc phát triển hệ thống cảng hàng không toàn quốc; những cơ hội và thách thức trong phát triển hệ thống cảng hàng không toàn quốc | CG1 | 147 |
+| 6 | Xác định yêu cầu của phát triển kinh tế - xã hội đối với việc phát triển hệ thống cảng hàng không toàn quốc; những cơ hội và thách thức trong phát triển hệ thống cảng hàng không toàn quốc | CG1 | 147 |
 | 7 | Xác định quan điểm, tầm nhìn, mục tiêu phát triển |  |  |
 | a | Xác định quan điểm phát triển hệ thống cảng hàng không toàn quốc | CG1 | 105 |
 | b | Xây dựng mục tiêu tổng quát trong thời kỳ quy hoạch 10 năm, mục tiêu cho tầm nhìn 30 năm | CG1 | 63 |
@@ -1029,27 +1029,27 @@ IV.5. QUY HOẠCH TỔNG THỂ KẾT CẤU HẠ TẦNG ĐƯỜNG THỦY NỘI Đ
 | b.1 | Thu thập số liệu, tài liệu về các yếu tố tự nhiên và môi trường có tác động đến ngành | CG2 | 87 |
 | b.2 | Thu thập số liệu, tài liệu về các yếu tố kinh tế - xã hội có tác động đến ngành | CG2 | 53 |
 | c | Xử lý, tổng hợp các thông tin, tài liệu, dữ liệu theo từng đầu mục nội dung | CG2 | 82 |
-| 2 | Phân tích, đánh giá điều kiện tự nhiên có ảnh hưởng đến kết cấu hạ tầng đường thủy nội địa | CG2 | 83 |
-| 3 | Phân tích, đánh giá hiện trạng kết cấu hạ tầng đường thủy nội địa | CG1 | 125 |
-| 4 | Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian kết cấu hạ tầng đường thủy nội địa |  |  |
-| a | Phân tích, đánh giá sự liên kết, đồng bộ của hệ thống kết cấu hạ tầng đường thủy nội địa trong phạm vi cả nước; sự liên kết giữa kết cấu hạ tầng đường thủy nội địa trong nước với quốc tế | CG1 | 66 |
-| b | Phân tích, đánh giá sự liên kết giữa kết cấu hạ tầng đường thủy nội địa với kết cấu hạ tầng của các ngành, lĩnh vực khác trong phạm vi vùng lãnh thổ | CG1 | 66 |
+| 2 | Phân tích, đánh giá điều kiện tự nhiên có ảnh hưởng đến kết cấu hạ tầng đường thủy nội địa | CG2 | 83 |
+| 3 | Phân tích, đánh giá hiện trạng kết cấu hạ tầng đường thủy nội địa | CG1 | 125 |
+| 4 | Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian kết cấu hạ tầng đường thủy nội địa |  |  |
+| a | Phân tích, đánh giá sự liên kết, đồng bộ của hệ thống kết cấu hạ tầng đường thủy nội địa trong phạm vi cả nước; sự liên kết giữa kết cấu hạ tầng đường thủy nội địa trong nước với quốc tế | CG1 | 66 |
+| b | Phân tích, đánh giá sự liên kết giữa kết cấu hạ tầng đường thủy nội địa với kết cấu hạ tầng của các ngành, lĩnh vực khác trong phạm vi vùng lãnh thổ | CG1 | 66 |
 | 5 | Phân tích, dự báo xu thế phát triển trong nước và quốc tế; phân tích, dự báo các nguồn lực phát triển |  |  |
-| a | Phân tích, dự báo xu thế phát triển trong nước và quốc tế tác động đến việc phát triển kết cấu hạ tầng đường thủy nội địa | CG1 | 200 |
+| a | Phân tích, dự báo xu thế phát triển trong nước và quốc tế tác động đến việc phát triển kết cấu hạ tầng đường thủy nội địa | CG1 | 200 |
 | b | Phân tích, dự báo các nguồn lực phát triển trong thời kỳ quy hoạch | CG1 | 88 |
-| 6 | Xác định yêu cầu của phát triển kinh tế - xã hội, những cơ hội và thách thức đối với phát triển kết cấu hạ tầng đường thủy nội địa |  |  |
-| a | Xác định yêu cầu của phát triển kinh tế - xã hội đối với ngành, gồm nhu cầu vận tải, phương thức vận tải, ứng dụng công nghệ và phương tiện mới trong kết cấu hạ tầng đường thủy nội địa | CG1 | 82 |
-| b | Phân tích, đánh giá những cơ hội, thách thức trong phát triển kết cấu hạ tầng đường thủy nội địa trong thời kỳ quy hoạch | CG1 | 65 |
+| 6 | Xác định yêu cầu của phát triển kinh tế - xã hội, những cơ hội và thách thức đối với phát triển kết cấu hạ tầng đường thủy nội địa |  |  |
+| a | Xác định yêu cầu của phát triển kinh tế - xã hội đối với ngành, gồm nhu cầu vận tải, phương thức vận tải, ứng dụng công nghệ và phương tiện mới trong kết cấu hạ tầng đường thủy nội địa | CG1 | 82 |
+| b | Phân tích, đánh giá những cơ hội, thách thức trong phát triển kết cấu hạ tầng đường thủy nội địa trong thời kỳ quy hoạch | CG1 | 65 |
 | 7 | Xác định quan điểm, tầm nhìn, mục tiêu phát triển |  |  |
-| a | Xác định quan điểm phát triển kết cấu hạ tầng đường thủy nội địa | CG1 | 105 |
+| a | Xác định quan điểm phát triển kết cấu hạ tầng đường thủy nội địa | CG1 | 105 |
 | b | Xây dựng mục tiêu tổng quát trong thời kỳ quy hoạch 10 năm, mục tiêu cho tầm nhìn 30 năm | CG1 | 63 |
 | c | Xác định mục tiêu cụ thể trong thời kỳ quy hoạch theo giai đoạn 05 năm | CG1 | 80 |
-| 8 | Định hướng phát triển kết cấu hạ tầng đường thủy nội địa |  |  |
-| a | Định hướng phân bố không gian phát triển kết cấu hạ tầng đường thủy nội địa; xác định quy mô, mạng lưới luồng, tuyến của hệ thống kết cấu hạ tầng đường thủy nội địa | CG1 | 250 |
-| b | Xác định loại hình, vai trò, vị trí, quy mô, định hướng khai thác, sử dụng kết cấu hạ tầng đường thủy nội địa | CG1 | 200 |
-| c | Định hướng kết nối giữa các phương thức vận tải, giữa kết cấu hạ tầng đường thủy nội địa trong nước và quốc tế | CG1 | 150 |
-| d | Định hướng kết nối kết cấu hạ tầng đường thủy nội địa với các hệ thống kết cấu hạ tầng khác | CG1 | 100 |
-| 9 | Định hướng bố trí sử dụng đất cho phát triển kết cấu hạ tầng đường thủy nội địa | CG1 | 270 |
+| 8 | Định hướng phát triển kết cấu hạ tầng đường thủy nội địa |  |  |
+| a | Định hướng phân bố không gian phát triển kết cấu hạ tầng đường thủy nội địa; xác định quy mô, mạng lưới luồng, tuyến của hệ thống kết cấu hạ tầng đường thủy nội địa | CG1 | 250 |
+| b | Xác định loại hình, vai trò, vị trí, quy mô, định hướng khai thác, sử dụng kết cấu hạ tầng đường thủy nội địa | CG1 | 200 |
+| c | Định hướng kết nối giữa các phương thức vận tải, giữa kết cấu hạ tầng đường thủy nội địa trong nước và quốc tế | CG1 | 150 |
+| d | Định hướng kết nối kết cấu hạ tầng đường thủy nội địa với các hệ thống kết cấu hạ tầng khác | CG1 | 100 |
+| 9 | Định hướng bố trí sử dụng đất cho phát triển kết cấu hạ tầng đường thủy nội địa | CG1 | 270 |
 | 10 | Giải pháp, dự kiến nguồn lực thực hiện quy hoạch |  |  |
 | a | Giải pháp về huy động và phân bổ vốn đầu tư | CG1 | 132 |
 | b | Giải pháp về cơ chế, chính sách theo nhóm ngành | CG1 | 52 |
@@ -1163,7 +1163,7 @@ IV.7. QUY HOẠCH PHÁT TRIỂN ĐIỆN LỰC
 | d | Phân tích, đánh giá thực trạng hạ tầng phân phối điện | CG2 | 130 |
 | đ | Phân tích, đánh giá thực trạng lưới điện khu vực | CG2 | 130 |
 | e | Phân tích, đánh giá thực trạng điện nông thôn. | CG2 | 59 |
-| 4 | Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian kết cấu hạ tầng điện lực |  |  |
+| 4 | Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian kết cấu hạ tầng điện lực |  |  |
 | a | Đánh giá sự liên kết, đồng bộ của hệ thống kết cấu hạ tầng điện lực trong phạm vi cả nước; sự liên kết giữa hệ thống kết cấu hạ tầng điện lực trong nước với các nước trong khu vực | CG1 | 50 |
 | b | Phân tích, đánh giá, làm rõ mối liên kết giữa hệ thống kết cấu hạ tầng điện lực với hệ thống kết cấu hạ tầng của các ngành, lĩnh vực khác có liên quan trong phạm vi vùng lãnh thổ | CG1 | 50 |
 | 5 | Dự báo xu thế phát triển trong nước và quốc tế; phân tích, dự báo các nguồn lực phát triển |  |  |
@@ -1586,7 +1586,7 @@ IV.14. QUY HOẠCH HỆ THỐNG CẢNG CÁ, KHU NEO ĐẬU TRÁNH TRÚ BÃO CHO 
 | d | Xử lý, tổng hợp các thông tin, tài liệu, dữ liệu theo từng đầu mục nội dung | CG2 | 120 |
 | 2 | Phân tích, đánh giá về điều kiện tự nhiên có ảnh hưởng đến phát triển hệ thống cảng cá, khu neo đậu tránh trú bão cho tàu cá | CG1 | 220 |
 | 3 | Phân tích, đánh giá hiện trạng phát triển hệ thống cảng cá, khu neo đậu tránh trú bão cho tàu cá | CG2 | 245 |
-| 4 | Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian hệ thống cảng cá, khu neo đậu tránh trú bão cho tàu cá |  |  |
+| 4 | Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian hệ thống cảng cá, khu neo đậu tránh trú bão cho tàu cá |  |  |
 | a | Đánh giá sự liên kết, đồng bộ của hệ thống cảng cá, khu neo đậu tránh trú bão cho tàu cá trên phạm vi cả nước | CG1 | 180 |
 | b | Đánh giá sự liên kết giữa hệ thống cảng cá, khu neo đậu tránh trú bão cho tàu cá với hệ thống kết cấu hạ tầng kỹ thuật của các ngành, lĩnh vực khác có liên quan trong phạm vi vùng lãnh thổ | CG1 | 180 |
 | 5 | Dự báo xu thế phát triển trong nước và quốc tế; phân tích, dự báo các nguồn lực phát triển |  |  |
@@ -1662,7 +1662,7 @@ IV.15. QUY HOẠCH MẠNG LƯỚI CƠ SỞ Y TẾ CÔNG LẬP
 | a | Định hướng phát triển mạng lưới cơ sở y tế công lập về dự kiến số lượng, quy mô phát triển của các cơ sở trong mạng lưới | CG1 | 192 |
 | b | Định hướng phân bố không gian các cơ sở y tế công lập theo vùng và theo đơn vị hành chính cấp tỉnh | CG1 | 192 |
 | 9 | Định hướng bố trí sử dụng đất cho phát triển mạng lưới cơ sở y tế công lập | CG1 | 143 |
-| 10 | Giải pháp, dự kiến nguồn lực thực hiện quy hoạch |  |  |
+| 10 | Giải pháp, dự kiến nguồn lực thực hiện quy hoạch |  |  |
 | a | Giải pháp về cơ chế, chính sách | CG1 | 82 |
 | b | Giải pháp về phát triển nguồn nhân lực | CG1 | 62 |
 | c | Giải pháp về môi trường | CG1 | 40 |
@@ -1705,7 +1705,7 @@ IV.16. QUY HOẠCH TỔNG THỂ HỆ THỐNG KHO DỰ TRỮ QUỐC GIA
 | 3 | Phân tích, đánh giá hiện trạng phát triển hệ thống kho dự trữ |  |  |
 | a | Phân tích, đánh giá hiện trạng phát triển hệ thống kho dự trữ | CG1 | 126 |
 | b | Phân tích, đánh giá bối cảnh kinh tế - xã hội trong nước và quốc tế có ảnh hưởng đến phát triển ngành, lĩnh vực hạ tầng xã hội, cơ sở hạ tầng quốc phòng, an ninh | CG2 | 90 |
-| 4 | Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian của hệ thống kho dự trữ quốc gia |  |  |
+| 4 | Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian của hệ thống kho dự trữ quốc gia |  |  |
 | a | Đánh giá sự liên kết, đồng bộ của hệ thống kho dự trữ quốc gia trên phạm vi cả nước | CG1 | 55 |
 | b | Đánh giá sự liên kết giữa hệ thống kho dự trữ quốc gia với hệ thống kết cấu hạ tầng kỹ thuật của các ngành khác có liên quan trong phạm vi vùng lãnh thổ | CG1 | 55 |
 | 5 | Dự báo xu thế phát triển trong nước và quốc tế; phân tích, dự báo các nguồn lực phát triển |  |  |
@@ -1820,7 +1820,7 @@ IV.18. QUY HOẠCH CÔNG NGHIỆP QUỐC PHÒNG
 | c | Xử lý, tổng hợp các thông tin, tài liệu, dữ liệu theo từng đầu mục nội dung | CG2 | 100 |
 | 2 | Phân tích, đánh giá yếu tố, điều kiện tự nhiên tác động đến việc phát triển công nghiệp quốc phòng | CG1 | 180 |
 | 3 | Phân tích, đánh giá hiện trạng phát triển hệ thống cơ sở công nghiệp quốc phòng | CG1 | 160 |
-| 4 | Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian hệ thống cơ sở công nghiệp quốc phòng |  |  |
+| 4 | Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian hệ thống cơ sở công nghiệp quốc phòng |  |  |
 | a | Đánh giá sự liên kết, đồng bộ của hệ thống cơ sở công nghiệp quốc phòng trên phạm vi cả nước | CG1 | 55 |
 | b | Đánh giá sự liên kết giữa hệ thống cơ sở công nghiệp quốc phòng với hệ thống kết cấu hạ tầng kỹ thuật của các ngành khác có liên quan trong phạm vi vùng lãnh thổ | CG1 | 55 |
 | c | Đánh giá về liên kết vùng, liên kết giữa các tỉnh trong phát triển hệ thống cơ sở công nghiệp quốc phòng | CG1 | 55 |
@@ -1879,7 +1879,7 @@ IV.19. QUY HOẠCH CÔNG NGHIỆP AN NINH
 | c | Xử lý, tổng hợp các thông tin, tài liệu, dữ liệu theo từng đầu mục nội dung | CG2 | 100 |
 | 2 | Phân tích, đánh giá yếu tố, điều kiện tự nhiên tác động đến việc phát triển công nghiệp an ninh | CG1 | 180 |
 | 3 | Phân tích, đánh giá hiện trạng phát triển hệ thống cơ sở công nghiệp an ninh | CG1 | 160 |
-| 4 | Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian hệ thống cơ sở công nghiệp an ninh |  |  |
+| 4 | Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian hệ thống cơ sở công nghiệp an ninh |  |  |
 | a | Đánh giá sự liên kết, đồng bộ của hệ thống cơ sở công nghiệp an ninh trên phạm vi cả nước | CG1 | 55 |
 | b | Đánh giá sự liên kết giữa hệ thống cơ sở công nghiệp an ninh với hệ thống kết cấu hạ tầng kỹ thuật của các ngành khác có liên quan trong phạm vi vùng lãnh thổ | CG1 | 55 |
 | c | Đánh giá về liên kết vùng, liên kết giữa các tỉnh trong phát triển hệ thống cơ sở công nghiệp an ninh | CG1 | 55 |
@@ -1940,7 +1940,7 @@ IV.20. QUY HOẠCH HẠ TẦNG PHÒNG CHÁY VÀ CHỮA CHÁY
 | a | Phân tích, đánh giá tổng quan về các yếu tố, điều kiện tự nhiên, nguồn lực ảnh hưởng đến phát triển ngành, lĩnh vực hạ tầng xã hội, cơ sở hạ tầng quốc phòng, an ninh | CG2 | 90 |
 | b | Phân tích, đánh giá bối cảnh kinh tế - xã hội trong nước và quốc tế ảnh hưởng đến phát triển ngành, lĩnh vực hạ tầng xã hội, cơ sở hạ tầng quốc phòng, an ninh | CG2 | 90 |
 | 3 | Phân tích, đánh giá hiện trạng phát triển hạ tầng phòng cháy và chữa cháy | CG1 | 126 |
-| 4 | Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian hạ tầng phòng cháy và chữa cháy |  |  |
+| 4 | Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian hạ tầng phòng cháy và chữa cháy |  |  |
 | a | Đánh giá sự liên kết, đồng bộ của hạ tầng phòng cháy và chữa cháy trong phạm vi cả nước | CG1 | 55 |
 | b | Đánh giá sự liên kết giữa hạ tầng phòng cháy và chữa cháy với các hệ thống kết cấu hạ tầng khác trong phạm vi vùng lãnh thổ | CG1 | 55 |
 | 5 | Dự báo xu thế phát triển trong nước và quốc tế; phân tích, dự báo các nguồn lực phát triển |  |  |
@@ -2001,7 +2001,7 @@ IV.21. QUY HOẠCH TỔNG THỂ HỆ THỐNG ĐÔ THỊ VÀ NÔNG THÔN
 | c | Xử lý, tổng hợp các thông tin, tài liệu, dữ liệu theo từng đầu mục nội dung | CG2 | 150 |
 | 2 | Phân tích, đánh giá về các yếu tố, điều kiện tự nhiên, kinh tế - xã hội, nguồn lực, bối cảnh tác động đến sự phát triển hệ thống đô thị và nông thôn | CG2 | 185 |
 | 3 | Phân tích, đánh giá hiện trạng phát triển hệ thống đô thị và nông thôn | CG1 | 99 |
-| 4 | Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian hệ thống đô thị và nông thôn |  |  |
+| 4 | Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian hệ thống đô thị và nông thôn |  |  |
 | a | Sự phối hợp, kết hợp giữa các địa phương trong phát triển đô thị trên phạm vi vùng lãnh thổ; sự liên kết giữa phát triển đô thị và phát triển nông thôn | CG1 | 78 |
 | b | Đánh giá sự liên kết, đồng bộ giữa hệ thống đô thị với các hệ thống kết cấu hạ tầng khác | CG1 | 78 |
 | c | Phân tích, đánh giá các chính sách về nguồn lực phát triển và sự phối hợp giữa các ngành, lĩnh vực nhằm đảm bảo công bằng lợi ích giữa các bên liên quan trong phát triển đô thị. | CG1 | 78 |
@@ -2071,7 +2071,7 @@ IV.22. QUY HOẠCH HỆ THỐNG TRUNG TÂM GIÁO DỤC QUỐC PHÒNG VÀ AN NINH
 | a | Phân tích, đánh giá tổng quan về các yếu tố, điều kiện tự nhiên, nguồn lực ảnh hưởng đến phát triển ngành, lĩnh vực hạ tầng xã hội, cơ sở hạ tầng quốc phòng, an ninh | CG2 | 72 |
 | b | Phân tích, đánh giá bối cảnh kinh tế - xã hội trong nước và quốc tế ảnh hưởng đến phát triển ngành, lĩnh vực hạ tầng xã hội, cơ sở hạ tầng quốc phòng, an ninh | CG2 | 72 |
 | 3 | Phân tích, đánh giá hiện trạng phát triển hệ thống trung tâm giáo dục quốc phòng và an ninh | CG2 | 128 |
-| 4 | Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian hệ thống trung tâm giáo dục quốc phòng và an ninh |  |  |
+| 4 | Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian hệ thống trung tâm giáo dục quốc phòng và an ninh |  |  |
 | a | Đánh giá sự liên kết, đồng bộ của hệ thống trung tâm giáo dục quốc phòng và an ninh trong phạm vi cả nước | CG2 | 44 |
 | b | Đánh giá sự liên kết giữa hệ thống trung tâm giáo dục quốc phòng và an ninh với các hệ thống kết cấu hạ tầng khác trong phạm vi vùng lãnh thổ | CG2 | 44 |
 | c | Đánh giá về liên kết vùng, liên kết giữa các tỉnh trong phát triển hệ thống trung tâm giáo dục quốc phòng và an ninh | CG2 | 44 |
@@ -2129,7 +2129,7 @@ IV.23. QUY HOẠCH TỔNG THỂ KHAI THÁC, SỬ DỤNG BỀN VỮNG TÀI NGUYÊ
 | a.2 | Thu thập các thông tin, tài liệu, dữ liệu ở các địa phương | CG1 | 260 |
 | b | Điều tra, khảo sát thực địa bổ sung | CG1 | 442 |
 | c | Xử lý, tổng hợp các thông tin, tài liệu, dữ liệu theo từng đầu mục nội dung | CG1 | 74 |
-| 2 | Phân tích, đánh giá điều kiện tự nhiên, nguồn lực tác động đến việc khai thác, sử dụng bền vững tài nguyên vùng bờ |  |  |
+| 2 | Phân tích, đánh giá điều kiện tự nhiên, nguồn lực tác động đến việc khai thác, sử dụng bền vững tài nguyên vùng bờ |  |  |
 | a | Phân tích, đánh giá điều kiện tự nhiên, tài nguyên thiên nhiên, môi trường vùng bờ; tác động của biến đổi khí hậu, nước biển dâng đối với tài nguyên và môi trường vùng bờ | CG1 | 196 |
 | b | Phân tích, đánh giá công tác điều tra, khảo sát, thăm dò các dạng tài nguyên vùng bờ | CG1 | 185 |
 | c | Phân tích, đánh giá hiện trạng cơ sở dữ liệu tài nguyên, môi trường vùng bờ | CG1 | 107 |
@@ -2141,15 +2141,15 @@ IV.23. QUY HOẠCH TỔNG THỂ KHAI THÁC, SỬ DỤNG BỀN VỮNG TÀI NGUYÊ
 | a | Đánh giá tác động của việc khai thác, sử dụng tài nguyên vùng bờ đến phát triển kinh tế - xã hội; quốc phòng, an ninh; môi trường, hệ sinh thái và đa dạng sinh học; phòng, chống tránh thiên tai, ứng phó với biến đổi khí hậu và nước biển dâng | CG1 | 200 |
 | b | Đánh giá xu thế biến động tài nguyên và môi trường vùng bờ | CG1 | 160 |
 | c | Đánh giá tác động của việc khai thác, sử dụng tài nguyên vùng bờ đến yêu cầu quản lý tổng hợp tài nguyên và môi trường vùng bờ | CG1 | 140 |
-| 4 | Phân tích, đánh giá chủ trương, định hướng phát triển kinh tế - xã hội và các quy hoạch có liên quan liên quan đến việc bảo vệ, khai thác, sử dụng bền vững tài nguyên vùng bờ |  |  |
+| 4 | Phân tích, đánh giá chủ trương, định hướng phát triển kinh tế - xã hội và các quy hoạch có liên quan liên quan đến việc bảo vệ, khai thác, sử dụng bền vững tài nguyên vùng bờ |  |  |
 | a | Phân tích, đánh giá đặc điểm kinh tế, xã hội vùng bờ; chủ trương, định hướng phát triển kinh tế - xã hội vùng bờ | CG1 | 120 |
 | b | Phân tích, đánh giá thực trạng về thể chế, chính sách quản lý khai thác, sử dụng tài nguyên và bảo vệ môi trường vùng bờ | CG1 | 70 |
 | c | Phân tích, đánh giá thực trạng công tác quy hoạch liên quan đến việc khai thác, sử dụng tài nguyên và bảo vệ môi trường vùng bờ | CG1 | 55 |
-| 5 | Dự báo tiến bộ khoa học, công nghệ và phát triển kinh tế - xã hội tác động tới việc khai thác, sử dụng bền vững tài nguyên vùng bờ trong thời kỳ quy hoạch |  |  |
+| 5 | Dự báo tiến bộ khoa học, công nghệ và phát triển kinh tế - xã hội tác động tới việc khai thác, sử dụng bền vững tài nguyên vùng bờ trong thời kỳ quy hoạch |  |  |
 | a | Phân tích dự báo tiến bộ khoa học, công nghệ trong khai thác, sử dụng tài nguyên và bảo vệ môi trường vùng bờ | CG1 | 120 |
 | b | Phân tích, dự báo bối cảnh và kịch bản phát triển; phân tích lợi thế cạnh tranh, các cơ hội và thách thức trong hoạt động khai thác, sử dụng tài nguyên vùng bờ | CG1 | 250 |
 | c | Phân tích, dự báo tác động của phát triển kinh tế - xã hội tới hoạt động khai thác, sử dụng tài nguyên và bảo vệ môi trường vùng bờ | CG1 | 380 |
-| 6 | Quan điểm, tầm nhìn, mục tiêu bảo vệ, khai thác, sử dụng tài nguyên phục vụ phát triển kinh tế - xã hội |  |  |
+| 6 | Quan điểm, tầm nhìn, mục tiêu bảo vệ, khai thác, sử dụng tài nguyên phục vụ phát triển kinh tế - xã hội |  |  |
 | a | Xác định quan điểm phát triển | CG1 | 180 |
 | b | Xây dựng mục tiêu tổng quát trong thời kỳ quy hoạch 10 năm, mục tiêu cho tầm nhìn 30 năm; | CG1 | 50 |
 | c | Xác định mục tiêu cụ thể trong thời kỳ quy hoạch theo giai đoạn 05 năm | CG1 | 50 |
@@ -2226,11 +2226,11 @@ IV.24. QUY HOẠCH TỔNG ĐIỀU TRA CƠ BẢN VỀ ĐỊA CHẤT VỀ KHOÁNG 
 | c.1 | Tác động đến môi trường | CG2 | 40 |
 | c.2 | Tác động đến đa dạng sinh học | CG2 | 40 |
 | c.3 | Tác động đến cảnh quan và dịch vụ hệ sinh thái | CG2 | 40 |
-| 4 | Phân tích, đánh giá chủ trương, định hướng phát triển kinh tế - xã hội và các quy hoạch có liên quan liên quan đến việc điều tra cơ bản địa chất, khoáng sản |  |  |
+| 4 | Phân tích, đánh giá chủ trương, định hướng phát triển kinh tế - xã hội và các quy hoạch có liên quan liên quan đến việc điều tra cơ bản địa chất, khoáng sản |  |  |
 | a | Phân tích, đánh giá các chủ trương, định hướng phát triển kinh tế - xã hội đến điến điều tra cơ bản về địa chất khoáng sản | CG1 | 101 |
 | b | Phân tích, đánh giá chủ trương, định hướng phát triển của các chiến lược, quy hoạch bảo vệ môi trường liên quan đến điều tra cơ bản về địa chất khoáng sản trong thời kỳ quy hoạch | CG1 | 101 |
 | c | Phân tích, đánh giá chủ trương, định hướng về huy động nguồn lực, hợp tác quốc tế trong điều tra cơ bản về địa chất khoáng sản | CG1 | 101 |
-| 5 | Dự báo tiến bộ khoa học, công nghệ và phát triển kinh tế - xã hội tác động tới việc điều tra cơ bản địa chất, khoáng sản trong thời kỳ quy hoạch |  |  |
+| 5 | Dự báo tiến bộ khoa học, công nghệ và phát triển kinh tế - xã hội tác động tới việc điều tra cơ bản địa chất, khoáng sản trong thời kỳ quy hoạch |  |  |
 | a | Dự báo tiến bộ khoa học, công nghệ trong điều tra cơ bản về địa chất khoáng sản |  |  |
 | a.1 | Dự báo tiến bộ khoa học công nghệ trong điều tra cơ bản về địa chất khoáng sản nhiên liệu | CG1 | 52 |
 | a.2 | Dự báo tiến bộ khoa học công nghệ trong điều tra cơ bản về địa chất khoáng sản công nghiệp | CG1 | 52 |
@@ -2243,7 +2243,7 @@ IV.24. QUY HOẠCH TỔNG ĐIỀU TRA CƠ BẢN VỀ ĐỊA CHẤT VỀ KHOÁNG 
 | b.4 | Dự báo sự phát triển của ngành kinh tế khác tác động đến công tác điều tra cơ bản địa chất khoáng sản | CG1 | 30 |
 | b.5 | Dự báo sự phát triển cả ngành kết cấu hạ tầng đến công tác điều tra cơ bản địa chất khoáng sản | CG1 | 30 |
 | c | Dự báo những tác động của hoạt động điều tra cơ bản về dịa chất khoáng sản đối với bảo vệ môi trường | CG1 | 50 |
-| 6 | Quan điểm, tầm nhìn, mục tiêu bảo vệ, khai thác, sử dụng tài nguyên phục vụ phát triển kinh tế - xã hội |  |  |
+| 6 | Quan điểm, tầm nhìn, mục tiêu bảo vệ, khai thác, sử dụng tài nguyên phục vụ phát triển kinh tế - xã hội |  |  |
 | a | Xác định quan điểm phát triển | CG1 | 52 |
 | b | Xây dựng mục tiêu tổng quát trong thời kỳ quy hoạch 10 năm, mục tiêu cho tầm nhìn 30 năm | CG1 | 52 |
 | c | Xác định mục tiêu cụ thể trong thời kỳ quy hoạch theo giai đoạn 05 năm | CG1 | 72 |
@@ -2293,7 +2293,7 @@ IV.25. QUY HOẠCH KHOÁNG SẢN NHÓM I, QUY HOẠCH KHOÁNG SẢN NHÓM II
 | b.1 | Thu thập số liệu, tài liệu về các yếu tố tự nhiên và môi trường có ảnh hưởng đến việc bảo vệ, khai thác, sử dụng khoáng sản nhóm I, nhóm II | CG2 | 70 |
 | b.2 | Thu thập số liệu, tài liệu về các yếu tố kinh tế - xã hội có ảnh hưởng đến việc bảo vệ, khai thác, sử dụng khoáng sản nhóm I, nhóm II | CG2 | 70 |
 | c | Xử lý, tổng hợp các thông tin, tài liệu, dữ liệu theo từng đầu mục nội dung | CG2 | 80 |
-| 2 | Phân tích, đánh giá điều kiện tự nhiên, nguồn lực tác động đến việc bảo vệ, khai thác, sử dụng khoáng sản nhóm I, nhóm II | CG1 | 50 |
+| 2 | Phân tích, đánh giá điều kiện tự nhiên, nguồn lực tác động đến việc bảo vệ, khai thác, sử dụng khoáng sản nhóm I, nhóm II | CG1 | 50 |
 | 3 | Đánh giá tác động của việc thăm dò, khai thác, chế biến, sử dụng các loại khoáng sản nhóm I, nhóm II đến phát triển kinh tế - xã hội, quốc phòng, an ninh, môi trường, đa dạng sinh học, bảo tồn di sản thiên nhiên, di sản văn hóa và kết cấu hạ tầng trong thời kỳ quy hoạch |  |  |
 | a | Tác động đến phát triển kinh tế - xã hội |  |  |
 | a.1 | Đánh giá tác động của hoạt động thăm dò, khai thác và sử dụng khoáng sản đối với tình hình phát triển của ngành công nghiệp | CG2 | 49 |
@@ -2306,10 +2306,10 @@ IV.25. QUY HOẠCH KHOÁNG SẢN NHÓM I, QUY HOẠCH KHOÁNG SẢN NHÓM II
 | c.2 | Tác động đến đa dạng sinh học | CG2 | 49 |
 | c.3 | Tác động đến cảnh quan và dịch vụ hệ sinh thái | CG2 | 49 |
 | d | Tác động của các sự cố môi trường do thăm dò, khai thác, chế biến, sử dụng các loại khoáng sản đối với phát triển kinh tế-xã hội, sức khoẻ người lao động và cộng đồng dân cư nơi có hoạt động khai thác | CG1 | 98 |
-| 4 | Phân tích, đánh giá chủ trương, định hướng phát triển kinh tế - xã hội và các quy hoạch có liên quan đến việc bảo vệ, khai thác, sử dụng khoáng sản nhóm I, nhóm II bảo đảm tiết kiệm và hiệu quả, hướng tới mục tiêu phát triển bền vững |  |  |
+| 4 | Phân tích, đánh giá chủ trương, định hướng phát triển kinh tế - xã hội và các quy hoạch có liên quan đến việc bảo vệ, khai thác, sử dụng khoáng sản nhóm I, nhóm II bảo đảm tiết kiệm và hiệu quả, hướng tới mục tiêu phát triển bền vững |  |  |
 | a | Phân tích, đánh giá tác động của các chủ trương, định hướng phát triển kinh tế - xã hội và các quy hoạch liên quan đến hoạt động thăm dò, khai thác, chế biến, sử dụng các loại khoáng sản | CG1 | 98 |
 | b | Đánh giá thực trạng đầu tư, khoa học và công nghệ, lao động và các nguồn lực phát triển khác trong lĩnh vực thăm dò, khai thác, chế biến, sử dụng khoáng sản nhóm I, nhóm II bảo đảm tiết kiệm và hiệu quả, hướng tới mục tiêu phát triển bền vững | CG1 | 98 |
-| 5 | Dự báo tiến bộ khoa học, công nghệ và phát triển kinh tế - xã hội tác động tới việc bảo vệ, khai thác, sử dụng khoáng sản nhóm I, nhóm II trong thời kỳ quy hoạch |  |  |
+| 5 | Dự báo tiến bộ khoa học, công nghệ và phát triển kinh tế - xã hội tác động tới việc bảo vệ, khai thác, sử dụng khoáng sản nhóm I, nhóm II trong thời kỳ quy hoạch |  |  |
 | a | Dự báo tiến bộ khoa học, công nghệ tác động tới hoạt động thăm dò, khai thác, chế biến và sử dụng khoáng sản |  |  |
 | a.1 | Dự báo tiến bộ khoa học công nghệ trong thăm dò, khai thác, tuyển chọn, chế biến khoáng sản nhiên liệu | CG1 | 71 |
 | a.2 | Dự báo tiến bộ khoa học công nghệ trong thăm dò, khai thác, tuyển chọn, chế biến khoáng chất công nghiệp | CG1 | 71 |
@@ -2496,11 +2496,11 @@ IV.28. QUY HOẠCH SỬ DỤNG ĐẤT QUỐC PHÒNG
 | b | Xác định mục tiêu sử dụng đất quốc phòng trong kỳ quy hoạch | CG1 | 90 |
 | c | Xác định cơ sở định hướng sử dụng đất quốc phòng | CG1 | 30 |
 | d | Định hướng sử dụng đất quốc phòng, đất quốc phòng trong thời kỳ quy hoạch | CG1 | 60 |
-| 4 | Xác định nhu cầu sử dụng đất quốc phòng trong kỳ quy hoạch sử dụng đất phù hợp với quy hoạch tổng thể quốc gia; nhiệm vụ quốc phòng, an ninh và kế hoạch phát triển kinh tế - xã hội của quốc gia |  |  |
+| 4 | Xác định nhu cầu sử dụng đất quốc phòng trong kỳ quy hoạch sử dụng đất phù hợp với quy hoạch tổng thể quốc gia; nhiệm vụ quốc phòng, an ninh và kế hoạch phát triển kinh tế - xã hội của quốc gia |  |  |
 | a | Xác định nhu cầu sử dụng đất quốc phòng theo chức năng phục vụ huấn luyện, sẵn sàng chiến đấu, bố trí lực lượng và bảo đảm quốc phòng, an ninh trong các tình huống | CG1 | 90 |
 | b | Xác định chỉ tiêu sử dụng đất quốc phòng trong kỳ quy hoạch và phân bổ đến từng đơn vị hành chính cấp tỉnh | CG1 | 250 |
 | c | Xác định vị trí, diện tích đất quốc phòng giao lại cho địa phương quản lý, sử dụng vào mục đích phát triển kinh tế - xã hội | CG1 | 350 |
-| 5 | Phân kỳ quy hoạch sử dụng đất quốc phòng cho từng kỳ kế hoạch 05 năm | CG1 | 90 |
+| 5 | Phân kỳ quy hoạch sử dụng đất quốc phòng cho từng kỳ kế hoạch 05 năm | CG1 | 90 |
 | 6 | Xây dựng hệ thống sơ đồ số và sơ đồ in |  |  |
 | a | Sơ đồ thành lập ở tỷ lệ 1:100.000 |  |  |
 | a.1 | Sơ đồ hiện trạng sử dụng đất quốc phòng | CG1 | 120 |
@@ -2509,7 +2509,7 @@ IV.28. QUY HOẠCH SỬ DỤNG ĐẤT QUỐC PHÒNG
 | b | Sơ đồ thành lập ở tỷ lệ 1:50.000 |  |  |
 | b.1 | Sơ đồ hiện trạng sử dụng đất quốc phòng của các khu vực trọng điểm | CG1 | 110 |
 | b.2 | Sơ đồ định hướng sử dụng đất quốc phòng của các khu vực trọng điểm | CG1 | 110 |
-| 7 | Giải pháp, dự kiến nguồn lực thực hiện quy hoạch sử dụng đất quốc phòng |  |  |
+| 7 | Giải pháp, dự kiến nguồn lực thực hiện quy hoạch sử dụng đất quốc phòng |  |  |
 | a | Giải pháp về cơ chế, chính sách | CG1 | 28 |
 | b | Giải pháp về phát triển nguồn nhân lực | CG1 | 28 |
 | c | Giải pháp về liên kết, hợp tác phát triển | CG1 | 28 |
@@ -2548,12 +2548,12 @@ IV.29. QUY HOẠCH SỬ DỤNG ĐẤT AN NINH
 | b | Xác định mục tiêu sử dụng đất an ninh trong kỳ quy hoạch | CG1 | 90 |
 | c | Xác định cơ sở định hướng sử dụng đất an ninh | CG1 | 50 |
 | d | Định hướng sử dụng đất quốc phòng, đất an ninh trong thời kỳ quy hoạch | CG1 | 100 |
-| 4 | Xác định nhu cầu sử dụng đất an ninh trong kỳ quy hoạch sử dụng đất phù hợp với quy hoạch tổng thể quốc gia; nhiệm vụ quốc phòng, an ninh và kế hoạch phát triển kinh tế - xã hội của quốc gia |  |  |
+| 4 | Xác định nhu cầu sử dụng đất an ninh trong kỳ quy hoạch sử dụng đất phù hợp với quy hoạch tổng thể quốc gia; nhiệm vụ quốc phòng, an ninh và kế hoạch phát triển kinh tế - xã hội của quốc gia |  |  |
 | a | Xác định chỉ tiêu sử dụng đất an ninh trong kỳ quy hoạch và phân bổ đến từng đơn vị hành chính cấp tỉnh | CG1 | 250 |
 | b | Xác định vị trí, diện tích đất an ninh giao lại cho địa phương quản lý, sử dụng vào mục đích phát triển kinh tế - xã hội | CG1 | 250 |
 | c | Xác định nhu cầu sử dụng đất an ninh theo chức năng, nhiệm vụ và bảo đảm quốc phòng, an ninh trong mọi tình huống | CG1 | 120 |
-| 5 | Phân kỳ quy hoạch sử dụng đất an ninh cho từng kỳ kế hoạch 05 năm | CG1 | 250 |
-| 6 | Giải pháp, dự kiến nguồn lực thực hiện quy hoạch sử dụng đất an ninh |  |  |
+| 5 | Phân kỳ quy hoạch sử dụng đất an ninh cho từng kỳ kế hoạch 05 năm | CG1 | 250 |
+| 6 | Giải pháp, dự kiến nguồn lực thực hiện quy hoạch sử dụng đất an ninh |  |  |
 | a | Giải pháp về cơ chế, chính sách | CG1 | 28 |
 | b | Giải pháp về phát triển nguồn nhân lực | CG1 | 28 |
 | c | Giải pháp về liên kết, hợp tác phát triển | CG1 | 28 |
@@ -2738,14 +2738,14 @@ IV.33. QUY HOẠCH TÀI NGUYÊN NƯỚC, THỦY LỢI VÀ PHÒNG, CHỐNG THIÊN
 | b | Đánh giá hiện trạng tài nguyên nước; hiện trạng khai thác, sử dụng, bảo vệ tài nguyên nước | CG2 | 190 |
 | c | Đánh giá hiện trạng kết cấu hạ tầng thủy lợi và phòng, chống thiên tai | CG2 | 190 |
 | d | Đánh giá tác động của việc khai thác, sử dụng, bảo vệ tài nguyên nước đến kinh tế - xã hội, quốc phòng, an ninh, môi trường, đa dạng sinh học và dịch vụ hệ sinh thái | CG2 | 190 |
-| 3 | Phân tích, đánh giá chủ trương, định hướng phát triển kinh tế - xã hội liên quan đến việc khai thác, sử dụng tài nguyên nước, kết cấu hạ tầng thuỷ lợi và phòng, chống thiên tai |  |  |
-| a | Phân tích, đánh giá tổng quan tác động của các chủ trương, định hướng phát triển kinh tế - xã hội đến hoạt động khai thác, sử dụng tài nguyên nước | CG1 | 145 |
+| 3 | Phân tích, đánh giá chủ trương, định hướng phát triển kinh tế - xã hội liên quan đến việc khai thác, sử dụng tài nguyên nước, kết cấu hạ tầng thuỷ lợi và phòng, chống thiên tai |  |  |
+| a | Phân tích, đánh giá tổng quan tác động của các chủ trương, định hướng phát triển kinh tế - xã hội đến hoạt động khai thác, sử dụng tài nguyên nước | CG1 | 145 |
 | b | Phân tích, đánh giá tổng quan tác động của các chủ trương, định hướng phát triển kinh tế - xã hội đến phát triển kết cấu hạ tầng thủy lợi, phòng, chống thiên tai | CG1 | 145 |
 | c | Phân tích, đánh giá tổng quan xu thế biến động tài nguyên nước và nhu cầu khai thác, sử dụng nước phục vụ đời sống nhân dân và phát triển kinh tế - xã hội | CG1 | 145 |
-| 4 | Dự báo xu thế phát triển, các kịch bản phát triển, các tiến bộ khoa học, công nghệ và phát triển kinh tế - xã hội tác động tới việc bảo vệ, khai thác, sử dụng tài nguyên nước, kết cấu hạ tầng thuỷ lợi và phòng, chống thiên tai trong thời kỳ quy hoạch |  |  |
-| a | Dự báo xu thế phát triển, các tiến bộ khoa học, công nghệ và phát triển kinh tế - xã hội | CG2 | 390 |
+| 4 | Dự báo xu thế phát triển, các kịch bản phát triển, các tiến bộ khoa học, công nghệ và phát triển kinh tế - xã hội tác động tới việc bảo vệ, khai thác, sử dụng tài nguyên nước, kết cấu hạ tầng thuỷ lợi và phòng, chống thiên tai trong thời kỳ quy hoạch |  |  |
+| a | Dự báo xu thế phát triển, các tiến bộ khoa học, công nghệ và phát triển kinh tế - xã hội | CG2 | 390 |
 | b | Xây dựng các kịch bản phát triển và lựa chọn kịch bản phát triển tối ưu | CG1 | 400 |
-| 5 | Đánh giá về liên kết ngành, liên kết vùng; xác định yêu cầu của phát triển kinh tế - xã hội, những cơ hội và thách thức đối với việc phát triển kết cấu hạ tầng thuỷ lợi và phòng, chống thiên tai |  |  |
+| 5 | Đánh giá về liên kết ngành, liên kết vùng; xác định yêu cầu của phát triển kinh tế - xã hội, những cơ hội và thách thức đối với việc phát triển kết cấu hạ tầng thuỷ lợi và phòng, chống thiên tai |  |  |
 | a | Đánh giá sự liên kết, đồng bộ của hệ thống kết cấu hạ tầng thủy lợi và phòng, chống thiên tai trong phạm vi cả nước | CG1 | 140 |
 | b | Đánh giá sự liên kết giữa hệ thống kết cấu hạ tầng thủy lợi và phòng, chống thiên tai với hệ thống kết cấu hạ tầng của các ngành, lĩnh vực khác có liên quan trong phạm vi vùng lãnh thổ | CG1 | 140 |
 | c | Phân tích, đánh giá những cơ hội và thách thức phát triển đối với lĩnh vực thuỷ lợi và phòng, chống thiên tai trong thời kỳ quy hoạch | CG1 | 140 |
@@ -2780,7 +2780,7 @@ IV.33. QUY HOẠCH TÀI NGUYÊN NƯỚC, THỦY LỢI VÀ PHÒNG, CHỐNG THIÊN
 | 13 | Xây dựng hệ thống sơ đồ số và sơ đồ in |  |  |
 |  | Sơ đồ thành lập ở tỷ lệ 1:50.000 - 1:1.000.000 |  |  |
 | a | Sơ đồ hiện trạng tài nguyên nước, thuỷ lợi và phòng, chống thiên tai | CG1 | 120 |
-| b | Sơ đồ định hướng điều hòa, phân phối, khai thác, sử dụng, bảo vệ tài nguyên nước và phòng chống khắc phục hậu quả tác hại do nước gây ra | CG1 | 120 |
+| b | Sơ đồ định hướng điều hòa, phân phối, khai thác, sử dụng, bảo vệ tài nguyên nước và phòng chống khắc phục hậu quả tác hại do nước gây ra | CG1 | 120 |
 | c | Sơ đồ định hướng phát triển kết cấu hạ tầng thủy lợi và phòng, chống thiên tai trên phạm vi cả nước và các vùng | CG1 | 120 |
 | d | Sơ đồ định hướng bảo vệ môi trường và ứng phó với biến đổi khí hậu | CG1 | 120 |
 | đ | Sơ đồ định hướng bố trí sử dụng đất cho phát triển kết cấu hạ tầng phòng chống thiên tai và thuỷ lợi quốc gia | CG1 | 120 |
@@ -2908,7 +2908,7 @@ của Bộ trưởng Bộ Tài chính)
 | a | Xác định ngành có lợi thế của vùng | CG1 | 133 |
 | b | Phương hướng phát triển và phân bố không gian phát triển ngành có lợi thế của vùng | CG2 | 212 |
 | 7 | Định hướng tổ chức không gian phát triển kinh tế - xã hội của vùng; phương hướng phát triển vùng, liên tỉnh |  |  |
-| a | Định hướng tổ chức không gian phát triển kinh tế - xã hội của vùng, bao gồm: xác định khu vực động lực, cực tăng trưởng, hành lang kinh tế của vùng; khu vực lãnh thổ cần bảo tồn; khu vực hạn chế phát triển | CG1 | 90 |
+| a | Định hướng tổ chức không gian phát triển kinh tế - xã hội của vùng, bao gồm: xác định khu vực động lực, cực tăng trưởng, hành lang kinh tế của vùng; khu vực lãnh thổ cần bảo tồn; khu vực hạn chế phát triển | CG1 | 90 |
 | b | Phương hướng tổ chức liên kết không gian phát triển của vùng, cơ chế phối hợp tổ chức phát triển không gian liên tỉnh | CG2 | 97 |
 | 8 | Phương hướng phát triển hệ thống đô thị và nông thôn |  |  |
 | a | Phương hướng phát triển hệ thống đô thị đã được xác định trong quy hoạch cấp quốc gia; dự kiến hệ thống đô thị loại II trên địa bàn tỉnh | CG1 | 25 |
@@ -2924,7 +2924,7 @@ của Bộ trưởng Bộ Tài chính)
 | g | Phương hướng phát triển khu văn hóa có tính chất liên tỉnh và các khu chức năng khác theo quy định | CG1 | 35 |
 | h | Phương hướng phát triển vùng sản xuất nông nghiệp tập trung | CG1 | 35 |
 | 10 | Phương hướng phát triển kết cấu hạ tầng kỹ thuật trên lãnh thổ vùng đã được xác định trong quy hoạch cấp quốc gia | CG1 | 175 |
-| 11 | Phương hướng phát triển hạ tầng kỹ thuật kết nối liên tỉnh, bao gồm: đường nối liền các trung tâm hành chính cấp tỉnh, đường có vị trí quan trọng đối với sự phát triển kinh tế - xã hội, bảo đảm quốc phòng, an ninh của vùng; cảng biển phục vụ cho việc phát triển kinh tế - xã hội của vùng; đường sắt liên tỉnh; tuyến đường thủy nội địa liên tỉnh; hạ tầng viễn thông có phạm vi liên tỉnh; công trình thủy lợi, hệ thống cấp nước có phạm vi liên tỉnh và kết cấu hạ tầng kỹ thuật kết nối liên tỉnh khác | CG1 | 128 |
+| 11 | Phương hướng phát triển hạ tầng kỹ thuật kết nối liên tỉnh, bao gồm: đường nối liền các trung tâm hành chính cấp tỉnh, đường có vị trí quan trọng đối với sự phát triển kinh tế - xã hội, bảo đảm quốc phòng, an ninh của vùng; cảng biển phục vụ cho việc phát triển kinh tế - xã hội của vùng; đường sắt liên tỉnh; tuyến đường thủy nội địa liên tỉnh; hạ tầng viễn thông có phạm vi liên tỉnh; công trình thủy lợi, hệ thống cấp nước có phạm vi liên tỉnh và kết cấu hạ tầng kỹ thuật kết nối liên tỉnh khác | CG1 | 128 |
 | 12 | Phương hướng bảo vệ môi trường và bảo tồn đa dạng sinh học; khai thác, sử dụng và bảo vệ tài nguyên; phòng, chống thiên tai và ứng phó với biến đổi khí hậu trên lãnh thổ vùng |  |  |
 | a | Phương hướng bảo vệ môi trường của vùng, lưu vực sông liên tỉnh, khu vực ven biển liên tỉnh | CG2 | 97 |
 | b | Phương hướng phát triển khu xử lý chất thải tập trung cấp vùng | CG2 | 163 |
@@ -2949,7 +2949,7 @@ của Bộ trưởng Bộ Tài chính)
 | b.2 | Sơ đồ phương hướng phát triển hệ thống đô thị | CG1 | 165 |
 | b.3 | Sơ đồ phương hướng tổ chức không gian và phân vùng chức năng | CG1 | 187 |
 | b.4 | Sơ đồ phương hướng phát triển kết cấu hạ tầng kỹ thuật | CG1 | 187 |
-| b.5 | Sơ đồ phương hướng khai thác, sử dụng và bảo vệ tài nguyên | CG1 | 187 |
+| b.5 | Sơ đồ phương hướng khai thác, sử dụng và bảo vệ tài nguyên | CG1 | 187 |
 | b.6 | Sơ đồ phương hướng bảo vệ môi trường và bảo tồn đa dạng sinh học | CG1 | 187 |
 | b.7 | Sơ đồ phương hướng phòng, chống thiên tai và ứng phó với biến đổi khí hậu | CG1 | 187 |
 | b.8 | Sơ đồ chuyên đề (định mức 01 sơ đồ chuyên đề, nếu có) | CG1 | 187 |
@@ -3042,7 +3042,7 @@ của Bộ trưởng Bộ Tài chính)
 | đ.8 | Xử lý thông tin về hiện trạng phát triển các khu chức năng | CG2 | 45 |
 | đ.9 | Xử lý thông tin về hiện trạng hạ tầng kỹ thuật | CG2 | 45 |
 | đ.10 | Xử lý thông tin về hiện trạng hạ tầng xã hội | CG2 | 45 |
-| 2 | Phân tích, đánh giá điều kiện tự nhiên, điều kiện phát triển đặc thù của tỉnh; phân tích, đánh giá thực trạng phát triển kinh tế - xã hội, hiện trạng sử dụng đất, hiện trạng hệ thống đô thị và nông thôn; hiện trạng hạ tầng kỹ thuật, hạ tầng xã hội, không gian ngầm; hiện trạng môi trường, khai thác, sử dụng, bảo vệ tài nguyên và đa dạng sinh học |  |  |
+| 2 | Phân tích, đánh giá điều kiện tự nhiên, điều kiện phát triển đặc thù của tỉnh; phân tích, đánh giá thực trạng phát triển kinh tế - xã hội, hiện trạng sử dụng đất, hiện trạng hệ thống đô thị và nông thôn; hiện trạng hạ tầng kỹ thuật, hạ tầng xã hội, không gian ngầm; hiện trạng môi trường, khai thác, sử dụng, bảo vệ tài nguyên và đa dạng sinh học |  |  |
 | a | Phân tích, đánh giá vị trí địa lý, điều kiện tự nhiên | CG2 | 80 |
 | b | Phân tích, đánh giá về điều kiện xã hội | CG2 | 80 |
 | c | Phân tích, đánh giá thực trạng phát triển kinh tế - xã hội, thực trạng phát triển các ngành, lĩnh vực |  |  |
@@ -3095,7 +3095,7 @@ của Bộ trưởng Bộ Tài chính)
 | a | Xác định hệ thống đô thị của thành phố trực thuộc Trung ương; phương hướng phát triển đô thị theo định hướng giao thông công cộng (TOD) | CG1 | 50 |
 | b | Phương hướng phát triển khu vực nông thôn | CG1 | 10 |
 | 9 | Phương hướng phát triển các khu chức năng; phương hướng phát triển cụm công nghiệp, các vùng sản xuất tập trung trên địa bàn tỉnh | CG1 | 50 |
-| 10 | Phương hướng phát triển khu vực miền núi, hải đảo, vùng đồng bào dân tộc thiểu số, địa bàn có điều kiện kinh tế - xã hội khó khăn, địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn (nếu có) | CG1 | 10 |
+| 10 | Phương hướng phát triển khu vực miền núi, hải đảo, vùng đồng bào dân tộc thiểu số, địa bàn có điều kiện kinh tế - xã hội khó khăn, địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn (nếu có) | CG1 | 10 |
 | 11 | Phương hướng phát triển mạng lưới giao thông | CG1 | 120 |
 | 12 | Phương hướng phát triển mạng lưới cấp điện, hạ tầng năng lượng | CG1 | 75 |
 | 13 | Phương hướng phát triển hạ tầng viễn thông | CG1 | 90 |

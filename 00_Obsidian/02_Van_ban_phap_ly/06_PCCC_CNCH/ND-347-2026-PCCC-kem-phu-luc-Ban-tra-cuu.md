@@ -652,7 +652,7 @@ d) Máy bơm chữa cháy các loại; bơm của hệ thống chuyên dùng tr�
 
 9\. Phương tiện cứu người: dây cứu nạn, cứu hộ; đai cứu nạn, cứu hộ; đệm cứu người; thang cứu người; ống tụt cứu người; thiết bị dò tìm người.
 
-10\. Phương tiện, thiết bị phục vụ cứu nạn, cứu hộ: trên cao; dưới nước; trong không gian hạn chế; sự cố hóa chất (quần, áo, mũ, giày, ủng, găng tay, thiết bị bảo vệ hô hấp, máy phân tích nồng độ hóa chất, các thiết bị phụ trợ đi kèm); sự cố phóng xạ (quần, áo, mũ, giày, ủng, găng tay, thiết bị bảo vệ hô hấp, máy đo cường độ phóng xạ, các thiết bị phụ trợ đi kèm); thiết bị phục vụ sơ cứu người bị nạn.
+10\. Phương tiện, thiết bị phục vụ cứu nạn, cứu hộ: trên cao; dưới nước; trong không gian hạn chế; sự cố hóa chất (quần, áo, mũ, giày, ủng, găng tay, thiết bị bảo vệ hô hấp, máy phân tích nồng độ hóa chất, các thiết bị phụ trợ đi kèm); sự cố phóng xạ (quần, áo, mũ, giày, ủng, găng tay, thiết bị bảo vệ hô hấp, máy đo cường độ phóng xạ, các thiết bị phụ trợ đi kèm); thiết bị phục vụ sơ cứu người bị nạn.
 
 11\. Phương tiện, dụng cụ phá dỡ thô sơ: kìm; cưa; búa; rìu; cuốc; xẻng; xà beng; dụng cụ phá dỡ đa năng.
 
@@ -767,7 +767,7 @@ II. THÔNG TIN CÓ LIÊN QUAN ĐẾN CÔNG TÁC PHÒNG CHÁY, CHỮA CHÁY, CỨ
 
 5.3. Phương tiện chữa cháy cơ giới (số lượng, loại phương tiện):…………
 
-6\. Tổ chức lực lượng tại chỗ(3):
+6\. Tổ chức lực lượng tại chỗ(3):
 
 6.1. Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ cơ sở (hoặc chuyên ngành):
 

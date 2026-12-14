@@ -118,7 +118,7 @@ Thông tư này hướng dẫn việc đăng ký và sử dụng tài khoản; p
 
 4. Thủ trưởng các cơ quan, đơn vị, tổ chức chịu trách nhiệm trước pháp luật đối với những trường hợp Văn bản bổ nhiệm, Văn bản ủy quyền, Văn bản phân công Chủ tài khoản hoặc Kế toán trưởng, Văn bản phân công cho người phụ trách kế toán đăng ký chữ ký tại KBNN hoặc dấu của đơn vị đã hết thời hạn hiệu lực nhưng đơn vị chưa có Văn bản bổ nhiệm, ủy quyền, phân công lại chức vụ của người đang đăng ký Chủ tài khoản, của Kế toán trưởng, chưa có văn bản phân công lại cho người phụ trách kế toán hoặc chưa đăng ký lại mẫu dấu của đơn vị hoặc chưa thực hiện thủ tục thay đổi hồ sơ pháp lý, mẫu dấu, mẫu chữ ký tại KBNN. KBNN không chịu trách nhiệm theo dõi thời hạn bổ nhiệm các chức danh này và thời hạn hiệu lực của mẫu dấu của cơ quan, đơn vị, tổ chức. ^d3-k4
 
-5. Tất cả các chữ ký của cơ quan, đơn vị, tổ chức, cá nhân (chữ ký thứ nhất, chữ ký thứ hai) đều phải được ký vào từng liên chứng từ. Chữ ký trên chứng từ kế toán của một người phải thống nhất và phải giống với chữ ký đã đăng ký tại KBNN. Dấu của cơ quan, đơn vị, tổ chức trên chứng từ phải phù hợp với mẫu dấu còn giá trị đã đăng ký tại KBNN. ^d3-k5
+5. Tất cả các chữ ký của cơ quan, đơn vị, tổ chức, cá nhân (chữ ký thứ nhất, chữ ký thứ hai) đều phải được ký vào từng liên chứng từ. Chữ ký trên chứng từ kế toán của một người phải thống nhất và phải giống với chữ ký đã đăng ký tại KBNN. Dấu của cơ quan, đơn vị, tổ chức trên chứng từ phải phù hợp với mẫu dấu còn giá trị đã đăng ký tại KBNN. ^d3-k5
 
 Trước khi cơ quan, đơn vị, tổ chức tham gia giao dịch điện tử với KBNN, cơ quan, đơn vị, tổ chức phải thông báo chữ ký số của các cá nhân liên quan thuộc cơ quan, đơn vị, tổ chức gắn với từng chức danh tham gia và theo từng tài khoản giao dịch cụ thể trên môi trường điện tử thông qua Cổng Dịch vụ công quốc gia.
 
@@ -434,7 +434,7 @@ d) KBNN chỉ được tất toán tài khoản khi số dư của tài khoản 
 
 #### Điều 11. Quy định đối chiếu, xác nhận số dư tài khoản
 
-1. Đối chiếu tài khoản tiền gửi và tài khoản có tính chất tiền gửi ^d11-k1
+1. Đối chiếu tài khoản tiền gửi và tài khoản có tính chất tiền gửi ^d11-k1
 
 a) Việc đối chiếu số liệu tài khoản tiền gửi của đơn vị giao dịch được thực hiện định kỳ (tháng, năm, trừ tháng 12 không cần thực hiện đối chiếu) chậm nhất ngày 10 tháng sau (đối với đối chiếu số dư tài khoản theo tháng), ngày 10/02 năm sau (đối với đối chiếu số dư tài khoản theo năm) hoặc đột xuất theo yêu cầu của cơ quan có thẩm quyền. ^d11-k1-a
 
@@ -573,7 +573,7 @@ SỔ ĐĂNG KÝ VÀ THEO DÕI TÌNH HÌNH ĐĂNG KÝ SỬ DỤNG TÀI KHOẢN
 
 Tên đơn vị:
 
-Mã ĐVQHNS/Mã DA:
+Mã ĐVQHNS/Mã DA:
 
 | STT | Mã số hồ sơ1 | Số hiệu tài khoản2 | Nội dung yêu cầu3 | Ngày có hiệu lực của tài khoản | Ngày hết hiệu lực của tài khoản | Người ghi sổ |
 | --- | --- | --- | --- | --- | --- | --- |

@@ -28,6 +28,7 @@ tags:
   - nam/y2024
   - nguon/pdf-ban-luu
 aliases:
+  - "88/2024/NĐ-CP"
   - "53/VBHN-BNNMT-Boi-thuong-ho-tro-tai-dinh-cu"
   - "53/VBHN-BNNMT"
 ---

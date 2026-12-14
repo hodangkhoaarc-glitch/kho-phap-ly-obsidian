@@ -134,9 +134,9 @@ Có tài sản gắn liền với đất và chi phí đầu tư vào đất.
 
 3. Hội đồng nhân dân cấp tỉnh xem xét, thông qua việc thu hồi phần diện tích đất còn lại không thỏa thuận được quy định tại điểm b khoản 2 và điểm d khoản 13 Điều 3 của [[NQ-254-2025-QH15-Co-che-thi-hanh-Luat-Dat-dai|Nghị quyết số 254/2025/QH15]]. Trường hợp dự án thuộc diện phải chấp thuận chủ trương đầu tư hoặc quyết định chủ trương đầu tư hoặc chấp thuận chủ trương đầu tư đồng thời với chấp thuận nhà đầu tư hoặc quyết định chấp thuận nhà đầu tư thì Hội dồng nhân dân cấp tỉnh xem xét việc thu hồi phần diện tích đất còn lại không thỏa thuận được sau khi dự án đã được chấp thuận chủ trương đầu tư hoặc quyết định chủ trương đầu tư hoặc chấp thuận chủ trương đầu tư đồng thời với chấp thuận nhà đầu tư hoặc đã có quyết định chấp thuận nhà đầu tư theo quy định của pháp luật. ^d3-k3
 
-4. Quy định về xác định số tiền chênh lệch giữa số tiền trung bình của giá đất đã thỏa thuận trên một đơn vị diện tích đất của loại đất đã thỏa thuận với số tiền theo phương án bồi thường, hỗ trợ, tái định cư tính trên một đơn vị diện tích của loại đất thu hồi trong phạm vi dự án như sau: ^d3-k4
+4. Quy định về xác định số tiền chênh lệch giữa số tiền trung bình của giá đất đã thỏa thuận trên một đơn vị diện tích đất của loại đất đã thỏa thuận với số tiền theo phương án bồi thường, hỗ trợ, tái định cư tính trên một đơn vị diện tích của loại đất thu hồi trong phạm vi dự án như sau: ^d3-k4
 
-a) Xác định số tiền trung bình tính trên một đơn vị diện tích đất của loại đất đã thỏa thuận được tính theo công thức sau: ^d3-k4-a
+a) Xác định số tiền trung bình tính trên một đơn vị diện tích đất của loại đất đã thỏa thuận được tính theo công thức sau: ^d3-k4-a
 
 | Ttb | = | TSTtt |
 | --- | --- | --- |
@@ -152,7 +152,7 @@ TSTtt: Tổng số tiền theo thỏa thuận của loại đất đã chuyển 
 
 Stt: Tổng diện tích của loại đất đã chuyển nhượng quyền sử dụng đất, góp vốn bằng quyền sử dụng đất tính theo đơn vị mét vuông (m2).
 
-b) Xác định số tiền theo phương án bồi thường, hỗ trợ, tái định cư tính trên một đơn vị diện tích của loại đất thu hồi theo công thức sau: ^d3-k4-b
+b) Xác định số tiền theo phương án bồi thường, hỗ trợ, tái định cư tính trên một đơn vị diện tích của loại đất thu hồi theo công thức sau: ^d3-k4-b
 
 | Tpa | = | TSTpa |
 | --- | --- | --- |
@@ -162,11 +162,11 @@ b) Xác định số tiền theo phương án bồi thường, hỗ trợ, 
 
 Trong đó:
 
-Tpa: Số tiền theo phương án bồi thường, hỗ trợ, tái định cư tính trên một đơn vị diện tích của loại đất thu hồi.
+Tpa: Số tiền theo phương án bồi thường, hỗ trợ, tái định cư tính trên một đơn vị diện tích của loại đất thu hồi.
 
-TSTpa: Tổng số tiền theo phương án bồi thường, hỗ trợ, tái định cư của loại đất thu hồi là tổng số tiền bồi thường, hỗ trợ được nhận chưa trừ đi tiền sử dụng đất, tiền thuê đất phải nộp khi được bồi thường bằng đất.
+TSTpa: Tổng số tiền theo phương án bồi thường, hỗ trợ, tái định cư của loại đất thu hồi là tổng số tiền bồi thường, hỗ trợ được nhận chưa trừ đi tiền sử dụng đất, tiền thuê đất phải nộp khi được bồi thường bằng đất.
 
-Sth: Tổng diện tích đất của loại đất thu hồi theo phương án bồi thường, hỗ trợ, tái định cư tính theo đơn vị mét vuông (m2).
+Sth: Tổng diện tích đất của loại đất thu hồi theo phương án bồi thường, hỗ trợ, tái định cư tính theo đơn vị mét vuông (m2).
 
 c) Xác định số tiền chênh lệch theo công thức sau: ^d3-k4-c
 
@@ -178,7 +178,7 @@ Tcl: Số tiền chênh lệch.
 
 Ttb: Số tiền trung bình tính trên một đơn vị diện tích đất của loại đất đã thỏa thuận.
 
-Tpa: Số tiền theo phương án bồi thường, hỗ trợ, tái định cư tính trên một đơn vị diện tích của loại đất thu hồi.
+Tpa: Số tiền theo phương án bồi thường, hỗ trợ, tái định cư tính trên một đơn vị diện tích của loại đất thu hồi.
 
 5. Việc giao đất, cho thuê đất, cho phép chuyển mục đích sử dụng đất đối với dự án quy định tại điểm b khoản 2 và điểm d khoản 13 Điều 3 của [[NQ-254-2025-QH15-Co-che-thi-hanh-Luat-Dat-dai|Nghị quyết số 254/2025/QH15]] được thực hiện đồng thời trong cùng một quyết định và thể hiện rõ diện tích cho phép chuyển mục đích sử dụng đất; diện tích giao đất, cho thuê đất từ quỹ đất do Nhà nước thu hồi đối với diện tích đất còn lại không thỏa thuận được; diện tích giao đất, cho thuê đất từ quỹ đất do cơ quan, tổ chức của Nhà nước quản lý. ^d3-k5
 

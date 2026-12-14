@@ -16,7 +16,7 @@ do_tin_cay: "Văn bản gốc – PDF có lớp chữ (bản lưu máy)"
 so_dieu: 21
 ten_file_pdf: "04-VBHN-BGDDT-Phu-luc-phong-hoc-bo-mon.pdf"
 duong_dan_goc: "01. Xây dựng – Quản lý dự án đầu tư công\\03 · Tiêu chuẩn thiết kế và tra cứu\\04-VBHN-BGDDT-Phu-luc-phong-hoc-bo-mon.pdf"
-ngay_cap_nhat: 2026-12-08
+ngay_cap_nhat: 2026-12-14
 ma_linh_vuc: "01"
 tags:
   - phap-ly
@@ -27,6 +27,7 @@ tags:
   - nam/y2020
   - nguon/pdf-ban-luu
 aliases:
+  - "14/2020/TT-BGDĐT"
   - "04/VBHN-BGDDT-Phu-luc-phong-hoc-bo-mon"
   - "04/VBHN-BGDĐT"
 ---
@@ -64,7 +65,9 @@ QUY ĐỊNH Phòng học bộ môn của cơ sở giáo dục phổ thông (Ban 
 
 4.4 Trường dự bị đại học được áp dụng Quy định này như trường trung học phổ thông để thực hiện chương trình bồi dưỡng dự bị đại học. ^d1-k4
 
-#### Điều 2. Giải thích từ ngữ Trong quy định này, các từ ngữ dưới đây được hiểu như sau:
+#### Điều 2. Giải thích từ ngữ
+
+Trong quy định này, các từ ngữ dưới đây được hiểu như sau:
 
 1. Phòng học bộ môn là phòng học đặc thù được trang bị, lắp đặt các thiết bị dạy học chuyên dùng để tổ chức dạy học một hoặc một số môn học theo yêu cầu chương trình giáo dục. ^d2-k1
 

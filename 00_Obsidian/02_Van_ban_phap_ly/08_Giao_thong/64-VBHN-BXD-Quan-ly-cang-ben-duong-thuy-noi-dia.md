@@ -30,6 +30,7 @@ tags:
   - nam/y2026
   - nguon/cong-bao-docx
 aliases:
+  - "20/2026/TT-BXD"
   - "64/2026/VBHN-TT-BXD"
   - "64-VBHN-BXD-Quan-ly-cang-ben-duong-thuy-noi-dia"
 ---

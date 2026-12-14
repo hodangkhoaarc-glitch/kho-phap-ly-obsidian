@@ -2,7 +2,7 @@
 
 Kho tra cứu pháp lý & định mức xây dựng 100% cục bộ cho công tác Quản lý dự án đầu tư xây dựng (Đầu tư công, Xây dựng, Đấu thầu, Quy hoạch – Đất đai, PCCC, Môi trường, Giao thông, Hạ tầng kỹ thuật, Thủy lợi, Tài sản công), tích hợp:
 
-- **245 thẻ văn bản pháp lý chuẩn hóa** (Luật 135/2025/QH15, NĐ 206/2026, NĐ 207/2026, NĐ 210/2026, NĐ 217/2026, TT 37/2026, TT 38/2026, **TT 85/2026/TT-BXD** sửa đổi định mức có hiệu lực từ `15/01/2027`, VBHN Đấu thầu, PCCC, Công bố giá VLXD TP.HCM…).
+- **253 thẻ văn bản pháp lý chuẩn hóa** (Luật 135/2025/QH15, NĐ 206/2026, NĐ 207/2026, NĐ 210/2026, NĐ 217/2026, TT 37/2026, TT 38/2026, **TT 85/2026/TT-BXD** sửa đổi định mức có hiệu lực từ `15/01/2027`, VBHN Đấu thầu, PCCC, Công bố giá VLXD TP.HCM…).
 - **Bộ máy tìm kiếm cục bộ SQLite FTS5/BM25 v2.0** (`obsidian_legal_search.py`) hỗ trợ truy vấn tự nhiên, Block ID (`^d...-k...`), trích dẫn căn cứ chuẩn Nghị định 30/2020/NĐ-CP và cảnh báo hiệu lực theo ngày (`--as-of`).
 - **CSDL Định mức Xây dựng 5 chữ số (`norms.sqlite`)**: `10.839` bản ghi (`10.699` mã phân biệt) hợp nhất **TT 38/2026/TT-BXD** và **TT 85/2026/TT-BXD**, tự động áp dụng theo mốc hiệu lực `2027-01-15` và tự động đồng bộ cache sau mỗi lần `git pull`.
 - **02 Bộ Cẩm nang thực chiến cập nhật 12/2026 – 2027** (tại `00_Obsidian/01_Cam_nang_va_Danh_muc/`):

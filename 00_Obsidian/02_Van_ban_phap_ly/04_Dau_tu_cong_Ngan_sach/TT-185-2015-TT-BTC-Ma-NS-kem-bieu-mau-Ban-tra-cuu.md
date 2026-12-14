@@ -9,15 +9,18 @@ cap_bac: "3 - Thông tư / QĐ"
 linh_vuc: "Đầu tư công – Ngân sách"
 nhom_con: "Kế toán BQLDA – Thanh toán và quyết toán vốn"
 trang_thai: "Đang áp dụng"
+ghi_chu_hieu_luc: "Bị thay thế từ 01/02/2027 bởi TT 172/2026/TT-BTC"
+bi_sua_doi_boi: "[[TT-172-2026-TT-BTC-Dang-ky-cap-su-dung-ma-so-DVQHNS|TT 172/2026/TT-BTC]] (thay thế từ 01/02/2027)"
 co_phu_luc: true
 loai_ghi_chu: van-ban-phap-ly
 van_ban_cap_tren: "[[ND-73-2026-Huong-dan-Luat-Ngan-sach]]"
 nguon: "PDF lưu tại Thư viện pháp lý"
+nguon_url: "https://vbpl.vn/FileData/TW/Lists/vbpq/Attachments/110924/VanBanGoc_185-2015-TT-BTC_185-2015-TT-BTC.pdf"
 do_tin_cay: "Văn bản gốc – PDF có lớp chữ (bản lưu máy)"
 so_dieu: 24
 ten_file_pdf: "TT-185-2015-TT-BTC-Ma-NS-kem-bieu-mau-Ban-tra-cuu.pdf"
 duong_dan_goc: "04. Đầu tư công – Ngân sách\\Kế toán BQLDA – Thanh toán và quyết toán vốn\\TT-185-2015-TT-BTC-Ma-NS-kem-bieu-mau-Ban-tra-cuu.pdf"
-ngay_cap_nhat: 2026-12-08
+ngay_cap_nhat: 2026-12-14
 co_quan_ban_hanh: "Bộ Tài chính"
 trich_yeu_nguyen_van: "Hướng dẫn đăng ký, cấp và sử dụng mã sô đơn vị có quan hệ với ngân sách"
 ma_linh_vuc: "04"
@@ -39,14 +42,15 @@ aliases:
 > - **Văn bản cấp trên:** [[ND-73-2026-Huong-dan-Luat-Ngan-sach]]
 > - **PDF gốc (máy):** [TT-185-2015-TT-BTC-Ma-NS-kem-bieu-mau-Ban-tra-cuu.pdf](file:///H:/My%20Drive/Th%C6%B0%20vi%E1%BB%87n%20ph%C3%A1p%20l%C3%BD/04.%20%C4%90%E1%BA%A7u%20t%C6%B0%20c%C3%B4ng%20%E2%80%93%20Ng%C3%A2n%20s%C3%A1ch/K%E1%BA%BF%20to%C3%A1n%20BQLDA%20%E2%80%93%20Thanh%20to%C3%A1n%20v%C3%A0%20quy%E1%BA%BFt%20to%C3%A1n%20v%E1%BB%91n/TT-185-2015-TT-BTC-Ma-NS-kem-bieu-mau-Ban-tra-cuu.pdf)
 > - **Độ tin cậy:** Văn bản gốc – PDF có lớp chữ (bản lưu máy)
+> - **Bị thay thế:** từ 01/02/2027 bởi [[TT-172-2026-TT-BTC-Dang-ky-cap-su-dung-ma-so-DVQHNS|TT 172/2026/TT-BTC]]; mã số ĐVQHNS đã cấp tiếp tục dùng ([[TT-172-2026-TT-BTC-Dang-ky-cap-su-dung-ma-so-DVQHNS#^d25-k1|khoản 1 Điều 25]]).
 > - **Tra nhanh:** `[[TT-185-2015-TT-BTC-Ma-NS-kem-bieu-mau-Ban-tra-cuu#^d1-k1]]` = khoản 1 Điều 1 · nhúng nguyên khoản: `![[TT-185-2015-TT-BTC-Ma-NS-kem-bieu-mau-Ban-tra-cuu#^d1-k1]]`
 
 ## Mục lục
 
 - [[#Chương I – QUY ĐỊNH CHUNG|Chương I – QUY ĐỊNH CHUNG]]
-- [[#Chương III – ĐĂNG KÝ MÃ SỐ ĐƠN VỊ CÓ QUAN HỆ VỚI NGÂN SÁCH QUA DỊCH VỤ CÔNG TRựC TUYÉN|Chương III – ĐĂNG KÝ MÃ SỐ ĐƠN VỊ CÓ QUAN HỆ VỚI NGÂN SÁCH QUA DỊCH VỤ CÔNG TRựC TUYÉN]]
-- [[#Chương IV – NHIỆM VỤ, QUYÈN HẠN CỦA CÁC ĐƠN VỊ LIÊN QUAN|Chương IV – NHIỆM VỤ, QUYÈN HẠN CỦA CÁC ĐƠN VỊ LIÊN QUAN]]
-- [[#Chương V – ĐIÊU KHOẢN THI HÀNH|Chương V – ĐIÊU KHOẢN THI HÀNH]]
+- [[#Chương III – ĐĂNG KÝ MÃ SỐ ĐƠN VỊ CÓ QUAN HỆ VỚI NGÂN SÁCH QUA DỊCH VỤ CÔNG TRỰC TUYẾN|Chương III – ĐĂNG KÝ MÃ SỐ ĐƠN VỊ CÓ QUAN HỆ VỚI NGÂN SÁCH QUA DỊCH VỤ CÔNG TRựC TUYÉN]]
+- [[#Chương IV – NHIỆM VỤ, QUYỀN HẠN CỦA CÁC ĐƠN VỊ LIÊN QUAN|Chương IV – NHIỆM VỤ, QUYÈN HẠN CỦA CÁC ĐƠN VỊ LIÊN QUAN]]
+- [[#Chương V – ĐIỀU KHOẢN THI HÀNH|Chương V – ĐIÊU KHOẢN THI HÀNH]]
 
 ---
 
@@ -92,13 +96,15 @@ Bộ trưởỉĩg Bộ Tài chính ban hành Thông tư hướng dẫn đăng k
 
 ## Chương I – QUY ĐỊNH CHUNG
 
-#### Điều 1. Pham vi điều chỉnh
+#### Điều 1. Phạm vi điều chỉnh
 
 1. Thông tư này quy định chi tiết về hồ sơ, trình tự, thủ tục đăng ký mã số đơn vị có quan hệ với ngân sách (sau đây gọi chung là mã số ĐVQHNS); thay đổi thông tin đăng ký mã số ĐVQHNS; quản lý, sử dụng mã số ĐVQHNS; nhiệm vụ, quyền hạn của các cơ quan, đơn vị đăng ký, cấp, quản lý và sử dụng mã số ĐVQHNS. ^d1-k1
 
 2. Thông tư này không áp dụng cho việc đăng ký mã số ĐVQHNS cho đơn vị dự toán, đơn vị sử dụng ngân sách nhà nước, các dự án đầu tư là bí mật quốc gia; các đon vị, dự án đầu tư thuộc khối quốc phòng, an ninh. ^d1-k2
 
-#### Điều 2. Đối tưọìig áp dụng Thông tư này áp dụng đối với các đối tượng sau:
+#### Điều 2. Đối tượng áp dụng
+
+Thông tư này áp dụng đối với các đối tượng sau:
 
 1. Các cơ quan Nhà nước, tổ chức chính trị và các tổ chức chính trị - xã hội. ^d2-k1
 
@@ -110,7 +116,9 @@ Bộ trưởỉĩg Bộ Tài chính ban hành Thông tư hướng dẫn đăng k
 
 6. Cơ quan Kho bạc Nhà nước. ^d2-k6
 
-#### Điều 3. Giải thích thuật ngữ Trong Thông tư này, các từ ngữ dưới đây được hiểu như sau:
+#### Điều 3. Giải thích thuật ngữ
+
+Trong Thông tư này, các từ ngữ dưới đây được hiểu như sau:
 
 1. Đơn vị có quan hệ với ngân sách bao gồm: đơn vị dự toán các cấp, đơn vị sử dụng ngân sách Nhà nước, các đơn vị khác có quan hệ với ngân sách; dự án đầu tư thuộc cấp ngân sách Trung ương và các cấp ngân sách tỉnh, huyện, xã. ^d3-k1
 
@@ -251,36 +259,38 @@ b) Nộp hồ sơ qua đường bưu chính; ^d7-k2-b
 
 c) Nộp hồ sơ qua Dịch vụ công trực tuyến đăng ký mã số ĐVQHNS. ^d7-k2-c
 
-Chương II HÒ Sơ, TRÌNH Tự, THỦ TỤC ĐĂNG KỶ MÃ SỐ ĐƠN VỊ CÓ QUAN HỆ VỚI NGÂN SÁCH QUA PHƯƠNG THỨC Nộp TRựC TIÉP HOẬC QUA ĐƯỜNG BƯU CHÍNH Điều 8. Hồ sơ đăng ký mã số đơn vị có quan hệ vói ngân sách
+## Chương II – HỒ SƠ, TRÌNH TỰ, THỦ TỤC ĐĂNG KÝ MÃ SỐ ĐƠN VỊ CÓ QUAN HỆ VỚI NGÂN SÁCH QUA PHƯƠNG THỨC NỘP TRỰC TIẾP HOẶC QUA ĐƯỜNG BƯU CHÍNH
 
-1. Hồ sơ đăng ký mã số ĐVQHNS cho các đơn vị dự toán, đơn vị sử dụng ngân sách Nhà nước, gồm: ^d7-k1-r2
+#### Điều 8. Hồ sơ đăng ký mã số đơn vị có quan hệ với ngân sách
 
-a) Tờ khai đăng ký mã số ĐVQHNS dùng cho đơn vị dự toán, đơn vị sử dụng ngân sách Nhà nước, đơn vị khác có quan hệ với ngân sách theo mẫu số 01-MSNS-BTC tại Phụ lục kèm theo Thông tư này; ^d7-k1-a
+1. Hồ sơ đăng ký mã số ĐVQHNS cho các đơn vị dự toán, đơn vị sử dụng ngân sách Nhà nước, gồm: ^d8-k1
 
-b) Bảng thống kê đơn vị đề nghị cấp mã số ĐVQHNS (dùng cho đơn vị sử dụng ngân sách, đon vị dự toán) theo mẫu số 07-MSNS-BTC tại Phụ lục kèm theo Thông tư này được xác nhận thông tin bởi cơ quan chủ quản hoặc bản sao hợp lệ văn bản thành lập đơn vị. ^d7-k1-b
+a) Tờ khai đăng ký mã số ĐVQHNS dùng cho đơn vị dự toán, đơn vị sử dụng ngân sách Nhà nước, đơn vị khác có quan hệ với ngân sách theo mẫu số 01-MSNS-BTC tại Phụ lục kèm theo Thông tư này; ^d8-k1-a
+
+b) Bảng thống kê đơn vị đề nghị cấp mã số ĐVQHNS (dùng cho đơn vị sử dụng ngân sách, đon vị dự toán) theo mẫu số 07-MSNS-BTC tại Phụ lục kèm theo Thông tư này được xác nhận thông tin bởi cơ quan chủ quản hoặc bản sao hợp lệ văn bản thành lập đơn vị. ^d8-k1-b
 
 %% trang 8 %%
-2. Hồ sơ đăng ký mã số ĐVQHNS cho các đơn vị khác có quan hệ với ngân sách, gồm: ^d7-k2-r2
+2. Hồ sơ đăng ký mã số ĐVQHNS cho các đơn vị khác có quan hệ với ngân sách, gồm: ^d8-k2
 
-a) Tờ khai đăng ký mã số ĐVQHNS dùng cho đơn vị dự toán, đơn vị sử dụng ngân sách Nhà nước, đơn vị khác có quan hệ với ngân sách theo mẫu số 01-MSNS-BTC tại Phụ lục kèm theo Thông tư này; ^d7-k2-a-r2
+a) Tờ khai đăng ký mã số ĐVQHNS dùng cho đơn vị dự toán, đơn vị sử dụng ngân sách Nhà nước, đơn vị khác có quan hệ với ngân sách theo mẫu số 01-MSNS-BTC tại Phụ lục kèm theo Thông tư này; ^d8-k2-a
 
-b) Bản sao hợp lệ các giấy tờ sau đây: ^d7-k2-b-r2
+b) Bản sao hợp lệ các giấy tờ sau đây: ^d8-k2-b
 
 - Văn bản thành lập đơn vị;
 
 - Các văn bản của cơ quan Nhà nước có thẩm quyền giao nhiệm vụ, kinh phí cho đơn vị.
 
-3. Hồ sơ đăng ký mã số ĐVQHNS cho dự án đầu tư tại giai đoạn chuẩn bị đầu tư, gồm: ^d7-k3
+3. Hồ sơ đăng ký mã số ĐVQHNS cho dự án đầu tư tại giai đoạn chuẩn bị đầu tư, gồm: ^d8-k3
 
-a) Tờ khai đăng ký mã số ĐVQHNS dùng cho các dự án đầu tư ở giai đoạn chuẩn bị đầu tư theo mẫu số 02-MSNS-BTC tại Phụ lục kèm theo Thông tư này; ^d7-k3-a
+a) Tờ khai đăng ký mã số ĐVQHNS dùng cho các dự án đầu tư ở giai đoạn chuẩn bị đầu tư theo mẫu số 02-MSNS-BTC tại Phụ lục kèm theo Thông tư này; ^d8-k3-a
 
-b) Bản sao hợp lệ Quyết định hoặc Văn bản thông báo của cấp có thẩm quyền phê duyệt chủ trương đầu tư dự án. ^d7-k3-b
+b) Bản sao hợp lệ Quyết định hoặc Văn bản thông báo của cấp có thẩm quyền phê duyệt chủ trương đầu tư dự án. ^d8-k3-b
 
-4. Hồ sơ đăng ký mã số ĐVQHNS cho các dự án đầu tư tại giai đoạn thực hiện dự án, gồm: ^d7-k4
+4. Hồ sơ đăng ký mã số ĐVQHNS cho các dự án đầu tư tại giai đoạn thực hiện dự án, gồm: ^d8-k4
 
-a) Tờ khai đăng ký mã số ĐVQHNS dùng cho các dự án đầu tư ở giai đoạn thực hiện dự án theo mẫu số 03-MSNS-BTC tại Phụ lục kèm theo Thông tư này; ^d7-k4-a
+a) Tờ khai đăng ký mã số ĐVQHNS dùng cho các dự án đầu tư ở giai đoạn thực hiện dự án theo mẫu số 03-MSNS-BTC tại Phụ lục kèm theo Thông tư này; ^d8-k4-a
 
-b) Bản sao hợp lệ một trong các giấy tờ sau đây: ^d7-k4-b
+b) Bản sao hợp lệ một trong các giấy tờ sau đây: ^d8-k4-b
 
 - Quyết định đầu tư dự án;
 
@@ -288,20 +298,20 @@ b) Bản sao hợp lệ một trong các giấy tờ sau đây: ^d7-k4-b
 
 - Các quyết định điều chỉnh dự án (nếu có).
 
-Điều 9ẻ Tiếp nhận, xử lý hồ sơ đăng ký mã số đơn vị có quan hệ với ngân sách
+#### Điều 9. Tiếp nhận, xử lý hồ sơ đăng ký mã số đơn vị có quan hệ với ngân sách
 
-1. Khi tiếp nhận hồ sơ đăng ký mã số ĐVQHNS, Cơ quan Tài chính thực hiện kiểm tra tính hợp lệ của hồ sơ. ^d7-k1-r3
+1. Khi tiếp nhận hồ sơ đăng ký mã số ĐVQHNS, Cơ quan Tài chính thực hiện kiểm tra tính hợp lệ của hồ sơ. ^d9-k1
 
 Nếu hồ sơ đăng ký mã số ĐVQHNS đầy đủ, hợp lệ thì lập Giấy biên nhận hồ sơ đăng ký mã số ĐVQHNS theo Mầu số 09-MSNS-BTC tại Phụ lục kèm theo Thông tư này để gửi người nộp hồ sơ.
 
 %% trang 9 %%
 Nếu hồ sơ hợp lệ nhưng không đầy đủ, Cơ quan Tài chính vẫn tiếp nhận hồ sơ và đề nghị đơn vị bổ sung hồ sơ trong thời hạn 10 (mười) ngày làm việc kể từ ngày tiếp nhận hồ sơ. Nếu hồ sơ không họp lệ, Cơ quan Tài chính trả lại hồ sơ và hướng dẫn đơn vị hoàn chỉnh đế nộp lại hồ sơ.
 
-2. Sau khi trao Giấy biên nhận hồ sơ đăng ký mã sổ ĐVQHNS, Cơ quan Tài chính thực hiện nhập đầy đủ, chính xác thông tin trong hồ sơ đăng ký mã số ĐVQHNS và số hóa các văn bản trong hồ sơ đăng ký mã số ĐVQHNS vào Phần mềm cấp mã số ĐVQHNS. ^d7-k2-r3
+2. Sau khi trao Giấy biên nhận hồ sơ đăng ký mã sổ ĐVQHNS, Cơ quan Tài chính thực hiện nhập đầy đủ, chính xác thông tin trong hồ sơ đăng ký mã số ĐVQHNS và số hóa các văn bản trong hồ sơ đăng ký mã số ĐVQHNS vào Phần mềm cấp mã số ĐVQHNS. ^d9-k2
 
-3. Mỗi đơn vị sau khi hoàn thành nộp hồ sơ đăng ký mã số ĐVQHNS sẽ được Cơ quan Tài chính cấp một Tài khoản đăng nhập trên hệ thống Dịch vụ công trực tuyến để tra cứu thông tin về tình trạng tiếp nhận, xử lý hồ sơ, kết quả cấp mã số ĐVQHNS. Tài khoản đăng nhập được gửi tự động qua địa chỉ email và tin nhắn điện thoại di động của người đại diện đơn vị nộp hồ sơ đăng ký mã số ĐVQHNSẾ ^d7-k3-r2
+3. Mỗi đơn vị sau khi hoàn thành nộp hồ sơ đăng ký mã số ĐVQHNS sẽ được Cơ quan Tài chính cấp một Tài khoản đăng nhập trên hệ thống Dịch vụ công trực tuyến để tra cứu thông tin về tình trạng tiếp nhận, xử lý hồ sơ, kết quả cấp mã số ĐVQHNS. Tài khoản đăng nhập được gửi tự động qua địa chỉ email và tin nhắn điện thoại di động của người đại diện đơn vị nộp hồ sơ đăng ký mã số ĐVQHNSẾ ^d9-k3
 
-4. Trường hợp đơn vị đăng ký mã số ĐVQHNS không có hệ thống mạng để nhận kết quả cấp Giấy chứng nhận mã số ĐVQHNS điện tử, Cơ quan Tài chính có trách nhiệm hỗ trợ in Giấy chứng nhận mã số ĐVQHNS điện tử để gửi đơn vị tại nơi tiếp nhận hồ sơ hoặc gửi qua đường bưu chính cho đơn vị. ^d7-k4-r2
+4. Trường hợp đơn vị đăng ký mã số ĐVQHNS không có hệ thống mạng để nhận kết quả cấp Giấy chứng nhận mã số ĐVQHNS điện tử, Cơ quan Tài chính có trách nhiệm hỗ trợ in Giấy chứng nhận mã số ĐVQHNS điện tử để gửi đơn vị tại nơi tiếp nhận hồ sơ hoặc gửi qua đường bưu chính cho đơn vị. ^d9-k4
 
 #### Điều 10. Thời hạn cấp và gửi thông báo cấp Giấy chứng nhận mã số đơn vị có quan hệ với ngân sách điện tử
 
@@ -319,10 +329,9 @@ Nếu hồ sơ hợp lệ nhưng không đầy đủ, Cơ quan Tài chính vẫn
 
 3. Khi nhận Thông báo của đơn vị, Cơ quan Tài chính lập và gửi Giấy biên nhận hồ sơ đăng ký mã số ĐVQHNS theo Mau số 09-MSNS-BTC tại Phụ lục kèm theo Thông tư này để gửi người nộp hồ sơ và thực hiện cấp lại Giấy chứng nhận mã số ĐVQHNS điện tử cho đơn vị với mã số được giữ nguyên như đã cấp trước đây, thông tin đăng ký mã số được cập nhật theo Thông báo của đơn vị. ^d11-k3
 
-#### Điều 12. Đăng ký thông tin chuyển giai đoạn dự án đầu tư lế
+#### Điều 12. Đăng ký thông tin chuyển giai đoạn dự án đầu tư
 
-Các dự án đầu tư chuyển từ giai đoạn chuẩn bị đầu tư sang giai đoạn thực hiện dự án: sau khi có quyết định của cấp có thẩm quyền phê duyệt dự án đầu tư, chủ đầu tư lập hồ sơ đăng ký bổ sung thông tin chuyển giai đoạn dự án đầu tư để gửi Cơ quan Tài chính nơi cấp mã số ĐVQHNS.
-
+1. Các dự án đầu tư chuyển từ giai đoạn chuẩn bị đầu tư sang giai đoạn thực hiện dự án: sau khi có quyết định của cấp có thẩm quyền phê duyệt dự án đầu tư, chủ đầu tư lập hồ sơ đăng ký bổ sung thông tin chuyển giai đoạn dự án đầu tư để gửi Cơ quan Tài chính nơi cấp mã số ĐVQHNS. ^d12-k1
 2. Hồ sơ đăng ký bổ sung thông tin chuyển giai đoạn dự án đầu tư, gồm: ^d12-k2
 
 a) Thông báo chuyển giai đoạn dự án đầu tư theo mẫu số 04-MSNS-BTC tại Phụ lục kèm theo Thông tư này; ^d12-k2-a
@@ -349,19 +358,19 @@ b) Bản sao hợp lệ một trong các giấy tờ sau đây: ^d12-k2-b
 3. Khi mã số ĐVQHNS đã đóng nhưng cần phải mở lại do yêu cầu của kiểm toán, thanh tra thì Kho bạc Nhà nước có văn bản gửi Cơ quan Tài chính đồng cấp để mở lại mã số ĐVQHNS đã cấp. ^d13-k3
 
 %% trang 12 %%
-Điều 14Ế Xử lý cấp mã số đơn vị có quan hệ với ngân sách do chia tách, sáp nhập đơn vị
+#### Điều 14. Xử lý cấp mã số đơn vị có quan hệ với ngân sách do chia tách, sáp nhập đơn vị
 
-1. Đối với trường họp chia tách đơn vị ^d13-k1-r2
+1. Đối với trường họp chia tách đơn vị ^d14-k1
 
-a) Đối với đơn vị bị chia tách Trường hợp sau khi chia tách, đơn vị bị chia tách có phát sinh thay đôi thông tin đăng ký mã số ĐVQHNS, đơn vị phải thực hiện thủ tục thay đổi thông tin đăng ký mã số ĐVQHNS theo quy định tại [[#Điều 11. Đăng ký thay đổi thông tin về mã số đơn vị có quan hệ với ngân sách|Điều 11]] của Thông tư này. Đơn vị bị chia tách vẫn sử dụng mã số ĐVQHNS đã cấp; ^d13-k1-a
+a) Đối với đơn vị bị chia tách Trường hợp sau khi chia tách, đơn vị bị chia tách có phát sinh thay đôi thông tin đăng ký mã số ĐVQHNS, đơn vị phải thực hiện thủ tục thay đổi thông tin đăng ký mã số ĐVQHNS theo quy định tại [[#Điều 11. Đăng ký thay đổi thông tin về mã số đơn vị có quan hệ với ngân sách|Điều 11]] của Thông tư này. Đơn vị bị chia tách vẫn sử dụng mã số ĐVQHNS đã cấp; ^d14-k1-a
 
-b) Đối với đơn vị được chia tách Đơn vị được chia tách phải thực hiện thủ tục đăng ký mã số ĐVQHNS với Cơ quan Tài chính khi có văn bản thành lập đơn vị và được cấp mới mã số ĐVQHNS. Hồ sơ, trình tự, thủ tục thực hiện theo quy định tại Thông tư này về đăng ký mới mã số ĐVQHNS. ^d13-k1-b
+b) Đối với đơn vị được chia tách Đơn vị được chia tách phải thực hiện thủ tục đăng ký mã số ĐVQHNS với Cơ quan Tài chính khi có văn bản thành lập đơn vị và được cấp mới mã số ĐVQHNS. Hồ sơ, trình tự, thủ tục thực hiện theo quy định tại Thông tư này về đăng ký mới mã số ĐVQHNS. ^d14-k1-b
 
-2. Sáp nhập đơn vị ^d13-k2-r2
+2. Sáp nhập đơn vị ^d14-k2
 
-a) Đối với đơn vị nhận sáp nhập Sau khi sáp nhập, đon vị nhận sáp nhập có phát sinh thay đổi thông tin đăng ký mã số ĐVQHNS, đơn vị phải thực hiện thủ tục thay đổi thông tin đăng ký mã số ĐVQHNS theo quy định tại [[#Điều 11. Đăng ký thay đổi thông tin về mã số đơn vị có quan hệ với ngân sách|Điều 11]] Thông tư này. Đơn vị nhận sáp nhập vẫn sử dụng mã số ĐVQHNS đã cấp; ^d13-k2-a
+a) Đối với đơn vị nhận sáp nhập Sau khi sáp nhập, đon vị nhận sáp nhập có phát sinh thay đổi thông tin đăng ký mã số ĐVQHNS, đơn vị phải thực hiện thủ tục thay đổi thông tin đăng ký mã số ĐVQHNS theo quy định tại [[#Điều 11. Đăng ký thay đổi thông tin về mã số đơn vị có quan hệ với ngân sách|Điều 11]] Thông tư này. Đơn vị nhận sáp nhập vẫn sử dụng mã số ĐVQHNS đã cấp; ^d14-k2-a
 
-b) Đối với các đơn vị bị sáp nhập Mã số ĐVQHNS của đơn vị bị sáp nhập sẽ hết hiệu lực, Cơ quan Tài chính thực hiện đóng mã số ĐVQHNS theo quy định tại [[#Điều 13. Đóng mã số đơn vị có quan hệ với ngân sách|Điều 13]] của Thông tư này. ^d13-k2-b
+b) Đối với các đơn vị bị sáp nhập Mã số ĐVQHNS của đơn vị bị sáp nhập sẽ hết hiệu lực, Cơ quan Tài chính thực hiện đóng mã số ĐVQHNS theo quy định tại [[#Điều 13. Đóng mã số đơn vị có quan hệ với ngân sách|Điều 13]] của Thông tư này. ^d14-k2-b
 
 #### Điều 15. Hướng dẫn một số trường hợp cụ thể
 
@@ -415,9 +424,9 @@ c) Đối với ủy ban nhân dân xã, phường, thị trấn trên thực t�
 
 d) Trong quá trình vận hành các hệ thống thông tin quản lý của ngành Tài chính, Cục trưởng Cục Tin học và Thống kê tài chính quy định về các nội dung bổ sung, sửa đổi danh mục mã cơ quan thu phù hợp với yêu cầu quản lý và quy trình nghiệp vụ của ngành Tài chính. ^d15-k9-d
 
-## Chương III – ĐĂNG KÝ MÃ SỐ ĐƠN VỊ CÓ QUAN HỆ VỚI NGÂN SÁCH QUA DỊCH VỤ CÔNG TRựC TUYÉN
+## Chương III – ĐĂNG KÝ MÃ SỐ ĐƠN VỊ CÓ QUAN HỆ VỚI NGÂN SÁCH QUA DỊCH VỤ CÔNG TRỰC TUYẾN
 
-#### Điều 16. Đăng ký mã số đơn vị có quan hệ vói ngân sách trực tuyến
+#### Điều 16. Đăng ký mã số đơn vị có quan hệ với ngân sách trực tuyến
 
 1. Đơn vị đăng ký mã sổ ĐVQHNS sử dụng Tài khoản đăng ký mã số ĐVQHNS để đăng ký mã số ĐVQHNS qua Dịch vụ công trực tuyến. ^d16-k1
 
@@ -438,7 +447,7 @@ b) Trường hợp không chấp nhận, Cơ quan Tài chính gửi thông báo 
 
 3. Đơn vị phải nhập chính xác địa chỉ email và số điện thoại di động của người đại diện đơn vị đăng ký sử dụng Dịch vụ công trực tuyến cấp mã số ĐVQHNS để có thể nhận ngay khi có thông tin thông báo từ Cơ quan Tài chính. ^d17-k3
 
-#### Điều 18. Hồ sơ đăng ký mã số đon vị có quan hệ với ngân sách trực tuyến
+#### Điều 18. Hồ sơ đăng ký mã số đơn vị có quan hệ với ngân sách trực tuyến
 
 1. Hồ sơ đăng ký mã số ĐVQHNS trực tuyến bao gồm Tờ khai và các văn bản liên quan theo quy định tại Điều 8 của Thông tư này. ^d18-k1
 
@@ -475,9 +484,9 @@ Trường họp hồ sơ đăng kỷ trực tuyến không hợp lệ, Cơ quan 
 
 2. Các đơn vị trong ngành Tài chính tham gia cung cấp Dịch vụ công trực tuyến có trách nhiệm đảm bảo an toàn bảo mật thông tin theo quy định của pháp luật. ^d21-k2
 
-## Chương IV – NHIỆM VỤ, QUYÈN HẠN CỦA CÁC ĐƠN VỊ LIÊN QUAN
+## Chương IV – NHIỆM VỤ, QUYỀN HẠN CỦA CÁC ĐƠN VỊ LIÊN QUAN
 
-#### Điều 22. Nhiệm vụ, quyền hạn của các đơn vị có quan hệ vói ngân sách
+#### Điều 22. Nhiệm vụ, quyền hạn của các đơn vị có quan hệ với ngân sách
 
 1. Nhiệm vụ ^d22-k1
 
@@ -532,7 +541,9 @@ a) Từ chối việc cấp mã số, không cấp Giấy chứng nhận mã s�
 
 b) Cung cấp thông tin về mã số ĐVQHNS theo yêu cầu họp pháp bằng văn bản của cơ quan Nhà nước có thẩm quyên. ^d23-k2-b
 
-#### Điều 24. Nhiệm vụ, quyền hạn của C ơ quan Kho bạc Nhà nưóc 1 ể Nhiệm vụ
+#### Điều 24. Nhiệm vụ, quyền hạn của Cơ quan Kho bạc Nhà nước
+
+1. Nhiệm vụ ^d24-k1
 
 a) Phối hợp với Cơ quan Tài chính hướng dẫn các đơn vị, tổ chức đến giao dịch với Kho bạc Nhà nước thực hiện đúng chế độ đăng ký và sử dụng mã số ĐVQHNS theo quy định tại Thông tư này; ^d24-a
 
@@ -553,7 +564,7 @@ Cơ quan Tài chính cấp mã số ĐVQHNS với mã số đầu N = 1, 2, 3, 7
 
 2. Quyền hạn Từ chối việc chi trả cho đơn vị, tố chức trong các trường hợp các đơn vị không thực hiện đăng ký và sử dụng mã số ĐVQHNS theo quy định tại Thông tư này. ^d24-k2
 
-## Chương V – ĐIÊU KHOẢN THI HÀNH
+## Chương V – ĐIỀU KHOẢN THI HÀNH
 
 #### Điều 25. Điều khoản chuyển tiếp
 
@@ -563,11 +574,11 @@ Cơ quan Tài chính cấp mã số ĐVQHNS với mã số đầu N = 1, 2, 3, 7
 
 3. Các nội dung khác không quy định trong Thông tư này được thực hiện theo văn bản pháp luật hiện hành. ^d25-k3
 
-#### Điều 26. Hiê• u lư• c thi hành
+#### Điều 26. Hiệu lực thi hành
 
 Thông tư này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2016, thay thế Quyết định số 90/2007/QĐ-BTC ngày 26 tháng 10 năm 2007 của Bộ trưởng Bộ Tài chính về việc ban hành quy định về mã số các đơn vị có quan hệ với ngân sách, Quyết định số 51/2008/QĐ-BTC ngày 14 tháng 7 năm 2008 của Bộ trưởng Bộ Tài chính về việc sửa đổi, bổ sung Quyết định số 90/2007/QĐ-BTC ngày 26 tháng 10 năm 2007 của Bộ trưởng Bộ Tài chính quy định về mã số các đơn vị có quan hệ với ngân sách. ^d26
 
-#### Điều 27. Tổ chức thư• c hiê• n
+#### Điều 27. Tổ chức thực hiện
 
 1. Chánh Văn phòng Bộ, Cục trưởng Cục Tiri học và Thống kê tài chính, Tổng Giám đốc Kho bạc Nhà nước, Vụ trưởng Vụ Ngân sách Nhà nước, Vụ trưởng Vụ Đầu tư, Vụ trưởng Vụ Chế độ Kế toán và Kiểm toán, Cục trưởng Cục Quản lý Nợ và Tài chính đối ngoại, Giám đốc Sở Tài chính, Giám đốc Kho bậc Nhà nước các tỉnh, thành phố trực thuộc Trung ương, Thủ trưởng các đơn vị thuộc và trực thuộc Bộ Tài chính trong phạm vi chức năng, quyền hạn của mình có trách nhiệm tổ chức triển khai, hướng dẫn thực hiện và kiểm tra việc thi hành Thông tư này. ^d27-k1
 

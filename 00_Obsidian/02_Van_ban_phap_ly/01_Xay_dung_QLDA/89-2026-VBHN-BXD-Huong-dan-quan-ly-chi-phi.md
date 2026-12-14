@@ -16,7 +16,7 @@ do_tin_cay: "Văn bản gốc – PDF có lớp chữ (bản lưu máy)"
 so_dieu: 16
 ten_file_pdf: "89-2026-VBHN-BXD-Huong-dan-quan-ly-chi-phi.pdf"
 duong_dan_goc: "01. Xây dựng – Quản lý dự án đầu tư công\\01 · Luật, nghị định, thông tư\\89-2026-VBHN-BXD-Huong-dan-quan-ly-chi-phi.pdf"
-ngay_cap_nhat: 2026-12-08
+ngay_cap_nhat: 2026-12-14
 ngay_hieu_luc: "2026-07-01"
 thay_the: "TT 11/2021/TT-BXD"
 co_quan_ban_hanh: "Bộ Xây dựng"
@@ -31,6 +31,7 @@ tags:
   - nam/y2026
   - nguon/pdf-ban-luu
 aliases:
+  - "36/2026/TT-BXD"
   - "89/2026/VBHN-BXD-Huong-dan-quan-ly-chi-phi"
   - "89/2026/VBHN-TT-BXD"
 ---
@@ -117,9 +118,13 @@ Theo đề nghị của Cục trưởng Cục Kinh tế - Quản lý đầu tư 
 
 %% trang 2 %%
 
-#### Điều 2. Đối tượng áp dụng Thông tư này áp dụng cho các đối tượng quy định tại Điều 2 Nghị định số 206/2026/NĐ-CP
+#### Điều 2. Đối tượng áp dụng
 
-#### Điều 3. Xác định sơ bộ tổng mức đầu tư xây dựng Sơ bộ tổng mức đầu tư xây dựng được xác định theo quy định tại khoản 1, khoản 2, khoản 3 Điều 4 Nghị định số 206/2026/NĐ-CP và phương pháp hướng dẫn tại phần I Phụ lục I ban hành kèm theo Thông tư này
+Thông tư này áp dụng cho các đối tượng quy định tại Điều 2 Nghị định số 206/2026/NĐ-CP
+
+#### Điều 3. Xác định sơ bộ tổng mức đầu tư xây dựng
+
+Sơ bộ tổng mức đầu tư xây dựng được xác định theo quy định tại khoản 1, khoản 2, khoản 3 Điều 4 Nghị định số 206/2026/NĐ-CP và phương pháp hướng dẫn tại phần I Phụ lục I ban hành kèm theo Thông tư này
 
 Xác định sơ bộ tổng mức đầu tư xây dựng Sơ bộ tổng mức đầu tư xây dựng được xác định theo quy định tại khoản 1, khoản 2, [[#^d4-k3|khoản 3 Điều 4]] [[ND-206-2026-Quan-ly-chi-phi|Nghị định số 206/2026/NĐ-CP]] và phương pháp hướng dẫn tại phần I Phụ lục I ban hành kèm theo Thông tư này. ^d3
 

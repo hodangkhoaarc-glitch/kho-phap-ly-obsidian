@@ -17,7 +17,7 @@ do_tin_cay: "Văn bản gốc – PDF có lớp chữ (bản lưu máy)"
 so_dieu: 16
 ten_file_pdf: "TT-39-2026-TT-BXD-He-thong-du-lieu-hoat-dong-xay-dung-kem-phu-luc.pdf"
 duong_dan_goc: "01. Xây dựng – Quản lý dự án đầu tư công\\01 · Luật, nghị định, thông tư\\TT-39-2026-TT-BXD-He-thong-du-lieu-hoat-dong-xay-dung-kem-phu-luc.pdf"
-ngay_cap_nhat: 2026-12-08
+ngay_cap_nhat: 2026-12-14
 co_quan_ban_hanh: "Bộ Xây dựng"
 trich_yeu_nguyen_van: "Hướng dẫn một số nội dung chi tiết trong Hệ thống thông tin, Cơ sở dữ liệu quốc gia về hoạt động xây dựng"
 ma_linh_vuc: "01"
@@ -242,7 +242,9 @@ d) Bộ Xây dựng hướng dẫn chi tiết về trình tự, biểu mẫu và
 
 VIỆC CẬP NHẬT DỮ LIỆU VÀO CƠ SỞ DỮ LIỆU VỀ ĐỊNH MỨC XÂY DỰNG, GIÁ XÂY DỰNG, CHỈ SỐ GIÁ XÂY DỰNG
 
-#### Điều 9. Mã định danh của dữ liệu định mức xây dựng, giá xây dựng, chỉ số giá xây dựng Mã định danh của dữ liệu định mức xây dựng, giá xây dựng, chỉ số giá xây dựng được sử dụng để quản lý, liên kết và cập nhật dữ liệu
+#### Điều 9. Mã định danh của dữ liệu định mức xây dựng, giá xây dựng, chỉ số giá xây dựng
+
+Mã định danh của dữ liệu định mức xây dựng, giá xây dựng, chỉ số giá xây dựng được sử dụng để quản lý, liên kết và cập nhật dữ liệu
 
 Mã định danh của dữ liệu định mức xây dựng, giá xây dựng, chỉ số giá xây dựng Mã định danh của dữ liệu định mức xây dựng, giá xây dựng, chỉ số giá xây dựng được sử dụng để quản lý, liên kết và cập nhật dữ liệu. ^d9
 

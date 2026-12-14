@@ -30,6 +30,7 @@ tags:
   - nam/y2025
   - nguon/cong-bao-docx
 aliases:
+  - "89/2025/QH15"
   - "89/VBHN-VPQH-Luat-Ngan-sach-nha-nuoc"
   - "89/VBHN-VPQH"
 ---
@@ -416,7 +417,7 @@ c) Định hướng cho công tác lập dự toán ngân sách nhà nước h�
 
 10. Phê chuẩn, xét duyệt quyết toán ngân sách nhà nước sai quy định của pháp luật. ^d18-k10
 
-11. Xuất quỹ ngân sách nhà nước tại Kho bạc Nhà nước mà khoản chi đó không có trong dự toán đã được cơ quan có thẩm quyền quyết định, trừ trường hợp tạm cấp ngân sách và ứng trước dự toán ngân sách năm sau quy định tại [[#Điều 53. Tạm cấp ngân sách|Điều 53]] và [[#Điều 59. Ứng trước dự toán ngân sách năm sau|Điều 59]] của Luật này. ^d18-k11
+11. Xuất quỹ ngân sách nhà nước tại Kho bạc Nhà nước mà khoản chi đó không có trong dự toán đã được cơ quan có thẩm quyền quyết định, trừ trường hợp tạm cấp ngân sách và ứng trước dự toán ngân sách năm sau quy định tại [[#Điều 53. Tạm cấp ngân sách|Điều 53]] và [[#Điều 59. Ứng trước dự toán ngân sách năm sau|Điều 59]] của Luật này. ^d18-k11
 
 12. Hành vi bị cấm khác trong lĩnh vực ngân sách nhà nước theo quy định của pháp luật khác có liên quan. ^d18-k12
 
@@ -1208,7 +1209,7 @@ c) Chi bổ sung cân đối cho ngân sách cấp dưới; ^d53-k2-c
 
 d) Một số khoản chi cần thiết khác để bảo đảm hoạt động của bộ máy nhà nước, trừ các khoản mua sắm trang thiết bị, sửa chữa; ^d53-k2-d
 
-đ) Chi cho dự án chuyển tiếp thuộc các chương trình mục tiêu quốc gia, dự án quan trọng quốc gia; các dự án đầu tư chuyển tiếp quan trọng, cấp bách khác để khắc phục hậu quả thiên tai, thảm họa, dịch bệnh. ^d53-k2-dd
+đ) Chi cho dự án chuyển tiếp thuộc các chương trình mục tiêu quốc gia, dự án quan trọng quốc gia; các dự án đầu tư chuyển tiếp quan trọng, cấp bách khác để khắc phục hậu quả thiên tai, thảm họa, dịch bệnh. ^d53-k2-dd
 
 3. Mức tạm cấp hằng tháng tối đa cho các nhiệm vụ quy định tại các điểm a, b, c và d [[#^d53-k2|khoản 2 Điều này]] không quá mức chi bình quân 01 tháng của năm trước. ^d53-k3
 
@@ -1298,9 +1299,9 @@ b) Cơ quan tài chính cấp dưới thực hiện rút số bổ sung từ ng�
 
 5. Chính phủ quy định chi tiết Điều này. ^d58-k5
 
-#### Điều 59. Ứng trước dự toán ngân sách năm sau
+#### Điều 59. Ứng trước dự toán ngân sách năm sau
 
-1. Ngân sách các cấp được ứng trước dự toán ngân sách năm sau để thực hiện các chương trình, nhiệm vụ, dự án quan trọng, cấp bách đã được cấp có thẩm quyền quyết định. Mức ứng trước không vượt quá 30% tổng dự toán chi của chương trình, nhiệm vụ, dự án. Khi phân bổ dự toán ngân sách năm sau, phải bố trí đủ dự toán để thu hồi hết số đã ứng trước; không được ứng trước dự toán năm sau khi chưa thu hồi hết số ngân sách đã ứng trước. ^d59-k1
+1. Ngân sách các cấp được ứng trước dự toán ngân sách năm sau để thực hiện các chương trình, nhiệm vụ, dự án quan trọng, cấp bách đã được cấp có thẩm quyền quyết định. Mức ứng trước không vượt quá 30% tổng dự toán chi của chương trình, nhiệm vụ, dự án. Khi phân bổ dự toán ngân sách năm sau, phải bố trí đủ dự toán để thu hồi hết số đã ứng trước; không được ứng trước dự toán năm sau khi chưa thu hồi hết số ngân sách đã ứng trước. ^d59-k1
 
 2. Chính phủ quy định nguyên tắc, tiêu chí và điều kiện ứng trước dự toán ngân sách năm sau. ^d59-k2
 
@@ -1398,7 +1399,7 @@ d) Ủy ban nhân dân cấp tỉnh trình Hội đồng nhân dân cùng cấp 
 
 a) Các khoản dự toán được Thủ tướng Chính phủ, Ủy ban nhân dân các cấp bổ sung sau ngày 30 tháng 9 năm thực hiện dự toán, trừ trường hợp đã hết nhiệm vụ chi; ^d66-k3-a
 
-b) Chi đầu tư phát triển thực hiện chuyển nguồn sang năm sau đối với kế hoạch vốn đầu tư công được kéo dài thời gian thực hiện và giải ngân theo quy định của Luật Đầu tư công; ^d66-k3-b
+b) Chi đầu tư phát triển thực hiện chuyển nguồn sang năm sau đối với kế hoạch vốn đầu tư công được kéo dài thời gian thực hiện và giải ngân theo quy định của Luật Đầu tư công; ^d66-k3-b
 
 c) Các chương trình mục tiêu quốc gia đang trong thời gian thực hiện theo nghị quyết của Quốc hội nhưng không quá ngày 31 tháng 12 năm sau; ^d66-k3-c
 

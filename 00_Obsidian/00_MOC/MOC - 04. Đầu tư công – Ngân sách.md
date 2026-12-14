@@ -2,7 +2,7 @@
 title: "MOC - 04. Đầu tư công – Ngân sách"
 loai_ghi_chu: moc
 linh_vuc: "Đầu tư công – Ngân sách"
-so_luong_van_ban: 35
+so_luong_van_ban: 38
 tags:
   - phap-ly
   - moc
@@ -13,7 +13,7 @@ tags:
 
 > [!abstract] Điều hướng theo cây phân cấp
 > - **Trang chủ:** [[00_Home|Thư viện pháp lý]]
-> - **Tổng số văn bản PDF:** 35 văn bản (phân cấp 4 tầng: Luật → Nghị định → Thông tư/QCVN/QĐ → Phụ lục/Sửa đổi)
+> - **Tổng số văn bản PDF:** 38 văn bản (phân cấp 4 tầng: Luật → Nghị định → Thông tư/QCVN/QĐ → Phụ lục/Sửa đổi)
 
 ## Cẩm nang & Danh mục áp dụng
 
@@ -28,6 +28,10 @@ tags:
 
 - **[[41-VBHN-VPQH-Luat-Ke-toan|41/VBHN-VPQH-Luat-Ke-toan — 41-VBHN-VPQH-Luat-Ke-toan]]** (3 văn bản cấp 2 hướng dẫn)
 - **[[89-VBHN-VPQH-Luat-Ngan-sach-nha-nuoc|89/VBHN-VPQH-Luat-Ngan-sach-nha-nuoc — 89-VBHN-VPQH-Luat-Ngan-sach-nha-nuoc]]** (5 văn bản cấp 2 hướng dẫn)
+
+## Bổ sung 12/2026 · Phân cấp, phân quyền chính quyền 2 cấp
+
+- [[ND-125-2025-Phan-dinh-tham-quyen-CQDP-2-cap-linh-vuc-Tai-chinh|NĐ 125/2025/NĐ-CP]] – phân định thẩm quyền chính quyền 2 cấp (lĩnh vực Bộ Tài chính: đầu tư công, đấu thầu, tài sản công…) · *áp dụng một phần, hết hiệu lực 01/03/2027*
 
 ## Toàn bộ văn bản phân cấp trong lĩnh vực (Bảng lọc tự động)
 

@@ -17,7 +17,7 @@ do_tin_cay: "Văn bản gốc – PDF Công báo (lớp chữ gốc)"
 so_dieu: 140
 ten_file_pdf: "97-VBHN-VPQH-Luat-Quan-ly-su-dung-tai-san-cong.pdf"
 duong_dan_goc: "05. Tài sản công và bàn giao công trình\\97-VBHN-VPQH-Luat-Quan-ly-su-dung-tai-san-cong.pdf"
-ngay_cap_nhat: 2026-12-08
+ngay_cap_nhat: 2026-12-14
 co_quan_ban_hanh: "Quốc hội"
 ma_linh_vuc: "05"
 tags:
@@ -29,6 +29,7 @@ tags:
   - nam/y2017
   - nguon/cong-bao-pdf
 aliases:
+  - "15/2017/QH14"
   - "97/VBHN-VPQH-Luat-Quan-ly-su-dung-tai-san-cong"
   - "97/VBHN-VPQH"
 ---
@@ -169,7 +170,9 @@ Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của L
 
 6. Doanh nghiệp, tổ chức, cá nhân khác có liên quan đến quản lý, sử dụng tài sản công. ^d2-k6
 
-#### Điều 3. Giải thích từ ngữ Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
+#### Điều 3. Giải thích từ ngữ
+
+Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
 
 1. Tài sản công là tài sản thuộc sở hữu toàn dân do Nhà nước đại diện chủ sở hữu và thống nhất quản lý, bao gồm: tài sản công phục vụ hoạt động quản lý, cung cấp dịch vụ công, bảo đảm quốc phòng, an ninh tại cơ quan, tổ chức, đơn vị; tài sản kết cấu hạ tầng phục vụ lợi ích quốc gia, lợi ích công cộng; tài sản được xác lập quyền sở hữu toàn dân; tài sản công tại doanh nghiệp; tiền thuộc ngân sách nhà nước, các quỹ tài chính nhà nước ngoài ngân sách, dự trữ ngoại hối nhà nước; đất đai và các loại tài nguyên khác. ^d3-k1
 
@@ -209,7 +212,9 @@ Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của L
 %% trang 6 %%
 36
 
-#### Điều 4. Phân loại tài sản công Tài sản công tại Luật này được phân loại như sau:
+#### Điều 4. Phân loại tài sản công
+
+Tài sản công tại Luật này được phân loại như sau:
 
 1. Tài sản công phục vụ hoạt động quản lý, cung cấp dịch vụ công, bảo đảm quốc phòng, an ninh của cơ quan nhà nước, đơn vị lực lượng vũ trang nhân dân, đơn vị sự nghiệp công lập, cơ quan Đảng Cộng sản Việt Nam, Mặt trận Tổ quốc Việt Nam,7 tổ chức chính trị - xã hội, tổ chức chính trị xã hội - nghề nghiệp, tổ chức xã hội, tổ chức xã hội - nghề nghiệp, tổ chức khác được thành lập theo quy định của pháp luật về hội, trừ tài sản quy định tại [[#^d4-k4|khoản 4 Điều này]] (sau đây gọi là tài sản công tại cơ quan, tổ chức, đơn vị); ^d4-k1
 
@@ -1459,7 +1464,9 @@ e) Sau khi nhận bàn giao, doanh nghiệp được chuyển đổi từ đơn 
 
 ### Mục 5 – CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG TÀI SẢN CÔNG TẠI ĐƠN VỊ LỰC LƯỢNG VŨ TRANG NHÂN DÂN
 
-#### Điều 64. Tài sản công tại đơn vị lực lượng vũ trang nhân dân Tài sản công tại đơn vị lực lượng vũ trang nhân dân là tài sản Nhà nước giao cho
+#### Điều 64. Tài sản công tại đơn vị lực lượng vũ trang nhân dân
+
+Tài sản công tại đơn vị lực lượng vũ trang nhân dân là tài sản Nhà nước giao cho
 
 Bộ Quốc phòng, Bộ Công an quản lý, sử dụng phục vụ nhiệm vụ quốc phòng, an ninh và nhiệm vụ khác do Nhà nước giao, bao gồm:
 
@@ -2436,7 +2443,9 @@ Việc sử dụng giá trị quyền sử dụng đất để thanh toán cho n
 
 ### Mục 2 – CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG, KHAI THÁC NGUỒN LỰC TÀI CHÍNH TỪ TÀI NGUYÊN
 
-#### Điều 119. Tài nguyên Tài nguyên quy định tại Mục này bao gồm:
+#### Điều 119. Tài nguyên
+
+Tài nguyên quy định tại Mục này bao gồm:
 
 1. Tài nguyên nước; ^d119-k1
 

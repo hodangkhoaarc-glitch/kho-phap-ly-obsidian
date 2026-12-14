@@ -571,7 +571,7 @@ Trường hợp lựa chọn thực hiện theo quy định của pháp luật v
 
 Người đứng đầu cơ quan, đơn vị của Đảng có tài sản quyết định giá khởi điểm để tổ chức đấu giá, giá gói thầu để tổ chức lựa chọn nhà thầu. Giá khởi điểm, giá gói thầu được xác định theo quy định về xác định giá gói thầu theo quy định của pháp luật về đấu thầu. Giá cho tổ chức, cá nhân khác thực hiện quyền khai thác là giá trúng đấu giá hoặc giá trúng thầu.
 
-Tổ chức, cá nhân thực hiện quyền khai thác được thu tiền dịch vụ theo mức giá quy định của Nhà nước (đối với các dịch vụ do Nhà nước định giá theo quy định của pháp luật về giá) hoặc quyết định mức thu bảo đảm bù đắp đủ chi phí và có tích lũy hợp lý (đối với các dịch vụ không do Nhà nước định giá theo quy định của pháp luật về giá).
+Tổ chức, cá nhân thực hiện quyền khai thác được thu tiền dịch vụ theo mức giá quy định của Nhà nước (đối với các dịch vụ do Nhà nước định giá theo quy định của pháp luật về giá) hoặc quyết định mức thu bảo đảm bù đắp đủ chi phí và có tích lũy hợp lý (đối với các dịch vụ không do Nhà nước định giá theo quy định của pháp luật về giá).
 
 c) Cho tổ chức, cá nhân khác sử dụng vị trí tại trụ sở làm việc, cơ sở hoạt động sự nghiệp để lắp đặt máy rút tiền tự động, máy bán hàng tự động, lắp đặt, xây dựng công trình viễn thông, trạm sạc điện phương tiện giao thông, lắp đặt màn hình led, tấm pano phục vụ thông tin, tuyên truyền kết hợp quảng cáo theo quy định của pháp luật. ^d21-k5-c
 
@@ -933,7 +933,7 @@ c) Nhà, công trình hoặc tài sản khác gắn liền với đất phải p
 
 2. Tài sản tại cơ quan, đơn vị của Đảng được thanh lý theo các hình thức sau đây: ^d30-k2
 
-a) Phá dỡ, hủy bỏ. Vật liệu, vật tư thu hồi từ phá dỡ, hủy bỏ còn sử dụng được thì điều chuyển, bán hoặc tiếp tục sử dụng nếu có nhu cầu; việc xử lý vật liệu, vật tư thu hồi từ phá dỡ, hủy bỏ được thực hiện theo quy định tại [[#^d19-k2|khoản 2 Điều 19]] Nghị định này. ^d30-k2-a
+a) Phá dỡ, hủy bỏ. Vật liệu, vật tư thu hồi từ phá dỡ, hủy bỏ còn sử dụng được thì điều chuyển, bán hoặc tiếp tục sử dụng nếu có nhu cầu; việc xử lý vật liệu, vật tư thu hồi từ phá dỡ, hủy bỏ được thực hiện theo quy định tại [[#^d19-k2|khoản 2 Điều 19]] Nghị định này. ^d30-k2-a
 
 b) Bán. Việc thanh lý theo hình thức bán không áp dụng đối với tài sản là quyền sử dụng đất, nhà, công trình gắn liền với đất. ^d30-k2-b
 

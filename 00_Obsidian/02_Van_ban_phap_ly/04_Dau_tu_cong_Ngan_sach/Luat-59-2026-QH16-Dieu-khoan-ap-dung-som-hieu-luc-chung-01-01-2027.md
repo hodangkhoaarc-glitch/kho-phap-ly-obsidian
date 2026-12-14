@@ -16,7 +16,7 @@ do_tin_cay: "PDF lớp chữ từ OCR của bên thứ ba – cần đối chi�
 so_dieu: 18
 ten_file_pdf: "Luat-59-2026-QH16-Dieu-khoan-ap-dung-som-hieu-luc-chung-01-01-2027.pdf"
 duong_dan_goc: "04. Đầu tư công – Ngân sách\\Luat-59-2026-QH16-Dieu-khoan-ap-dung-som-hieu-luc-chung-01-01-2027.pdf"
-ngay_cap_nhat: 2026-12-08
+ngay_cap_nhat: 2026-12-14
 ngay_hieu_luc: "2027-01-01"
 dieu_chuyen_tiep: "Một số điều khoản áp dụng sớm từ 2026"
 co_quan_ban_hanh: "Quốc hội"
@@ -86,7 +86,9 @@ Luật này quy định về lập, chấp hành, kiểm toán, quyết toán, c
 
 5. Việc quản lý, sử dụng ngân sách nhà nước tại dự án đầu tư theo phương thức đối tác công tư (dự án PPP) thực hiện theo quy định của Luật này và pháp luật về đầu tư theo phương thức đối tác công tư. ^d3-k5
 
-#### Điều 4. Giải thích từ ngữ Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
+#### Điều 4. Giải thích từ ngữ
+
+Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
 
 1. Báo cáo đề xuất chủ trương đầu tư là tài liệu thể hiện các nội dung nghiên cứu sơ bộ về sự cần thiết, tính khả thi, tính hiệu quả, dự kiến nguồn vốn và mức vốn của chương trình đầu tư công, dự án đầu tư công nhóm B làm cơ sở để cấp có thẩm quyền quyết định chủ trương đầu tư. ^d4-k1
 
@@ -455,7 +457,9 @@ d) Đối với gói thầu thuộc nhiệm vụ, chương trình, dự án cầ
 
 4. Chứng từ thu, chi ngân sách nhà nước được phát hành, sử dụng và quản lý theo quy định của pháp luật. ^d14-k4
 
-#### Điều 15. Năm ngân sách Năm ngân sách bắt đầu từ ngày 01 tháng 01 và kết thúc vào ngày 31 tháng 12 năm dương lịch
+#### Điều 15. Năm ngân sách
+
+Năm ngân sách bắt đầu từ ngày 01 tháng 01 và kết thúc vào ngày 31 tháng 12 năm dương lịch
 
 #### Điều 16. Ứng dụng công nghệ thông tin và chuyển đổi số trong quản lý ngân sách nhà nước
 

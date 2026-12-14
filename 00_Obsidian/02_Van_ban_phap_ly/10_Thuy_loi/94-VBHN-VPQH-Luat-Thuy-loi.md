@@ -29,6 +29,7 @@ tags:
   - nam/y2026
   - nguon/cong-bao-docx
 aliases:
+  - "08/2017/QH14"
   - "94/VBHN-VPQH"
   - "94-VBHN-VPQH-Luat-Thuy-loi"
 ---

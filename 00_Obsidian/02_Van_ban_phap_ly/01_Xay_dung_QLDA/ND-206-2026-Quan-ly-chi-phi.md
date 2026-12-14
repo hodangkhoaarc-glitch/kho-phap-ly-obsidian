@@ -150,7 +150,7 @@ c) Thẩm quyền phê duyệt sơ bộ tổng mức đầu tư xây dựng đi�
 
 1. Tổng mức đầu tư xây dựng được quy định tại Điều 75 Luật Xây dựng số 135/2025/QH15. Nội dung các khoản mục chi phí trong tổng mức đầu tư xây dựng gồm: ^d5-k1
 
-a) Chi phí bồi thường, hỗ trợ và tái định cư gồm: chi phí bồi thường về đất, nhà, công trình trên đất, các tài sản gắn liền với đất, trên mặt nước và chi phí bồi thường khác theo quy định; các khoản hỗ trợ khi nhà nước thu hồi đất; chi phí tái định cư; chi phí bảo đảm cho việc tổ chức bồi thường, hỗ trợ và tái định cư; chi phí tư vấn liên quan đến công tác bồi thường, hỗ trợ và tái định cư (nếu có); chi phí sử dụng đất, thuê đất tính trong thời gian xây dựng và các khoản chi phí khác liên quan đến việc sử dụng, chuyển mục đích sử dụng đất, tài nguyên nước, tài nguyên biển theo quy định của pháp luật (nếu có); chi phí chuyển đổi mục đích sử dụng rừng, chi phí trồng rừng thay thế theo quy định của pháp luật (nếu có); chi phí bảo vệ, phát triển đất trồng lúa (nếu có); chi phí di dời, hoàn trả cho phần hạ tầng kỹ thuật đã được đầu tư xây dựng phục vụ giải phóng mặt bằng (nếu có); các chi phí có liên quan khác; ^d5-k1-a
+a) Chi phí bồi thường, hỗ trợ và tái định cư gồm: chi phí bồi thường về đất, nhà, công trình trên đất, các tài sản gắn liền với đất, trên mặt nước và chi phí bồi thường khác theo quy định; các khoản hỗ trợ khi nhà nước thu hồi đất; chi phí tái định cư; chi phí bảo đảm cho việc tổ chức bồi thường, hỗ trợ và tái định cư; chi phí tư vấn liên quan đến công tác bồi thường, hỗ trợ và tái định cư (nếu có); chi phí sử dụng đất, thuê đất tính trong thời gian xây dựng và các khoản chi phí khác liên quan đến việc sử dụng, chuyển mục đích sử dụng đất, tài nguyên nước, tài nguyên biển theo quy định của pháp luật (nếu có); chi phí chuyển đổi mục đích sử dụng rừng, chi phí trồng rừng thay thế theo quy định của pháp luật (nếu có); chi phí bảo vệ, phát triển đất trồng lúa (nếu có); chi phí di dời, hoàn trả cho phần hạ tầng kỹ thuật đã được đầu tư xây dựng phục vụ giải phóng mặt bằng (nếu có); các chi phí có liên quan khác; ^d5-k1-a
 
 b) Chi phí xây dựng gồm: chi phí xây dựng các công trình, hạng mục công trình của dự án; chi phí xây dựng công trình, hạng mục công trình xây dựng tạm, phụ trợ phục vụ thi công; chi phí phá dỡ các công trình xây dựng không thuộc phạm vi của công tác phá dỡ giải phóng mặt bằng đã được xác định trong chi phí bồi thường, hỗ trợ và tái định cư; ^d5-k1-b
 
@@ -618,11 +618,11 @@ d) Đối với các loại vật liệu xây dựng có biến động bất th
 
 4. Chủ đầu tư được tham khảo, vận dụng, điều chỉnh hệ thống các công cụ về giá xây dựng, định mức xây dựng, giá các yếu tố chi phí trực tiếp cấu thành giá công tác xây dựng, chỉ số giá xây dựng quy định tại [[#^d20-k1|khoản 1 Điều 20]], [[#^d23-k3|khoản 3 Điều 23]], [[#^d24-k3|khoản 3 Điều 24]] Nghị định này và các nguồn thông tin cơ sở dữ liệu trên Hệ thống thông tin, Cơ sở dữ liệu quốc gia về hoạt động xây dựng, báo giá của nhà cung cấp, sản xuất trên thị trường, dữ liệu chi phí công trình tương tự để xác định và quản lý chi phí đầu tư xây dựng. ^d29-k4
 
-5. Quyết định việc ứng dụng công nghệ thông tin, chuyển đổi số và mô hình thông tin công trình để xác định và quản lý chi phí đầu tư xây dựng, nâng cao hiệu quả quản lý đầu tư xây dựng. ^d29-k5
+5. Quyết định việc ứng dụng công nghệ thông tin, chuyển đổi số và mô hình thông tin công trình để xác định và quản lý chi phí đầu tư xây dựng, nâng cao hiệu quả quản lý đầu tư xây dựng. ^d29-k5
 
 6. Có trách nhiệm tổ chức thu thập, khảo sát, xác định định mức dự toán xây dựng công trình theo quy định tại điểm b, c [[#^d20-k5|khoản 5 Điều 20]] Nghị định này. ^d29-k6
 
-7. Quản lý chặt chẽ, sử dụng nguồn vốn bố trí cho dự án, đúng mục tiêu, quy mô, thiết kế, tiến độ, chất lượng, đem lại hiệu quả đầu tư cao cho dự án. Quản lý sử dụng chi phí đầu tư xây dựng, sử dụng chi phí dự phòng của dự án hiệu quả, để bảo đảm việc quản lý dự án bảo đảm không vượt tổng mức đầu tư xây dựng theo quy định đối với dự án đầu tư công, không vượt tổng mức đầu tư, mức vốn nhà nước được xác định tại hợp đồng đối với dự án PPP (trừ các trường hợp được điều chỉnh chủ trương đầu tư, điều chỉnh dự án theo quy định của pháp luật về đầu tư công, pháp luật về đầu tư theo phương thức đối tác công tư). ^d29-k7
+7. Quản lý chặt chẽ, sử dụng nguồn vốn bố trí cho dự án, đúng mục tiêu, quy mô, thiết kế, tiến độ, chất lượng, đem lại hiệu quả đầu tư cao cho dự án. Quản lý sử dụng chi phí đầu tư xây dựng, sử dụng chi phí dự phòng của dự án hiệu quả, để bảo đảm việc quản lý dự án bảo đảm không vượt tổng mức đầu tư xây dựng theo quy định đối với dự án đầu tư công, không vượt tổng mức đầu tư, mức vốn nhà nước được xác định tại hợp đồng đối với dự án PPP (trừ các trường hợp được điều chỉnh chủ trương đầu tư, điều chỉnh dự án theo quy định của pháp luật về đầu tư công, pháp luật về đầu tư theo phương thức đối tác công tư). ^d29-k7
 
 8. Thực hiện một số công việc tư vấn đầu tư xây dựng nếu bảo đảm điều kiện năng lực đáp ứng yêu cầu công việc tư vấn theo quy định. ^d29-k8
 
@@ -642,7 +642,7 @@ d) Đối với các loại vật liệu xây dựng có biến động bất th
 
 3. Chịu trách nhiệm toàn diện về: nội dung, chất lượng, tiến độ công việc tư vấn do mình thực hiện; phương pháp tính toán các khoản mục chi phí đầu tư xây dựng, khối lượng; tính chính xác, căn cứ của các báo giá, dữ liệu chi phí, định mức xây dựng được sử dụng để xác định giá xây dựng, chi phí đầu tư xây dựng; kết quả xác định, thẩm tra chi phí đầu tư xây dựng và chịu trách nhiệm về tính chính xác của số liệu và chất lượng công tác đánh giá hiệu quả đầu tư của dự án. Cung cấp thông tin dữ liệu quản lý chi phí của dự án khi cơ quan quản lý nhà nước và chủ đầu tư yêu cầu. ^d30-k3
 
-4. Được sử dụng công nghệ thông tin, chuyển đổi số và mô hình thông tin công trình để xác định chi phí đầu tư xây dựng. ^d30-k4
+4. Được sử dụng công nghệ thông tin, chuyển đổi số và mô hình thông tin công trình để xác định chi phí đầu tư xây dựng. ^d30-k4
 
 5. Bồi thường thiệt hại do không tuân thủ các quy định của pháp luật về quản lý chi phí đầu tư xây dựng và vi phạm hợp đồng làm thiệt hại cho chủ đầu tư. ^d30-k5
 

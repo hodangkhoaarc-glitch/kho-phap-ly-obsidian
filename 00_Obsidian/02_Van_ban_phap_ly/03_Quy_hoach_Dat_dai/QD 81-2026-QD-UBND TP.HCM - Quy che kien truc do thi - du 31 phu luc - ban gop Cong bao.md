@@ -17,7 +17,7 @@ do_tin_cay: "Văn bản gốc – PDF có lớp chữ (bản lưu máy)"
 so_dieu: 27
 ten_file_pdf: "QD 81-2026-QD-UBND TP.HCM - Quy che kien truc do thi - du 31 phu luc - ban gop Cong bao.pdf"
 duong_dan_goc: "03. Quy hoạch – Đất đai\\QD 81-2026-QD-UBND TP.HCM - Quy che kien truc do thi - du 31 phu luc - ban gop Cong bao.pdf"
-ngay_cap_nhat: 2026-12-08
+ngay_cap_nhat: 2026-12-14
 co_quan_ban_hanh: "Ủy ban nhân dân Thành phố Hồ Chí Minh"
 trich_yeu_nguyen_van: "Ban hành Quy chế quản lý kiến trúc đô thị Thành phố Hồ Chí Minh"
 ma_linh_vuc: "03"
@@ -1275,7 +1275,7 @@ Mật độ xây dựng tối đa 100 90 70 60 50 40 (%)
 
 Trường hợp cần tính diện tích đất nằm giữa cận trên và cận dưới trong Bảng 151 thì dùng phương pháp nội suy theo công thức:
 
-Bảngo 15-2.Bảngo nộ• i suy*J với diệ• n tích đất nằm goiữa cậ• n trên và cậ• n dưới tạ• i
+Bảng 15-2. Bảng nội suy với diện tích đất nằm giữa cận trên và cận dưới tại
 
 Bảng 15-1
 

@@ -30,6 +30,7 @@ tags:
   - nam/y2026
   - nguon/cong-bao-docx
 aliases:
+  - "72/2012/NĐ-CP"
   - "47/VBHN-BXD"
   - "47-VBHN-BXD-Su-dung-chung-cong-trinh-HTKT"
 ---

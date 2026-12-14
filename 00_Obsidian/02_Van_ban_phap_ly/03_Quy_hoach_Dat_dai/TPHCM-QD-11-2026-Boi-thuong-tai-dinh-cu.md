@@ -17,7 +17,7 @@ do_tin_cay: "Văn bản gốc – PDF có lớp chữ (bản lưu máy)"
 so_dieu: 29
 ten_file_pdf: "TPHCM-QD-11-2026-Boi-thuong-tai-dinh-cu.pdf"
 duong_dan_goc: "03. Quy hoạch – Đất đai\\TPHCM-QD-11-2026-Boi-thuong-tai-dinh-cu.pdf"
-ngay_cap_nhat: 2026-12-08
+ngay_cap_nhat: 2026-12-14
 co_quan_ban_hanh: "Ủy ban nhân dân Thành phố Hồ Chí Minh"
 trich_yeu_nguyen_van: "Ban hành Quy định về bồi thường, hỗ trợ, tái định cư khi Nhà nước thu hồi đất trên địa bàn Thành phố Hồ Chí Minh"
 ma_linh_vuc: "03"
@@ -440,7 +440,9 @@ c) Nhà, công trình tồn tại trong hành lang nhưng chưa đáp ứng đi�
 
 ## Chương III – HỖ TRỢ KHI NHÀ NƯỚC THU HỒI ĐẤT
 
-#### Điều 14. Thưởng đối với người có đất thu hồi bàn giao mặt bằng trước thời hạn quy định (thực hiện khoản 7 Điều 111 Luật đất đai) Bàn giao mặt bằng trước thời hạn theo quy định tại điểm b khoản 4 Điều 87 Luật Đất đai năm 2024 thì được thưởng như sau:
+#### Điều 14. Thưởng đối với người có đất thu hồi bàn giao mặt bằng trước thời hạn quy định (thực hiện khoản 7 Điều 111 Luật đất đai)
+
+Bàn giao mặt bằng trước thời hạn theo quy định tại điểm b khoản 4 Điều 87 Luật Đất đai năm 2024 thì được thưởng như sau:
 
 Thưởng đối với người có đất thu hồi bàn giao mặt bằng trước thời hạn quy định (thực hiện khoản 7 Điều 111 Luật đất đai) Bàn giao mặt bằng trước thời hạn theo quy định tại điểm b khoản 4 Điều 87 Luật Đất đai năm 2024 thì được thưởng như sau:
 

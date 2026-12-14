@@ -18,7 +18,7 @@ do_tin_cay: "Văn bản gốc – PDF Công báo (lớp chữ gốc)"
 so_dieu: 15
 ten_file_pdf: "ND-155-2025-ND-CP-Dinh-muc-tru-so-co-so-su-nghiep.pdf"
 duong_dan_goc: "04. Đầu tư công – Ngân sách\\Công trình sử dụng kinh phí chi thường xuyên\\ND-155-2025-ND-CP-Dinh-muc-tru-so-co-so-su-nghiep.pdf"
-ngay_cap_nhat: 2026-12-08
+ngay_cap_nhat: 2026-12-14
 co_quan_ban_hanh: "Chính phủ"
 trich_yeu_nguyen_van: "Quy định tiêu chuẩn, định mức sử dụng trụ sở làm việc, cơ sở hoạt động sự nghiệp"
 ma_linh_vuc: "04"
@@ -236,7 +236,7 @@ CỦA ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP
 
 a) Diện tích làm việc phục vụ công tác các chức danh quy định tại [[#Điều 9. Diện tích làm việc phục vụ công tác các chức danh|Điều 9]] Nghị định này; ^d8-k1-a
 
-b) Diện tích sử dụng chung quy định tại [[#Điều 10. Diện tích sử dụng chung Diện tích sử dụng chung thực hiện theo quy định tại Điều 6 Nghị định này|Điều 10]], diện tích chuyên dùng quy định tại [[#Điều 11. Diện tích chuyên dùng|Điều 11]] Nghị định này; ^d8-k1-b
+b) Diện tích sử dụng chung quy định tại [[#Điều 10. Diện tích sử dụng chung|Điều 10]], diện tích chuyên dùng quy định tại [[#Điều 11. Diện tích chuyên dùng|Điều 11]] Nghị định này; ^d8-k1-b
 
 %% trang 8 %%
 c) Diện tích công trình sự nghiệp quy định tại [[#Điều 12. Diện tích công trình sự nghiệp|Điều 12]] Nghị định này. ^d8-k1-c
@@ -249,7 +249,9 @@ c) Diện tích công trình sự nghiệp quy định tại [[#Điều 12. Di�
 
 2. Đối với các chức danh làm việc trong một số lĩnh vực như giảng viên, giáo viên, bác sỹ, điều dưỡng, kỹ thuật viên, hộ lý, nhà khoa học và một số chức danh khác của đơn vị thì diện tích làm việc của các chức danh này được bố trí phù hợp với tính chất công việc trong diện tích công trình sự nghiệp quy định tại [[#Điều 12. Diện tích công trình sự nghiệp|Điều 12]] Nghị định này hoặc diện tích làm việc phục vụ công tác các chức danh quy định tại [[#^d9-k1|khoản 1 Điều này]]. ^d9-k2
 
-#### Điều 10. Diện tích sử dụng chung Diện tích sử dụng chung thực hiện theo quy định tại Điều 6 Nghị định này
+#### Điều 10. Diện tích sử dụng chung
+
+Diện tích sử dụng chung thực hiện theo quy định tại Điều 6 Nghị định này
 
 #### Điều 11. Diện tích chuyên dùng
 

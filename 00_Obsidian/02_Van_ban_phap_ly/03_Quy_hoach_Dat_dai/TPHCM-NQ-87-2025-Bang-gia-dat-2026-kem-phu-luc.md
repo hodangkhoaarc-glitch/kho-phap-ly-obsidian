@@ -17,7 +17,7 @@ do_tin_cay: "Văn bản gốc – PDF có lớp chữ (bản lưu máy)"
 so_dieu: 11
 ten_file_pdf: "TPHCM-NQ-87-2025-Bang-gia-dat-2026-kem-phu-luc.pdf"
 duong_dan_goc: "03. Quy hoạch – Đất đai\\TPHCM-NQ-87-2025-Bang-gia-dat-2026-kem-phu-luc.pdf"
-ngay_cap_nhat: 2026-12-08
+ngay_cap_nhat: 2026-12-14
 co_quan_ban_hanh: "Hội đồng nhân dân Thành phố Hồ Chí Minh"
 ma_linh_vuc: "03"
 tags:
@@ -1106,7 +1106,7 @@ aliases:
 - [[#4. ĐÌNH GIAO KHẨU|4. ĐÌNH GIAO KHẨU]]
 - [[#5. NGUYỄN THỊ HÀ HUY GIÁP RẠCH GIAO|5. NGUYỄN THỊ HÀ HUY GIÁP RẠCH GIAO]]
 - [[#6. THẠNH LỘC 15 QUỐC LỘ 1|6. THẠNH LỘC 15 QUỐC LỘ 1]]
-- [[#7. THẠNH LỘC 16 NHÁNH RẼ NGÃ TƯ GA|7. THẠNH LỘC 16 NHÁNH RẼ NGÃ TƯ GA]]
+- [[#7. THẠNH LỘC 16 NHÁNH RẼ NGÃ TƯ GA|7. THẠNH LỘC 16 NHÁNH RẼ NGÃ TƯ GA]]
 - [[#8. VƯỜN LÀI|8. VƯỜN LÀI]]
 - [[#10. NGUYỄN THỊ NHUẦN|10. NGUYỄN THỊ NHUẦN]]
 - [[#11. CẦU KINH|11. CẦU KINH]]
@@ -6061,7 +6061,9 @@ Ban hành kèm theo Nghị quyết này Quy định Bảng giá đất lần đ�
 
 2. Thường trực Hội đồng nhân dân, các Ban của Hội đồng nhân dân, các Tổ đại biểu và đại biểu Hội đồng nhân dân Thành phố giám sát việc thực hiện Nghị quyết này. ^d2-k2
 
-#### Điều 3. Điều khoản thi hành Nghị quyết này có hiệu lực thi hành kể từ ngày 01 tháng 01 năm 2026
+#### Điều 3. Điều khoản thi hành
+
+Nghị quyết này có hiệu lực thi hành kể từ ngày 01 tháng 01 năm 2026
 
 Nghị quyết này đã được Hội đồng nhân dân Thành phố Hồ Chí Minh khóa X, Kỳ họp thứ bảy thông qua ngày 26 tháng 12 năm 2025./. ^d3-p1
 
@@ -15635,7 +15637,7 @@ NGHÈ)
 %% trang 96 %%
 KHU VỰC KHU VỰC II
 
-Tên phường mới Phường Tân Thuận Phường Phú Thuận Phường Tân Mỹ Phường Tân Hưng Phường Chánh Hưng Phường Phú Định Phường Bình Đông Phường Đông Hưng Thuận Phường Trung Mỹ Tây Phường Tân Thới Hiệp Phường Thới An Phường An Phú Đông Phường Tân Sơn Hoà Phường Tân Sơn Nhất Phường Tân Hòa Phường Bảy Hiền Phường Tân Bình Phường Tân Sơn Phường Tây Thạnh Phường Tân Sơn Nhì Phường Phú Thọ Hòa Phường Tân Phú Phường Phú Thạnh Phường An Lạc Phường Bình Tân Phường Tân Tạo Phường Bình Trị Đông Phường Bình Hưng Hòa Phường Hạnh Thông Phường An Nhơn Phường Gò Vấp Phường An Hội Đông Phường Thông Tây Hội Phường An Hội Tây Phường An Khánh Phường Bình Trưng Phường Cát Lái Phường Phước Long Phường Tăng Nhơn Phú Phường Long Bình Phường Long Phước Phường Long Trường Phường Hiệp Bình Phường Linh Xuân Phường Thủ Đức Phường Tam Bình
+Tên phường mới Phường Tân Thuận Phường Phú Thuận Phường Tân Mỹ Phường Tân Hưng Phường Chánh Hưng Phường Phú Định Phường Bình Đông Phường Đông Hưng Thuận Phường Trung Mỹ Tây Phường Tân Thới Hiệp Phường Thới An Phường An Phú Đông Phường Tân Sơn Hoà Phường Tân Sơn Nhất Phường Tân Hòa Phường Bảy Hiền Phường Tân Bình Phường Tân Sơn Phường Tây Thạnh Phường Tân Sơn Nhì Phường Phú Thọ Hòa Phường Tân Phú Phường Phú Thạnh Phường An Lạc Phường Bình Tân Phường Tân Tạo Phường Bình Trị Đông Phường Bình Hưng Hòa Phường Hạnh Thông Phường An Nhơn Phường Gò Vấp Phường An Hội Đông Phường Thông Tây Hội Phường An Hội Tây Phường An Khánh Phường Bình Trưng Phường Cát Lái Phường Phước Long Phường Tăng Nhơn Phú Phường Long Bình Phường Long Phước Phường Long Trường Phường Hiệp Bình Phường Linh Xuân Phường Thủ Đức Phường Tam Bình
 
 STT THEO KHU VỰC
 
@@ -15649,7 +15651,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG TÂN THUẬN (Ban hành kèm theo Nghị quyết s�
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -15745,7 +15747,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG TÂN THUẬN (Ban hành kèm theo Nghị quyết s�
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -15847,7 +15849,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG TÂN THUẬN (Ban hành kèm theo Nghị quyết s�
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -15911,7 +15913,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG PHÚ THUẬN (Ban hành kèm theo Nghị quyết s�
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -15973,7 +15975,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG PHÚ THUẬN (Ban hành kèm theo Nghị quyết s�
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -16053,7 +16055,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG PHÚ THUẬN (Ban hành kèm theo Nghị quyết s�
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -16133,7 +16135,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG PHÚ THUẬN (Ban hành kèm theo Nghị quyết s�
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -16213,7 +16215,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG PHÚ THUẬN (Ban hành kèm theo Nghị quyết s�
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -16295,7 +16297,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG TÂN MỸ (Ban hành kèm theo Nghị quyết số 
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -16359,7 +16361,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG TÂN MỸ (Ban hành kèm theo Nghị quyết số 
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -16469,7 +16471,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG TÂN MỸ (Ban hành kèm theo Nghị quyết số 
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -16557,7 +16559,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG TÂN MỸ (Ban hành kèm theo Nghị quyết số 
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -16687,7 +16689,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG TÂN MỸ (Ban hành kèm theo Nghị quyết số 
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -16797,7 +16799,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG TÂN MỸ (Ban hành kèm theo Nghị quyết số 
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -16865,7 +16867,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG TÂN MỸ (Ban hành kèm theo Nghị quyết số 
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -16903,7 +16905,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG TÂN HƯNG (Ban hành kèm theo Nghị quyết số
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -16975,7 +16977,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG TÂN HƯNG (Ban hành kèm theo Nghị quyết số
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -17055,7 +17057,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG TÂN HƯNG (Ban hành kèm theo Nghị quyết số
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -17129,7 +17131,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG TÂN HƯNG (Ban hành kèm theo Nghị quyết số
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -17217,7 +17219,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG TÂN HƯNG (Ban hành kèm theo Nghị quyết số
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -17313,7 +17315,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG TÂN HƯNG (Ban hành kèm theo Nghị quyết số
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -17395,7 +17397,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG TÂN HƯNG (Ban hành kèm theo Nghị quyết số
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -17465,7 +17467,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG TÂN HƯNG (Ban hành kèm theo Nghị quyết số
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -17517,7 +17519,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG CHÁNH HƯNG (Ban hành kèm theo Nghị quyết s�
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -17605,7 +17607,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG CHÁNH HƯNG (Ban hành kèm theo Nghị quyết s�
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -17715,7 +17717,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG CHÁNH HƯNG (Ban hành kèm theo Nghị quyết s�
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -17813,7 +17815,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG CHÁNH HƯNG (Ban hành kèm theo Nghị quyết s�
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -17913,7 +17915,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG CHÁNH HƯNG (Ban hành kèm theo Nghị quyết s�
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -18025,7 +18027,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG CHÁNH HƯNG (Ban hành kèm theo Nghị quyết s�
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -18087,7 +18089,7 @@ TRỌN ĐƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG PHÚ ĐỊNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -18173,7 +18175,7 @@ TRỌN ĐƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG PHÚ ĐỊNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -18275,7 +18277,7 @@ TRỌN ĐƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG PHÚ ĐỊNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -18369,7 +18371,7 @@ NGUYÊN HÃN
 
 BẢNG GIÁ ĐẤT PHƯỜNG PHÚ ĐỊNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -18419,7 +18421,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG BÌNH ĐÔNG (Ban hành kèm theo Nghị quyết s�
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -18505,7 +18507,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG BÌNH ĐÔNG (Ban hành kèm theo Nghị quyết s�
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -18615,7 +18617,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG BÌNH ĐÔNG (Ban hành kèm theo Nghị quyết s�
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -18703,7 +18705,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG BÌNH ĐÔNG (Ban hành kèm theo Nghị quyết s�
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -18777,7 +18779,7 @@ CẦU THAM LƯƠNG
 
 NGÃ TƯ AN SƯƠNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 ĐẤT Ở
 
@@ -18927,7 +18929,7 @@ GIỚI 12M
 
 GIÁP VỚI ĐƯỜNG A1 LỘ GIỚI 60M
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 ĐẤT Ở
 
@@ -19085,7 +19087,7 @@ TIẾP HẺM 2023
 
 ĐẤT Ở (5)
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 ĐẤT THƯƠNG MẠI DỊCH VỤ
 
@@ -19145,7 +19147,7 @@ GIÁP VỚI ĐƯỜNG F1 LỘ GIỚI 16M GIÁP VỚI ĐƯỜNG F LỘ GIỚI 16M
 
 ĐẤT Ở (5)
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 ĐẤT THƯƠNG MẠI DỊCH VỤ
 
@@ -19219,7 +19221,7 @@ GIÁP VỚI ĐƯỜNG SỐ 11 LỘ GIỚI 10M GIÁP VỚI ĐƯỜNG SỐ 11 LỘ
 
 ĐẤT Ở (5)
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 ĐẤT THƯƠNG MẠI DỊCH VỤ
 
@@ -19279,7 +19281,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG TRUNG MỸ TÂY (Ban hành kèm theo Nghị quyết
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -19377,7 +19379,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG TRUNG MỸ TÂY (Ban hành kèm theo Nghị quyết
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -19455,7 +19457,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG TRUNG MỸ TÂY (Ban hành kèm theo Nghị quyết
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -19531,7 +19533,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG TÂN THỚI HIỆP (Ban hành kèm theo Nghị quy�
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -19659,7 +19661,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG TÂN THỚI HIỆP (Ban hành kèm theo Nghị quy�
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -19697,7 +19699,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG TÂN THỚI HIỆP (Ban hành kèm theo Nghị quy�
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -19771,7 +19773,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG TÂN THỚI HIỆP (Ban hành kèm theo Nghị quy�
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -19811,7 +19813,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG THỚI AN (Ban hành kèm theo Nghị quyết số 
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -19911,7 +19913,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG THỚI AN (Ban hành kèm theo Nghị quyết số 
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -19967,7 +19969,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG THỚI AN (Ban hành kèm theo Nghị quyết số 
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -20009,7 +20011,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG AN PHÚ ĐÔNG (Ban hành kèm theo Nghị quyết 
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -20059,7 +20061,7 @@ KHẨU
 
 SÔNG SÀI GÒN
 
-## 7. THẠNH LỘC 16 NHÁNH RẼ NGÃ TƯ GA
+## 7. THẠNH LỘC 16 NHÁNH RẼ NGÃ TƯ GA
 
 THỬA ĐẤT SỐ 162, TỜ 21
 
@@ -20159,7 +20161,7 @@ TRƯỜNG SƠN
 
 RANH PHƯỜNG ĐỨC NHUẬN
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 ĐẤT Ở
 
@@ -20297,7 +20299,7 @@ TRỌN ĐƯỜNG
 
 ## 28. SÔNG THAO TRỌN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 ĐẤT Ở
 
@@ -20387,7 +20389,7 @@ RANH PHƯỜNG PHÚ NHUẬN
 
 TRỌN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 ĐẤT Ở
 
@@ -20483,7 +20485,7 @@ STT TÊN ĐƯỜNG TỪ
 
 ĐẤT Ở (5)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 GIÁ ĐẤT
 
@@ -20651,7 +20653,7 @@ CỘNG HÒA
 
 ĐẤT Ở (5)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 GIÁ ĐẤT
 
@@ -20761,7 +20763,7 @@ HOÀN
 
 ĐẤT Ở (5)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 GIÁ ĐẤT
 
@@ -20865,7 +20867,7 @@ STT TÊN ĐƯỜNG TỪ
 
 (4) LÊ BÌNH
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 GIÁ ĐẤT
 
@@ -20909,7 +20911,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG TÂN HÒA (Ban hành kèm theo Nghị quyết số 
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -20959,7 +20961,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG TÂN HÒA (Ban hành kèm theo Nghị quyết số 
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -21015,7 +21017,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG TÂN HÒA (Ban hành kèm theo Nghị quyết số 
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -21099,7 +21101,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG BẢY HIỀN (Ban hành kèm theo Nghị quyết s�
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -21149,7 +21151,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG BẢY HIỀN (Ban hành kèm theo Nghị quyết s�
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -21255,7 +21257,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG BẢY HIỀN (Ban hành kèm theo Nghị quyết s�
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -21295,7 +21297,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG BẢY HIỀN (Ban hành kèm theo Nghị quyết s�
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -21429,7 +21431,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG BẢY HIỀN (Ban hành kèm theo Nghị quyết s�
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -21517,7 +21519,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG TÂN BÌNH (Ban hành kèm theo Nghị quyết số
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -21571,7 +21573,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG TÂN BÌNH (Ban hành kèm theo Nghị quyết số
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -21629,7 +21631,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG TÂN BÌNH (Ban hành kèm theo Nghị quyết số
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -21709,7 +21711,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG TÂN BÌNH (Ban hành kèm theo Nghị quyết số
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -21771,7 +21773,7 @@ CỘNG HÒA
 
 BẢNG GIÁ ĐẤT PHƯỜNG TÂN SƠN (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -21869,7 +21871,7 @@ CẦU THAM LƯƠNG 73
 
 BẢNG GIÁ ĐẤT PHƯỜNG TÂN SƠN (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -21913,7 +21915,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG TÂY THẠNH (Ban hành kèm theo Nghị quyết s�
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -22237,7 +22239,7 @@ TRỌN ĐƯỜNG LÊ TRỌNG CN1 TẤN
 
 BẢNG GIÁ ĐẤT PHƯỜNG TÂN SƠN NHÌ (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 STT TÊN ĐƯỜNG
 
@@ -22331,7 +22333,7 @@ TRỌN ĐƯỜNG 78
 
 BẢNG GIÁ ĐẤT PHƯỜNG TÂN SƠN NHÌ (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 ĐOẠN ĐƯỜNG
 
@@ -22453,7 +22455,7 @@ TRỌN ĐƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG TÂN SƠN NHÌ (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 ĐOẠN ĐƯỜNG
 
@@ -22611,7 +22613,7 @@ TRỌN ĐƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG TÂN SƠN NHÌ (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 STT TÊN ĐƯỜNG
 
@@ -22667,7 +22669,7 @@ TÂN KỲ TÂN QUÝ
 
 BẢNG GIÁ ĐẤT PHƯỜNG PHÚ THỌ HÒA (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 STT TÊN ĐƯỜNG
 
@@ -22785,7 +22787,7 @@ TRỌN ĐƯỜNG PHÚ THỌ HÒA NGUYỄN SƠN TRỌN ĐƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG PHÚ THỌ HÒA (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 ĐOẠN ĐƯỜNG
 
@@ -22903,7 +22905,7 @@ NGUYỄN SƠN 83
 
 BẢNG GIÁ ĐẤT PHƯỜNG PHÚ THỌ HÒA (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 STT TÊN ĐƯỜNG
 
@@ -23025,7 +23027,7 @@ NGUYỄN SƠN PHÚ THỌ HÒA
 
 BẢNG GIÁ ĐẤT PHƯỜNG PHÚ THỌ HÒA (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 STT TÊN ĐƯỜNG
 
@@ -23165,7 +23167,7 @@ TRỌN ĐƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG PHÚ THỌ HÒA (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 STT TÊN ĐƯỜNG
 
@@ -23293,7 +23295,7 @@ TRỌN ĐƯỜNG TRỌN ĐƯỜNG TRỌN ĐƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG PHÚ THỌ HÒA (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 ĐOẠN ĐƯỜNG
 
@@ -23339,7 +23341,7 @@ GIÁ ĐẤT ĐẤT THƯƠNG MẠI DỊCH VỤ (6)
 
 BẢNG GIÁ ĐẤT PHƯỜNG TÂN PHÚ (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 ĐOẠN ĐƯỜNG
 
@@ -23451,7 +23453,7 @@ CUỐI HẺM 568 LŨY BÁN BÍCH CUỐI HẺM 48 THOẠI NGỌC HẦU 88
 
 BẢNG GIÁ ĐẤT PHƯỜNG TÂN PHÚ (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 ĐOẠN ĐƯỜNG
 
@@ -23535,7 +23537,7 @@ TRỌN ĐƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG PHÚ THẠNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 STT TÊN ĐƯỜNG
 
@@ -23643,7 +23645,7 @@ TÔ HIỆU TÔ HIỆU 90
 
 BẢNG GIÁ ĐẤT PHƯỜNG PHÚ THẠNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 STT TÊN ĐƯỜNG
 
@@ -23755,7 +23757,7 @@ LÝ THÁNH TÔNG TÔ HIỆU
 
 BẢNG GIÁ ĐẤT PHƯỜNG PHÚ THẠNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 ĐOẠN ĐƯỜNG
 
@@ -23899,7 +23901,7 @@ TÔ HIỆU LƯƠNG TRÚC ĐÀM LƯƠNG TRÚC ĐÀM 92
 
 BẢNG GIÁ ĐẤT PHƯỜNG PHÚ THẠNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 ĐOẠN ĐƯỜNG
 
@@ -23969,7 +23971,7 @@ TÔ HIỆU NGUYỄN MỸ CA NGÃ TƯ 4 XÃ NGÃ TƯ 4 XÃ
 
 BẢNG GIÁ ĐẤT PHƯỜNG AN LẠC (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 ĐOẠN ĐƯỜNG
 
@@ -24123,7 +24125,7 @@ LẠC A)
 
 BẢNG GIÁ ĐẤT PHƯỜNG AN LẠC (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 ĐOẠN ĐƯỜNG
 
@@ -24261,7 +24263,7 @@ GIÁ ĐẤT ĐẤT THƯƠNG MẠI DỊCH VỤ (6)
 
 BẢNG GIÁ ĐẤT PHƯỜNG AN LẠC (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 ĐOẠN ĐƯỜNG
 
@@ -24407,7 +24409,7 @@ TRỌN ĐƯỜNG 96
 
 BẢNG GIÁ ĐẤT PHƯỜNG AN LẠC (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 STT TÊN ĐƯỜNG
 
@@ -24519,7 +24521,7 @@ A
 
 BẢNG GIÁ ĐẤT PHƯỜNG AN LẠC (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 ĐOẠN ĐƯỜNG
 
@@ -24661,7 +24663,7 @@ GIÁ ĐẤT ĐẤT THƯƠNG MẠI DỊCH VỤ (6)
 
 BẢNG GIÁ ĐẤT PHƯỜNG AN LẠC (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 ĐOẠN ĐƯỜNG
 
@@ -24805,7 +24807,7 @@ GIÁ ĐẤT ĐẤT THƯƠNG MẠI DỊCH VỤ (6)
 
 BẢNG GIÁ ĐẤT PHƯỜNG AN LẠC (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 ĐOẠN ĐƯỜNG
 
@@ -24935,7 +24937,7 @@ GIÁ ĐẤT ĐẤT THƯƠNG MẠI DỊCH VỤ (6)
 
 BẢNG GIÁ ĐẤT PHƯỜNG AN LẠC (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 ĐOẠN ĐƯỜNG
 
@@ -25027,7 +25029,7 @@ CUỐI ĐƯỜNG RANH KHU DÂN CƯ NAM HÙNG VƯƠNG CUỐI ĐƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG AN LẠC (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 STT TÊN ĐƯỜNG
 
@@ -25165,7 +25167,7 @@ TRỌN ĐƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG AN LẠC (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 STT TÊN ĐƯỜNG
 
@@ -25271,7 +25273,7 @@ CÁC ĐƯỜNG 1,
 
 BẢNG GIÁ ĐẤT PHƯỜNG AN LẠC (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 ĐOẠN ĐƯỜNG
 
@@ -25411,7 +25413,7 @@ GIÁ ĐẤT ĐẤT THƯƠNG MẠI DỊCH VỤ (6)
 
 BẢNG GIÁ ĐẤT PHƯỜNG AN LẠC (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 ĐOẠN ĐƯỜNG
 
@@ -25459,7 +25461,7 @@ GIÁ ĐẤT ĐẤT THƯƠNG MẠI DỊCH VỤ (6)
 
 BẢNG GIÁ ĐẤT PHƯỜNG BÌNH TÂN (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 STT TÊN ĐƯỜNG
 
@@ -25535,7 +25537,7 @@ NHÀ SỐ 293 ĐƯỜNG BÌNH THÀNH
 
 BẢNG GIÁ ĐẤT PHƯỜNG BÌNH TÂN (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 ĐOẠN ĐƯỜNG
 
@@ -25687,7 +25689,7 @@ GIÁ ĐẤT ĐẤT THƯƠNG MẠI DỊCH VỤ (6)
 
 BẢNG GIÁ ĐẤT PHƯỜNG BÌNH TÂN (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 ĐOẠN ĐƯỜNG
 
@@ -25753,7 +25755,7 @@ GIÁ ĐẤT ĐẤT THƯƠNG MẠI DỊCH VỤ (6)
 
 BẢNG GIÁ ĐẤT PHƯỜNG TÂN TẠO (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 ĐOẠN ĐƯỜNG
 
@@ -25905,7 +25907,7 @@ GIÁ ĐẤT ĐẤT THƯƠNG MẠI DỊCH VỤ (6)
 
 BẢNG GIÁ ĐẤT PHƯỜNG TÂN TẠO (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 ĐOẠN ĐƯỜNG
 
@@ -26087,7 +26089,7 @@ GIÁ ĐẤT ĐẤT THƯƠNG MẠI DỊCH VỤ (6)
 
 BẢNG GIÁ ĐẤT PHƯỜNG TÂN TẠO (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 ĐOẠN ĐƯỜNG
 
@@ -26265,7 +26267,7 @@ GIÁ ĐẤT ĐẤT THƯƠNG MẠI DỊCH VỤ (6)
 
 BẢNG GIÁ ĐẤT PHƯỜNG TÂN TẠO (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 ĐOẠN ĐƯỜNG
 
@@ -26443,7 +26445,7 @@ GIÁ ĐẤT ĐẤT THƯƠNG MẠI DỊCH VỤ (6)
 
 BẢNG GIÁ ĐẤT PHƯỜNG TÂN TẠO (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 ĐOẠN ĐƯỜNG
 
@@ -26561,7 +26563,7 @@ GIÁP HUYỆN BÌNH CHÁNH (CŨ) GIÁP HUYỆN HÓC MÔN (CŨ) CUỐI ĐƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG TÂN TẠO (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 ĐOẠN ĐƯỜNG
 
@@ -26667,7 +26669,7 @@ TRỌN ĐƯỜNG TRỌN ĐƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG TÂN TẠO (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 ĐOẠN ĐƯỜNG
 
@@ -26803,7 +26805,7 @@ GIÁ ĐẤT ĐẤT THƯƠNG MẠI DỊCH VỤ (6)
 
 BẢNG GIÁ ĐẤT PHƯỜNG BÌNH TRỊ ĐÔNG (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 ĐOẠN ĐƯỜNG
 
@@ -26919,7 +26921,7 @@ LÊ VĂN QUỚI CUỐI ĐƯỜNG 116
 
 BẢNG GIÁ ĐẤT PHƯỜNG BÌNH TRỊ ĐÔNG (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 STT TÊN ĐƯỜNG
 
@@ -27089,7 +27091,7 @@ HƯƠNG LỘ 2 ĐÌNH NGHI XUÂN CUỐI ĐƯỜNG ẤP CHIẾN LƯỢC 117
 
 BẢNG GIÁ ĐẤT PHƯỜNG BÌNH TRỊ ĐÔNG (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 ĐOẠN ĐƯỜNG
 
@@ -27177,7 +27179,7 @@ LÊ VĂN QUỚI MIẾU GÒ XOÀI
 
 BẢNG GIÁ ĐẤT PHƯỜNG BÌNH HƯNG HÒA (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 ĐOẠN ĐƯỜNG
 
@@ -27273,7 +27275,7 @@ CUỐI ĐƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG BÌNH HƯNG HÒA (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 ĐOẠN ĐƯỜNG
 
@@ -27463,7 +27465,7 @@ GIÁ ĐẤT ĐẤT THƯƠNG MẠI DỊCH VỤ (6)
 
 BẢNG GIÁ ĐẤT PHƯỜNG BÌNH HƯNG HÒA (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 ĐOẠN ĐƯỜNG
 
@@ -27655,7 +27657,7 @@ GIÁ ĐẤT ĐẤT THƯƠNG MẠI DỊCH VỤ (6)
 
 BẢNG GIÁ ĐẤT PHƯỜNG BÌNH HƯNG HÒA (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 ĐOẠN ĐƯỜNG
 
@@ -27821,7 +27823,7 @@ GIÁ ĐẤT ĐẤT THƯƠNG MẠI DỊCH VỤ (6)
 
 BẢNG GIÁ ĐẤT PHƯỜNG BÌNH HƯNG HÒA (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 ĐOẠN ĐƯỜNG
 
@@ -27979,7 +27981,7 @@ GIÁ ĐẤT ĐẤT THƯƠNG MẠI DỊCH VỤ (6)
 
 BẢNG GIÁ ĐẤT PHƯỜNG BÌNH HƯNG HÒA (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 ĐOẠN ĐƯỜNG
 
@@ -28135,7 +28137,7 @@ GIÁ ĐẤT ĐẤT THƯƠNG MẠI DỊCH VỤ (6)
 
 BẢNG GIÁ ĐẤT PHƯỜNG BÌNH HƯNG HÒA (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 ĐOẠN ĐƯỜNG
 
@@ -28255,7 +28257,7 @@ HƯNG HÒA)
 
 BẢNG GIÁ ĐẤT PHƯỜNG BÌNH HƯNG HÒA (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m²
+Đơn vị tính: 1.000 đồng/m²
 
 ĐOẠN ĐƯỜNG
 
@@ -28321,7 +28323,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG HẠNH THÔNG (Ban hành kèm theo Nghị quyết s
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -28469,7 +28471,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG HẠNH THÔNG (Ban hành kèm theo Nghị quyết s
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -28563,7 +28565,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG HẠNH THÔNG (Ban hành kèm theo Nghị quyết s
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -28633,7 +28635,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG AN NHƠN (Ban hành kèm theo Nghị quyết số 8
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -28751,7 +28753,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG AN NHƠN (Ban hành kèm theo Nghị quyết số 8
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -28807,7 +28809,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG GÒ VẤP (Ban hành kèm theo Nghị quyết số 
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -28903,7 +28905,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG GÒ VẤP (Ban hành kèm theo Nghị quyết số 
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -28941,7 +28943,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG AN HỘI ĐÔNG (Ban hành kèm theo Nghị quyết
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -29023,7 +29025,7 @@ TRỌN ĐƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG THÔNG TÂY HỘI (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -29107,7 +29109,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG AN HỘI TÂY (Ban hành kèm theo Nghị quyết s
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -29189,7 +29191,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG AN HỘI TÂY (Ban hành kèm theo Nghị quyết s
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -29245,7 +29247,7 @@ LÊN
 
 BẢNG GIÁ ĐẤT PHƯỜNG AN KHÁNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -29307,7 +29309,7 @@ CUỐI ĐƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG AN KHÁNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -29407,7 +29409,7 @@ KHÁNH
 
 BẢNG GIÁ ĐẤT PHƯỜNG AN KHÁNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -29495,7 +29497,7 @@ KHU DÂN CƯ DỰ ÁN CÔNG TY PHÚ NHUẬN
 
 BẢNG GIÁ ĐẤT PHƯỜNG AN KHÁNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -29619,7 +29621,7 @@ KHÁNH
 
 BẢNG GIÁ ĐẤT PHƯỜNG AN KHÁNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -29733,7 +29735,7 @@ THẢO ĐIỀN, PHƯỜNG THẢO ĐIỀN
 
 BẢNG GIÁ ĐẤT PHƯỜNG AN KHÁNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -29841,7 +29843,7 @@ TRỌN ĐƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG AN KHÁNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -29927,7 +29929,7 @@ TRỌN ĐƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG AN KHÁNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -30025,7 +30027,7 @@ CUỐI ĐƯỜNG 145
 
 BẢNG GIÁ ĐẤT PHƯỜNG AN KHÁNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -30143,7 +30145,7 @@ QUỐC HƯƠNG CUỐI ĐƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG AN KHÁNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -30241,7 +30243,7 @@ THẢO ĐIỀN
 
 BẢNG GIÁ ĐẤT PHƯỜNG AN KHÁNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -30369,7 +30371,7 @@ CUỐI ĐƯỜNG CUỐI ĐƯỜNG CUỐI ĐƯỜNG CUỐI ĐƯỜNG 148
 
 BẢNG GIÁ ĐẤT PHƯỜNG AN KHÁNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -30489,7 +30491,7 @@ CẦU RẠCH CHIẾC
 
 BẢNG GIÁ ĐẤT PHƯỜNG AN KHÁNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -30557,7 +30559,7 @@ TRỌN ĐƯỜNG XA LỘ HÀ NỘI CUỐI ĐƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG AN KHÁNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -30677,7 +30679,7 @@ CUỐI ĐƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG AN KHÁNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -30789,7 +30791,7 @@ GÒN RIVIERA)
 
 BẢNG GIÁ ĐẤT PHƯỜNG AN KHÁNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -30913,7 +30915,7 @@ PHÚ PHƯỜNG AN KHÁNH
 
 BẢNG GIÁ ĐẤT PHƯỜNG AN KHÁNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -30959,7 +30961,7 @@ STT TÊN ĐƯỜNG TỪ
 
 BẢNG GIÁ ĐẤT PHƯỜNG AN KHÁNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -31033,7 +31035,7 @@ XA LỘ HÀ NỘI CUỐI ĐƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG AN KHÁNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -31151,7 +31153,7 @@ PHƯỜNG AN
 
 BẢNG GIÁ ĐẤT PHƯỜNG AN KHÁNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -31291,7 +31293,7 @@ MAI CHÍ THỌ
 
 BẢNG GIÁ ĐẤT PHƯỜNG AN KHÁNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -31389,7 +31391,7 @@ LƯU ĐÌNH LỄ NÚT GIAO ĐƯỜNG BÙI THIỆN NGỘ VÀ ĐƯỜNG TỐ HỮU
 
 BẢNG GIÁ ĐẤT PHƯỜNG AN KHÁNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -31467,7 +31469,7 @@ TRỌN ĐƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG AN KHÁNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -31553,7 +31555,7 @@ MAI CHÍ THỌ MAI CHÍ THỌ
 
 BẢNG GIÁ ĐẤT PHƯỜNG AN KHÁNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -31707,7 +31709,7 @@ STT TÊN ĐƯỜNG TỪ
 
 ĐẤT Ở (5)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 GIÁ ĐẤT
 
@@ -31793,7 +31795,7 @@ PHÚ
 
 BẢNG GIÁ ĐẤT PHƯỜNG BÌNH TRƯNG (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -31889,7 +31891,7 @@ CUỐI ĐƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG BÌNH TRƯNG (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -32025,7 +32027,7 @@ PHÚ
 
 BẢNG GIÁ ĐẤT PHƯỜNG BÌNH TRƯNG (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -32139,7 +32141,7 @@ TRỌN ĐƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG BÌNH TRƯNG (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -32185,7 +32187,7 @@ STT TÊN ĐƯỜNG TỪ
 
 BẢNG GIÁ ĐẤT PHƯỜNG BÌNH TRƯNG (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -32327,7 +32329,7 @@ KHÁNH
 
 BẢNG GIÁ ĐẤT PHƯỜNG BÌNH TRƯNG (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -32435,7 +32437,7 @@ PHÚ
 
 BẢNG GIÁ ĐẤT PHƯỜNG BÌNH TRƯNG (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -32525,7 +32527,7 @@ NGUYỄN QUÝ CUỐI ĐƯỜNG CẢNH
 
 BẢNG GIÁ ĐẤT PHƯỜNG BÌNH TRƯNG (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -32645,7 +32647,7 @@ KHÁNH
 
 BẢNG GIÁ ĐẤT PHƯỜNG BÌNH TRƯNG (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -32743,7 +32745,7 @@ THÁI THUẬN
 
 BẢNG GIÁ ĐẤT PHƯỜNG BÌNH TRƯNG (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -32871,7 +32873,7 @@ PHÚ
 
 BẢNG GIÁ ĐẤT PHƯỜNG BÌNH TRƯNG (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -32991,7 +32993,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG BÌNH TRƯNG (Ban hành kèm theo Nghị quyết s�
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -33095,7 +33097,7 @@ PHÚ
 
 BẢNG GIÁ ĐẤT PHƯỜNG BÌNH TRƯNG (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -33277,7 +33279,7 @@ STT TÊN ĐƯỜNG TỪ
 
 ĐẤT Ở (5)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 GIÁ ĐẤT
 
@@ -33435,7 +33437,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG BÌNH TRƯNG (Ban hành kèm theo Nghị quyết s�
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -33615,7 +33617,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG BÌNH TRƯNG (Ban hành kèm theo Nghị quyết s�
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -33799,7 +33801,7 @@ TRƯNG ĐÔNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG BÌNH TRƯNG (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -33935,7 +33937,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG BÌNH TRƯNG (Ban hành kèm theo Nghị quyết s�
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -34111,7 +34113,7 @@ TRƯNG ĐÔNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG BÌNH TRƯNG (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -34229,7 +34231,7 @@ TRƯNG ĐÔNG TRƯNG ĐÔNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG BÌNH TRƯNG (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -34373,7 +34375,7 @@ LÊ HỮU KIỀU BÁT NÀN
 
 BẢNG GIÁ ĐẤT PHƯỜNG BÌNH TRƯNG (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -34521,7 +34523,7 @@ TRƯNG TÂY TRƯNG TÂY TRƯNG TÂY
 
 BẢNG GIÁ ĐẤT PHƯỜNG BÌNH TRƯNG (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -34681,7 +34683,7 @@ STT TÊN ĐƯỜNG TỪ
 
 ĐẤT Ở (5)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 GIÁ ĐẤT
 
@@ -34815,7 +34817,7 @@ TRƯNG TÂY
 
 BẢNG GIÁ ĐẤT PHƯỜNG BÌNH TRƯNG (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -34935,7 +34937,7 @@ TRƯNG TÂY TRƯNG TÂY
 
 BẢNG GIÁ ĐẤT PHƯỜNG BÌNH TRƯNG (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -35035,7 +35037,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG BÌNH TRƯNG (Ban hành kèm theo Nghị quyết s�
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -35157,7 +35159,7 @@ CUỐI ĐƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG BÌNH TRƯNG (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -35243,7 +35245,7 @@ TRƯNG TÂY TRƯNG TÂY TRƯNG TÂY
 
 BẢNG GIÁ ĐẤT PHƯỜNG BÌNH TRƯNG (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -35351,7 +35353,7 @@ CUỐI ĐƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG BÌNH TRƯNG (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -35459,7 +35461,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG BÌNH TRƯNG (Ban hành kèm theo Nghị quyết s�
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -35555,7 +35557,7 @@ TRỌN ĐƯỜNG CẦU BÀ CUA
 
 BẢNG GIÁ ĐẤT PHƯỜNG BÌNH TRƯNG (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -35677,7 +35679,7 @@ CUỐI ĐƯỜNG ĐƯỜNG SỐ 7 (DỰ ÁN 17,3HA), PHƯỜNG AN PHÚ PHƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG BÌNH TRƯNG (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -35763,7 +35765,7 @@ CỦA
 
 BẢNG GIÁ ĐẤT PHƯỜNG BÌNH TRƯNG (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -35847,7 +35849,7 @@ CUỐI ĐƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG BÌNH TRƯNG (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -35937,7 +35939,7 @@ PHÚ
 
 BẢNG GIÁ ĐẤT PHƯỜNG BÌNH TRƯNG (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -36027,7 +36029,7 @@ TRỌN ĐƯỜNG 197
 
 BẢNG GIÁ ĐẤT PHƯỜNG BÌNH TRƯNG (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -36117,7 +36119,7 @@ LONG THÀNH
 
 BẢNG GIÁ ĐẤT PHƯỜNG BÌNH TRƯNG (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -36177,7 +36179,7 @@ MAI CHÍ THỌ
 
 BẢNG GIÁ ĐẤT PHƯỜNG CÁT LÁI (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -36313,7 +36315,7 @@ TÂY
 
 BẢNG GIÁ ĐẤT PHƯỜNG CÁT LÁI (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -36433,7 +36435,7 @@ NGUYỄN THỊ ĐỊNH
 
 BẢNG GIÁ ĐẤT PHƯỜNG CÁT LÁI (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -36567,7 +36569,7 @@ LỢI
 
 BẢNG GIÁ ĐẤT PHƯỜNG CÁT LÁI (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -36685,7 +36687,7 @@ CUỐI ĐƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG CÁT LÁI (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -36805,7 +36807,7 @@ LÊ ĐÌNH QUẢN CẢNG CÁT LÁI ĐƯỜNG 5, PHƯỜNG CÁT LÁI
 
 BẢNG GIÁ ĐẤT PHƯỜNG CÁT LÁI (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -36925,7 +36927,7 @@ CUỐI ĐƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG CÁT LÁI (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -37049,7 +37051,7 @@ NGUYỄN THANH SƠN NGUYỄN VĂN KỈNH, PHƯỜNG THẠNH MỸ
 
 BẢNG GIÁ ĐẤT PHƯỜNG CÁT LÁI (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -37181,7 +37183,7 @@ RẠCH BÀ CUA
 
 BẢNG GIÁ ĐẤT PHƯỜNG CÁT LÁI (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -37299,7 +37301,7 @@ LỢI
 
 BẢNG GIÁ ĐẤT PHƯỜNG CÁT LÁI (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -37379,7 +37381,7 @@ SỬ HY NHAN, PHƯỜNG THẠNH MỸ 209
 
 BẢNG GIÁ ĐẤT PHƯỜNG CÁT LÁI (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -37487,7 +37489,7 @@ CUỐI ĐƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG CÁT LÁI (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -37633,7 +37635,7 @@ LỢI
 
 BẢNG GIÁ ĐẤT PHƯỜNG CÁT LÁI (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -37793,7 +37795,7 @@ LỢI
 
 BẢNG GIÁ ĐẤT PHƯỜNG CÁT LÁI (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -37903,7 +37905,7 @@ NGUYỄN AN, PHƯỜNG THẠNH MỸ LỢI (DỰ ÁN 174HA)
 
 BẢNG GIÁ ĐẤT PHƯỜNG CÁT LÁI (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -38071,7 +38073,7 @@ PHÚ NHUẬN) PHÚ NHUẬN)
 
 BẢNG GIÁ ĐẤT PHƯỜNG CÁT LÁI (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -38179,7 +38181,7 @@ NGUYỄN MỘNG TUÂN, PHƯỜNG THẠNH MỸ LỢI (DỰ ÁN 174HA)
 
 BẢNG GIÁ ĐẤT PHƯỜNG CÁT LÁI (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -38257,7 +38259,7 @@ CUỐI ĐƯỜNG NGUYỄN KHOA ĐĂNG, PHƯỜNG THẠNH MỸ LỢI (DỰ ÁN 14
 
 BẢNG GIÁ ĐẤT PHƯỜNG CÁT LÁI (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -38375,7 +38377,7 @@ THIÊM)
 
 BẢNG GIÁ ĐẤT PHƯỜNG CÁT LÁI (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -38525,7 +38527,7 @@ SỬ HY NHAN, PHƯỜNG THẠNH MỸ LỢI (DỰ ÁN 143HA - KHU 1)
 
 BẢNG GIÁ ĐẤT PHƯỜNG CÁT LÁI (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -38711,7 +38713,7 @@ THIÊM)
 
 BẢNG GIÁ ĐẤT PHƯỜNG CÁT LÁI (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -38889,7 +38891,7 @@ THIÊM)
 
 BẢNG GIÁ ĐẤT PHƯỜNG CÁT LÁI (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -39055,7 +39057,7 @@ THIÊM)
 
 BẢNG GIÁ ĐẤT PHƯỜNG CÁT LÁI (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -39187,7 +39189,7 @@ TRỌN ĐƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG CÁT LÁI (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -39285,7 +39287,7 @@ NGUYỄN THANH SƠN, PHƯỜNG THẠNH MỸ LỢI (DỰ ÁN 174HA)
 
 BẢNG GIÁ ĐẤT PHƯỜNG PHƯỚC LONG (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -39417,7 +39419,7 @@ PHƯỚC BÌNH
 
 BẢNG GIÁ ĐẤT PHƯỜNG PHƯỚC LONG (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -39555,7 +39557,7 @@ B
 
 BẢNG GIÁ ĐẤT PHƯỜNG PHƯỚC LONG (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -39651,7 +39653,7 @@ TRỌN ĐƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG PHƯỚC LONG (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -39725,7 +39727,7 @@ B
 
 BẢNG GIÁ ĐẤT PHƯỜNG TĂNG NHƠN PHÚ (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -39831,7 +39833,7 @@ QUANG TRUNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG TĂNG NHƠN PHÚ (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -39931,7 +39933,7 @@ LÊ VĂN VIỆT LÃ XUÂN OAI
 
 BẢNG GIÁ ĐẤT PHƯỜNG TĂNG NHƠN PHÚ (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -40065,7 +40067,7 @@ PHÚ (CŨ)
 
 BẢNG GIÁ ĐẤT PHƯỜNG TĂNG NHƠN PHÚ (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -40181,7 +40183,7 @@ PHÚ (CŨ)
 
 BẢNG GIÁ ĐẤT PHƯỜNG TĂNG NHƠN PHÚ (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -40323,7 +40325,7 @@ TRỌN ĐƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG TĂNG NHƠN PHÚ (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -40485,7 +40487,7 @@ TRỌN ĐƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG TĂNG NHƠN PHÚ (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -40621,7 +40623,7 @@ NGHĨA TRANG LIỆT SĨ ĐƯỜNG SỐ 154, PHƯỜNG TÂN PHÚ (CŨ)
 
 BẢNG GIÁ ĐẤT PHƯỜNG TĂNG NHƠN PHÚ (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -40763,7 +40765,7 @@ PHÚ A (CŨ)
 
 BẢNG GIÁ ĐẤT PHƯỜNG TĂNG NHƠN PHÚ (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -40801,9 +40803,9 @@ LÃ XUÂN OAI CUỐI ĐƯỜNG
 
 LÃ XUÂN OAI CUỐI ĐƯỜNG
 
-NGÃ 3 LÊ VĂN VIỆT (LÃ XUÂN OAI) HẼM SỐ 32
+NGÃ 3 LÊ VĂN VIỆT (LÃ XUÂN OAI) HẼM SỐ 32
 
-HẼM SỐ 32 NGÃ 3 ĐƯỜNG LÀNG TĂNG PHÚ
+HẼM SỐ 32 NGÃ 3 ĐƯỜNG LÀNG TĂNG PHÚ
 
 (5) 46.200 46.200 46.200 51.000 46.200
 
@@ -40841,7 +40843,7 @@ LÊ VĂN VIỆT
 
 BẢNG GIÁ ĐẤT PHƯỜNG TĂNG NHƠN PHÚ (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -40945,7 +40947,7 @@ XA LỘ HÀ NỘI
 
 BẢNG GIÁ ĐẤT PHƯỜNG TĂNG NHƠN PHÚ (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -41045,7 +41047,7 @@ PHÚ (CŨ)
 
 BẢNG GIÁ ĐẤT PHƯỜNG LONG BÌNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -41187,7 +41189,7 @@ CUỐI ĐƯỜNG NGUYỂN XIỂN CUỐI TUYẾN
 
 BẢNG GIÁ ĐẤT PHƯỜNG LONG BÌNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -41331,7 +41333,7 @@ CUỐI ĐƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG LONG BÌNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -41459,7 +41461,7 @@ CUỐI TUYẾN
 
 BẢNG GIÁ ĐẤT PHƯỜNG LONG BÌNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -41581,7 +41583,7 @@ MỸ GIAI
 
 BẢNG GIÁ ĐẤT PHƯỜNG LONG BÌNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -41697,7 +41699,7 @@ TRỌN ĐƯỜNG TRỌN ĐƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG LONG BÌNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -41789,7 +41791,7 @@ HOÀNG HỮU NAM
 
 BẢNG GIÁ ĐẤT PHƯỜNG LONG BÌNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -41929,7 +41931,7 @@ NGUYỄN VĂN ĐƯỜNG 20 TĂNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG LONG BÌNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -42051,7 +42053,7 @@ NGUYỄN XIỂN CUỐI TUYẾN
 
 BẢNG GIÁ ĐẤT PHƯỜNG LONG BÌNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -42163,7 +42165,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG LONG PHƯỚC (Ban hành kèm theo Nghị quyết s
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -42279,7 +42281,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG LONG PHƯỚC (Ban hành kèm theo Nghị quyết s
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -42379,7 +42381,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG LONG PHƯỚC (Ban hành kèm theo Nghị quyết s
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -42517,7 +42519,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG LONG PHƯỚC (Ban hành kèm theo Nghị quyết s
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -42589,7 +42591,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG LONG PHƯỚC (Ban hành kèm theo Nghị quyết s
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -42675,7 +42677,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG LONG PHƯỚC (Ban hành kèm theo Nghị quyết s
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -42817,7 +42819,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG LONG PHƯỚC (Ban hành kèm theo Nghị quyết s
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -42949,7 +42951,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG LONG PHƯỚC (Ban hành kèm theo Nghị quyết s
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -43071,7 +43073,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG LONG PHƯỚC (Ban hành kèm theo Nghị quyết s
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -43125,7 +43127,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG LONG TRƯỜNG (Ban hành kèm theo Nghị quyết 
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -43223,7 +43225,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG LONG TRƯỜNG (Ban hành kèm theo Nghị quyết 
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -43325,7 +43327,7 @@ BẢNG GIÁ ĐẤT PHƯỜNG LONG TRƯỜNG (Ban hành kèm theo Nghị quyết 
 
 ĐOẠN ĐƯỜNG
 
-Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
+Đơn vị tính: 1.000 đồng/m2 GIÁ ĐẤT
 
 STT TÊN ĐƯỜNG TỪ
 
@@ -43365,7 +43367,7 @@ RẠCH
 
 BẢNG GIÁ ĐẤT PHƯỜNG HIỆP BÌNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -43479,7 +43481,7 @@ TÔ NGỌC VÂN
 
 BẢNG GIÁ ĐẤT PHƯỜNG HIỆP BÌNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -43579,7 +43581,7 @@ CUỐI ĐƯỜNG CUỐI ĐƯỜNG CUỐI ĐƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG HIỆP BÌNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -43649,7 +43651,7 @@ STT TÊN ĐƯỜNG TỪ
 
 BẢNG GIÁ ĐẤT PHƯỜNG HIỆP BÌNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -43789,7 +43791,7 @@ GIÁP RANH ĐƯỜNG SỐ 10
 
 BẢNG GIÁ ĐẤT PHƯỜNG HIỆP BÌNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -43855,7 +43857,7 @@ QUỐC LỘ 13 CUỐI TUYẾN
 
 BẢNG GIÁ ĐẤT PHƯỜNG HIỆP BÌNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -43995,7 +43997,7 @@ BÌNH PHƯỚC
 
 BẢNG GIÁ ĐẤT PHƯỜNG HIỆP BÌNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -44149,7 +44151,7 @@ CŨ
 
 BẢNG GIÁ ĐẤT PHƯỜNG HIỆP BÌNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -44329,7 +44331,7 @@ CUỐI TUYẾN
 
 BẢNG GIÁ ĐẤT PHƯỜNG HIỆP BÌNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -44501,7 +44503,7 @@ TRỌN ĐƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG HIỆP BÌNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -44643,7 +44645,7 @@ PHƯỜNG HIỆP
 
 BẢNG GIÁ ĐẤT PHƯỜNG HIỆP BÌNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -44681,7 +44683,7 @@ BÌNH PHƯỚC CŨ
 
 BẢNG GIÁ ĐẤT PHƯỜNG LINH XUÂN (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -44773,7 +44775,7 @@ PHẠM VĂN ĐỒNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG LINH XUÂN (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -44869,7 +44871,7 @@ HOÀNG CẦM HOÀNG CẦM HOÀNG CẦM
 
 BẢNG GIÁ ĐẤT PHƯỜNG LINH XUÂN (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -44993,7 +44995,7 @@ DƯƠNG VĂN CAM
 
 BẢNG GIÁ ĐẤT PHƯỜNG LINH XUÂN (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -45121,7 +45123,7 @@ LINH TÂY
 
 BẢNG GIÁ ĐẤT PHƯỜNG LINH XUÂN (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -45183,7 +45185,7 @@ RANH PHƯỜNG DĨ AN ĐƯỜNG DỌC SUỐI NHUM CUỐI ĐƯỜNG ĐƯỜNG D�
 
 BẢNG GIÁ ĐẤT PHƯỜNG LINH XUÂN (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -45325,7 +45327,7 @@ TRUNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG LINH XUÂN (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -45481,7 +45483,7 @@ TRỌN ĐƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG LINH XUÂN (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -45569,7 +45571,7 @@ CUỐI ĐƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG THỦ ĐỨC (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -45639,7 +45641,7 @@ HỒ VĂN TƯ HỒ VĂN TƯ
 
 BẢNG GIÁ ĐẤT PHƯỜNG THỦ ĐỨC (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -45721,7 +45723,7 @@ NGUYỄN VĂN BÁ CẦU RẠCH 19 (PHƯỜNG BÌNH VÕ VĂN NGÂN CHIẾC THỌ,
 
 BẢNG GIÁ ĐẤT PHƯỜNG THỦ ĐỨC (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -45811,7 +45813,7 @@ TRỌN ĐƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG THỦ ĐỨC (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -45901,7 +45903,7 @@ DÂN CHỦ
 
 BẢNG GIÁ ĐẤT PHƯỜNG THỦ ĐỨC (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -45955,7 +45957,7 @@ NGUYỄN VĂN BÁ NGUYỄN VĂN BÁ NGUYỄN VĂN BÁ
 
 BẢNG GIÁ ĐẤT PHƯỜNG THỦ ĐỨC (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -46075,7 +46077,7 @@ PHƯỜNG LINH
 
 BẢNG GIÁ ĐẤT PHƯỜNG THỦ ĐỨC (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -46133,7 +46135,7 @@ TRỌN ĐƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG TAM BÌNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -46259,7 +46261,7 @@ QUỐC LỘ 1 286
 
 BẢNG GIÁ ĐẤT PHƯỜNG TAM BÌNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -46391,7 +46393,7 @@ TAM BÌNH NGÔ CHÍ QUỐC NGÔ CHÍ QUỐC
 
 BẢNG GIÁ ĐẤT PHƯỜNG TAM BÌNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -46515,7 +46517,7 @@ GIÁP RANH TỈNH BÌNH DƯƠNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG TAM BÌNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -46641,7 +46643,7 @@ TAM BÌNH CŨ)
 
 BẢNG GIÁ ĐẤT PHƯỜNG TAM BÌNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -46733,7 +46735,7 @@ TRỌN ĐƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG TAM BÌNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 
@@ -46833,7 +46835,7 @@ CUỐI ĐƯỜNG
 
 BẢNG GIÁ ĐẤT PHƯỜNG TAM BÌNH (Ban hành kèm theo Nghị quyết số 87/2025/NQ-HĐND ngày 26 tháng 12 năm 2025 của Hội đồng nhân dân Thành phố Hồ Chí Minh)
 
-Đơn vị tính: 1.000 đồng/m2
+Đơn vị tính: 1.000 đồng/m2
 
 ĐOẠN ĐƯỜNG
 

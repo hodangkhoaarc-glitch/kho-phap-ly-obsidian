@@ -306,9 +306,9 @@ Nghị quyết này được Hội đồng nhân dân Thành phố Hồ Chí Min
 | 20 | 68 | Hệ thống cống tiêu thoát nước đường 789 | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã An Nhơn Tây | 4671/QĐ-UBND ngày 7/6/2024 | 4.511 | 2024-2025 | 3.966 | 100 |  |
 | 20 | 69 | Rạch Xẻo Trí | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã An Nhơn Tây | 5006/QĐ-UBND ngày 20/6/2024 | 3.150 | 2024-2025 | 2.868 | 30 |  |
 | 20 | 70 | Rạch Sóc Tràm | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã An Nhơn Tây | 5005/QĐ-UBND ngày 20/6/2024 | 4.400 | 2024-2025 | 3.741 | 283 |  |
-| 20 | 71 | Nạo vét gia cố bờ rạch Nàng Âm | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã Phú Hòa Đông | 5387/QĐ-UBND ngày 04/7/2024 | 3.190 | 2024-2025 | 2.613 | 35 |  |
-| 20 | 72 | Rạch Ngọn Đất Huấn | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã Phú Hòa Đông | 5388/QĐ-UBND ngày 04/7/2024 | 2.000 | 2024-2025 | 1.364 | 150 |  |
-| 20 | 73 | Rạch Mười Sủng | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã Phú Hòa Đông | 5386/QĐ-UBND ngày 04/7/2024 | 1.700 | 2024-2025 | 987 | 150 |  |
+| 20 | 71 | Nạo vét gia cố bờ rạch Nàng Âm | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã Phú Hòa Đông | 5387/QĐ-UBND ngày 04/7/2024 | 3.190 | 2024-2025 | 2.613 | 35 |  |
+| 20 | 72 | Rạch Ngọn Đất Huấn | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã Phú Hòa Đông | 5388/QĐ-UBND ngày 04/7/2024 | 2.000 | 2024-2025 | 1.364 | 150 |  |
+| 20 | 73 | Rạch Mười Sủng | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã Phú Hòa Đông | 5386/QĐ-UBND ngày 04/7/2024 | 1.700 | 2024-2025 | 987 | 150 |  |
 | 20 | 74 | Kênh Tiêu Rọc Mía (đường 622 - Kênh 17) Ấp Cây Trôm, ấp Trại Đèn | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã Tân An Hội | 2316/QĐ-UBND ngày 05/03/2024 | 4.000 | 2024-2025 | 3.500 | 21 |  |
 | 20 | 75 | Xây hệ thống thoát nước tổ 9 ấp Phú Hiệp (điểm đầu: Đường Võ Thị Bàng và điểm cuối: Suối thai thai) | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã An Nhơn Tây | 1946/QĐ-UBND ngày 29/02/2024 | 3.236 | 2024-2025 | 2.048 | 24 |  |
 | 22 | 2 | Trung tâm giám sát Camera huyện Củ Chi | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã Tân An Hội | 9197/QĐ-UBND ngày 21/10/2024 | 39.900 | 2024-2025 | 25.700 | 5.000 |  |
@@ -318,14 +318,14 @@ Nghị quyết này được Hội đồng nhân dân Thành phố Hồ Chí Min
 | 37 | 176 | Đầu tư nâng cấp, sửa chữa một số hạng mục cho trường THPT Củ Chi | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã Tân An Hội | 1967/QĐ-UBND ngày 29/02/2024 | 28.000 | 2024-2025 | 19.811 | 97 |  |
 | 37 | 177 | Cải tạo, nâng cấp cơ sở vật chất, thiết bị Trường THPT An Nhơn Tây (đạt chuẩn QG Mức độ 2) | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã An Nhơn Tây | 9354/QĐ-UBND ngày 23/10/2024 | 10.000 | 2024-2025 | 7.601 | 100 |  |
 | 37 | 178 | Cải tạo Sửa chữa trường mầm non Tân Thông Hội 2 | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã Củ Chi | 9433/QĐ-UBND ngày 23/10/2024 | 8.000 | 2024-2025 | 7.003 | 100 |  |
-| 37 | 179 | Cải tạo Sửa chửa trường THCS Tân Thạnh Đông | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã Phú Hòa Đông | 4691/QĐ-UBND ngày 10/6/2024 | 12.000 | 2024-2025 | 10.428 | 100 |  |
+| 37 | 179 | Cải tạo Sửa chửa trường THCS Tân Thạnh Đông | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã Phú Hòa Đông | 4691/QĐ-UBND ngày 10/6/2024 | 12.000 | 2024-2025 | 10.428 | 100 |  |
 | 38 | 180 | Đầu tư mới các thiết bị đào tạo nghề Công nghệ ô tô của Trường trung cấp nghề Củ Chi | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã Tân An Hội | 9453/QĐ-UBND ngày 23/10/2024 | 13.500 | 2024-2025 | 9.888 | 100 |  |
 | 38 | 181 | Xây dựng mới khu C và sửa chữa các khu còn lại của trường Mầm non Thị trấn Củ Chi 2 | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã Tân An Hội | 6938/QĐ-UBND ngày 5/8/2024 | 23000 | 2024-2025 | 21.590 | 100 |  |
 | 38 | 182 | Xây dựng mở rộng khối phòng học và sửa chữa cải tạo hội trường Trung tâm chính trị huyện | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã Tân An Hội | 9434/QĐ-UBND ngày 23/10/2024 | 14.900 | 2024-2025 | 11.109 | 2.500 |  |
 | 38 | 183 | Sửa chữa nâng cấp Mầm non Tân Thông Hội 1 (Quốc Lộ 22, Ấp Hậu) | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã Củ Chi | 2031/QĐ-UBND ngày 29/02/2024 | 10.500 | 2024-2025 | 8.653 | 39 |  |
 | 38 | 184 | Sửa chữa nâng cấp Trường MN Tân An Hội 1- điểm chính, Bàu Tre 2. | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã Tân An Hội | 1991/QĐ-UBND ngày 29/02/2024 | 4.500 | 2024-2025 | 2.951 | 17 |  |
 | 38 | 185 | Trường Mầm non Bình Mỹ | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã Bình Mỹ | 7455/QĐ-UBND ngày 27/8/2024 | 12.950 | 2024-2025 | 9.806 | 43 |  |
-| 38 | 186 | Trường Tiểu học Bình Mỹ, ấp 6B xã Bình Mỹ | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã Bình Mỹ | 7456/QĐ-UBND ngày 27/8/2024 | 17.812 | 2024-2025 | 16.842 | 63 |  |
+| 38 | 186 | Trường Tiểu học Bình Mỹ, ấp 6B xã Bình Mỹ | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã Bình Mỹ | 7456/QĐ-UBND ngày 27/8/2024 | 17.812 | 2024-2025 | 16.842 | 63 |  |
 | 38 | 187 | Sửa chữa và nâng cấp Trường Trung học cơ sở Phạm Văn Cội (ấp 3, xã Phạm Văn Cội) | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã Nhuận Đức | 1980/QĐ-UBND ngày 29/02/2024 | 8.000 | 2024-2025 | 7.486 | 155 |  |
 | 38 | 188 | Sửa chữa và nâng cấp Trường mầm non Phạm Văn Cội 1 (ấp 3, xã Phạm Văn Cội) | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã Nhuận Đức | 1978/QĐ-UBND ngày 29/02/2024 | 4.000 | 2024-2025 | 3.657 | 42 |  |
 | 38 | 189 | Sửa chữa nâng cấpTiểu học Trung Lập Thượng (499, đường Trung Lập, ấp Đồng Lớn, xã Trung Lập Thượng) | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã Thái Mỹ | 9432/QĐ-UBND ngày 23/10/2024 | 7.236 | 2024-2025 | 6.620 | 100 |  |
@@ -694,9 +694,9 @@ Nghị quyết này được Hội đồng nhân dân Thành phố Hồ Chí Min
 | 20 | 68 | Hệ thống cống tiêu thoát nước đường 789 | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã An Nhơn Tây | 4671/QĐ-UBND ngày 7/6/2024 | 4.511 | 2024-2025 | 3.966 | 100 |  |
 | 20 | 69 | Rạch Xẻo Trí | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã An Nhơn Tây | 5006/QĐ-UBND ngày 20/6/2024 | 3.150 | 2024-2025 | 2.868 | 30 |  |
 | 20 | 70 | Rạch Sóc Tràm | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã An Nhơn Tây | 5005/QĐ-UBND ngày 20/6/2024 | 4.400 | 2024-2025 | 3.741 | 283 |  |
-| 20 | 71 | Nạo vét gia cố bờ rạch Nàng Âm | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã Phú Hòa Đông | 5387/QĐ-UBND ngày 04/7/2024 | 3.190 | 2024-2025 | 2.613 | 35 |  |
-| 20 | 72 | Rạch Ngọn Đất Huấn | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã Phú Hòa Đông | 5388/QĐ-UBND ngày 04/7/2024 | 2.000 | 2024-2025 | 1.364 | 150 |  |
-| 20 | 73 | Rạch Mười Sủng | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã Phú Hòa Đông | 5386/QĐ-UBND ngày 04/7/2024 | 1.700 | 2024-2025 | 987 | 150 |  |
+| 20 | 71 | Nạo vét gia cố bờ rạch Nàng Âm | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã Phú Hòa Đông | 5387/QĐ-UBND ngày 04/7/2024 | 3.190 | 2024-2025 | 2.613 | 35 |  |
+| 20 | 72 | Rạch Ngọn Đất Huấn | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã Phú Hòa Đông | 5388/QĐ-UBND ngày 04/7/2024 | 2.000 | 2024-2025 | 1.364 | 150 |  |
+| 20 | 73 | Rạch Mười Sủng | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã Phú Hòa Đông | 5386/QĐ-UBND ngày 04/7/2024 | 1.700 | 2024-2025 | 987 | 150 |  |
 | 20 | 74 | Kênh Tiêu Rọc Mía (đường 622 - Kênh 17) Ấp Cây Trôm, ấp Trại Đèn | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã Tân An Hội | 2316/QĐ-UBND ngày 05/03/2024 | 4.000 | 2024-2025 | 3.500 | 21 |  |
 | 20 | 75 | Xây hệ thống thoát nước tổ 9 ấp Phú Hiệp (điểm đầu: Đường Võ Thị Bàng và điểm cuối: Suối thai thai) | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã An Nhơn Tây | 1946/QĐ-UBND ngày 29/02/2024 | 3.236 | 2024-2025 | 2.048 | 24 |  |
 | 20 | 76 | Xây dựng hệ thống thoát nước đường Trần Đại Nghĩa (đoạn từ cầu Cái Trung đến Khu công nghiệp Lê Minh Xuân | Ban Quản lý dự án đầu tư xây dựng xã Tân Nhựt | TPHCM | 451/QĐ-SXD- ĐTCTN ngày 03/06/2025 | 359.755 | 2016-2025 | 185.992 | 15.000 |  |
@@ -972,14 +972,14 @@ Nghị quyết này được Hội đồng nhân dân Thành phố Hồ Chí Min
 | 37 | 176 | Đầu tư nâng cấp, sửa chữa một số hạng mục cho trường THPT Củ Chi | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã Tân An Hội | 1967/QĐ-UBND ngày 29/02/2024 | 28.000 | 2024-2025 | 19.811 | 97 |  |
 | 37 | 177 | Cải tạo, nâng cấp cơ sở vật chất, thiết bị Trường THPT An Nhơn Tây (đạt chuẩn QG Mức độ 2) | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã An Nhơn Tây | 9354/QĐ-UBND ngày 23/10/2024 | 10.000 | 2024-2025 | 7.601 | 100 |  |
 | 37 | 178 | Cải tạo Sửa chữa trường mầm non Tân Thông Hội 2 | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã Củ Chi | 9433/QĐ-UBND ngày 23/10/2024 | 8.000 | 2024-2025 | 7.003 | 100 |  |
-| 37 | 179 | Cải tạo Sửa chửa trường THCS Tân Thạnh Đông | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã Phú Hòa Đông | 4691/QĐ-UBND ngày 10/6/2024 | 12.000 | 2024-2025 | 10.428 | 100 |  |
+| 37 | 179 | Cải tạo Sửa chửa trường THCS Tân Thạnh Đông | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã Phú Hòa Đông | 4691/QĐ-UBND ngày 10/6/2024 | 12.000 | 2024-2025 | 10.428 | 100 |  |
 | 38 | 180 | Đầu tư mới các thiết bị đào tạo nghề Công nghệ ô tô của Trường trung cấp nghề Củ Chi | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã Tân An Hội | 9453/QĐ-UBND ngày 23/10/2024 | 13.500 | 2024-2025 | 9.888 | 100 |  |
 | 38 | 181 | Xây dựng mới khu C và sửa chữa các khu còn lại của trường Mầm non Thị trấn Củ Chi 2 | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã Tân An Hội | 6938/QĐ-UBND ngày 5/8/2024 | 23000 | 2024-2025 | 21.590 | 100 |  |
 | 38 | 182 | Xây dựng mở rộng khối phòng học và sửa chữa cải tạo hội trường Trung tâm chính trị huyện | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã Tân An Hội | 9434/QĐ-UBND ngày 23/10/2024 | 14.900 | 2024-2025 | 11.109 | 2.500 |  |
 | 38 | 183 | Sửa chữa nâng cấp Mầm non Tân Thông Hội 1 (Quốc Lộ 22, Ấp Hậu) | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã Củ Chi | 2031/QĐ-UBND ngày 29/02/2024 | 10.500 | 2024-2025 | 8.653 | 39 |  |
 | 38 | 184 | Sửa chữa nâng cấp Trường MN Tân An Hội 1- điểm chính, Bàu Tre 2. | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã Tân An Hội | 1991/QĐ-UBND ngày 29/02/2024 | 4.500 | 2024-2025 | 2.951 | 17 |  |
 | 38 | 185 | Trường Mầm non Bình Mỹ | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã Bình Mỹ | 7455/QĐ-UBND ngày 27/8/2024 | 12.950 | 2024-2025 | 9.806 | 43 |  |
-| 38 | 186 | Trường Tiểu học Bình Mỹ, ấp 6B xã Bình Mỹ | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã Bình Mỹ | 7456/QĐ-UBND ngày 27/8/2024 | 17.812 | 2024-2025 | 16.842 | 63 |  |
+| 38 | 186 | Trường Tiểu học Bình Mỹ, ấp 6B xã Bình Mỹ | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã Bình Mỹ | 7456/QĐ-UBND ngày 27/8/2024 | 17.812 | 2024-2025 | 16.842 | 63 |  |
 | 38 | 187 | Sửa chữa và nâng cấp Trường Trung học cơ sở Phạm Văn Cội (ấp 3, xã Phạm Văn Cội) | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã Nhuận Đức | 1980/QĐ-UBND ngày 29/02/2024 | 8.000 | 2024-2025 | 7.486 | 155 |  |
 | 38 | 188 | Sửa chữa và nâng cấp Trường mầm non Phạm Văn Cội 1 (ấp 3, xã Phạm Văn Cội) | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã Nhuận Đức | 1978/QĐ-UBND ngày 29/02/2024 | 4.000 | 2024-2025 | 3.657 | 42 |  |
 | 38 | 189 | Sửa chữa nâng cấpTiểu học Trung Lập Thượng (499, đường Trung Lập, ấp Đồng Lớn, xã Trung Lập Thượng) | Ban Quản lý dự án đầu tư xây dựng xã Tân An Hội | Xã Thái Mỹ | 9432/QĐ-UBND ngày 23/10/2024 | 7.236 | 2024-2025 | 6.620 | 100 |  |

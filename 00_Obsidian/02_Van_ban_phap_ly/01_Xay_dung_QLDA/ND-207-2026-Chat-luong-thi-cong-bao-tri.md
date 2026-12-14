@@ -583,7 +583,7 @@ d) Tham gia ứng cứu, khắc phục tai nạn lao động, sự cố gây m�
 
 8. Thực hiện trách nhiệm quy định tại khoản 4 Điều 51 Luật Xây dựng số 135/2025/QH15 gửi đến cơ quan chuyên môn về xây dựng như sau: ^d16-k8
 
-a) Ban quản lý khu công nghiệp, khu chế xuất, khu công nghệ cao, khu kinh tế đối với các công trình được đầu tư xây dựng trên địa bàn được giao quản lý; ^d16-k8-a
+a) Ban quản lý khu công nghiệp, khu chế xuất, khu công nghệ cao, khu kinh tế đối với các công trình được đầu tư xây dựng trên địa bàn được giao quản lý; ^d16-k8-a
 
 b) Cơ quan chuyên môn về xây dựng thuộc Ủy ban nhân dân cấp xã nơi xây dựng công trình trừ trường hợp quy định tại điểm a khoản này. ^d16-k8-b
 
@@ -1589,13 +1589,13 @@ c) Căn cứ hướng dẫn xác định chi phí bảo trì công trình xây d
 
 3. Các bộ quản lý công trình xây dựng chuyên ngành có trách nhiệm chỉ đạo và kiểm tra cơ quan chuyên môn trực thuộc trong việc tổ chức kiểm tra công tác nghiệm thu đối với các công trình xây dựng chuyên ngành thuộc thẩm quyền quản lý của bộ, bao gồm: ^d51-k3
 
-a) Bộ Xây dựng đối với các công trình thuộc dự án đầu tư xây dựng: công trình dân dụng, công trình hạ tầng kỹ thuật, công trình công nghiệp nhẹ, công trình sản xuất vật liệu xây dựng, sản phẩm xây dựng, công trình giao thông; ^d51-k3-a
+a) Bộ Xây dựng đối với các công trình thuộc dự án đầu tư xây dựng: công trình dân dụng, công trình hạ tầng kỹ thuật, công trình công nghiệp nhẹ, công trình sản xuất vật liệu xây dựng, sản phẩm xây dựng, công trình giao thông; ^d51-k3-a
 
-b) Bộ Nông nghiệp và Môi trường đối với các công trình thuộc dự án đầu tư xây dựng công trình phục vụ nông nghiệp và môi trường; ^d51-k3-b
+b) Bộ Nông nghiệp và Môi trường đối với các công trình thuộc dự án đầu tư xây dựng công trình phục vụ nông nghiệp và môi trường; ^d51-k3-b
 
-c) Bộ Công Thương đối với các công trình thuộc dự án đầu tư xây dựng công trình công nghiệp, trừ các công trình do Bộ Xây dựng quản lý theo quy định tại điểm a khoản này; ^d51-k3-c
+c) Bộ Công Thương đối với các công trình thuộc dự án đầu tư xây dựng công trình công nghiệp, trừ các công trình do Bộ Xây dựng quản lý theo quy định tại điểm a khoản này; ^d51-k3-c
 
-d) Bộ Quốc phòng, Bộ Công an đối với các công trình thuộc dự án đầu tư xây dựng công trình quốc phòng, an ninh. ^d51-k3-d
+d) Bộ Quốc phòng, Bộ Công an đối với các công trình thuộc dự án đầu tư xây dựng công trình quốc phòng, an ninh. ^d51-k3-d
 
 4. Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương có trách nhiệm: ^d51-k4
 
@@ -1706,7 +1706,7 @@ i) Các tòa nhà, kết cấu khác sử dụng đa năng hoặc hỗn hợp kh
 
 Ví dụ: Tòa nhà bố trí công năng theo tầng cao để sử dụng làm khách sạn, văn phòng và trung tâm thương mại thì thuộc loại công trình hỗn hợp;
 
-k) Các tòa nhà hoặc kết cấu khác được xây dựng phục vụ dân sinh.
+k) Các tòa nhà hoặc kết cấu khác được xây dựng phục vụ dân sinh.
 
 3\. Cổng, tường rào, nhà bảo vệ và kết cấu nhỏ lẻ khác phục vụ cho mục đích dân dụng.
 

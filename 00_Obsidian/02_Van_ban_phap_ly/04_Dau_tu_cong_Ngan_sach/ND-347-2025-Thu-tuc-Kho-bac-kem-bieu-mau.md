@@ -1002,7 +1002,7 @@ Chứng từ này được sử dụng cho cả chi thường xuyên và chi đ�
 
 Không ghi vào khu vực nàyKhông ghi vào khu vực này
 
-Mã QR code (nếu có)Mã QR code (nếu có) Mẫu số 09Ký hiệu: C2-10/NSSố chứng từ:..Năm ngân sách:… Mẫu số 09Ký hiệu: C2-10/NSSố chứng từ:..Năm ngân sách:… Mã số hồ sơ:……(*)……..
+Mã QR code (nếu có)Mã QR code (nếu có) Mẫu số 09Ký hiệu: C2-10/NSSố chứng từ:..Năm ngân sách:… Mẫu số 09Ký hiệu: C2-10/NSSố chứng từ:..Năm ngân sách:… Mã số hồ sơ:……(*)……..
 
 GIẤY ĐỀ NGHỊ ĐIỀU CHỈNH SỐ LIỆU NGÂN SÁCH
 
@@ -1579,7 +1579,7 @@ Tổng số tiền đề nghị tạm cấp ghi bằng chữ: ………………
 
 ___________________________________________________________________________
 
-Nợ tài khoản Có tài khoản Mã địa bàn hành chính: Nợ tài khoản Có tài khoản Mã địa bàn hành chính: PHẦN KHO BẠC NHÀ NƯỚC GHI:
+Nợ tài khoản Có tài khoản Mã địa bàn hành chính: Nợ tài khoản Có tài khoản Mã địa bàn hành chính: PHẦN KHO BẠC NHÀ NƯỚC GHI:
 
 Thực hiện tạm cấp dự toán cho đơn vị: …………………………….
 
@@ -1596,7 +1596,7 @@ Ghi chú: Trường hợp là chứng từ điện tử thì thực hiện theo 
 
 (*) Thực hiện theo quy định tại Điều 28 Nghị định số 118/2025/NĐ-CP, Điều 13 Thông tư số 03/2025/TT-VPCP và các văn bản sửa đổi, bổ sung hoặc thay thế (nếu có).
 
-Mẫu số 23Ký hiệu: C2-19/NS Số chứng từ:.. Năm ngân sách:…Mẫu số 23Ký hiệu: C2-19/NS Số chứng từ:.. Năm ngân sách:…
+Mẫu số 23Ký hiệu: C2-19/NS Số chứng từ:.. Năm ngân sách:…Mẫu số 23Ký hiệu: C2-19/NS Số chứng từ:.. Năm ngân sách:…
 
 Tên cơ quan chủ quản:…Chủ dự án: …………Tên cơ quan chủ quản:…Chủ dự án: …………Mã số hồ sơ:…………(*)………..
 
@@ -1653,7 +1653,7 @@ Kế toán trưởng Thủ trưởng đơn vị
 
 (ký, ghi họ tên) (ký, ghi họ tên, đóng dấu)
 
-Phần kho bạc nhà nưỚc ghi
+Phần kho bạc nhà nưỚc ghi
 
 Chấp thuận ghi thu, ghi chi theo đề nghị của đơn vị giao dịch như sau:
 
@@ -1674,7 +1674,7 @@ Hạch toán vay/ thu ngân sách nhà nước:
 
 Mã nội dung kinh tế:................Mã chương: .......Mã địa bàn hành chính:........Mã ngành kinh tế:...........................
 
-Tài khoản thu ngân sách nhà nước:................................................................................... Ngày ....... tháng......... n
+Tài khoản thu ngân sách nhà nước:................................................................................... Ngày ....... tháng......... n
 
 Kế toán Kiểm soát Lãnh đạo Kho bạc Nhà nước nơi giao dịch
 

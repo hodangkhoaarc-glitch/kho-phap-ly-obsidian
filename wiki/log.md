@@ -1,7 +1,7 @@
 ---
 title: "LLM Wiki – Nhật ký Ingest & Provenance"
 loai_ghi_chu: wiki-log
-ngay_cap_nhat: 2026-12-10
+ngay_cap_nhat: 2026-12-14
 tags:
   - phap-ly
   - wiki
@@ -9,6 +9,33 @@ tags:
 ---
 
 # Nhật ký Ingest (`wiki-ingest`)
+
+## 2026-12-14 (chiều) – Bổ sung 5 nghị định phân cấp/VLXD, chuẩn hóa NFC, alias VBHN, sửa OCR
+
+- **Văn bản mới (DOC Công báo, có ID khoản/điểm):**
+  - [[ND-140-2025-Phan-dinh-tham-quyen-CQDP-2-cap-linh-vuc-Xay-dung|NĐ 140/2025/NĐ-CP]] – phân định thẩm quyền CQĐP 2 cấp lĩnh vực xây dựng; *áp dụng một phần* (Điều 4–8, 20, khoản 3 Điều 29 đã bãi bỏ); hết hiệu lực 01/03/2027.
+  - [[ND-144-2025-Phan-quyen-phan-cap-linh-vuc-Xay-dung-kem-phu-luc|NĐ 144/2025/NĐ-CP]] – phân quyền, phân cấp lĩnh vực Bộ Xây dựng, kèm Phụ lục I–VIII (ghép 2 số Công báo); *áp dụng một phần*; hết hiệu lực 01/03/2027.
+  - [[ND-209-2026-Quan-ly-vat-lieu-xay-dung|NĐ 209/2026/NĐ-CP]] – quản lý vật liệu xây dựng, hiệu lực 01/07/2026 (thay NĐ 09/2021).
+  - [[ND-125-2025-Phan-dinh-tham-quyen-CQDP-2-cap-linh-vuc-Tai-chinh|NĐ 125/2025/NĐ-CP]] – phân định thẩm quyền CQĐP 2 cấp lĩnh vực Bộ Tài chính; *áp dụng một phần*; hết hiệu lực 01/03/2027.
+  - [[ND-127-2025-Phan-cap-quan-ly-su-dung-tai-san-cong|NĐ 127/2025/NĐ-CP]] – phân cấp quản lý tài sản công; hiệu lực đến hết 28/02/2027; Điều 9 đã bãi bỏ.
+- **Alias số hiệu gốc** cho 47 thẻ VBHN (ví dụ 91/2026/VBHN-NĐ-BXD có alias `217/2026/NĐ-CP`, 89/2026/VBHN-TT-BXD có alias `36/2026/TT-BXD`).
+- **Chuẩn hóa Unicode NFC** cho 52 thẻ (trước đó lưu dạng tổ hợp NFD, tìm kiếm dễ bỏ sót).
+- **Sửa OCR:** NĐ 122/2021 (569 chỗ “Điêu/đôi với/đâu tư…”), QĐ 50/2026/QĐ-UBND thủy lợi (37 chỗ).
+- PDF gốc lưu tại `Thư viện pháp lý` theo nhánh 01/04/05.
+
+## 2026-12-14 – Bổ sung 4 văn bản, đối chiếu NQ 16 với Công báo, sửa OCR & tiêu đề Điều
+
+- **Văn bản mới (bản gốc tải từ Cổng TTĐT Chính phủ / Công báo, PDF gốc đã chép vào `Thư viện pháp lý`):**
+  - [[TT-36-2025-TT-BCA-Huong-dan-Luat-PCCC-va-ND-105-kem-6-phu-luc|TT 36/2025/TT-BCA]] – hướng dẫn Luật PCCC & CNCH và NĐ 105/2025 (DOC Công báo, 15 Điều + 6 phụ lục); Điều 9 ghi chú đã bị [[TT-62-2026-TT-BCA-sua-dieu-9-TT-36|TT 62/2026]] sửa, TT 62 trỏ ngược về.
+  - [[TT-172-2026-TT-BTC-Dang-ky-cap-su-dung-ma-so-DVQHNS|TT 172/2026/TT-BTC]] – mã số ĐVQHNS (bản quét → OCR; 26 Điều đã soát; phụ lục 19 biểu mẫu chỉ đưa phần hướng dẫn kê khai, chưa soát từng chữ). Ký 30/11/2026, hiệu lực 01/02/2027, thay [[TT-185-2015-TT-BTC-Ma-NS-kem-bieu-mau-Ban-tra-cuu|TT 185/2015]].
+  - [[TT-16-2026-TT-BTC-Bai-bo-TT-89-2021-va-TT-17-2024|TT 16/2026/TT-BTC]] – bãi bỏ TT 89/2021 và TT 17/2024 (bản quét, soát tay từng chữ); hiệu lực 05/3/2026.
+- **[[TT-46-2026-TT-BXD-QCVN-01-2026-Quy-hoach-DTNT|TT 46/2026/TT-BXD – QCVN 01:2026/BXD]]:** dựng lại toàn văn Quy chuẩn từ PDF lớp chữ gốc (64 trang, 36 bảng Markdown, mục lục theo chương, block ID theo mục `^c2-1-2-4`); giữ nguyên tên thẻ và frontmatter cũ.
+- **[[TPHCM-NQ-16-2026-Phan-bo-von-dau-tu-cong|NQ 16/2026/NQ-HĐND]]:** dựng lại toàn văn theo bản Công báo TP.HCM số 225+226 ngày 01/8/2026 (Nghị quyết Điều 1–3, Quy định Điều 1–5, bảng chấm điểm, công thức phân bổ).
+- **Sửa OCR / cấu trúc (ghép 3 chiều trên bản H:):** TT 185/2015 (khôi phục tiêu đề Điều 9, 14; Chương II–V; tách Điều 2, 3), QĐ 76/2026 (tiêu đề gốc Điều 9, 23–29, 38), QĐ 44/2026, QĐ 81/2026, và tách tiêu đề Điều bị dính nội dung ở 20 thẻ khác.
+- **Liên kết hiệu lực:** QCVN 01:2021 → `bi_sua_doi_boi` TT 46/2026 (từ 01/01/2027); TT 185/2015 → `bi_sua_doi_boi` TT 172/2026 (từ 01/02/2027); MOC 04/06 và README cập nhật số thẻ.
+- **Lưu ý:** các chỉnh sửa này ban đầu làm nhầm trên bản sao cũ `D:\2. Obsidian Vault` rồi mới chuyển sang vault chính; bản D: không dùng nữa. Cần dựng lại chỉ mục FTS5 (`setup_vault.py --in-place` hoặc chạy lại bộ lập chỉ mục) để tra cứu thấy nội dung mới.
+
+---
 
 ## 2026-12-10 – Gắn mã khối cho bảng và điều một đoạn; sửa CSDL định mức; gộp kết quả trùng (P3)
 

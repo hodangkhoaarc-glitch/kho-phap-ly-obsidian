@@ -30,6 +30,7 @@ tags:
   - nam/y2026
   - nguon/cong-bao-docx
 aliases:
+  - "80/2014/NĐ-CP"
   - "50/VBHN-BXD"
   - "50-VBHN-BXD-Thoat-nuoc-va-xu-ly-nuoc-thai"
 ---

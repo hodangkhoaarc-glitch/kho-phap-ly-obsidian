@@ -30,6 +30,7 @@ tags:
   - nam/y2026
   - nguon/pdf-chinh-phu
 aliases:
+  - "189/2025/NĐ-CP"
   - "02/2026/VBHN-NĐ-BTP"
   - "02-2026-VBHN-ND-BTP-Tham-quyen-xu-phat-VPHC"
 ---

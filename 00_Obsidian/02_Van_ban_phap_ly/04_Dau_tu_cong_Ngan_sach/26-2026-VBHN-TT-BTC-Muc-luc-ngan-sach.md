@@ -30,6 +30,7 @@ tags:
   - nam/y2026
   - nguon/cong-bao-docx
 aliases:
+  - "130/2025/TT-BTC"
   - "26/2026/VBHN-TT-BTC-Muc-luc-ngan-sach"
   - "26/2026/VBHN-TT-BTC"
 ---
@@ -1269,7 +1270,7 @@ Giám đốc Kho bạc Nhà nước, Chánh Văn phòng Bộ, Thủ trưởng c�
 |  |  |  |  |  | 4253 |  |  | Phạt vi phạm hành chính trong lĩnh vực hải quan thuộc thẩm quyền ra quyết định của cơ quan hải quan |  |  |  |  |  |
 |  |  |  |  |  | 4254 |  |  | Phạt vi phạm hành chính trong lĩnh vực thuế thuộc thẩm quyền ra quyết định của cơ quan thuế (không bao gồm phạt vi phạm hành chính đối với Luật thuế thu nhập cá nhân; phạt vi phạm hành chính về thuế thu nhập doanh nghiệp bổ sung theo quy định về thuế tối thiểu toàn cầu) |  |  |  |  |  |
 |  |  |  |  |  | 4255 |  |  | Phạt vi phạm hành chính về thuế thu nhập doanh nghiệp bổ sung theo quy định về thuế tối thiểu toàn cầu |  |  |  |  |  |
-|  |  |  |  |  | 4256 |  |  | Tiền nộp do chậm thi hành quyết định xử phạt vi phạm hành chính do cơ quan thuế quản lý theo quy định về thuế thu nhập doanh nghiệp bổ sung theo quy định về thuế tối thiểu toàn cầu |  |  |  |  |  |
+|  |  |  |  |  | 4256 |  |  | Tiền nộp do chậm thi hành quyết định xử phạt vi phạm hành chính do cơ quan thuế quản lý theo quy định về thuế thu nhập doanh nghiệp bổ sung theo quy định về thuế tối thiểu toàn cầu |  |  |  |  |  |
 |  |  |  |  |  | 4261 |  |  | Phạt vi phạm hành chính về bảo vệ môi trường |  |  |  |  |  |
 |  |  |  |  |  | 4263 |  |  | Phạt vi phạm hành chính trong lĩnh vực trật tự, an ninh, quốc phòng |  |  |  |  |  |
 |  |  |  |  |  | 4264 |  |  | Phạt vi phạm hành chính về kinh doanh trái pháp luật do ngành Thuế thực hiện |  |  |  |  |  |
@@ -1277,7 +1278,7 @@ Giám đốc Kho bạc Nhà nước, Chánh Văn phòng Bộ, Thủ trưởng c�
 |  |  |  |  |  | 4267 |  |  | Phạt vi phạm hành chính về trật tự đô thị |  |  |  |  |  |
 |  |  |  |  |  | 4268 |  |  | Phạt vi phạm hành chính đối với Luật thuế thu nhập cá nhân |  |  |  |  |  |
 |  |  |  |  |  | 4271 |  |  | Tiền phạt do phạm tội theo quyết định của Tòa án |  |  |  |  |  |
-|  |  |  |  |  | 4272 |  |  | Tiền nộp do chậm thi hành quyết định xử phạt vi phạm hành chính do cơ quan thuế quản lý (không bao gồm tiền chậm nộp do chậm thi hành quyết định xử phạt vi phạm hành chính theo quy định về thuế thu nhập doanh nghiệp bổ sung theo quy định về thuế tối thiểu toàn cầu) |  |  |  |  |  |
+|  |  |  |  |  | 4272 |  |  | Tiền nộp do chậm thi hành quyết định xử phạt vi phạm hành chính do cơ quan thuế quản lý (không bao gồm tiền chậm nộp do chậm thi hành quyết định xử phạt vi phạm hành chính theo quy định về thuế thu nhập doanh nghiệp bổ sung theo quy định về thuế tối thiểu toàn cầu) |  |  |  |  |  |
 |  |  |  |  |  | 4273 |  |  | Tiền nộp do chậm thi hành quyết định xử phạt vi phạm hành chính do cơ quan hải quan quản lý |  |  |  |  |  |
 |  |  |  |  |  | 4274 |  |  | Phạt vi phạm hành chính trong lĩnh vực thuế do Ủy ban nhân dân ban hành quyết định phạt |  |  |  |  |  |
 |  |  |  |  |  | 4275 |  |  | Phạt vi phạm hành chính trong lĩnh vực hải quan do Ủy ban nhân dân ban hành quyết định phạt |  |  |  |  |  |
@@ -1593,7 +1594,7 @@ Giám đốc Kho bạc Nhà nước, Chánh Văn phòng Bộ, Thủ trưởng c�
 |  |  |  |  |  | 6921 |  |  | Đường điện, cấp thoát nước |  |  |  |  |  |
 |  |  |  |  |  | 6922 |  |  | Đường sá, cầu cống, bến cảng, sân bay |  |  |  |  |  |
 |  |  |  |  |  | 6923 |  |  | Đê điều, hồ đập, kênh mương |  |  |  |  |  |
-|  |  |  |  |  | 6924 |  |  | Tài sản đặc biệt tại đơn vị lực lượng vũ trang nhân dân |  |  |  |  |  |
+|  |  |  |  |  | 6924 |  |  | Tài sản đặc biệt tại đơn vị lực lượng vũ trang nhân dân |  |  |  |  |  |
 |  |  |  |  |  | 6949 |  |  | Các tài sản và công trình hạ tầng cơ sở khác |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Mục | 6950 |  |  |  |  |  |  | Mua sắm tài sản phục vụ công tác chuyên môn |  |  |  |  |  |
@@ -1603,7 +1604,7 @@ Giám đốc Kho bạc Nhà nước, Chánh Văn phòng Bộ, Thủ trưởng c�
 |  |  |  |  |  | 6954 |  |  | Tài sản và thiết bị chuyên dùng |  |  |  |  |  |
 |  |  |  |  |  | 6955 |  |  | Tài sản và thiết bị văn phòng |  |  |  |  |  |
 |  |  |  |  |  | 6956 |  |  | Hệ thống số, nền tảng số, hệ thống thông tin, phần cứng, phần mềm, cơ sở dữ liệu |  |  | Chi mua sắm, nâng cấp, mở rộng các hệ thống số, nền tảng số, hệ thống thông tin, phần cứng, phần mềm, cơ sở dữ liệu |  |  |
-|  |  |  |  |  | 6957 |  |  | Tài sản đặc biệt tại đơn vị lực lượng vũ trang nhân dân |  |  |  |  |  |
+|  |  |  |  |  | 6957 |  |  | Tài sản đặc biệt tại đơn vị lực lượng vũ trang nhân dân |  |  |  |  |  |
 |  |  |  |  |  | 6958 |  |  | Cây lâu năm, súc vật làm việc và/hoặc cho sản phẩm |  |  |  |  |  |
 |  |  |  |  |  | 6959 |  |  | Trang thiết bị, máy móc phục vụ chuyển đổi số |  |  | Chi mua sắm, nâng cấp, thay thế trang thiết bị, máy móc, phần cứng phục vụ hoạt động chuyển đổi số, không bao gồm chi mua sắm thiết bị, máy móc, … để hình thành các hệ thống số, nền tảng số, hệ thống thông tin, phần cứng, phần mềm, cơ sở dữ liệu |  |  |
 |  |  |  |  |  | 6961 |  |  | Trang thiết bị, phần cứng, máy móc,… bảo đảm an ninh mạng |  |  | Chi mua sắm, nâng cấp, thay thế trang thiết bị, máy móc, phần cứng, phục vụ bảo đảm an ninh mạng |  |  |
@@ -2056,55 +2057,55 @@ Giám đốc Kho bạc Nhà nước, Chánh Văn phòng Bộ, Thủ trưởng c�
 |  | 0031 |  | Phát triển con người Việt Nam có nhân cách và lối sống tốt đẹp |
 |  |  | 1031 | Xây dựng hệ giá trị đạo đức, chuẩn mực con người Việt Nam trong thời kỳ mới |
 |  |  | 2031 | Thúc đẩy quyền, nghĩa vụ, văn hóa sống và làm việc theo pháp luật |
-|  |  | 3031 | Phát triển thể lực, tầm vóc và kỹ năng sống cho con người Việt Nam |
+|  |  | 3031 | Phát triển thể lực, tầm vóc và kỹ năng sống cho con người Việt Nam |
 |  |  | 4031 | Phát triển gia đình Việt Nam trong thời kỳ mới |
 |  | 0032 |  | Xây dựng môi trường văn hóa lành mạnh, văn minh; phát triển hệ thống hạ tầng, cảnh quan, thiết chế văn hóa đồng bộ, hiệu quả |
-|  |  | 1032 | Phát triển hệ thống hạ tầng, thiết chế văn hóa, nghệ thuật chất lượng cao, hướng đến đẳng cấp quốc tế |
-|  |  | 2032 | Nâng cao năng lực vận hành, hiệu quả hoạt động của các thiết chế văn hóa cơ sở |
-|  |  | 3032 | Thúc đẩy vai trò của trợ giúp pháp lý, đăng ký biện pháp bảo đảm trong lĩnh vực văn hóa cơ sở, góp phần xây dựng đời sống văn hóa lành mạnh, tuân thủ pháp luật |
-|  |  | 4032 | Nâng cao chất lượng đời sống văn hóa tinh thần của nhân dân, phát huy giá trị văn hóa truyền thống |
+|  |  | 1032 | Phát triển hệ thống hạ tầng, thiết chế văn hóa, nghệ thuật chất lượng cao, hướng đến đẳng cấp quốc tế |
+|  |  | 2032 | Nâng cao năng lực vận hành, hiệu quả hoạt động của các thiết chế văn hóa cơ sở |
+|  |  | 3032 | Thúc đẩy vai trò của trợ giúp pháp lý, đăng ký biện pháp bảo đảm trong lĩnh vực văn hóa cơ sở, góp phần xây dựng đời sống văn hóa lành mạnh, tuân thủ pháp luật |
+|  |  | 4032 | Nâng cao chất lượng đời sống văn hóa tinh thần của nhân dân, phát huy giá trị văn hóa truyền thống |
 |  |  | 5032 | Hỗ trợ phát triển văn hóa đọc gắn với các thiết chế thư viện |
 |  |  | 6032 | Phát triển hệ thống không gian văn hóa công cộng nhằm thúc đẩy hoạt động sáng tạo, giáo dục thẩm mỹ của người dân, đặc biệt là giới trẻ |
 |  |  | 7032 | Xây dựng, phát huy hiệu quả thiết chế văn hóa trong hệ thống giáo dục quốc dân, hệ thống bệnh viện |
 |  | 0033 |  | Nâng cao hiệu quả thông tin tuyên truyền và giáo dục văn hóa |
-|  |  | 1033 | Phát huy vai trò của cơ quan truyền thông, báo chí, hệ thống thông tin cơ sở nhằm quảng bá, tăng cường thông tin đối ngoại, lan tỏa giá trị văn hóa tốt đẹp, phản bác, đấu tranh với các thông tin sai trái, thù địch, xấu độc |
+|  |  | 1033 | Phát huy vai trò của cơ quan truyền thông, báo chí, hệ thống thông tin cơ sở nhằm quảng bá, tăng cường thông tin đối ngoại, lan tỏa giá trị văn hóa tốt đẹp, phản bác, đấu tranh với các thông tin sai trái, thù địch, xấu độc |
 |  |  | 2033 | Đổi mới, nâng cao chất lượng giáo dục nghệ thuật, di sản văn hóa |
-|  |  | 3033 | Tăng cường cơ sở vật chất, trang thiết bị cho công tác thông tin, tuyên truyền tại cơ sở, đặc biệt là các địa bàn vùng có điều kiện kinh tế xã hội khó khăn, đặc biệt khó khăn, vùng dân tộc thiểu số |
+|  |  | 3033 | Tăng cường cơ sở vật chất, trang thiết bị cho công tác thông tin, tuyên truyền tại cơ sở, đặc biệt là các địa bàn vùng có điều kiện kinh tế xã hội khó khăn, đặc biệt khó khăn, vùng dân tộc thiểu số |
 |  | 0034 |  | Bảo tồn, phát huy các giá trị di sản văn hóa dân tộc |
 |  |  | 1034 | Bảo tồn, phục hồi, phát huy giá trị di tích |
 |  |  | 2034 | Bảo tồn, phục hồi, phát huy giá trị di sản văn hóa phi vật thể |
-|  |  | 3034 | Bảo tồn, phát huy giá trị di sản tư liệu, di vật, cổ vật, bảo vật quốc gia |
+|  |  | 3034 | Bảo tồn, phát huy giá trị di sản tư liệu, di vật, cổ vật, bảo vật quốc gia |
 |  |  | 4034 | Nâng cao năng lực và vận hành hiệu quả của hệ thống bảo tàng |
 |  |  | 5034 | Tăng cường trợ giúp pháp lý, đăng ký biện pháp bảo đảm về bảo vệ và phát huy giá trị di sản văn hóa |
 |  | 0035 |  | Thúc đẩy phát triển văn học, nghệ thuật |
 |  |  | 1035 | Hỗ trợ phát triển hoạt động sáng tác văn học, nghệ thuật |
 |  |  | 2035 | Phát triển hoạt động lý luận, phê bình, nghiên cứu khoa học trong lĩnh vực văn học, nghệ thuật |
-|  |  | 3035 | Hỗ trợ cơ sở vật chất hạ tầng thiết yếu phục vụ phát triển văn học, nghệ thuật |
-|  |  | 4035 | Đầu tư có trọng điểm các công trình, tác phẩm văn học, nghệ thuật đỉnh cao của Việt Nam |
+|  |  | 3035 | Hỗ trợ cơ sở vật chất hạ tầng thiết yếu phục vụ phát triển văn học, nghệ thuật |
+|  |  | 4035 | Đầu tư có trọng điểm các công trình, tác phẩm văn học, nghệ thuật đỉnh cao của Việt Nam |
 |  |  | 5035 | Hỗ trợ quảng bá, phổ biến tác phẩm, thành tựu văn học nghệ thuật có chất lượng cao đến đông đảo nhân dân |
 |  | 0036 |  | Phát triển các ngành công nghiệp văn hóa |
 |  |  | 1036 | Hỗ trợ phát triển các trung tâm công nghiệp văn hóa |
-|  |  | 2036 | Hỗ trợ phát triển thị trường cho các ngành công nghiệp văn hóa Việt Nam |
+|  |  | 2036 | Hỗ trợ phát triển thị trường cho các ngành công nghiệp văn hóa Việt Nam |
 |  |  | 3036 | Hỗ trợ phát triển thương hiệu, doanh nghiệp các ngành công nghiệp văn hóa có năng lực cạnh tranh cao |
 |  |  | 4036 | Nâng cao hiệu quả bảo hộ bản quyền tác giả trong việc phát triển công nghiệp văn hóa |
 |  | 0037 |  | Đẩy mạnh chuyển đổi số và ứng dụng các thành tựu khoa học và công nghệ trong lĩnh vực văn hóa |
 |  |  | 1037 | Quản lý văn hóa trên môi trường số, xây dựng văn hóa số, xã hội số |
-|  |  | 2037 | Số hóa dữ liệu, xây dựng, bảo vệ cơ sở dữ liệu văn hóa quốc gia trên môi trường số |
-|  |  | 3037 | Ứng dụng thành tựu khoa học công nghệ, nghiên cứu cơ bản để phát triển văn hóa và thúc đẩy thị trường văn hóa trên môi trường số |
+|  |  | 2037 | Số hóa dữ liệu, xây dựng, bảo vệ cơ sở dữ liệu văn hóa quốc gia trên môi trường số |
+|  |  | 3037 | Ứng dụng thành tựu khoa học công nghệ, nghiên cứu cơ bản để phát triển văn hóa và thúc đẩy thị trường văn hóa trên môi trường số |
 |  | 0038 |  | Phát triển nguồn nhân lực văn hóa |
 |  |  | 1038 | Phát triển nguồn nhân lực quản lý nhà nước trong lĩnh vực văn hóa |
 |  |  | 2038 | Đào tạo, bồi dưỡng nhân lực văn hóa, nghệ thuật, di sản văn hóa |
 |  |  | 3038 | Tạo môi trường để các chuyên gia, trí thức, văn nghệ sĩ tài năng và học sinh, sinh viên có năng khiếu vượt trội, tài năng lĩnh vực văn hóa, nghệ thuật được sáng tạo, cống hiến, rèn luyện phát triển tài năng |
 |  |  | 4038 | Phát triển nguồn nhân lực các ngành công nghiệp văn hóa |
-|  |  | 5038 | Nâng cao năng lực các cơ sở giáo dục đại học, giáo dục nghề nghiệp, nghiên cứu khoa học trong lĩnh vực văn hóa, nghệ thuật |
-|  | 0039 |  | Hội nhập quốc tế, tiếp thu tinh hoa văn hóa nhân loại và lan tỏa các giá trị văn hóa Việt Nam ra thế giới |
-|  |  | 1039 | Phát huy vai trò các trung tâm văn hóa Việt Nam ở nước ngoài |
+|  |  | 5038 | Nâng cao năng lực các cơ sở giáo dục đại học, giáo dục nghề nghiệp, nghiên cứu khoa học trong lĩnh vực văn hóa, nghệ thuật |
+|  | 0039 |  | Hội nhập quốc tế, tiếp thu tinh hoa văn hóa nhân loại và lan tỏa các giá trị văn hóa Việt Nam ra thế giới |
+|  |  | 1039 | Phát huy vai trò các trung tâm văn hóa Việt Nam ở nước ngoài |
 |  |  | 2039 | Quảng bá văn hóa Việt Nam tại nước ngoài thông qua các hình thức đa dạng |
 |  |  | 3039 | Tổ chức các sự kiện văn hóa, nghệ thuật quốc tế tại Việt Nam, hỗ trợ sáng tạo nghệ thuật thông qua giao lưu văn hóa |
-|  |  | 4039 | Phát triển văn hóa trong cộng đồng người Việt Nam ở nước ngoài |
+|  |  | 4039 | Phát triển văn hóa trong cộng đồng người Việt Nam ở nước ngoài |
 |  | 0041 |  | Tăng cường công tác giám sát, đánh giá thực hiện chương trình, nâng cao năng lực thực hiện chương trình, truyền thông, tuyên truyền về chương trình |
 |  |  | 1041 | Nâng cao chất lượng và hiệu quả công tác kiểm tra, giám sát, đánh giá kết quả thực hiện Chương trình |
-|  |  | 2041 | Tăng cường năng lực công tác quản lý, điều phối thực hiện Chương trình các cấp, nâng cao hiệu quả công tác truyền thông về Chương trình |
+|  |  | 2041 | Tăng cường năng lực công tác quản lý, điều phối thực hiện Chương trình các cấp, nâng cao hiệu quả công tác truyền thông về Chương trình |
 | 0060 |  |  | Chương trình mục tiêu quốc gia phòng, chống ma túy đến năm 2030 |
 |  | 0061 |  | Phòng ngừa, đấu tranh tội phạm về ma túy có tổ chức, xuyên quốc gia |
 |  | 0062 |  | Ứng dụng khoa học và công nghệ trong phòng, chống ma túy |
@@ -2131,7 +2132,7 @@ Giám đốc Kho bạc Nhà nước, Chánh Văn phòng Bộ, Thủ trưởng c�
 |  |  | 2103 | Tiếp tục hoàn thiện và nâng cao chất lượng công trình thủy lợi theo hướng đồng bộ, hiện đại, khép kín, linh hoạt, phù hợp với đặc thù từng vùng, miền, thích ứng với biến đổi khí hậu; nâng cao hiệu quả quản lý, khai thác công trình thủy lợi. Trong đó, tập trung, ưu tiên đầu tư công trình thủy lợi cho các xã, thôn đặc biệt khó khăn, vùng đồng bào DTTS&MN, an toàn khu, biên giới và hải đảo, vùng khan hiếm nước, vùng bị ảnh hưởng lớn của biến đổi khí hậu |
 |  |  | 3103 | Tăng cường năng lực phòng, chống thiên tai cấp xã nhằm chủ động phòng ngừa, ứng phó kịp thời, khắc phục hậu quả thiên tai có hiệu quả thông qua xây dựng hệ thống cảnh báo sớm, trang bị thiết bị thiết yếu, tổ chức lực lượng xung kích phòng, chống thiên tai và tuyên truyền, phổ biến, tập huấn, hướng dẫn nâng cao nhận thức cộng đồng về phòng, chống thiên tai, thích ứng với biến đổi khí hậu, nhất là tại các xã, thôn đặc biệt khó khăn, vùng đồng bào DTTS&MN, an toàn khu, biên giới và hải đảo, vùng có nguy cơ rủi ro cao và dễ bị tổn thương do biến đổi khí hậu |
 |  |  | 4103 | Đầu tư, cải tạo và nâng cấp hệ thống lưới điện nông thôn phục vụ dân sinh và sản xuất theo hướng an toàn, tin cậy, ổn định và đảm bảo mỹ quan. Trong đó, tập trung, ưu tiên hỗ trợ đầu tư, nâng cấp cho các xã, thôn đặc biệt khó khăn, vùng đồng bào DTTS&MN, an toàn khu, biên giới và hải đảo. Khuyến khích phát triển nguồn năng lượng tái tạo (điện mặt trời, điện gió…) phù hợp điều kiện vùng, miền, hướng tới hạ tầng điện thông minh và phát triển bền vững |
-|  |  | 5103 | Tiếp tục đầu tư xây dựng, nâng cấp cơ sở vật chất, mua sắm trang thiết bị dạy học, thư viện cho các cơ sở giáo dục mầm non, cơ sở giáo dục phổ thông trên địa bàn nông thôn theo hướng hiện đại, chuẩn hóa và số hóa, đáp ứng yêu cầu học tập cơ bản. Tập trung, ưu tiên hỗ trợ đầu tư trên địa bàn các xã, thôn đặc biệt khó khăn, an toàn khu, biên giới và hải đảo |
+|  |  | 5103 | Tiếp tục đầu tư xây dựng, nâng cấp cơ sở vật chất, mua sắm trang thiết bị dạy học, thư viện cho các cơ sở giáo dục mầm non, cơ sở giáo dục phổ thông trên địa bàn nông thôn theo hướng hiện đại, chuẩn hóa và số hóa, đáp ứng yêu cầu học tập cơ bản. Tập trung, ưu tiên hỗ trợ đầu tư trên địa bàn các xã, thôn đặc biệt khó khăn, an toàn khu, biên giới và hải đảo |
 |  |  | 6103 | Từng bước hoàn thiện hệ thống cơ sở hạ tầng thương mại nông thôn; phát triển các mô hình chợ đáp ứng các tiêu chí đảm bảo an toàn thực phẩm cấp xã; thúc đẩy hoạt động thương mại điện tử; khuyến khích phát triển hệ thống dịch vụ logistics gắn với vùng sản xuất hàng hóa. Tập trung, ưu tiên hỗ trợ đầu tư xây dựng, cải tạo nâng cấp mạng lưới chợ vùng đồng bào DTTS&MN, an toàn khu, biên giới và hải đảo |
 |  |  | 7103 | Phát triển cơ sở hạ tầng vùng nguyên liệu tập trung; hạ tầng kỹ thuật, kho bãi, kho lạnh, trung tâm sơ chế, sấy, chế biến, trung tâm cung ứng - thu mua nông sản tại vùng sản xuất hàng hóa tập trung từng bước hiện đại; đầu tư, nâng cấp hạ tầng làng nghề phù hợp với quy mô sản xuất của địa phương. Tập trung, ưu tiên đầu tư vùng đồng bào DTTS&MN |
 |  |  | 8103 | Phát triển hạ tầng số, hạ tầng viễn thông trên địa bàn nông thôn; duy trì điểm phục vụ bưu chính phục vụ công cộng và chính quyền số. Tập trung, ưu tiên hỗ trợ đầu tư cho các xã, thôn đặc biệt khó khăn, vùng đồng bào DTTS&MN, an toàn khu, biên giới và hải đảo |
@@ -2155,7 +2156,7 @@ Giám đốc Kho bạc Nhà nước, Chánh Văn phòng Bộ, Thủ trưởng c�
 |  | 0107 |  | Phát triển nguồn nhân lực và hỗ trợ tạo việc làm bền vững |
 |  |  | 1107 | Bảo đảm tiếp cận giáo dục công bằng, toàn diện và học tập suốt đời cho người dân vùng nông thôn, vùng đồng bào DTTS&MN, an toàn khu, biên giới và hải đảo. Triển khai phổ cập giáo dục mầm non cho trẻ em từ 3 đến 5 tuổi; duy trì nâng cao chất lượng phổ cập giáo dục mầm non cho trẻ em từ 5 đến 6 tuổi; phổ cập giáo dục, xóa mù chữ, giáo dục hòa nhập; phát triển lớp học thông minh, mô hình học tập cộng đồng; ứng dụng công nghệ số, trí tuệ nhân tạo và nền tảng học trực tuyến để mở rộng cơ hội học tập và học tập suốt đời, trong đó, ưu tiên hỗ trợ hộ nghèo, hộ cận nghèo, hộ mới thoát nghèo, phụ nữ, trẻ em gái, người khuyết tật và người dân vùng đồng bào DTTS&MN, an toàn khu, biên giới và hải đảo |
 |  |  | 2107 | Đào tạo, bồi dưỡng; tập huấn nâng cao chất lượng lao động cho ngành nông nghiệp để hình thành đội ngũ nông dân chuyên nghiệp, có tri thức, tay nghề cao, đáp ứng yêu cầu về xây dựng nông nghiệp thông minh, nông nghiệp hữu cơ, nông nghiệp xanh, bền vững, thích ứng với biến đổi khí hậu. Tập trung, ưu tiên cho lao động trên địa bàn các xã, thôn đặc biệt khó khăn, vùng đồng bào DTTS&MN, an toàn khu, biên giới và hải đảo |
-|  |  | 3107 | Đầu tư xây mới; đầu tư cải tạo, nâng cấp; đầu tư cơ sở vật chất, trang thiết bị đào tạo cho cơ sở giáo dục nghề nghiệp (gồm: trường cao đẳng, trường trung cấp, trường trung học nghề), trung tâm giáo dục nghề nghiệp, trung tâm giáo dục nghề nghiệp - giáo dục thường xuyên, trung tâm giáo dục thường xuyên tham gia đào tạo nghề theo hướng hiện đại, chuẩn hóa và số hóa để đáp ứng yêu cầu đào tạo nghề tại chỗ, tập trung, ưu tiên hỗ trợ đầu tư trên địa bàn các xã, thôn đặc biệt khó khăn, an toàn khu, biên giới và hải đảo. Phát triển giáo dục nghề nghiệp; đổi mới toàn diện, nâng cao chất lượng và hiệu quả đào tạo nghề cho lao động vùng đồng bào DTTS&MN, lao động nông thôn, lao động nghèo khu vực đô thị. Tăng cường liên kết cơ sở đào tạo với doanh nghiệp, hợp tác xã và thị trường lao động để thúc đẩy việc làm và khởi nghiệp cho lao động nông thôn |
+|  |  | 3107 | Đầu tư xây mới; đầu tư cải tạo, nâng cấp; đầu tư cơ sở vật chất, trang thiết bị đào tạo cho cơ sở giáo dục nghề nghiệp (gồm: trường cao đẳng, trường trung cấp, trường trung học nghề), trung tâm giáo dục nghề nghiệp, trung tâm giáo dục nghề nghiệp - giáo dục thường xuyên, trung tâm giáo dục thường xuyên tham gia đào tạo nghề theo hướng hiện đại, chuẩn hóa và số hóa để đáp ứng yêu cầu đào tạo nghề tại chỗ, tập trung, ưu tiên hỗ trợ đầu tư trên địa bàn các xã, thôn đặc biệt khó khăn, an toàn khu, biên giới và hải đảo. Phát triển giáo dục nghề nghiệp; đổi mới toàn diện, nâng cao chất lượng và hiệu quả đào tạo nghề cho lao động vùng đồng bào DTTS&MN, lao động nông thôn, lao động nghèo khu vực đô thị. Tăng cường liên kết cơ sở đào tạo với doanh nghiệp, hợp tác xã và thị trường lao động để thúc đẩy việc làm và khởi nghiệp cho lao động nông thôn |
 |  |  | 4107 | Hỗ trợ phát triển thị trường lao động, hệ thống thông tin thị trường lao động theo hướng hiện đại, linh hoạt, đồng bộ, nhất là khu vực nông thôn, kết nối theo địa bàn cấp tỉnh, vùng và toàn quốc. Đẩy mạnh các hoạt động giao dịch việc làm, kết nối cung - cầu lao động tại chỗ, trong tỉnh và ngoài tỉnh. Hỗ trợ tạo việc làm, chuyển đổi việc làm theo hướng bền vững tại khu vực nông thôn. Tập trung, ưu tiên lao động thuộc hộ nghèo, hộ cận nghèo, hộ mới thoát nghèo; người lao động trên địa bàn các xã, thôn đặc biệt khó khăn, vùng đồng bào DTTS&MN, an toàn khu, biên giới và hải đảo; lao động là người khuyết tật, phụ nữ và người lao động cao tuổi |
 |  |  | 5107 | Hỗ trợ người lao động cư trú trên địa bàn các xã, thôn đặc biệt khó khăn, vùng đồng bào DTTS&MN đi làm việc ở nước ngoài theo hợp đồng; thuê cơ sở đào tạo và lưu trú cho ứng viên tham gia khóa đào tạo Tiếng Nhật để đi làm việc tại Nhật Bản theo Hiệp định đối tác kinh tế Việt Nam - Nhật Bản (VJEPA) |
 |  | 0108 |  | Nâng cao chất lượng dịch vụ hành chính công, trợ giúp pháp lý và thúc đẩy bình đẳng giới |
@@ -2186,7 +2187,7 @@ Giám đốc Kho bạc Nhà nước, Chánh Văn phòng Bộ, Thủ trưởng c�
 |  |  | 3114 | Đổi mới và nâng cao chất lượng, hiệu quả công tác truyền thông về xây dựng NTM, gảim nghèo bền vững và phát triển kinh tế - xã hội vùng đồng bào DTTS&MN |
 |  |  | 4114 | Tổ chức triển khai hiệu quả phong trào thi đua “Cả nước thực hiện xây dựng nông thôn mới, giảm nghèo bền vững và phát triển kinh tế - xã hội vùng đồng bào DTTS&MN” do Thủ tướng Chính phủ phát động |
 |  | 0118 |  | Hợp phần thứ hai: Các nội dung đặc thù phát triển kinh tế - xã hội vùng đồng bào DTTS&MN |
-|  | 0119 |  | Đầu tư xây dựng, hoàn thiện cơ sở hạ tầng đặc thù vùng đồng bào dân tộc thiểu số và miền núi |
+|  | 0119 |  | Đầu tư xây dựng, hoàn thiện cơ sở hạ tầng đặc thù vùng đồng bào dân tộc thiểu số và miền núi |
 |  |  | 1119 | Đầu tư xây dựng mới; đầu tư cải tạo, nâng cấp; đầu tư cơ sở vật chất, trang thiết bị cho: Các cơ sở giáo dục mầm non; các trường phổ thông; các trường phổ thông dân tộc nội trú liên cấp tiểu học và trung học cơ sở, phổ thông dân tộc bán trú, dân tộc nội trú, các cơ sở giáo dục nghề nghiệp, cơ sở tham gia hoạt động giáo dục nghề nghiệp, cơ sở giáo dục thường xuyên (ưu tiên đầu tư các hạng mục: đầu tư xây dựng, đầu tư nâng cấp, cải tạo cơ sở vật chất khối phòng/công trình phục vụ ăn, ở, sinh hoạt cho học sinh và phòng công vụ giáo viên; nâng cấp, cải tạo cơ sở vật chất khối phòng/công trình phục vụ học tập; bổ sung, nâng cấp công trình phụ trợ khác; đầu tư cơ sơ vật chất phục vụ chuyển đổi số giáo dục, phục vụ việc giảng dạy và học tập trực tuyến cho học sinh DTTS; mua sắm máy móc, thiết phục vụ đào tạo). Ưu tiên tập trung cho địa bàn các xã đặc biệt khó khăn, xã biên giới, ATK địa bàn chiến lược về an ninh, quốc phòng, khu vực đồng bào dân tộc còn gặp nhiều khó khăn, có khó khăn đặc thù sinh sống; đầu tư mới, đầu tư cải tạo, nâng cấp và kiên cố hóa các trường, lớp học, sân chơi cho học sinh phổ thông, nhà công vụ cho giáo viên, nhà ở bán trú, bếp ăn cho học sinh và các công trình phụ trợ khác ở khu vực đồng bào dân tộc còn gặp nhiều khó khăn, có khó khăn đặc thù sinh sống |
 |  |  | 2119 | Đầu tư cơ sở vật chất, trang thiết bị nhằm tăng cường cơ sở vật chất, tăng cường năng lực thực hiện nhiệm vụ của các trường dự bị đại học |
 |  |  | 3119 | Đầu tư, cải tạo, nâng cấp cơ sở vật chất, trang thiết bị các đơn vị sự nghiệp công lập có hoạt động trong lĩnh vực công tác dân tộc: Trường Văn hoá Bộ Công an, Đại học Quốc gia Thành phố Hồ Chí Minh, Trường Đại học Tây Nguyên, Trường Hữu Nghị T78, Trường Hữu Nghị 80, Trường Đại học Y Dược Thái Nguyên, Trường Đại học Đà Lạt, Trường Đại học Sư phạm Thái Nguyên |
@@ -2221,8 +2222,8 @@ Giám đốc Kho bạc Nhà nước, Chánh Văn phòng Bộ, Thủ trưởng c�
 |  |  | 3131 | Đổi mới hoạt động, cung ứng dịch vụ tại y tế cơ sở |
 |  |  | 4131 | Chuyển đổi số trong quản lý, theo dõi và tư vấn sức khỏe toàn diện |
 |  | 0132 |  | Nâng cao hiệu quả hệ thống phòng bệnh và nâng cao sức khỏe |
-|  |  | 1132 | Đầu tư thiết bị cho hệ thống phòng bệnh và nâng cao sức khỏe tại tuyến tỉnh |
-|  |  | 2132 | Phòng, chống chủ động dịch bệnh truyền nhiễm nguy hiểm |
+|  |  | 1132 | Đầu tư thiết bị cho hệ thống phòng bệnh và nâng cao sức khỏe tại tuyến tỉnh |
+|  |  | 2132 | Phòng, chống chủ động dịch bệnh truyền nhiễm nguy hiểm |
 |  |  | 3132 | Phòng, chống bệnh không lây nhiễm; bệnh tật phổ biến lứa tuổi học đường và bảo đảm dinh dưỡng hợp lý |
 |  | 0133 |  | Dân số và phát triển |
 |  |  | 1133 | Khuyến khích các cặp vợ chồng, cá nhân sinh con |

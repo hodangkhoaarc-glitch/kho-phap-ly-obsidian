@@ -9,6 +9,8 @@ cap_bac: "4 - Quy chuẩn / Tiêu chuẩn"
 linh_vuc: "Xây dựng – Quản lý dự án đầu tư công"
 nhom_con: "02 · Quy chuẩn kỹ thuật"
 trang_thai: "Đang áp dụng"
+ghi_chu_hieu_luc: "Bị thay thế từ 01/01/2027 bởi QCVN 01:2026/BXD (TT 46/2026/TT-BXD)"
+bi_sua_doi_boi: "[[TT-46-2026-TT-BXD-QCVN-01-2026-Quy-hoach-DTNT|TT 46/2026/TT-BXD – QCVN 01:2026/BXD]] (thay thế từ 01/01/2027)"
 co_phu_luc: false
 loai_ghi_chu: van-ban-phap-ly
 van_ban_cap_tren: "[[ND-22-2026-ND-CP-Huong-dan-Luat-Tieu-chuan-va-Quy-chuan-ky-thuat]]"
@@ -18,7 +20,7 @@ do_tin_cay: "Văn bản gốc – PDF Công báo (lớp chữ gốc)"
 so_dieu: 3
 ten_file_pdf: "QCVN-01-2021-Quy-hoach-xay-dung.pdf"
 duong_dan_goc: "01. Xây dựng – Quản lý dự án đầu tư công\\02 · Quy chuẩn kỹ thuật\\QCVN-01-2021-Quy-hoach-xay-dung.pdf"
-ngay_cap_nhat: 2026-12-08
+ngay_cap_nhat: 2026-12-14
 co_quan_ban_hanh: "Bộ Xây dựng"
 trich_yeu_nguyen_van: "Ban hành QCVN 01:2021/BXD quy chuẩn kỹ thuật quốc gia về Quy hoạch xây dựng"
 ma_linh_vuc: "01"
@@ -41,6 +43,7 @@ aliases:
 > - **PDF gốc (máy):** [QCVN-01-2021-Quy-hoach-xay-dung.pdf](file:///H:/My%20Drive/Th%C6%B0%20vi%E1%BB%87n%20ph%C3%A1p%20l%C3%BD/01.%20X%C3%A2y%20d%E1%BB%B1ng%20%E2%80%93%20Qu%E1%BA%A3n%20l%C3%BD%20d%E1%BB%B1%20%C3%A1n%20%C4%91%E1%BA%A7u%20t%C6%B0%20c%C3%B4ng/02%20%C2%B7%20Quy%20chu%E1%BA%A9n%20k%E1%BB%B9%20thu%E1%BA%ADt/QCVN-01-2021-Quy-hoach-xay-dung.pdf)
 > - **Nguồn văn bản:** [Công báo điện tử (PDF)](https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2021-tt-bxd-33751.htm)
 > - **Độ tin cậy:** Văn bản gốc – PDF Công báo (lớp chữ gốc)
+> - **Bị thay thế:** từ 01/01/2027 bởi [[TT-46-2026-TT-BXD-QCVN-01-2026-Quy-hoach-DTNT|QCVN 01:2026/BXD (TT 46/2026/TT-BXD)]]; chuyển tiếp xem [[TT-46-2026-TT-BXD-QCVN-01-2026-Quy-hoach-DTNT#^c5-4|mục 5.4]].
 
 ## Mục lục
 

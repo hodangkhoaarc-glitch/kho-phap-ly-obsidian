@@ -578,22 +578,22 @@ QCVN 07-6:2023/BXD
 
 ### 2.4 Hệ thống cấp
 
-điện và chống sét 2.4.1 Cấp điện 2.4.1.1 Hệ thống dây, cáp điện và trang thiết bị điện cho cửa hàng xăng dầu và trạm khí đốt phải phù hợp với QCVN 01:2012/BCT và QCVN 01:2020/BCT. 2.4.1.2 Được phép sử dụng máy phát điện cỡ nhỏ làm nguồn điện dự phòng. Ống khói của máy phát điện phải có bộ phận dập tàn lửa và bọc cách nhiệt. 2.4.1.3 Cáp điện lắp đặt trong cửa hàng xăng dầu và trạm khí đốt phải bảo đảm an toàn phòng chống cháy nổ phù hợp với phân vùng nguy hiểm cháy nổ; không đặt cáp điện chung trong hào đặt ống dẫn xăng dầu. 2.4.1.4 Hệ thống nối đất của cửa hàng xăng dầu và trạm khí đốt phải có điện trở nối đất không vượt quá 4 Ω. Tất cả phần kim loại không mang điện của các thiết bị điện và cột bơm đều phải nối với hệ thống nối đất an toàn.
+điện và chống sét 2.4.1 Cấp điện 2.4.1.1 Hệ thống dây, cáp điện và trang thiết bị điện cho cửa hàng xăng dầu và trạm khí đốt phải phù hợp với QCVN 01:2012/BCT và QCVN 01:2020/BCT. 2.4.1.2 Được phép sử dụng máy phát điện cỡ nhỏ làm nguồn điện dự phòng. Ống khói của máy phát điện phải có bộ phận dập tàn lửa và bọc cách nhiệt. 2.4.1.3 Cáp điện lắp đặt trong cửa hàng xăng dầu và trạm khí đốt phải bảo đảm an toàn phòng chống cháy nổ phù hợp với phân vùng nguy hiểm cháy nổ; không đặt cáp điện chung trong hào đặt ống dẫn xăng dầu. 2.4.1.4 Hệ thống nối đất của cửa hàng xăng dầu và trạm khí đốt phải có điện trở nối đất không vượt quá 4 Ω. Tất cả phần kim loại không mang điện của các thiết bị điện và cột bơm đều phải nối với hệ thống nối đất an toàn.
 
-**2.4.2** Chống sét 2.4.2.1 Cụm bể chứa phải được thiết kế bảo vệ chống sét đánh thẳng, khi các van thở đặt cao mà không nằm trong vùng bảo vệ chống sét của các công trình xung quanh thì phải chống sét đánh thẳng cho van thở bằng cột thu sét được nối đẳng thế, đầu kim thu sét phải cách van thở ít nhất là 5 m. 2.4.2.2 Các hạng mục xây dựng khác của cửa hàng xăng dầu và trạm khí đốt đều phải có hệ thống chống sét đánh thẳng. 2.4.2.3 Hệ thống nối đất chống sét đánh thẳng có điện trở nối đất không vượt quá 10 Ω. ^qc-2-4-2
+**2.4.2** Chống sét 2.4.2.1 Cụm bể chứa phải được thiết kế bảo vệ chống sét đánh thẳng, khi các van thở đặt cao mà không nằm trong vùng bảo vệ chống sét của các công trình xung quanh thì phải chống sét đánh thẳng cho van thở bằng cột thu sét được nối đẳng thế, đầu kim thu sét phải cách van thở ít nhất là 5 m. 2.4.2.2 Các hạng mục xây dựng khác của cửa hàng xăng dầu và trạm khí đốt đều phải có hệ thống chống sét đánh thẳng. 2.4.2.3 Hệ thống nối đất chống sét đánh thẳng có điện trở nối đất không vượt quá 10 Ω. ^qc-2-4-2
 
 **2.4.2.4** Tại vị trí nạp xăng dầu, khí đốt vào bồn chứa, chai chứa của trạm xăng dầu, khí đốt phải nối đất chống tĩnh điện với các phương tiện cấp. ^qc-2-4-2-4
 
-**2.4.2.5** Để chống sét cảm ứng và chống tĩnh điện, yêu cầu các bể chứa bằng thép phải hàn nối ít nhất mỗi bể hai dây kim loại với hệ thống nối đất chống sét cảm ứng và chống tĩnh điện. Điện trở nối đất của hệ thống này không vượt quá 10 Ω. ^qc-2-4-2-5
+**2.4.2.5** Để chống sét cảm ứng và chống tĩnh điện, yêu cầu các bể chứa bằng thép phải hàn nối ít nhất mỗi bể hai dây kim loại với hệ thống nối đất chống sét cảm ứng và chống tĩnh điện. Điện trở nối đất của hệ thống này không vượt quá 10 Ω. ^qc-2-4-2-5
 
-**2.4.2.6** Hệ thống nối đất an toàn phải có trị số điện trở nối đất không vượt quá 4 Ω. Tất cả các phần kim loại không mang điện của các thiết bị điện và cột bơm đều phải nối đất an toàn. ^qc-2-4-2-6
+**2.4.2.6** Hệ thống nối đất an toàn phải có trị số điện trở nối đất không vượt quá 4 Ω. Tất cả các phần kim loại không mang điện của các thiết bị điện và cột bơm đều phải nối đất an toàn. ^qc-2-4-2-6
 
 %% trang 21 %%
 QCVN 07-6:2023/BXD
 
 **2.4.2.7** Hệ thống nối đất cần phải cách hệ thống nối đất chống sét đánh thẳng là 5 m (khoảng cách trong đất). ^qc-2-4-2-7
 
-**2.4.2.8** Khi nối chung hệ thống nối đất an toàn với hệ thống nối đất chống sét đánh thẳng yêu cầu trị số điện trở nối đất không vượt quá 1 Ω. ^qc-2-4-2-8
+**2.4.2.8** Khi nối chung hệ thống nối đất an toàn với hệ thống nối đất chống sét đánh thẳng yêu cầu trị số điện trở nối đất không vượt quá 1 Ω. ^qc-2-4-2-8
 
 ### 2.5 Bảo trì, bảo dưỡng
 

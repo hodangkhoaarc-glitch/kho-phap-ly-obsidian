@@ -30,6 +30,7 @@ tags:
   - nam/y2024
   - nguon/cong-bao-docx
 aliases:
+  - "31/2024/QH15"
   - "44/VBHN-VPQH-Luat-Dat-dai"
   - "44/VBHN-VPQH"
 ---
@@ -173,7 +174,7 @@ Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
 
 22. Góp vốn bằng quyền sử dụng đất là sự thỏa thuận giữa các bên về chuyển quyền sử dụng đất thông qua việc góp quyền sử dụng đất để tạo thành vốn điều lệ của tổ chức kinh tế, bao gồm góp vốn để thành lập tổ chức kinh tế hoặc góp thêm vốn điều lệ của tổ chức kinh tế đã được thành lập. ^d3-k22
 
-23. Hệ thống thông tin quốc gia về đất đai là hệ thống tổng hợp các yếu tố hạ tầng kỹ thuật công nghệ thông tin, phần mềm, dữ liệu được xây dựng thành một hệ thống tập trung, thống nhất trên phạm vi cả nước để quản lý, vận hành, cập nhật, khai thác thông tin đất đai. ^d3-k23
+23. Hệ thống thông tin quốc gia về đất đai là hệ thống tổng hợp các yếu tố hạ tầng kỹ thuật công nghệ thông tin, phần mềm, dữ liệu được xây dựng thành một hệ thống tập trung, thống nhất trên phạm vi cả nước để quản lý, vận hành, cập nhật, khai thác thông tin đất đai. ^d3-k23
 
 24. Hỗ trợ khi Nhà nước thu hồi đất là chính sách của Nhà nước nhằm trợ giúp cho người có đất thu hồi, chủ sở hữu tài sản gắn liền với đất để ổn định đời sống, sản xuất và phát triển ngoài các khoản đã bồi thường theo quy định của Luật này. ^d3-k24
 
@@ -427,7 +428,7 @@ Nhà nước thực hiện quyền đại diện chủ sở hữu về đất đ
 
 1. Quốc hội, Ủy ban Thường vụ Quốc hội ban hành luật, pháp lệnh, nghị quyết về đất đai; quyết định quy hoạch sử dụng đất quốc gia; thực hiện quyền giám sát đối với việc quản lý, sử dụng đất đai trong phạm vi cả nước; ^d14-k1
 
-2. Hội đồng nhân dân các cấp thực hiện quyền thông qua quy hoạch sử dụng đất của địa phương mình trước khi trình cơ quan có thẩm quyền phê duyệt; thông qua việc thu hồi đất để thực hiện các dự án phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng của địa phương theo thẩm quyền; thông qua việc chuyển mục đích sử dụng đất trồng lúa, đất rừng đặc dụng, đất rừng phòng hộ, đất rừng sản xuất theo thẩm quyền quy định của Luật này; quyết định bảng giá đất; giám sát việc thi hành pháp luật về đất đai tại địa phương; ^d14-k2
+2. Hội đồng nhân dân các cấp thực hiện quyền thông qua quy hoạch sử dụng đất của địa phương mình trước khi trình cơ quan có thẩm quyền phê duyệt; thông qua việc thu hồi đất để thực hiện các dự án phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng của địa phương theo thẩm quyền; thông qua việc chuyển mục đích sử dụng đất trồng lúa, đất rừng đặc dụng, đất rừng phòng hộ, đất rừng sản xuất theo thẩm quyền quy định của Luật này; quyết định bảng giá đất; giám sát việc thi hành pháp luật về đất đai tại địa phương; ^d14-k2
 
 3. Chính phủ, Ủy ban nhân dân các cấp thực hiện quyền đại diện chủ sở hữu về đất đai theo thẩm quyền quy định của Luật này và luật khác có liên quan. ^d14-k3
 
@@ -485,9 +486,9 @@ b) Trường hợp không còn hoặc thiếu đất nông nghiệp thì đượ
 
 #### Điều 18. Trách nhiệm của Nhà nước trong việc cung cấp thông tin đất đai
 
-1. Bảo đảm quyền tiếp cận của người sử dụng đất và tổ chức, cá nhân khác đối với Hệ thống thông tin quốc gia về đất đai theo quy định của pháp luật; ưu tiên lựa chọn hình thức phù hợp với phong tục, tập quán và văn hóa truyền thống của từng dân tộc, từng vùng. ^d18-k1
+1. Bảo đảm quyền tiếp cận của người sử dụng đất và tổ chức, cá nhân khác đối với Hệ thống thông tin quốc gia về đất đai theo quy định của pháp luật; ưu tiên lựa chọn hình thức phù hợp với phong tục, tập quán và văn hóa truyền thống của từng dân tộc, từng vùng. ^d18-k1
 
-2. Công bố kịp thời, công khai thông tin thuộc Hệ thống thông tin quốc gia về đất đai cho người sử dụng đất và tổ chức, cá nhân khác, trừ những thông tin thuộc bí mật nhà nước theo quy định của pháp luật. ^d18-k2
+2. Công bố kịp thời, công khai thông tin thuộc Hệ thống thông tin quốc gia về đất đai cho người sử dụng đất và tổ chức, cá nhân khác, trừ những thông tin thuộc bí mật nhà nước theo quy định của pháp luật. ^d18-k2
 
 3. Thông báo quyết định hành chính, hành vi hành chính trong lĩnh vực quản lý đất đai đến người sử dụng đất và tổ chức, cá nhân khác bị ảnh hưởng quyền và lợi ích hợp pháp. ^d18-k3
 
@@ -539,7 +540,7 @@ d) Tham gia hòa giải tranh chấp đất đai theo quy định của pháp lu
 
 13. Thống kê, kiểm kê đất đai. ^d20-k13
 
-14. Xây dựng, quản lý, vận hành, khai thác Hệ thống thông tin quốc gia về đất đai. ^d20-k14
+14. Xây dựng, quản lý, vận hành, khai thác Hệ thống thông tin quốc gia về đất đai. ^d20-k14
 
 15. Quản lý, giám sát việc thực hiện quyền và nghĩa vụ của người sử dụng đất. ^d20-k15
 
@@ -1115,7 +1116,7 @@ Trường hợp người sử dụng đất chết mà không có người thừ
 
 1. Bản đồ địa chính là cơ sở để phục vụ công tác quản lý nhà nước về đất đai và xây dựng cơ sở dữ liệu quốc gia về đất đai. Việc đo đạc lập bản đồ địa chính được thực hiện chi tiết đến từng thửa đất theo đơn vị hành chính cấp xã; nơi không thành lập đơn vị hành chính cấp xã thì được lập theo đơn vị hành chính cấp huyện. ^d50-k1
 
-2. Bản đồ địa chính phải được chỉnh lý khi có sự thay đổi về hình dạng, kích thước, diện tích thửa đất và các yếu tố khác có liên quan đến nội dung bản đồ địa chính và đồng thời được cập nhật vào cơ sở dữ liệu quốc gia về đất đai. ^d50-k2
+2. Bản đồ địa chính phải được chỉnh lý khi có sự thay đổi về hình dạng, kích thước, diện tích thửa đất và các yếu tố khác có liên quan đến nội dung bản đồ địa chính và đồng thời được cập nhật vào cơ sở dữ liệu quốc gia về đất đai. ^d50-k2
 
 3. Ủy ban nhân dân cấp tỉnh có trách nhiệm tổ chức thực hiện việc đo đạc lập, chỉnh lý, quản lý bản đồ địa chính ở địa phương và cập nhật vào cơ sở dữ liệu quốc gia về đất đai. ^d50-k3
 
@@ -1211,7 +1212,7 @@ e) Giám sát, kiểm soát quá trình xử lý, bảo vệ, cải tạo, phụ
 
 2. Lập bản đồ các khu vực đất đã thực hiện bảo vệ, cải tạo, phục hồi đất; xây dựng và cập nhật dữ liệu về bảo vệ, cải tạo, phục hồi đất vào cơ sở dữ liệu quốc gia về đất đai. ^d54-k2
 
-3. Kiểm soát các khu vực đất bị thoái hóa, ô nhiễm chưa được bảo vệ, cải tạo, phục hồi theo quy định khoản 1 Điều này bao gồm khoanh vùng, cảnh báo, không cho phép hoặc hạn chế hoạt động trên đất nhằm giảm thiểu tác động xấu đến đất. ^d54-k3
+3. Kiểm soát các khu vực đất bị thoái hóa, ô nhiễm chưa được bảo vệ, cải tạo, phục hồi theo quy định khoản 1 Điều này bao gồm khoanh vùng, cảnh báo, không cho phép hoặc hạn chế hoạt động trên đất nhằm giảm thiểu tác động xấu đến đất. ^d54-k3
 
 #### Điều 55. Trách nhiệm tổ chức thực hiện điều tra, đánh giá đất đai, bảo vệ, cải tạo, phục hồi đất
 
@@ -1221,7 +1222,7 @@ e) Giám sát, kiểm soát quá trình xử lý, bảo vệ, cải tạo, phụ
 
 a) Quy định kỹ thuật điều tra, đánh giá đất đai; kỹ thuật bảo vệ, cải tạo, phục hồi đất; ^d55-k2-a
 
-b) Xây dựng và duy trì hệ thống quan trắc; ^d55-k2-b
+b) Xây dựng và duy trì hệ thống quan trắc; ^d55-k2-b
 
 c) Tổ chức thực hiện, phê duyệt và công bố kết quả điều tra, đánh giá đất đai cả nước, các vùng kinh tế - xã hội và theo chuyên đề; ^d55-k2-c
 
@@ -1793,7 +1794,7 @@ Nhà nước thu hồi đất vì mục đích quốc phòng, an ninh trong trư
 
 10. Làm cơ sở giam giữ; cơ sở tạm giam, tạm giữ; cơ sở giáo dục bắt buộc; trường giáo dưỡng và khu lao động, cải tạo, hướng nghiệp, dạy nghề cho phạm nhân, trại viên, học sinh do Bộ Quốc phòng, Bộ Công an quản lý. ^d78-k10
 
-#### Điều 79. Thu hồi đất để phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng
+#### Điều 79. Thu hồi đất để phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng
 
 Nhà nước thu hồi đất trong trường hợp thật cần thiết để thực hiện dự án phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng nhằm phát huy nguồn lực đất đai, nâng cao hiệu quả sử dụng đất, phát triển hạ tầng kinh tế - xã hội theo hướng hiện đại, thực hiện chính sách an sinh xã hội, bảo vệ môi trường và bảo tồn di sản văn hóa trong trường hợp sau đây:
 
@@ -1865,7 +1866,7 @@ Nhà nước thu hồi đất trong trường hợp thật cần thiết để t
 
 đất vì mục đích quốc phòng, an ninh; phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng
 
-1. Việc thu hồi đất vì mục đích quốc phòng, an ninh; phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng phải căn cứ quy định tại [[#Điều 78. Thu hồi đất vì mục đích quốc phòng, an ninh|Điều 78]] hoặc [[#Điều 79. Thu hồi đất để phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng|Điều 79]] của Luật này, đồng thời phải thuộc một trong các trường hợp sau đây: ^d80-k1
+1. Việc thu hồi đất vì mục đích quốc phòng, an ninh; phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng phải căn cứ quy định tại [[#Điều 78. Thu hồi đất vì mục đích quốc phòng, an ninh|Điều 78]] hoặc [[#Điều 79. Thu hồi đất để phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng|Điều 79]] của Luật này, đồng thời phải thuộc một trong các trường hợp sau đây: ^d80-k1
 
 a) Dự án có trong kế hoạch sử dụng đất hằng năm cấp huyện đã được cơ quan có thẩm quyền phê duyệt; ^d80-k1-a
 
@@ -1951,7 +1952,7 @@ g) Văn bản của cơ quan có thẩm quyền xác định mức độ ô nhi�
 
 2. Ủy ban nhân dân cấp huyện quyết định thu hồi đất trong các trường hợp sau đây: ^d83-k2
 
-a) Thu hồi đất thuộc trường hợp quy định tại [[#Điều 78. Thu hồi đất vì mục đích quốc phòng, an ninh|Điều 78]] và [[#Điều 79. Thu hồi đất để phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng|Điều 79]] của Luật này không phân biệt người sử dụng đất, tổ chức, cá nhân đang quản lý, chiếm hữu đất; ^d83-k2-a
+a) Thu hồi đất thuộc trường hợp quy định tại [[#Điều 78. Thu hồi đất vì mục đích quốc phòng, an ninh|Điều 78]] và [[#Điều 79. Thu hồi đất để phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng|Điều 79]] của Luật này không phân biệt người sử dụng đất, tổ chức, cá nhân đang quản lý, chiếm hữu đất; ^d83-k2-a
 
 b) Thu hồi đất đối với hộ gia đình, cá nhân, cộng đồng dân cư thuộc trường hợp quy định tại [[#Điều 81. Các trường hợp thu hồi đất do vi phạm pháp luật về đất đai|Điều 81]] và [[#Điều 82. Thu hồi đất do chấm dứt việc sử dụng đất theo pháp luật, tự nguyện trả lại đất, có nguy cơ đe dọa tính mạng con người, không còn khả năng tiếp tục sử dụng|Điều 82]] của Luật này. ^d83-k2-b
 
@@ -1959,11 +1960,11 @@ b) Thu hồi đất đối với hộ gia đình, cá nhân, cộng đồng dân
 
 #### Điều 84. Trường hợp thu hồi đất liên quan đến quốc phòng, an ninh
 
-1. Trường hợp thu hồi đất quốc phòng, an ninh đã có trong quy hoạch sử dụng đất quốc phòng, quy hoạch sử dụng đất an ninh là đất để chuyển giao cho địa phương thực hiện dự án phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng quy định tại [[#Điều 79. Thu hồi đất để phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng|Điều 79]] của Luật này thì phải có sự thống nhất của Bộ trưởng Bộ Quốc phòng đối với đất quốc phòng, Bộ trưởng Bộ Công an đối với đất an ninh. Trường hợp không thống nhất ý kiến, Ủy ban nhân dân cấp tỉnh có trách nhiệm báo cáo Thủ tướng Chính phủ xem xét quyết định. ^d84-k1
+1. Trường hợp thu hồi đất quốc phòng, an ninh đã có trong quy hoạch sử dụng đất quốc phòng, quy hoạch sử dụng đất an ninh là đất để chuyển giao cho địa phương thực hiện dự án phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng quy định tại [[#Điều 79. Thu hồi đất để phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng|Điều 79]] của Luật này thì phải có sự thống nhất của Bộ trưởng Bộ Quốc phòng đối với đất quốc phòng, Bộ trưởng Bộ Công an đối với đất an ninh. Trường hợp không thống nhất ý kiến, Ủy ban nhân dân cấp tỉnh có trách nhiệm báo cáo Thủ tướng Chính phủ xem xét quyết định. ^d84-k1
 
 2. Trường hợp phải thu hồi đất để thực hiện nhiệm vụ quốc phòng, an ninh nhưng chưa có trong quy hoạch sử dụng đất quốc phòng, quy hoạch sử dụng đất an ninh thì Bộ trưởng Bộ Quốc phòng, Bộ trưởng Bộ Công an lấy ý kiến của Bộ Tài nguyên và Môi trường, Ủy ban nhân dân cấp tỉnh nơi có đất để báo cáo Thủ tướng Chính phủ xem xét, chấp thuận việc thu hồi đất và phải cập nhật khi rà soát, điều chỉnh quy hoạch theo quy định của pháp luật sau khi được thực hiện. ^d84-k2
 
-3. Trường hợp phải thu hồi đất quốc phòng, an ninh, tài sản gắn liền với đất để chuyển giao cho địa phương thực hiện dự án phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng nhưng diện tích đất dự kiến thu hồi chưa được xác định trong quy hoạch sử dụng đất quốc phòng, quy hoạch sử dụng đất an ninh là đất chuyển giao cho địa phương thì thực hiện theo quy định sau đây: ^d84-k3
+3. Trường hợp phải thu hồi đất quốc phòng, an ninh, tài sản gắn liền với đất để chuyển giao cho địa phương thực hiện dự án phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng nhưng diện tích đất dự kiến thu hồi chưa được xác định trong quy hoạch sử dụng đất quốc phòng, quy hoạch sử dụng đất an ninh là đất chuyển giao cho địa phương thì thực hiện theo quy định sau đây: ^d84-k3
 
 a) Dự án thuộc thẩm quyền Quốc hội quyết định, chấp thuận chủ trương đầu tư theo quy định của pháp luật về đầu tư công, pháp luật về đầu tư theo phương thức đối tác công tư và pháp luật về đầu tư thì sau khi Quốc hội quyết định, phê duyệt chủ trương đầu tư, Thủ tướng Chính phủ xem xét, chấp thuận việc thu hồi đất quốc phòng, an ninh, tài sản gắn liền với đất để thực hiện dự án; ^d84-k3-a
 
@@ -2009,7 +2010,7 @@ Hội đồng bồi thường, hỗ trợ, tái định cư do Chủ tịch Ủy
 
 4. Chủ tịch Ủy ban nhân dân cấp tỉnh chỉ đạo, theo dõi việc tổ chức thực hiện công tác bồi thường, hỗ trợ, tái định cư của Ủy ban nhân dân cấp huyện; kịp thời tháo gỡ khó khăn không thuộc thẩm quyền của cấp huyện. ^d86-k4
 
-5. Đất đã thu hồi theo quy định tại [[#Điều 78. Thu hồi đất vì mục đích quốc phòng, an ninh|Điều 78]] và [[#Điều 79. Thu hồi đất để phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng|Điều 79]] của Luật này mà chưa giao, chưa cho thuê sử dụng tại khu vực đô thị thì giao cho tổ chức phát triển quỹ đất quản lý, khai thác, sử dụng; tại khu vực nông thôn thì giao cho Ủy ban nhân dân cấp xã quản lý. ^d86-k5
+5. Đất đã thu hồi theo quy định tại [[#Điều 78. Thu hồi đất vì mục đích quốc phòng, an ninh|Điều 78]] và [[#Điều 79. Thu hồi đất để phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng|Điều 79]] của Luật này mà chưa giao, chưa cho thuê sử dụng tại khu vực đô thị thì giao cho tổ chức phát triển quỹ đất quản lý, khai thác, sử dụng; tại khu vực nông thôn thì giao cho Ủy ban nhân dân cấp xã quản lý. ^d86-k5
 
 #### Điều 87. Trình tự, thủ tục bồi thường, hỗ trợ, tái
 
@@ -2171,15 +2172,15 @@ d) Ban cưỡng chế thu hồi đất mời đại diện Ủy ban Mặt trận
 
 a) Ủy ban nhân dân cấp huyện chịu trách nhiệm tổ chức thực hiện việc cưỡng chế, giải quyết khiếu nại liên quan đến việc cưỡng chế theo quy định của pháp luật về khiếu nại; bảo đảm điều kiện, phương tiện cần thiết phục vụ cho việc cưỡng chế; bố trí kinh phí cưỡng chế thu hồi đất; ^d89-k5-a
 
-b) Ban cưỡng chế thu hồi đất có trách nhiệm chủ trì lập phương án cưỡng chế và dự toán kinh phí cho hoạt động cưỡng chế trình Ủy ban nhân dân cấp huyện phê duyệt; bàn giao đất cho đơn vị, tổ chức thực hiện nhiệm vụ bồi thường, hỗ trợ, tái định cư. ^d89-k5-b
+b) Ban cưỡng chế thu hồi đất có trách nhiệm chủ trì lập phương án cưỡng chế và dự toán kinh phí cho hoạt động cưỡng chế trình Ủy ban nhân dân cấp huyện phê duyệt; bàn giao đất cho đơn vị, tổ chức thực hiện nhiệm vụ bồi thường, hỗ trợ, tái định cư. ^d89-k5-b
 
 Trường hợp trên đất thu hồi có tài sản thì việc bảo quản tài sản thực hiện theo quy định của Chính phủ; chi phí bảo quản tài sản đó do chủ sở hữu chịu trách nhiệm thanh toán;
 
 c) Lực lượng công an có trách nhiệm bảo vệ trật tự, an toàn trong quá trình tổ chức thi hành quyết định cưỡng chế thực hiện quyết định thu hồi đất; ^d89-k5-c
 
-d) Ủy ban nhân dân cấp xã nơi có đất thu hồi có trách nhiệm phối hợp với cơ quan, đơn vị có liên quan tổ chức thực hiện việc giao, niêm yết công khai quyết định cưỡng chế thực hiện quyết định thu hồi đất; tham gia thực hiện cưỡng chế; phối hợp với Ban cưỡng chế thu hồi đất thực hiện niêm phong, di chuyển tài sản của người bị cưỡng chế thu hồi đất; ^d89-k5-d
+d) Ủy ban nhân dân cấp xã nơi có đất thu hồi có trách nhiệm phối hợp với cơ quan, đơn vị có liên quan tổ chức thực hiện việc giao, niêm yết công khai quyết định cưỡng chế thực hiện quyết định thu hồi đất; tham gia thực hiện cưỡng chế; phối hợp với Ban cưỡng chế thu hồi đất thực hiện niêm phong, di chuyển tài sản của người bị cưỡng chế thu hồi đất; ^d89-k5-d
 
-đ) Cơ quan, tổ chức, cá nhân khác có liên quan chịu trách nhiệm phối hợp với Ban cưỡng chế thu hồi đất thực hiện việc cưỡng chế thu hồi đất khi Ban cưỡng chế thu hồi đất có yêu cầu. ^d89-k5-dd
+đ) Cơ quan, tổ chức, cá nhân khác có liên quan chịu trách nhiệm phối hợp với Ban cưỡng chế thu hồi đất thực hiện việc cưỡng chế thu hồi đất khi Ban cưỡng chế thu hồi đất có yêu cầu. ^d89-k5-dd
 
 6. Kinh phí cưỡng chế thu hồi đất do ngân sách nhà nước bảo đảm, được lập thành một khoản trong kinh phí bồi thường, hỗ trợ, tái định cư. ^d89-k6
 
@@ -2191,17 +2192,17 @@ d) Ủy ban nhân dân cấp xã nơi có đất thu hồi có trách nhiệm ph
 
 2. Quyết định trưng dụng đất phải được thể hiện bằng văn bản và có hiệu lực thi hành kể từ thời điểm ban hành. ^d90-k2
 
-Trường hợp khẩn cấp không thể ra quyết định bằng văn bản thì người có thẩm quyền được quyết định trưng dụng đất bằng lời nói và có hiệu lực thi hành ngay; người có thẩm quyền quyết định trưng dụng phải viết giấy xác nhận việc quyết định trưng dụng đất tại thời điểm trưng dụng và trao cho người có đất trưng dụng. Chậm nhất là 48 giờ kể từ thời điểm quyết định trưng dụng đất bằng lời nói, cơ quan của người đã quyết định trưng dụng đất bằng lời nói có trách nhiệm xác nhận bằng văn bản việc trưng dụng đất và gửi cho người có đất trưng dụng.
+Trường hợp khẩn cấp không thể ra quyết định bằng văn bản thì người có thẩm quyền được quyết định trưng dụng đất bằng lời nói và có hiệu lực thi hành ngay; người có thẩm quyền quyết định trưng dụng phải viết giấy xác nhận việc quyết định trưng dụng đất tại thời điểm trưng dụng và trao cho người có đất trưng dụng. Chậm nhất là 48 giờ kể từ thời điểm quyết định trưng dụng đất bằng lời nói, cơ quan của người đã quyết định trưng dụng đất bằng lời nói có trách nhiệm xác nhận bằng văn bản việc trưng dụng đất và gửi cho người có đất trưng dụng.
 
 3. Bộ trưởng Bộ Quốc phòng, Bộ trưởng Bộ Công an, Bộ trưởng Bộ Giao thông vận tải, Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn, Bộ trưởng Bộ Y tế, Bộ trưởng Bộ Công Thương, Bộ trưởng Bộ Tài nguyên và Môi trường, Bộ trưởng Bộ Tài chính, Chủ tịch Ủy ban nhân dân cấp tỉnh, Chủ tịch Ủy ban nhân dân cấp huyện có thẩm quyền quyết định trưng dụng đất, quyết định gia hạn trưng dụng đất. Người có thẩm quyền quyết định trưng dụng đất, quyết định gia hạn trưng dụng đất không được ủy quyền. ^d90-k3
 
-4. Thời hạn trưng dụng đất là không quá 30 ngày kể từ khi quyết định trưng dụng đất có hiệu lực thi hành. Trường hợp hết thời hạn trưng dụng đất mà mục đích của việc trưng dụng chưa hoàn thành thì được gia hạn nhưng không quá 30 ngày. Quyết định gia hạn trưng dụng đất phải được thể hiện bằng văn bản và gửi cho người có đất trưng dụng, chủ sở hữu tài sản gắn liền với đất trưng dụng trước khi kết thúc thời hạn trưng dụng. ^d90-k4
+4. Thời hạn trưng dụng đất là không quá 30 ngày kể từ khi quyết định trưng dụng đất có hiệu lực thi hành. Trường hợp hết thời hạn trưng dụng đất mà mục đích của việc trưng dụng chưa hoàn thành thì được gia hạn nhưng không quá 30 ngày. Quyết định gia hạn trưng dụng đất phải được thể hiện bằng văn bản và gửi cho người có đất trưng dụng, chủ sở hữu tài sản gắn liền với đất trưng dụng trước khi kết thúc thời hạn trưng dụng. ^d90-k4
 
 Trường hợp trong tình trạng chiến tranh, tình trạng khẩn cấp thì thời hạn trưng dụng được tính từ ngày ra quyết định đến không quá 30 ngày kể từ ngày bãi bỏ tình trạng chiến tranh, tình trạng khẩn cấp.
 
-5. Người có đất trưng dụng, chủ sở hữu tài sản gắn liền với đất trưng dụng phải chấp hành quyết định trưng dụng đất. Trường hợp quyết định trưng dụng đất đã được thực hiện theo đúng quy định của pháp luật mà người có đất trưng dụng không chấp hành thì người quyết định trưng dụng đất ra quyết định cưỡng chế thi hành và tổ chức cưỡng chế thi hành hoặc giao cho Chủ tịch Ủy ban nhân dân cấp tỉnh, Chủ tịch Ủy ban nhân dân cấp huyện nơi có đất trưng dụng tổ chức cưỡng chế thi hành. ^d90-k5
+5. Người có đất trưng dụng, chủ sở hữu tài sản gắn liền với đất trưng dụng phải chấp hành quyết định trưng dụng đất. Trường hợp quyết định trưng dụng đất đã được thực hiện theo đúng quy định của pháp luật mà người có đất trưng dụng không chấp hành thì người quyết định trưng dụng đất ra quyết định cưỡng chế thi hành và tổ chức cưỡng chế thi hành hoặc giao cho Chủ tịch Ủy ban nhân dân cấp tỉnh, Chủ tịch Ủy ban nhân dân cấp huyện nơi có đất trưng dụng tổ chức cưỡng chế thi hành. ^d90-k5
 
-6. Người có thẩm quyền trưng dụng đất có trách nhiệm giao cho tổ chức, cá nhân quản lý, sử dụng đất trưng dụng đúng mục đích, hiệu quả; hoàn trả đất khi hết thời hạn trưng dụng; bồi thường thiệt hại do việc trưng dụng đất gây ra. ^d90-k6
+6. Người có thẩm quyền trưng dụng đất có trách nhiệm giao cho tổ chức, cá nhân quản lý, sử dụng đất trưng dụng đúng mục đích, hiệu quả; hoàn trả đất khi hết thời hạn trưng dụng; bồi thường thiệt hại do việc trưng dụng đất gây ra. ^d90-k6
 
 7. Việc bồi thường thiệt hại do việc trưng dụng đất gây ra thực hiện theo quy định sau đây: ^d90-k7
 
@@ -2237,7 +2238,7 @@ d) Chủ tịch Ủy ban nhân dân cấp tỉnh, Chủ tịch Ủy ban nhân d�
 
 6. Ủy ban nhân dân cấp tỉnh, Ủy ban nhân dân cấp huyện có trách nhiệm tổ chức lập và thực hiện dự án tái định cư để bảo đảm chủ động trong việc bố trí tái định cư cho người có đất thu hồi. Việc phê duyệt phương án bồi thường, hỗ trợ, tái định cư và việc bố trí tái định cư phải được hoàn thành trước khi có quyết định thu hồi đất. ^d91-k6
 
-7. Khi Nhà nước thu hồi đất theo quy định tại [[#Điều 78. Thu hồi đất vì mục đích quốc phòng, an ninh|Điều 78]] và [[#Điều 79. Thu hồi đất để phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng|Điều 79]] của Luật này mà phần diện tích còn lại của thửa đất sau khi thu hồi nhỏ hơn diện tích tối thiểu theo quy định của Ủy ban nhân dân cấp tỉnh về diện tích tối thiểu tại [[#^d220-k2|khoản 2 Điều 220]] của Luật này, nếu người sử dụng đất đồng ý thu hồi đất thì Ủy ban nhân dân cấp có thẩm quyền quyết định thu hồi đất và thực hiện việc bồi thường, hỗ trợ, quản lý diện tích đất này theo quy định của pháp luật. ^d91-k7
+7. Khi Nhà nước thu hồi đất theo quy định tại [[#Điều 78. Thu hồi đất vì mục đích quốc phòng, an ninh|Điều 78]] và [[#Điều 79. Thu hồi đất để phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng|Điều 79]] của Luật này mà phần diện tích còn lại của thửa đất sau khi thu hồi nhỏ hơn diện tích tối thiểu theo quy định của Ủy ban nhân dân cấp tỉnh về diện tích tối thiểu tại [[#^d220-k2|khoản 2 Điều 220]] của Luật này, nếu người sử dụng đất đồng ý thu hồi đất thì Ủy ban nhân dân cấp có thẩm quyền quyết định thu hồi đất và thực hiện việc bồi thường, hỗ trợ, quản lý diện tích đất này theo quy định của pháp luật. ^d91-k7
 
 Kinh phí bồi thường, hỗ trợ trong trường hợp thu hồi đất quy định tại khoản này được tính vào kinh phí bồi thường, hỗ trợ, tái định cư của dự án đầu tư.
 
@@ -2245,13 +2246,13 @@ Kinh phí bồi thường, hỗ trợ trong trường hợp thu hồi đất quy
 
 1. Đối với dự án đầu tư do Quốc hội, Thủ tướng Chính phủ quyết định, chấp thuận chủ trương đầu tư phải thu hồi đất mà làm di chuyển cả cộng đồng dân cư, làm ảnh hưởng đến toàn bộ đời sống, kinh tế, xã hội, truyền thống văn hóa của cộng đồng và cần có chính sách đặc thù về bồi thường, hỗ trợ, tái định cư thì Hội đồng nhân dân cấp tỉnh quyết định chính sách bồi thường, hỗ trợ, tái định cư phù hợp với điều kiện thực tế của địa phương. ^d92-k1
 
-2. Trường hợp thu hồi đất quy định tại [[#^d82-k3|khoản 3 Điều 82]] của Luật này thì người có đất thu hồi được bồi thường, hỗ trợ, tái định cư như trường hợp thu hồi đất theo quy định tại [[#Điều 78. Thu hồi đất vì mục đích quốc phòng, an ninh|Điều 78]] và [[#Điều 79. Thu hồi đất để phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng|Điều 79]] của Luật này. ^d92-k2
+2. Trường hợp thu hồi đất quy định tại [[#^d82-k3|khoản 3 Điều 82]] của Luật này thì người có đất thu hồi được bồi thường, hỗ trợ, tái định cư như trường hợp thu hồi đất theo quy định tại [[#Điều 78. Thu hồi đất vì mục đích quốc phòng, an ninh|Điều 78]] và [[#Điều 79. Thu hồi đất để phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng|Điều 79]] của Luật này. ^d92-k2
 
 3. Trường hợp tổ chức bị thu hồi đất nhưng không được bồi thường về đất, tổ chức có tài sản do Nhà nước giao quản lý, sử dụng thì được thực hiện như sau: ^d92-k3
 
 a) Tổ chức được Nhà nước giao đất có thu tiền sử dụng đất, cho thuê đất thu tiền thuê đất một lần cho cả thời gian thuê mà tiền sử dụng đất, tiền thuê đất đã nộp có nguồn gốc từ ngân sách nhà nước và tổ chức được Nhà nước giao đất không thu tiền sử dụng đất khi Nhà nước thu hồi đất thì không được bồi thường về đất nhưng được hỗ trợ bằng tiền nếu phải di dời đến cơ sở mới do cơ quan nhà nước có thẩm quyền quyết định; mức hỗ trợ tối đa không quá mức bồi thường về đất; ^d92-k3-a
 
-b) Đơn vị vũ trang nhân dân đang sử dụng đất khi Nhà nước thu hồi đất theo quy định tại [[#Điều 79. Thu hồi đất để phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng|Điều 79]] của Luật này thì được bố trí vị trí mới hoặc chuyển đổi vị trí đất phù hợp; ^d92-k3-b
+b) Đơn vị vũ trang nhân dân đang sử dụng đất khi Nhà nước thu hồi đất theo quy định tại [[#Điều 79. Thu hồi đất để phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng|Điều 79]] của Luật này thì được bố trí vị trí mới hoặc chuyển đổi vị trí đất phù hợp; ^d92-k3-b
 
 c) Khi Nhà nước thu hồi đất, tổ chức bị thiệt hại về tài sản do Nhà nước giao quản lý, sử dụng và phải di dời đến cơ sở mới thì tổ chức đó được sử dụng tiền bồi thường tài sản để đầu tư tại cơ sở mới theo dự án đầu tư được cấp có thẩm quyền phê duyệt. ^d92-k3-c
 
@@ -2275,7 +2276,7 @@ a) Trong thời hạn 30 ngày kể từ ngày quyết định phê duyệt phư
 
 b) Trường hợp cơ quan, đơn vị, tổ chức thực hiện bồi thường chậm chi trả thì khi thanh toán tiền bồi thường, hỗ trợ cho người có đất thu hồi, chủ sở hữu tài sản, ngoài tiền bồi thường, hỗ trợ theo phương án bồi thường, hỗ trợ, tái định cư được cấp có thẩm quyền phê duyệt thì người có đất thu hồi, chủ sở hữu tài sản còn được thanh toán thêm một khoản tiền bằng mức tiền chậm nộp theo quy định của Luật Quản lý thuế tính trên số tiền chậm trả và thời gian chậm trả. ^d94-k3-b
 
-Cơ quan có thẩm quyền phê duyệt phương án bồi thường, hỗ trợ, tái định cư có trách nhiệm phê duyệt phương án chi trả bồi thường chậm cho người có đất thu hồi, chủ sở hữu tài sản. Kinh phí chi trả bồi thường chậm được bố trí từ ngân sách của cấp phê duyệt phương án bồi thường, hỗ trợ, tái định cư.
+Cơ quan có thẩm quyền phê duyệt phương án bồi thường, hỗ trợ, tái định cư có trách nhiệm phê duyệt phương án chi trả bồi thường chậm cho người có đất thu hồi, chủ sở hữu tài sản. Kinh phí chi trả bồi thường chậm được bố trí từ ngân sách của cấp phê duyệt phương án bồi thường, hỗ trợ, tái định cư.
 
 4. Trường hợp người có đất thu hồi, chủ sở hữu tài sản không nhận tiền bồi thường, hỗ trợ theo phương án bồi thường, hỗ trợ, tái định cư được cấp có thẩm quyền phê duyệt hoặc trường hợp đất thu hồi, tài sản đang có tranh chấp thì tiền bồi thường, hỗ trợ được gửi vào tài khoản tiền gửi của đơn vị, tổ chức thực hiện nhiệm vụ bồi thường, hỗ trợ, tái định cư mở tại ngân hàng thương mại do Nhà nước nắm giữ cổ phần chi phối theo lãi suất không kỳ hạn. Tiền lãi từ khoản tiền bồi thường, hỗ trợ được trả cho người có quyền sử dụng đất, chủ sở hữu tài sản được bồi thường, hỗ trợ. ^d94-k4
 
@@ -2299,7 +2300,7 @@ b) Cộng đồng dân cư đang sử dụng đất có công trình là chùa, 
 
 c) Người gốc Việt Nam định cư ở nước ngoài quy định tại [[#^d44-k1|khoản 1 Điều 44]] của Luật này; ^d95-k1-c
 
-d) Tổ chức tôn giáo, tổ chức tôn giáo trực thuộc được Nhà nước cho phép hoạt động đang sử dụng đất mà không phải là đất do Nhà nước giao, cho thuê; không phải là đất nhận chuyển nhượng, nhận tặng cho từ ngày 01 tháng 7 năm 2004 trở về sau; ^d95-k1-d
+d) Tổ chức tôn giáo, tổ chức tôn giáo trực thuộc được Nhà nước cho phép hoạt động đang sử dụng đất mà không phải là đất do Nhà nước giao, cho thuê; không phải là đất nhận chuyển nhượng, nhận tặng cho từ ngày 01 tháng 7 năm 2004 trở về sau; ^d95-k1-d
 
 đ) Người gốc Việt Nam định cư ở nước ngoài được Nhà nước giao đất có thu tiền sử dụng đất, cho thuê đất trả tiền thuê đất một lần cho cả thời gian thuê; nhận chuyển nhượng quyền sử dụng đất trong khu công nghiệp, cụm công nghiệp, khu công nghệ cao, khu kinh tế; ^d95-k1-dd
 
@@ -2435,7 +2436,7 @@ Khi Nhà nước thu hồi đất mà gây thiệt hại đối với cây trồ
 
 Chủ sở hữu tài sản quy định tại khoản này được hỗ trợ để tháo dỡ, phá dỡ, di dời.
 
-4. Công trình hạ tầng kỹ thuật, hạ tầng xã hội và công trình xây dựng khác mà chủ sở hữu công trình xác định không còn nhu cầu sử dụng trước thời điểm có quyết định thu hồi đất của cơ quan có thẩm quyền. ^d105-k4
+4. Công trình hạ tầng kỹ thuật, hạ tầng xã hội và công trình xây dựng khác mà chủ sở hữu công trình xác định không còn nhu cầu sử dụng trước thời điểm có quyết định thu hồi đất của cơ quan có thẩm quyền. ^d105-k4
 
 #### Điều 106. Bồi thường thiệt hại đối với đất thuộc hành lang bảo vệ an toàn công trình, khu vực bảo vệ, vành đai an toàn khi xây dựng công trình, khu vực có hành lang bảo vệ an toàn
 
@@ -2757,7 +2758,7 @@ a) Các điều kiện quy định tại [[#^d122-k2|khoản 2 Điều này]]; ^
 
 b) Người được Nhà nước cho phép chuyển mục đích sử dụng đất có quyền sử dụng đất ở hoặc đất ở và đất khác; ^d122-k3-b
 
-c) Phù hợp với quy hoạch, kế hoạch sử dụng đất, quy hoạch theo pháp luật về quy hoạch đô thị và nông thôn, chương trình, kế hoạch phát triển nhà ở của địa phương và không thuộc trường hợp Nhà nước thu hồi đất vì mục đích quốc phòng, an ninh, thu hồi đất để phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng quy định tại [[#Điều 78. Thu hồi đất vì mục đích quốc phòng, an ninh|Điều 78]] và [[#Điều 79. Thu hồi đất để phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng|Điều 79]] của Luật này; ^d122-k3-c
+c) Phù hợp với quy hoạch, kế hoạch sử dụng đất, quy hoạch theo pháp luật về quy hoạch đô thị và nông thôn, chương trình, kế hoạch phát triển nhà ở của địa phương và không thuộc trường hợp Nhà nước thu hồi đất vì mục đích quốc phòng, an ninh, thu hồi đất để phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng quy định tại [[#Điều 78. Thu hồi đất vì mục đích quốc phòng, an ninh|Điều 78]] và [[#Điều 79. Thu hồi đất để phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng|Điều 79]] của Luật này; ^d122-k3-c
 
 d) Có văn bản chấp thuận chủ trương đầu tư đồng thời chấp thuận nhà đầu tư của cơ quan có thẩm quyền theo quy định của pháp luật về đầu tư. ^d122-k3-d
 
@@ -2789,7 +2790,7 @@ b) Giao đất đối với cộng đồng dân cư. ^d123-k2-b
 
 1. Giao đất không thu tiền sử dụng đất quy định tại [[#Điều 118. Giao đất không thu tiền sử dụng đất|Điều 118]] của Luật này, giao đất có thu tiền sử dụng đất quy định tại [[#Điều 119. Giao đất có thu tiền sử dụng đất|Điều 119]] mà được miễn tiền sử dụng đất, cho thuê đất quy định tại [[#Điều 120. Cho thuê đất|Điều 120]] mà được miễn tiền thuê đất, trừ trường hợp pháp luật quản lý ngành, lĩnh vực quy định phải xác định số lượng nhà đầu tư quan tâm. ^d124-k1
 
-2. Giao đất, cho thuê đất để thực hiện các dự án thuộc trường hợp Nhà nước thu hồi đất quy định tại [[#Điều 79. Thu hồi đất để phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng|Điều 79]] của Luật này mà thuộc một trong các trường hợp sau đây: ^d124-k2
+2. Giao đất, cho thuê đất để thực hiện các dự án thuộc trường hợp Nhà nước thu hồi đất quy định tại [[#Điều 79. Thu hồi đất để phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng|Điều 79]] của Luật này mà thuộc một trong các trường hợp sau đây: ^d124-k2
 
 a) Sử dụng vốn đầu tư công theo quy định của pháp luật về đầu tư công; ^d124-k2-a
 
@@ -2819,7 +2820,7 @@ k) Cho thuê đất sử dụng vào mục đích hoạt động khoáng sản �
 
 l) Giao đất, cho thuê đất cho tổ chức, hộ gia đình, cá nhân, người gốc Việt Nam định cư ở nước ngoài do được bồi thường bằng đất theo quy định của Luật này và quy định khác của pháp luật có liên quan, do được hỗ trợ tái định cư theo quy định của Luật này; ^d124-k3-l
 
-m) Giao đất, cho thuê đất cho người sử dụng đất bị thu hồi đất sản xuất, kinh doanh theo quy định tại [[#Điều 78. Thu hồi đất vì mục đích quốc phòng, an ninh|Điều 78]] và [[#Điều 79. Thu hồi đất để phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng|Điều 79]] của Luật này mà tại thời điểm thu hồi đất còn thời hạn sử dụng đất và người sử dụng đất có nhu cầu sử dụng đất tại vị trí khác để tiếp tục sản xuất, kinh doanh; ^d124-k3-m
+m) Giao đất, cho thuê đất cho người sử dụng đất bị thu hồi đất sản xuất, kinh doanh theo quy định tại [[#Điều 78. Thu hồi đất vì mục đích quốc phòng, an ninh|Điều 78]] và [[#Điều 79. Thu hồi đất để phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng|Điều 79]] của Luật này mà tại thời điểm thu hồi đất còn thời hạn sử dụng đất và người sử dụng đất có nhu cầu sử dụng đất tại vị trí khác để tiếp tục sản xuất, kinh doanh; ^d124-k3-m
 
 n) Giao đất, cho thuê đất đối với các thửa đất nhỏ hẹp, nằm xen kẹt theo quy định của Chính phủ; ^d124-k3-n
 
@@ -2829,7 +2830,7 @@ p) Các trường hợp khác do Thủ tướng Chính phủ quyết định. ^d
 
 4. Người sử dụng đất chuyển mục đích sử dụng đất thuộc trường hợp quy định tại [[#Điều 121. Chuyển mục đích sử dụng đất|Điều 121]] của Luật này. ^d124-k4
 
-5. Giao đất, cho thuê đất để thực hiện các dự án thuộc trường hợp Nhà nước thu hồi đất theo quy định tại [[#Điều 79. Thu hồi đất để phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng|Điều 79]] của Luật này mà không sử dụng vốn quy định tại [[#^d124-k2|khoản 2 Điều này]] trong trường hợp có nhà đầu tư quan tâm mà chỉ có một nhà đầu tư đáp ứng điều kiện mời quan tâm đối với dự án phải xác định số lượng nhà đầu tư quan tâm theo quy định của pháp luật về đấu thầu, pháp luật quản lý ngành, lĩnh vực. ^d124-k5
+5. Giao đất, cho thuê đất để thực hiện các dự án thuộc trường hợp Nhà nước thu hồi đất theo quy định tại [[#Điều 79. Thu hồi đất để phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng|Điều 79]] của Luật này mà không sử dụng vốn quy định tại [[#^d124-k2|khoản 2 Điều này]] trong trường hợp có nhà đầu tư quan tâm mà chỉ có một nhà đầu tư đáp ứng điều kiện mời quan tâm đối với dự án phải xác định số lượng nhà đầu tư quan tâm theo quy định của pháp luật về đấu thầu, pháp luật quản lý ngành, lĩnh vực. ^d124-k5
 
 6. Trường hợp đất đưa ra đấu giá quyền sử dụng đất 02 lần không thành thuộc trường hợp quy định tại [[#^d125-k6-b|điểm b khoản 6 Điều 125]] của Luật này hoặc không có người tham gia. Thời gian giao đất, cho thuê đất trong trường hợp này chỉ được thực hiện trong vòng 12 tháng kể từ ngày đấu giá không thành lần 2. ^d124-k6
 
@@ -2899,9 +2900,9 @@ a) Dự án quy định tại [[#^d79-k27|khoản 27 Điều 79]] của Luật n
 
 Hội đồng nhân dân cấp tỉnh quy định các tiêu chí để quyết định thực hiện đấu thầu lựa chọn nhà đầu tư thực hiện dự án đầu tư có sử dụng đất phù hợp với tình hình thực tế của địa phương;
 
-b) Dự án đầu tư có sử dụng đất thuộc trường hợp Nhà nước thu hồi đất tại [[#Điều 79. Thu hồi đất để phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng|Điều 79]] của Luật này và không thuộc trường hợp quy định tại điểm a khoản này mà thuộc trường hợp phải tổ chức đấu thầu lựa chọn nhà đầu tư theo quy định của pháp luật quản lý ngành, lĩnh vực. ^d126-k1-b
+b) Dự án đầu tư có sử dụng đất thuộc trường hợp Nhà nước thu hồi đất tại [[#Điều 79. Thu hồi đất để phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng|Điều 79]] của Luật này và không thuộc trường hợp quy định tại điểm a khoản này mà thuộc trường hợp phải tổ chức đấu thầu lựa chọn nhà đầu tư theo quy định của pháp luật quản lý ngành, lĩnh vực. ^d126-k1-b
 
-2. Quỹ đất để đấu thầu lựa chọn nhà đầu tư thực hiện dự án đầu tư có sử dụng đất có phần diện tích thuộc trường hợp Nhà nước thu hồi đất quy định tại [[#Điều 79. Thu hồi đất để phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng|Điều 79]] của Luật này. Trường hợp trong khu đất thực hiện dự án có phần đất quy định tại [[#^d217-k1|khoản 1 Điều 217]] của Luật này thì Nhà nước thu hồi để giao, cho thuê đất thông qua đấu thầu lựa chọn nhà đầu tư thực hiện dự án đối với cả khu đất. ^d126-k2
+2. Quỹ đất để đấu thầu lựa chọn nhà đầu tư thực hiện dự án đầu tư có sử dụng đất có phần diện tích thuộc trường hợp Nhà nước thu hồi đất quy định tại [[#Điều 79. Thu hồi đất để phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng|Điều 79]] của Luật này. Trường hợp trong khu đất thực hiện dự án có phần đất quy định tại [[#^d217-k1|khoản 1 Điều 217]] của Luật này thì Nhà nước thu hồi để giao, cho thuê đất thông qua đấu thầu lựa chọn nhà đầu tư thực hiện dự án đối với cả khu đất. ^d126-k2
 
 3. Điều kiện để đấu thầu lựa chọn nhà đầu tư thực hiện dự án đầu tư có sử dụng đất quy định tại [[#^d126-k1-a|điểm a khoản 1 Điều này]] bao gồm: ^d126-k3
 
@@ -2945,11 +2946,11 @@ Tổ chức được giao đất, cho thuê đất quy định tại khoản 6 v
 
 1. Việc sử dụng đất thực hiện dự án phát triển kinh tế - xã hội thông qua thỏa thuận về nhận quyền sử dụng đất được thực hiện trong các trường hợp sau đây: ^d127-k1
 
-a) Các trường hợp thực hiện dự án không thuộc trường hợp thu hồi đất quy định tại [[#Điều 79. Thu hồi đất để phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng|Điều 79]] của Luật này; ^d127-k1-a
+a) Các trường hợp thực hiện dự án không thuộc trường hợp thu hồi đất quy định tại [[#Điều 79. Thu hồi đất để phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng|Điều 79]] của Luật này; ^d127-k1-a
 
 b) Đối với trường hợp sử dụng đất để thực hiện dự án đầu tư xây dựng nhà ở thương mại thì chỉ được thỏa thuận về nhận quyền sử dụng đất ở; ^d127-k1-b
 
-c) Các trường hợp không sử dụng vốn ngân sách nhà nước và thuộc trường hợp thu hồi đất tại [[#Điều 79. Thu hồi đất để phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng|Điều 79]] của Luật này mà nhà đầu tư lựa chọn phương án thỏa thuận về nhận quyền sử dụng đất, không đề xuất thu hồi đất. ^d127-k1-c
+c) Các trường hợp không sử dụng vốn ngân sách nhà nước và thuộc trường hợp thu hồi đất tại [[#Điều 79. Thu hồi đất để phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng|Điều 79]] của Luật này mà nhà đầu tư lựa chọn phương án thỏa thuận về nhận quyền sử dụng đất, không đề xuất thu hồi đất. ^d127-k1-c
 
 2. Đất được thỏa thuận về nhận quyền sử dụng đất để thực hiện dự án phát triển kinh tế - xã hội đã được Nhà nước giao đất, cho thuê đất, công nhận quyền sử dụng đất cho người sử dụng đất; trường hợp trong khu vực đất thực hiện theo quy định tại [[#^d127-k1|khoản 1 Điều này]] có diện tích đất do cơ quan, tổ chức của Nhà nước quản lý nhưng không tách được thành dự án độc lập thì diện tích đất do cơ quan, tổ chức của Nhà nước quản lý được đưa vào tổng diện tích đất để lập dự án và được Nhà nước thu hồi để giao, cho thuê cho nhà đầu tư thực hiện dự án không phải thông qua hình thức đấu giá quyền sử dụng đất, không phải đấu thầu lựa chọn nhà đầu tư thực hiện dự án có sử dụng đất. ^d127-k2
 
@@ -2969,7 +2970,7 @@ b) Trường hợp nhà đầu tư đã nhận quyền sử dụng đất để 
 
 5. Đối với trường hợp thỏa thuận về nhận quyền sử dụng đất để tiếp tục sản xuất, kinh doanh mà không thay đổi mục đích sử dụng đất thì thực hiện theo quy định của Luật này về chuyển quyền sử dụng đất. ^d127-k5
 
-6. Người đang có quyền sử dụng đất có đề xuất dự án đầu tư nếu thuộc trường hợp quy định tại [[#Điều 79. Thu hồi đất để phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng|Điều 79]] của Luật này nhưng phù hợp với quy hoạch sử dụng đất và có đề nghị chuyển mục đích sử dụng đất mà được cơ quan nhà nước có thẩm quyền chấp thuận chủ trương đầu tư đồng thời chấp thuận nhà đầu tư theo quy định của pháp luật về đầu tư thì được sử dụng đất để thực hiện dự án đầu tư mà Nhà nước không thực hiện thu hồi đất theo quy định của Luật này. ^d127-k6
+6. Người đang có quyền sử dụng đất có đề xuất dự án đầu tư nếu thuộc trường hợp quy định tại [[#Điều 79. Thu hồi đất để phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng|Điều 79]] của Luật này nhưng phù hợp với quy hoạch sử dụng đất và có đề nghị chuyển mục đích sử dụng đất mà được cơ quan nhà nước có thẩm quyền chấp thuận chủ trương đầu tư đồng thời chấp thuận nhà đầu tư theo quy định của pháp luật về đầu tư thì được sử dụng đất để thực hiện dự án đầu tư mà Nhà nước không thực hiện thu hồi đất theo quy định của Luật này. ^d127-k6
 
 Trường hợp người đang có quyền sử dụng đất ở hoặc đất ở và đất khác có đề xuất dự án đầu tư nhà ở thương mại phù hợp với quy hoạch sử dụng đất, có đề nghị chuyển mục đích sử dụng đất mà được cơ quan nhà nước có thẩm quyền chấp thuận chủ trương đầu tư đồng thời chấp thuận nhà đầu tư theo quy định của pháp luật về đầu tư thì được sử dụng đất để thực hiện dự án.
 
@@ -3751,7 +3752,7 @@ d) Yếu tố khác ảnh hưởng đến giá đất; ^d158-k2-d
 
 3. Thông tin đầu vào để định giá đất theo các phương pháp định giá đất quy định tại [[#^d158-k2-c|điểm c khoản 2 Điều này]] bao gồm: ^d158-k3
 
-a) Giá đất được ghi nhận trong cơ sở dữ liệu quốc gia về đất đai, cơ sở dữ liệu quốc gia về giá; ^d158-k3-a
+a) Giá đất được ghi nhận trong cơ sở dữ liệu quốc gia về đất đai, cơ sở dữ liệu quốc gia về giá; ^d158-k3-a
 
 b) Giá đất được ghi trong hợp đồng chuyển nhượng quyền sử dụng đất; giá trúng đấu giá quyền sử dụng đất sau khi hoàn thành nghĩa vụ tài chính; ^d158-k3-b
 
@@ -3763,7 +3764,7 @@ d) Thông tin về doanh thu, chi phí, thu nhập từ việc sử dụng đấ
 
 Việc sử dụng thông tin được thu thập quy định tại khoản này ưu tiên sử dụng thông tin gần nhất với thời điểm định giá đất.
 
-5. Các phương pháp định giá đất bao gồm: ^d158-k5
+5. Các phương pháp định giá đất bao gồm: ^d158-k5
 
 a) Phương pháp so sánh được thực hiện bằng cách điều chỉnh mức giá của các thửa đất có cùng mục đích sử dụng đất, tương đồng nhất định về các yếu tố có ảnh hưởng đến giá đất đã chuyển nhượng trên thị trường, đã trúng đấu giá quyền sử dụng đất mà người trúng đấu giá đã hoàn thành nghĩa vụ tài chính theo quyết định trúng đấu giá thông qua việc phân tích, so sánh các yếu tố ảnh hưởng đến giá đất sau khi đã loại trừ giá trị tài sản gắn liền với đất (nếu có) để xác định giá của thửa đất cần định giá; ^d158-k5-a
 
@@ -3791,7 +3792,7 @@ d) Phương pháp hệ số điều chỉnh giá đất được áp dụng đ�
 
 9. Việc lựa chọn phương pháp định giá đất do tổ chức thực hiện định giá đất đề xuất và Hội đồng thẩm định giá đất cụ thể quyết định. ^d158-k9
 
-10. Chính phủ quy định chi tiết Điều này. ^d158-k10
+10. Chính phủ quy định chi tiết Điều này. ^d158-k10
 
 #### Điều 159. Bảng giá đất
 
@@ -3825,7 +3826,7 @@ l) Tính tiền sử dụng đất đối với trường hợp bán nhà ở th
 
 Trường hợp cần thiết phải điều chỉnh, sửa đổi, bổ sung bảng giá đất trong năm, Ủy ban nhân dân cấp tỉnh có trách nhiệm trình Hội đồng nhân dân cấp tỉnh quyết định.
 
-Cơ quan có chức năng quản lý đất đai cấp tỉnh có trách nhiệm giúp Ủy ban nhân dân cấp tỉnh tổ chức việc xây dựng, điều chỉnh, sửa đổi, bổ sung bảng giá đất. Trong quá trình thực hiện, cơ quan có chức năng quản lý đất đai cấp tỉnh được thuê tổ chức tư vấn xác định giá đất để xây dựng, điều chỉnh, sửa đổi, bổ sung bảng giá đất.
+Cơ quan có chức năng quản lý đất đai cấp tỉnh có trách nhiệm giúp Ủy ban nhân dân cấp tỉnh tổ chức việc xây dựng, điều chỉnh, sửa đổi, bổ sung bảng giá đất. Trong quá trình thực hiện, cơ quan có chức năng quản lý đất đai cấp tỉnh được thuê tổ chức tư vấn xác định giá đất để xây dựng, điều chỉnh, sửa đổi, bổ sung bảng giá đất.
 
 4. Chính phủ quy định chi tiết Điều này. ^d159-k4
 
@@ -3851,7 +3852,7 @@ a) Chủ tịch Ủy ban nhân dân cấp tỉnh quyết định giá đất c�
 
 b) Chủ tịch Ủy ban nhân dân cấp huyện quyết định giá đất cụ thể đối với trường hợp giao đất, cho thuê đất, cho phép chuyển mục đích sử dụng đất, công nhận quyền sử dụng đất, gia hạn sử dụng đất, điều chỉnh thời hạn sử dụng đất, điều chỉnh quy hoạch xây dựng chi tiết, thu hồi đất, xác định giá khởi điểm đấu giá quyền sử dụng đất thuộc thẩm quyền của Ủy ban nhân dân cấp huyện theo quy định của Luật này. ^d160-k2-b
 
-3. Cơ quan có chức năng quản lý đất đai có trách nhiệm giúp Chủ tịch Ủy ban nhân dân cùng cấp tổ chức việc xác định giá đất cụ thể. Trong quá trình thực hiện, cơ quan có chức năng quản lý đất đai được thuê tổ chức tư vấn xác định giá đất để xác định giá đất cụ thể. ^d160-k3
+3. Cơ quan có chức năng quản lý đất đai có trách nhiệm giúp Chủ tịch Ủy ban nhân dân cùng cấp tổ chức việc xác định giá đất cụ thể. Trong quá trình thực hiện, cơ quan có chức năng quản lý đất đai được thuê tổ chức tư vấn xác định giá đất để xác định giá đất cụ thể. ^d160-k3
 
 4. Đối với khu vực đã có bảng giá đất tới từng thửa đất trên cơ sở vùng giá trị, thửa đất chuẩn thì giá đất cụ thể được xác định theo bảng giá đất tại thời điểm định giá đất. ^d160-k4
 
@@ -3859,9 +3860,9 @@ b) Chủ tịch Ủy ban nhân dân cấp huyện quyết định giá đất c�
 
 #### Điều 161. Hội đồng thẩm định bảng giá đất, Hội đồng thẩm định giá đất cụ thể
 
-1. Ủy ban nhân dân cấp tỉnh quyết định thành lập Hội đồng thẩm định bảng giá đất bao gồm Chủ tịch Ủy ban nhân dân cấp tỉnh hoặc 01 Phó Chủ tịch Ủy ban nhân dân cấp tỉnh làm Chủ tịch Hội đồng, Thủ trưởng cơ quan tài chính cấp tỉnh làm Phó Chủ tịch Hội đồng, các thành viên Ủy ban nhân dân cấp tỉnh là thủ trưởng các cơ quan chuyên môn cấp tỉnh; các Chủ tịch Ủy ban nhân dân cấp huyện; đại diện của cơ quan, tổ chức có liên quan, tổ chức tư vấn xác định giá đất và chuyên gia. ^d161-k1
+1. Ủy ban nhân dân cấp tỉnh quyết định thành lập Hội đồng thẩm định bảng giá đất bao gồm Chủ tịch Ủy ban nhân dân cấp tỉnh hoặc 01 Phó Chủ tịch Ủy ban nhân dân cấp tỉnh làm Chủ tịch Hội đồng, Thủ trưởng cơ quan tài chính cấp tỉnh làm Phó Chủ tịch Hội đồng, các thành viên Ủy ban nhân dân cấp tỉnh là thủ trưởng các cơ quan chuyên môn cấp tỉnh; các Chủ tịch Ủy ban nhân dân cấp huyện; đại diện của cơ quan, tổ chức có liên quan, tổ chức tư vấn xác định giá đất và chuyên gia. ^d161-k1
 
-2. Ủy ban nhân dân cấp tỉnh quyết định thành lập Hội đồng thẩm định giá đất cụ thể cấp tỉnh bao gồm Chủ tịch Ủy ban nhân dân cấp tỉnh hoặc 01 Phó Chủ tịch Ủy ban nhân dân cấp tỉnh làm Chủ tịch Hội đồng; Thủ trưởng cơ quan tài chính cấp tỉnh làm Phó Chủ tịch Hội đồng; Chủ tịch Ủy ban nhân dân cấp huyện, cấp xã nơi có đất và đại diện của cơ quan, tổ chức có liên quan. Ủy ban nhân dân cấp tỉnh có thể mời đại diện tổ chức tư vấn xác định giá đất hoặc chuyên gia về giá đất tham gia là thành viên Hội đồng. ^d161-k2
+2. Ủy ban nhân dân cấp tỉnh quyết định thành lập Hội đồng thẩm định giá đất cụ thể cấp tỉnh bao gồm Chủ tịch Ủy ban nhân dân cấp tỉnh hoặc 01 Phó Chủ tịch Ủy ban nhân dân cấp tỉnh làm Chủ tịch Hội đồng; Thủ trưởng cơ quan tài chính cấp tỉnh làm Phó Chủ tịch Hội đồng; Chủ tịch Ủy ban nhân dân cấp huyện, cấp xã nơi có đất và đại diện của cơ quan, tổ chức có liên quan. Ủy ban nhân dân cấp tỉnh có thể mời đại diện tổ chức tư vấn xác định giá đất hoặc chuyên gia về giá đất tham gia là thành viên Hội đồng. ^d161-k2
 
 3. Ủy ban nhân dân cấp huyện quyết định thành lập Hội đồng thẩm định giá đất cụ thể cấp huyện bao gồm Chủ tịch Ủy ban nhân dân cấp huyện hoặc 01 Phó Chủ tịch Ủy ban nhân dân cấp huyện làm Chủ tịch Hội đồng; Thủ trưởng cơ quan tài chính cấp huyện làm Phó Chủ tịch Hội đồng; lãnh đạo các phòng ban, tổ chức có liên quan; Chủ tịch Ủy ban nhân dân cấp xã nơi có đất. Ủy ban nhân dân cấp huyện có thể mời đại diện tổ chức tư vấn xác định giá đất hoặc chuyên gia về giá đất tham gia là thành viên Hội đồng. ^d161-k3
 
@@ -3917,9 +3918,9 @@ b) Có ít nhất 03 định giá viên đủ điều kiện hành nghề tư v�
 
 #### Điều 163. Hệ thống thông tin quốc gia về đất đai
 
-1. Hệ thống thông tin quốc gia về đất đai được xây dựng tập trung, thống nhất từ trung ương đến địa phương, đồng bộ, đa mục tiêu và kết nối liên thông trên phạm vi cả nước. ^d163-k1
+1. Hệ thống thông tin quốc gia về đất đai được xây dựng tập trung, thống nhất từ trung ương đến địa phương, đồng bộ, đa mục tiêu và kết nối liên thông trên phạm vi cả nước. ^d163-k1
 
-2. Hệ thống thông tin quốc gia về đất đai được xây dựng phục vụ công tác quản lý nhà nước về đất đai, cải cách hành chính, chuyển đổi số trong lĩnh vực đất đai; kết nối, chia sẻ dữ liệu với các cơ sở dữ liệu quốc gia, cơ sở dữ liệu của các Bộ, ngành, địa phương tạo nền tảng phát triển Chính phủ điện tử, hướng tới Chính phủ số, nền kinh tế số và xã hội số. ^d163-k2
+2. Hệ thống thông tin quốc gia về đất đai được xây dựng phục vụ công tác quản lý nhà nước về đất đai, cải cách hành chính, chuyển đổi số trong lĩnh vực đất đai; kết nối, chia sẻ dữ liệu với các cơ sở dữ liệu quốc gia, cơ sở dữ liệu của các Bộ, ngành, địa phương tạo nền tảng phát triển Chính phủ điện tử, hướng tới Chính phủ số, nền kinh tế số và xã hội số. ^d163-k2
 
 3. Hệ thống thông tin quốc gia về đất đai bao gồm các thành phần cơ bản sau đây: ^d163-k3
 
@@ -3933,7 +3934,7 @@ c) Cơ sở dữ liệu quốc gia về đất đai. ^d163-k3-c
 
 1. Hạ tầng kỹ thuật công nghệ thông tin được xây dựng ở trung ương và địa phương, bao gồm tập hợp thiết bị máy chủ, máy trạm, thiết bị kết nối mạng, hệ thống đường truyền, thiết bị bảo đảm an ninh, an toàn, thiết bị lưu trữ, thiết bị ngoại vi và thiết bị khác. ^d164-k1
 
-2. Phần mềm của Hệ thống thông tin quốc gia về đất đai bao gồm các phần mềm hệ thống, phần mềm tiện ích và phần mềm ứng dụng phục vụ quản lý, vận hành, cập nhật, khai thác cơ sở dữ liệu quốc gia về đất đai. ^d164-k2
+2. Phần mềm của Hệ thống thông tin quốc gia về đất đai bao gồm các phần mềm hệ thống, phần mềm tiện ích và phần mềm ứng dụng phục vụ quản lý, vận hành, cập nhật, khai thác cơ sở dữ liệu quốc gia về đất đai. ^d164-k2
 
 3. Bộ trưởng Bộ Tài nguyên và Môi trường quy định các yêu cầu kỹ thuật đối với phần mềm ứng dụng phục vụ quản lý, vận hành, cập nhật, khai thác cơ sở dữ liệu quốc gia về đất đai. ^d164-k3
 
@@ -3953,7 +3954,7 @@ d) Cơ sở dữ liệu quy hoạch, kế hoạch sử dụng đất; ^d165-k1-d
 
 e) Cơ sở dữ liệu thống kê, kiểm kê đất đai; ^d165-k1-e
 
-g) Cơ sở dữ liệu về thanh tra, kiểm tra, tiếp công dân, giải quyết tranh chấp, khiếu nại, tố cáo về đất đai; ^d165-k1-g
+g) Cơ sở dữ liệu về thanh tra, kiểm tra, tiếp công dân, giải quyết tranh chấp, khiếu nại, tố cáo về đất đai; ^d165-k1-g
 
 h) Cơ sở dữ liệu khác liên quan đến đất đai. ^d165-k1-h
 
@@ -3983,7 +3984,7 @@ d) Tổ chức, cá nhân không thuộc quy định tại điểm b và điểm
 
 đ) Nhà nước tạo điều kiện thuận lợi cho các tổ chức, cá nhân được tiếp cận, khai thác thông tin, dữ liệu về đất đai theo quy định của pháp luật. Khuyến khích các tổ chức, cá nhân phản hồi, cung cấp, bổ sung thông tin cho cơ sở dữ liệu quốc gia về đất đai; ^d166-k5-dd
 
-e) Việc khai thác, sử dụng thông tin, dữ liệu trong cơ sở dữ liệu quốc gia về đất đai phải trả phí khai thác, sử dụng tài liệu đất đai và giá cung cấp dịch vụ thông tin, dữ liệu về đất đai theo quy định; ^d166-k5-e
+e) Việc khai thác, sử dụng thông tin, dữ liệu trong cơ sở dữ liệu quốc gia về đất đai phải trả phí khai thác, sử dụng tài liệu đất đai và giá cung cấp dịch vụ thông tin, dữ liệu về đất đai theo quy định; ^d166-k5-e
 
 g) Bộ trưởng Bộ Tài chính hướng dẫn mức thu, chế độ thu, nộp, quản lý, sử dụng phí khai thác và sử dụng tài liệu đất đai từ Hệ thống thông tin quốc gia về đất đai; Bộ trưởng Bộ Tài nguyên và Môi trường quyết định giá sản phẩm, dịch vụ gia tăng sử dụng thông tin từ cơ sở dữ liệu, hệ thống thông tin đất đai theo quy định của pháp luật về giá. ^d166-k5-g
 
@@ -3999,15 +4000,15 @@ b) Các hình thức xác nhận của Nhà nước đối với quyền và ngh
 
 3. Bộ Tài nguyên và Môi trường, Ủy ban nhân dân cấp tỉnh có trách nhiệm hướng dẫn triển khai việc cung cấp dịch vụ công trực tuyến và giao dịch điện tử về đất đai. ^d167-k3
 
-#### Điều 168. Bảo đảm kinh phí xây dựng, quản lý, vận hành, bảo trì, nâng cấp hệ thống thông tin quốc gia về đất đai
+#### Điều 168. Bảo đảm kinh phí xây dựng, quản lý, vận hành, bảo trì, nâng cấp hệ thống thông tin quốc gia về đất đai
 
-1. Kinh phí xây dựng, quản lý, vận hành, bảo trì, nâng cấp hệ thống thông tin quốc gia về đất đai được sử dụng từ nguồn ngân sách nhà nước và các nguồn khác theo quy định của pháp luật. ^d168-k1
+1. Kinh phí xây dựng, quản lý, vận hành, bảo trì, nâng cấp hệ thống thông tin quốc gia về đất đai được sử dụng từ nguồn ngân sách nhà nước và các nguồn khác theo quy định của pháp luật. ^d168-k1
 
 2. Ngân sách trung ương bảo đảm cho các hoạt động xây dựng, quản lý, vận hành, bảo trì, nâng cấp hạ tầng kỹ thuật công nghệ thông tin và phần mềm của Hệ thống thông tin quốc gia về đất đai; xây dựng, cập nhật cơ sở dữ liệu đất đai do trung ương thực hiện. ^d168-k2
 
 3. Ngân sách địa phương bảo đảm cho các hoạt động quản lý, vận hành, bảo trì, nâng cấp hạ tầng kỹ thuật công nghệ thông tin và phần mềm, xây dựng, cập nhật cơ sở dữ liệu đất đai do địa phương thực hiện. ^d168-k3
 
-4. Nhà nước khuyến khích các tổ chức, cá nhân có đủ điều kiện năng lực tham gia đầu tư xây dựng, cung cấp dịch vụ hệ thống hạ tầng kỹ thuật công nghệ thông tin; cung cấp các phần mềm tiện ích, phần mềm ứng dụng trong việc xây dựng cơ sở dữ liệu quốc gia về đất đai và khai thác thông tin, dữ liệu quốc gia về đất đai; xây dựng cơ sở dữ liệu quốc gia về đất đai và cung cấp các dịch vụ giá trị gia tăng từ cơ sở dữ liệu quốc gia về đất đai. ^d168-k4
+4. Nhà nước khuyến khích các tổ chức, cá nhân có đủ điều kiện năng lực tham gia đầu tư xây dựng, cung cấp dịch vụ hệ thống hạ tầng kỹ thuật công nghệ thông tin; cung cấp các phần mềm tiện ích, phần mềm ứng dụng trong việc xây dựng cơ sở dữ liệu quốc gia về đất đai và khai thác thông tin, dữ liệu quốc gia về đất đai; xây dựng cơ sở dữ liệu quốc gia về đất đai và cung cấp các dịch vụ giá trị gia tăng từ cơ sở dữ liệu quốc gia về đất đai. ^d168-k4
 
 #### Điều 169. Bảo đảm an toàn và chế độ bảo mật thông tin, dữ liệu đất đai
 
@@ -4021,7 +4022,7 @@ b) Các hình thức xác nhận của Nhà nước đối với quyền và ngh
 
 1. Bộ Tài nguyên và Môi trường có trách nhiệm sau đây: ^d170-k1
 
-a) Tổ chức xây dựng hạ tầng kỹ thuật công nghệ thông tin tại trung ương và xây dựng phần mềm của Hệ thống thông tin quốc gia về đất đai bảo đảm đến năm 2025 đưa Hệ thống thông tin quốc gia về đất đai vào vận hành, khai thác; ^d170-k1-a
+a) Tổ chức xây dựng hạ tầng kỹ thuật công nghệ thông tin tại trung ương và xây dựng phần mềm của Hệ thống thông tin quốc gia về đất đai bảo đảm đến năm 2025 đưa Hệ thống thông tin quốc gia về đất đai vào vận hành, khai thác; ^d170-k1-a
 
 b) Quản lý, vận hành, bảo trì, nâng cấp phần mềm của Hệ thống thông tin quốc gia về đất đai và hạ tầng kỹ thuật công nghệ thông tin tại trung ương; ^d170-k1-b
 
@@ -4307,7 +4308,7 @@ d) Ban quản lý rừng đặc dụng, ban quản lý rừng phòng hộ đối
 
 3. Người được Nhà nước cho thuê đất rừng sản xuất là rừng tự nhiên không được chuyển nhượng, cho thuê lại, thế chấp, góp vốn bằng quyền sử dụng đất và quyền thuê trong hợp đồng thuê đất trả tiền thuê đất hằng năm. ^d184-k3
 
-4. Các đối tượng quy định tại khoản 1 và [[#^d184-k2|khoản 2 Điều này]] được xây dựng công trình kết cấu hạ tầng phục vụ bảo vệ, phát triển rừng theo quy định của pháp luật về lâm nghiệp. ^d184-k4
+4. Các đối tượng quy định tại khoản 1 và [[#^d184-k2|khoản 2 Điều này]] được xây dựng công trình kết cấu hạ tầng phục vụ bảo vệ, phát triển rừng theo quy định của pháp luật về lâm nghiệp. ^d184-k4
 
 5. Nhà nước cho tổ chức kinh tế có vốn đầu tư nước ngoài thuê đất rừng sản xuất để thực hiện dự án trồng rừng sản xuất. ^d184-k5
 
@@ -4323,7 +4324,7 @@ c) Cá nhân cư trú hợp pháp trên địa bàn cấp xã nơi có rừng ph
 
 d) Cộng đồng dân cư trên địa bàn cấp xã nơi có rừng phòng hộ. ^d185-k1-d
 
-2. Các đối tượng được Nhà nước giao đất rừng phòng hộ quy định tại [[#^d185-k1|khoản 1 Điều này]] được xây dựng công trình kết cấu hạ tầng phục vụ quản lý, bảo vệ, phát triển rừng theo quy định của pháp luật về lâm nghiệp. ^d185-k2
+2. Các đối tượng được Nhà nước giao đất rừng phòng hộ quy định tại [[#^d185-k1|khoản 1 Điều này]] được xây dựng công trình kết cấu hạ tầng phục vụ quản lý, bảo vệ, phát triển rừng theo quy định của pháp luật về lâm nghiệp. ^d185-k2
 
 3. Người được Nhà nước giao đất quy định tại [[#^d185-k1|khoản 1 Điều này]] được cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất nhưng không được ghi nhận tài sản là tài sản công trên Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất. ^d185-k3
 
@@ -4343,7 +4344,7 @@ d) Cộng đồng dân cư trên địa bàn cấp xã nơi có rừng đặc d�
 
 2. Căn cứ điều kiện cụ thể, ban quản lý rừng đặc dụng phối hợp với chính quyền địa phương lập dự án di dân, tái định cư trình cơ quan có thẩm quyền phê duyệt để di dân ra khỏi phân khu bảo vệ nghiêm ngặt của rừng đặc dụng. ^d186-k2
 
-3. Các đối tượng được Nhà nước giao đất rừng đặc dụng quy định tại [[#^d186-k1|khoản 1 Điều này]] được xây dựng công trình kết cấu hạ tầng phục vụ quản lý, bảo vệ, phát triển rừng theo quy định của pháp luật về lâm nghiệp. ^d186-k3
+3. Các đối tượng được Nhà nước giao đất rừng đặc dụng quy định tại [[#^d186-k1|khoản 1 Điều này]] được xây dựng công trình kết cấu hạ tầng phục vụ quản lý, bảo vệ, phát triển rừng theo quy định của pháp luật về lâm nghiệp. ^d186-k3
 
 4. Người được Nhà nước giao đất quy định tại [[#^d186-k1|khoản 1 Điều này]] được cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất nhưng không được ghi nhận tài sản là tài sản công trên Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất. ^d186-k4
 
@@ -4559,7 +4560,7 @@ b) Trường hợp thuê lại đất trả tiền thuê đất hằng năm thì
 
 2. Việc sử dụng đất để chỉnh trang đô thị, khu dân cư nông thôn phải phù hợp với quy hoạch, kế hoạch sử dụng đất, quy hoạch xây dựng đã được cơ quan có thẩm quyền phê duyệt và các quy chuẩn, tiêu chuẩn xây dựng do cơ quan nhà nước có thẩm quyền ban hành. ^d198-k2
 
-3. Nhà nước thu hồi đất, giao đất, cho thuê đất để thực hiện dự án chỉnh trang đô thị, khu dân cư nông thôn trong các trường hợp quy định tại [[#Điều 79. Thu hồi đất để phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng|Điều 79]] của Luật này. ^d198-k3
+3. Nhà nước thu hồi đất, giao đất, cho thuê đất để thực hiện dự án chỉnh trang đô thị, khu dân cư nông thôn trong các trường hợp quy định tại [[#Điều 79. Thu hồi đất để phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng|Điều 79]] của Luật này. ^d198-k3
 
 4. Tổ chức, cá nhân được góp quyền sử dụng đất để xây dựng, chỉnh trang các công trình phục vụ lợi ích chung của cộng đồng bằng nguồn vốn do Nhân dân đóng góp hoặc Nhà nước hỗ trợ. Việc tự nguyện góp quyền sử dụng đất, bồi thường hoặc hỗ trợ do tổ chức, cá nhân đó tự thỏa thuận. Việc góp quyền sử dụng đất, điều chỉnh lại đất đai thực hiện theo quy định tại [[#Điều 219. Góp quyền sử dụng đất, điều chỉnh lại đất đai|Điều 219]] của Luật này. ^d198-k4
 
@@ -4799,9 +4800,9 @@ c) Đất xây dựng công trình dịch vụ liên quan đến vận tải hà
 
 a) Giao đất không thu tiền sử dụng đất đối với đất quy định tại [[#^d209-k1-a|điểm a khoản 1 Điều này]]; ^d209-k2-a
 
-b) Cho thuê đất thu tiền thuê đất hằng năm và miễn tiền thuê đất đối với đất quy định tại điểm b khoản 1 Điều này. ^d209-k2-b
+b) Cho thuê đất thu tiền thuê đất hằng năm và miễn tiền thuê đất đối với đất quy định tại điểm b khoản 1 Điều này. ^d209-k2-b
 
-c) Cho thuê đất thu tiền thuê đất hằng năm đối với đất quy định tại điểm c khoản 1 Điều này. ^d209-k2-c
+c) Cho thuê đất thu tiền thuê đất hằng năm đối với đất quy định tại điểm c khoản 1 Điều này. ^d209-k2-c
 
 3. Đối với đất dành cho đường sắt đã được giao, cho thuê trước ngày Luật này có hiệu lực thì Nhà nước xem xét cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất theo hình thức quy định tại [[#^d209-k2|khoản 2 Điều này]]. ^d209-k3
 
@@ -5155,7 +5156,7 @@ e) Nội dung khác của bộ thủ tục hành chính (nếu có). ^d225-k2-e
 
 3. Việc công khai về các nội dung quy định tại [[#^d225-k2|khoản 2 Điều này]] thực hiện bằng hình thức niêm yết thường xuyên tại trụ sở cơ quan tiếp nhận hồ sơ và trả kết quả; đăng trên Cổng Dịch vụ công quốc gia và cổng dịch vụ công cấp Bộ, cấp tỉnh, trang thông tin điện tử của Ủy ban nhân dân cấp huyện, cấp xã. ^d225-k3
 
-#### Điều 226. Trách nhiệm thực hiện thủ tục hành chính về đất đai
+#### Điều 226. Trách nhiệm thực hiện thủ tục hành chính về đất đai
 
 1. Bộ, ngành theo chức năng, nhiệm vụ, quyền hạn của mình có trách nhiệm phối hợp trong chỉ đạo, hướng dẫn, kiểm tra việc thực hiện thủ tục hành chính về đất đai, bảo đảm thống nhất giữa thủ tục hành chính về đất đai với các thủ tục hành chính khác có liên quan. ^d226-k1
 
@@ -5307,7 +5308,7 @@ d) Ủy ban nhân dân cấp xã tổ chức thực hiện theo dõi và đánh 
 
 #### Điều 233. Hệ thống theo dõi và đánh giá đối với việc quản lý, sử dụng đất đai
 
-1. Hệ thống theo dõi và đánh giá đối với việc quản lý, sử dụng đất đai là một bộ phận của Hệ thống thông tin quốc gia về đất đai và thông tin khác được thu thập từ quá trình thi hành pháp luật về đất đai trên phạm vi cả nước, bao gồm: ^d233-k1
+1. Hệ thống theo dõi và đánh giá đối với việc quản lý, sử dụng đất đai là một bộ phận của Hệ thống thông tin quốc gia về đất đai và thông tin khác được thu thập từ quá trình thi hành pháp luật về đất đai trên phạm vi cả nước, bao gồm: ^d233-k1
 
 a) Thông tin về quy hoạch, kế hoạch sử dụng đất; thống kê, kiểm kê đất đai; giá đất và thuế sử dụng đất; giao đất, cho thuê đất, thu hồi đất, cho phép chuyển mục đích sử dụng đất, cấp Giấy chứng nhận quyền sử dụng đất, Giấy chứng nhận quyền sở hữu nhà ở và quyền sử dụng đất ở, Giấy chứng nhận quyền sở hữu nhà ở, Giấy chứng nhận quyền sở hữu công trình xây dựng, Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất, Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất; việc thực hiện các dự án đầu tư có sử dụng đất; việc chấp hành pháp luật về đất đai; kiểm tra, thanh tra và xử lý vi phạm về đất đai của các cơ quan hành chính nhà nước; ^d233-k1-a
 

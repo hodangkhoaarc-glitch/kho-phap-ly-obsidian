@@ -17,7 +17,7 @@ do_tin_cay: "Văn bản gốc – PDF Công báo (lớp chữ gốc)"
 so_dieu: 61
 ten_file_pdf: "56-VBHN-VPQH-Luat-Tieu-chuan-va-Quy-chuan-ky-thuat.pdf"
 duong_dan_goc: "01. Xây dựng – Quản lý dự án đầu tư công\\01 · Luật, nghị định, thông tư\\56-VBHN-VPQH-Luat-Tieu-chuan-va-Quy-chuan-ky-thuat.pdf"
-ngay_cap_nhat: 2026-12-08
+ngay_cap_nhat: 2026-12-14
 co_quan_ban_hanh: "Quốc hội"
 ma_linh_vuc: "01"
 tags:
@@ -398,7 +398,9 @@ c) Tuân thủ quy định pháp luật về dữ liệu, an ninh mạng và quy
 
 ## Chương II – XÂY DỰNG, CÔNG BỐ VÀ ÁP DỤNG TIÊU CHUẨN
 
-#### Điều 10. Hệ thống tiêu chuẩn và ký hiệu tiêu chuẩn Hệ thống tiêu chuẩn và ký hiệu tiêu chuẩn của Việt Nam bao gồm:
+#### Điều 10. Hệ thống tiêu chuẩn và ký hiệu tiêu chuẩn
+
+Hệ thống tiêu chuẩn và ký hiệu tiêu chuẩn của Việt Nam bao gồm:
 
 1. Tiêu chuẩn quốc gia, ký hiệu là TCVN; ^d10-k1
 
@@ -869,7 +871,7 @@ VÀ QUY CHUẨN KỸ THUẬT
 
 #### Điều 44. Chứng nhận hợp chuẩn
 
-1. Chứng nhận hợp chuẩn được thực hiện theo thỏa thuận của tổ chức, cá nhân có nhu cầu chứng nhận với tổ chức chứng nhận quy định tại điểm đ khoản 1 [[#Điều 53. Hoạt động công nhận 1.58 Hoạt động công nhận được tiến hành đối với các tổ chức đánh giá sự phù hợp sau đây:|Điều 53]] của Luật này. ^d44-k1
+1. Chứng nhận hợp chuẩn được thực hiện theo thỏa thuận của tổ chức, cá nhân có nhu cầu chứng nhận với tổ chức chứng nhận quy định tại điểm đ khoản 1 [[#Điều 53. Hoạt động công nhận 1.58|Điều 53]] của Luật này. ^d44-k1
 
 45 Điều này được sửa đổi, bổ sung theo quy định tại khoản 16 Điều 1 của Luật số 70/2025/QH15 sửa đổi, bổ sung một số điều của Luật Tiêu chuẩn và quy chuẩn kỹ thuật, có hiệu lực kể từ ngày 01 tháng 01 năm 2026.
 
@@ -1063,7 +1065,9 @@ l) Nghĩa vụ khác theo quy định của pháp luật có liên quan. ^d51-k2
 
 ### Mục 5 – CÔNG NHẬN, THỪA NHẬN LẨN NHAU
 
-#### Điều 53. Hoạt động công nhận 1.58 Hoạt động công nhận được tiến hành đối với các tổ chức đánh giá sự phù hợp sau đây:
+#### Điều 53. Hoạt động công nhận 1.58
+
+Hoạt động công nhận được tiến hành đối với các tổ chức đánh giá sự phù hợp sau đây:
 
 a) Tổ chức thử nghiệm; ^d53-a
 
@@ -1090,7 +1094,7 @@ Căn cứ để tiến hành hoạt động công nhận là tiêu chuẩn quố
 
 #### Điều 54. Tổ chức công nhận
 
-1. Tổ chức công nhận là tổ chức khoa học và công nghệ59 thực hiện đánh giá, công nhận năng lực của các tổ chức quy định tại khoản 1 [[#Điều 53. Hoạt động công nhận 1.58 Hoạt động công nhận được tiến hành đối với các tổ chức đánh giá sự phù hợp sau đây:|Điều 53]] của Luật này. ^d54-k1
+1. Tổ chức công nhận là tổ chức khoa học và công nghệ59 thực hiện đánh giá, công nhận năng lực của các tổ chức quy định tại khoản 1 [[#Điều 53. Hoạt động công nhận 1.58|Điều 53]] của Luật này. ^d54-k1
 
 2. Tổ chức công nhận phải đáp ứng các điều kiện sau đây: ^d54-k2
 
@@ -1108,7 +1112,7 @@ d) Hoạt động độc lập, khách quan. ^d54-k2-d
 
 Quyền và nghĩa vụ của tổ chức công nhận 1. Tổ chức công nhận có các quyền sau đây:
 
-a) Cấp chứng chỉ công nhận cho tổ chức quy định tại khoản 1 [[#Điều 53. Hoạt động công nhận 1.58 Hoạt động công nhận được tiến hành đối với các tổ chức đánh giá sự phù hợp sau đây:|Điều 53]] của Luật này; ^d55-a
+a) Cấp chứng chỉ công nhận cho tổ chức quy định tại khoản 1 [[#Điều 53. Hoạt động công nhận 1.58|Điều 53]] của Luật này; ^d55-a
 
 b) Thu hồi chứng chỉ công nhận. ^d55-b
 
@@ -1119,7 +1123,7 @@ b) Thu hồi chứng chỉ công nhận. ^d55-b
 
 a) Thực hiện việc công nhận trên cơ sở đề nghị công nhận của tổ chức, cá nhân; ^d55-k2-a
 
-b) Bảo đảm tính khách quan và công bằng trong hoạt động công nhận; không được thực hiện hoạt động tư vấn cho tổ chức đề nghị công nhận quy định tại khoản 1 [[#Điều 53. Hoạt động công nhận 1.58 Hoạt động công nhận được tiến hành đối với các tổ chức đánh giá sự phù hợp sau đây:|Điều 53]] của Luật này; ^d55-k2-b
+b) Bảo đảm tính khách quan và công bằng trong hoạt động công nhận; không được thực hiện hoạt động tư vấn cho tổ chức đề nghị công nhận quy định tại khoản 1 [[#Điều 53. Hoạt động công nhận 1.58|Điều 53]] của Luật này; ^d55-k2-b
 
 c) Bảo mật các thông tin thu thập được trong quá trình tiến hành hoạt động công nhận; ^d55-k2-c
 
@@ -1151,9 +1155,9 @@ d) Tổ chức chứng nhận sự phù hợp quy định tại điểm đ kho�
 
 60 Từ “hiệu chuẩn,” được bỏ theo quy định tại điểm e khoản 23 Điều 1 của Luật số 70/2025/QH15 sửa đổi, bổ sung một số điều của Luật Tiêu chuẩn và quy chuẩn kỹ thuật, có hiệu lực kể từ ngày 01 tháng 01 năm 2026.
 
-61 Cụm từ “điểm c khoản 1 [[#Điều 53. Hoạt động công nhận 1.58 Hoạt động công nhận được tiến hành đối với các tổ chức đánh giá sự phù hợp sau đây:|Điều 53]]” được thay thế bằng cụm từ “điểm đ khoản 1 Điều 53” theo quy định tại điểm đ khoản 23 Điều 1 của Luật số 70/2025/QH15 sửa đổi, bổ sung một số điều của Luật Tiêu chuẩn và quy chuẩn kỹ thuật, có hiệu lực kể từ ngày 01 tháng 01 năm 2026.
+61 Cụm từ “điểm c khoản 1 [[#Điều 53. Hoạt động công nhận 1.58|Điều 53]]” được thay thế bằng cụm từ “điểm đ khoản 1 Điều 53” theo quy định tại điểm đ khoản 23 Điều 1 của Luật số 70/2025/QH15 sửa đổi, bổ sung một số điều của Luật Tiêu chuẩn và quy chuẩn kỹ thuật, có hiệu lực kể từ ngày 01 tháng 01 năm 2026.
 
-62 Cụm từ “điểm c khoản 1 [[#Điều 53. Hoạt động công nhận 1.58 Hoạt động công nhận được tiến hành đối với các tổ chức đánh giá sự phù hợp sau đây:|Điều 53]]” được thay thế bằng cụm từ “điểm đ khoản 1 Điều 53” theo quy định tại điểm đ khoản 23 Điều 1 của Luật số 70/2025/QH15 sửa đổi, bổ sung một số điều của Luật Tiêu chuẩn và quy chuẩn kỹ thuật, có hiệu lực kể từ ngày 01 tháng 01 năm 2026.
+62 Cụm từ “điểm c khoản 1 [[#Điều 53. Hoạt động công nhận 1.58|Điều 53]]” được thay thế bằng cụm từ “điểm đ khoản 1 Điều 53” theo quy định tại điểm đ khoản 23 Điều 1 của Luật số 70/2025/QH15 sửa đổi, bổ sung một số điều của Luật Tiêu chuẩn và quy chuẩn kỹ thuật, có hiệu lực kể từ ngày 01 tháng 01 năm 2026.
 
 %% trang 36 %%
 81
@@ -1318,9 +1322,13 @@ Trường hợp tiêu chuẩn, quy chuẩn kỹ thuật đã được tổ chứ
 
 #### Điều 69. (được bãi bỏ)
 
-#### Điều 70. Hiệu lực thi hành Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2007
+#### Điều 70. Hiệu lực thi hành
 
-#### Điều 71. Hướng dẫn thi hành Chính phủ quy định chi tiết và hướng dẫn thi hành Luật này./
+Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2007
+
+#### Điều 71. Hướng dẫn thi hành
+
+Chính phủ quy định chi tiết và hướng dẫn thi hành Luật này./
 
 VĂN PHÒNG QUỐC HỘI Số: 56/VBHN-VPQH ^d71-p1
 

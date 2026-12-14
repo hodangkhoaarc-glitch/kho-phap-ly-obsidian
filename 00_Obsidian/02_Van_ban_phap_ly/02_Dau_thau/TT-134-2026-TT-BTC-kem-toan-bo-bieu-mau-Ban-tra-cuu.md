@@ -963,7 +963,7 @@ Chúng tôi cam kết:
 
 2\. Đã thực hiện nghĩa vụ kê khai thuế và nộp thuế của năm tài chính gần nhất so với thời điểm đóng thầu;
 
-3\. Không đang trong thời gian bị cấm tham dự thầu theo quy định của pháp luật đấu thầu;
+3\. Không đang trong thời gian bị cấm tham dự thầu theo quy định của pháp luật đấu thầu;
 
 4\. Không đang bị truy cứu trách nhiệm hình sự (chủ hộ không đang bị truy cứu trách nhiệm hình sự trong trường hợp nhà thầu là hộ kinh doanh);
 
@@ -2658,7 +2658,7 @@ Chúng tôi cam kết:
 
 2\. Đã thực hiện nghĩa vụ kê khai thuế và nộp thuế của năm tài chính gần nhất so với thời điểm đóng thầu;
 
-3\. Không đang trong thời gian bị cấm tham dự thầu theo quy định của pháp luật đấu thầu;
+3\. Không đang trong thời gian bị cấm tham dự thầu theo quy định của pháp luật đấu thầu;
 
 4\. Không đang bị truy cứu trách nhiệm hình sự (chủ hộ không đang bị truy cứu trách nhiệm hình sự trong trường hợp nhà thầu là hộ kinh doanh);
 
@@ -2703,7 +2703,7 @@ Chúng tôi cam kết:
 
 2\. Đã thực hiện nghĩa vụ kê khai thuế và nộp thuế của năm tài chính gần nhất so với thời điểm đóng thầu;
 
-3\. Không đang trong thời gian bị cấm tham dự thầu theo quy định của pháp luật đấu thầu;
+3\. Không đang trong thời gian bị cấm tham dự thầu theo quy định của pháp luật đấu thầu;
 
 4\. Không đang bị truy cứu trách nhiệm hình sự;
 
@@ -4099,7 +4099,7 @@ Nhà thầu được đánh giá là đạt về năng lực và kinh nghiệm k
 
 Tiêu chuẩn đánh giá năng lực và kinh nghiệm thực hiện theo quy định tại Bảng số 01 Chương này, nhà thầu được đánh giá đạt tất cả nội dung quy định tại Bảng số 01 thì đáp ứng yêu cầu về năng lực và kinh nghiệm.
 
-Không đưa ra yêu cầu nhà thầu đã từng thực hiện một hoặc nhiều hợp đồng trên một địa bàn cụ thể hoặc nhà thầu phải có kinh nghiệm cung cấp dịch vụ trên một địa bàn cụ thể như là tiêu chí để loại bỏ nhà thầu.
+Không đưa ra yêu cầu nhà thầu đã từng thực hiện một hoặc nhiều hợp đồng trên một địa bàn cụ thể hoặc nhà thầu phải có kinh nghiệm cung cấp dịch vụ trên một địa bàn cụ thể như là tiêu chí để loại bỏ nhà thầu.
 
 Trường hợp đồng tiền nêu trong các hợp đồng tương tự hoặc xác nhận thanh toán của Chủ đầu tư đối với những hợp đồng cung cấp dịch vụ phi tư vấn đã thực hiện hoặc tờ khai nộp thuế hoặc các tài liệu liên quan chứng minh năng lực, kinh nghiệm của nhà thầu không phải VND thì khi lập HSĐX, nhà thầu phải quy đổi về VND nêu tại HSYC để làm cơ sở đánh giá HSĐX. Việc quy đổi được áp dụng tỷ giá quy đổi của ___ [ghi căn cứ xác định tỷ giá quy đổi, thường áp dụng tỷ giá bán ra của một ngân hàng thương mại hoạt động tại Việt Nam] tại ngày ký hợp đồng tương tự đó.
 
@@ -4341,7 +4341,7 @@ Chúng tôi cam kết:
 
 2\. Đã thực hiện nghĩa vụ kê khai thuế và nộp thuế của năm tài chính gần nhất so với thời điểm đóng thầu;
 
-3\. Không đang trong thời gian bị cấm tham dự thầu theo quy định của pháp luật đấu thầu;
+3\. Không đang trong thời gian bị cấm tham dự thầu theo quy định của pháp luật đấu thầu;
 
 4\. Không đang bị truy cứu trách nhiệm hình sự (chủ hộ không đang bị truy cứu trách nhiệm hình sự trong trường hợp nhà thầu là hộ kinh doanh);
 
@@ -5425,7 +5425,7 @@ Chúng tôi cam kết:
 
 2\. Đã thực hiện nghĩa vụ kê khai thuế và nộp thuế của năm tài chính gần nhất so với thời điểm đóng thầu;
 
-3\. Không đang trong thời gian bị cấm tham dự thầu theo quy định của pháp luật đấu thầu;
+3\. Không đang trong thời gian bị cấm tham dự thầu theo quy định của pháp luật đấu thầu;
 
 4\. Không đang bị truy cứu trách nhiệm hình sự (chủ hộ không đang bị truy cứu trách nhiệm hình sự trong trường hợp nhà thầu là hộ kinh doanh);
 
@@ -5815,7 +5815,7 @@ Ghi chú:
 
 BẢNG THÙ LAO CHO CHUYÊN GIA (*)
 
-| STT | Họ và tên <br> (1) | Chức danh bố trí trong gói thầu <br> (2) | Địa điểm làm việc <br> (3) | Thù lao/tháng- (ngày) người (4) | Số tháng (ngày) người (5) | Thù lao cho chuyên gia (6) = (4) x (5) | Tổng <br> (7) |
+| STT | Họ và tên <br> (1) | Chức danh bố trí trong gói thầu <br> (2) | Địa điểm làm việc <br> (3) | Thù lao/tháng- (ngày) người (4) | Số tháng (ngày) người (5) | Thù lao cho chuyên gia (6) = (4) x (5) | Tổng <br> (7) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 〃 | 〃 | 〃 | 〃 | 〃 | 〃 | 〃 | 〃 |
 | I | Nhân sự chủ chốt |  |  |  |  |  |  |
@@ -6560,7 +6560,7 @@ Chúng tôi cam kết:
 
 2\. Đã thực hiện nghĩa vụ kê khai thuế và nộp thuế của năm tài chính gần nhất so với thời điểm đóng thầu;
 
-3\. Không đang trong thời gian bị cấm tham dự thầu theo quy định của pháp luật đấu thầu;
+3\. Không đang trong thời gian bị cấm tham dự thầu theo quy định của pháp luật đấu thầu;
 
 4\. Không đang bị truy cứu trách nhiệm hình sự (chủ hộ không đang bị truy cứu trách nhiệm hình sự trong trường hợp nhà thầu là hộ kinh doanh);
 
@@ -8624,7 +8624,7 @@ Chúng tôi cam kết:
 
 2\. Đã thực hiện nghĩa vụ kê khai thuế và nộp thuế của năm tài chính gần nhất so với thời điểm đóng thầu;
 
-3\. Không đang trong thời gian bị cấm tham dự thầu theo quy định của pháp luật đấu thầu;
+3\. Không đang trong thời gian bị cấm tham dự thầu theo quy định của pháp luật đấu thầu;
 
 4\. Không đang bị truy cứu trách nhiệm hình sự (chủ hộ không đang bị truy cứu trách nhiệm hình sự trong trường hợp nhà thầu là hộ kinh doanh);
 
@@ -10581,7 +10581,7 @@ Chúng tôi cam kết:
 
 2\. Đã thực hiện nghĩa vụ kê khai thuế và nộp thuế của năm tài chính gần nhất so với thời điểm đóng thầu;
 
-3\. Không đang trong thời gian bị cấm tham dự thầu theo quy định của pháp luật đấu thầu;
+3\. Không đang trong thời gian bị cấm tham dự thầu theo quy định của pháp luật đấu thầu;
 
 4\. Không đang bị truy cứu trách nhiệm hình sự (chủ hộ không đang bị truy cứu trách nhiệm hình sự trong trường hợp nhà thầu là hộ kinh doanh);
 
@@ -12795,7 +12795,7 @@ Chúng tôi cam kết:
 
 2\. Đã thực hiện nghĩa vụ kê khai thuế và nộp thuế của năm tài chính gần nhất so với thời điểm đóng thầu;
 
-3\. Không đang trong thời gian bị cấm tham dự thầu theo quy định của pháp luật đấu thầu;
+3\. Không đang trong thời gian bị cấm tham dự thầu theo quy định của pháp luật đấu thầu;
 
 4\. Không đang bị truy cứu trách nhiệm hình sự (chủ hộ không đang bị truy cứu trách nhiệm hình sự trong trường hợp nhà thầu là hộ kinh doanh);
 
@@ -17142,7 +17142,7 @@ Khái quát nội dung chính của dự án và gói thầu, các cơ sở phá
 
 3\. Tóm tắt quá trình lựa chọn nhà thầu
 
-Phần này nêu tóm tắt toàn bộ quá trình tổ chức lựa chọn nhà thầu từ khi đăng tải thông báo mời thầu đến khi trình thẩm định danh sách nhà thầu đáp ứng yêu cầu về kỹ thuật và đề nghị của tổ chuyên gia về danh sách nhà thầu đáp ứng yêu cầu về kỹ thuật.
+Phần này nêu tóm tắt toàn bộ quá trình tổ chức lựa chọn nhà thầu từ khi đăng tải thông báo mời thầu đến khi trình thẩm định danh sách nhà thầu đáp ứng yêu cầu về kỹ thuật và đề nghị của tổ chuyên gia về danh sách nhà thầu đáp ứng yêu cầu về kỹ thuật.
 
 4\. Tổ chức thẩm định
 
@@ -17223,7 +17223,7 @@ Bảng số 02
 |  | [1] | [2] | [3] | [4] |
 | 1 | Kế hoạch tổng thể lựa chọn nhà thầu (nếu có) | [Ghi ngày phê duyệt và ngày đăng tải Kế hoạch tổng thể lựa chọn nhà thầu] |  |  |
 | 2 | Kế hoạch lựa chọn nhà thầu | [Ghi ngày phê duyệt và ngày đăng tải Kế hoạch lựa chọn nhà thầu] |  |  |
-| 3 | Thông báo mời thầu | [Ghi ngày đăng tải thông báo mời thầu] |  |  |
+| 3 | Thông báo mời thầu | [Ghi ngày đăng tải thông báo mời thầu] |  |  |
 | 4 | Thời điểm phát hành hồ sơ mời thầu, thời gian chuẩn bị hồ sơ dự thầu | [Ghi thời điểm thực tế phát hành hồ sơ mời thầu; ghi số ngày chuẩn bị hồ sơ dự thầu: từ ngày đăng tải thông báo mời thầu đến ngày có thời điểm đóng thầu] |  |  |
 | 5 | Thời gian tổ chức hội nghị tiền đấu thầu (nếu có) | [Ghi thời gian bắt đầu, kết thúc, địa điểm thực tế tổ chức hội nghị tiền đấu thầu] |  |  |
 | 6 | Thời gian tổ chức khảo sát hiện trường (nếu có) | [Ghi thời gian bắt đầu, kết thúc, địa điểm thực tế tổ chức khảo sát hiện trường] |  |  |
@@ -17495,7 +17495,7 @@ Bảng số 02
 |  | [1] | [2] | [3] | [4] |
 | 1 | Kế hoạch tổng thể lựa chọn nhà thầu (nếu có) | [Ghi ngày phê duyệt và ngày đăng tải Kế hoạch tổng thể lựa chọn nhà thầu] |  |  |
 | 2 | Kế hoạch lựa chọn nhà thầu | [Ghi ngày phê duyệt và ngày đăng tải Kế hoạch lựa chọn nhà thầu] |  |  |
-| 3 | Thông báo mời thầu | [Ghi ngày đăng tải thông báo mời thầu] |  |  |
+| 3 | Thông báo mời thầu | [Ghi ngày đăng tải thông báo mời thầu] |  |  |
 | 4 | Thời điểm phát hành hồ sơ mời thầu, thời gian chuẩn bị hồ sơ dự thầu | [Ghi thời điểm thực tế phát hành hồ sơ mời thầu; ghi số ngày chuẩn bị hồ sơ dự thầu: từ ngày đăng tải thông báo mời thầu đến ngày có thời điểm đóng thầu] |  |  |
 | 5 | Thời gian tổ chức hội nghị tiền đấu thầu (nếu có) | [Ghi thời gian bắt đầu, kết thúc, địa điểm thực tế tổ chức hội nghị tiền đấu thầu] |  |  |
 | 6 | Thời gian tổ chức khảo sát hiện trường (nếu có) | [Ghi thời gian bắt đầu, kết thúc, địa điểm thực tế tổ chức khảo sát hiện trường] |  |  |

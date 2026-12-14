@@ -32,6 +32,7 @@ tags:
   - nam/y2024
   - nguon/cong-bao-docx
 aliases:
+  - "58/2024/QH15"
   - "03/VBHN-VPQH-Luat-Dau-tu-cong"
   - "03/VBHN-VPQH"
 ---
@@ -638,7 +639,7 @@ c) Chỉ đạo đơn vị quy định tại điểm a khoản này hoàn chỉn
 
 2. Ủy ban nhân dân cấp tỉnh trình Hội đồng nhân dân cùng cấp quyết định chủ trương đầu tư dự án thuộc cấp mình quản lý, bao gồm mục tiêu, quy mô, tổng mức đầu tư, cơ cấu nguồn vốn, địa điểm, thời gian thực hiện, dự kiến kế hoạch bố trí vốn. ^d25-k2
 
-#### Điều 26. Trình tự, thủ tục quyết định chủ trương đầu tư chương trình sử dụng vốn ODA, vốn vay ưu đãi nước ngoài, dự án nhóm A, nhóm B, nhóm C thuộc thẩm quyền của người đứng đầu Bộ, cơ quan trung ương
+#### Điều 26. Trình tự, thủ tục quyết định chủ trương đầu tư chương trình sử dụng vốn ODA, vốn vay ưu đãi nước ngoài, dự án nhóm A, nhóm B, nhóm C thuộc thẩm quyền của người đứng đầu Bộ, cơ quan trung ương
 
 1. Người đứng đầu Bộ, cơ quan trung ương có trách nhiệm sau đây: ^d26-k1
 
@@ -980,7 +981,7 @@ d) Căn cứ ý kiến thẩm định, chủ đầu tư hoàn chỉnh dự toán
 
 4. Người đứng đầu Bộ, cơ quan trung ương báo cáo Chính phủ việc thực hiện dự án đầu tư công khẩn cấp. Chủ tịch Ủy ban nhân dân báo cáo Hội đồng nhân dân cùng cấp việc thực hiện dự án đầu tư công khẩn cấp tại kỳ họp gần nhất. ^d45-k4
 
-#### Điều 45a. Trình tự, thủ tục quyết định đầu tư đối với dự án đầu tư công đặc biệt
+#### Điều 45a. Trình tự, thủ tục quyết định đầu tư đối với dự án đầu tư công đặc biệt
 
 1. Căn cứ chỉ đạo của Bộ Chính trị, Ban Bí thư Trung ương Đảng, Đảng uỷ Chính phủ, người đứng đầu Bộ, cơ quan trung ương, Chủ tịch Ủy ban nhân dân cấp tỉnh tổ chức lập, thẩm định báo cáo nghiên cứu khả thi, báo cáo kinh tế - kỹ thuật và quyết định đầu tư dự án đầu tư công đặc biệt thuộc cấp mình quản lý. ^d45a-k1
 

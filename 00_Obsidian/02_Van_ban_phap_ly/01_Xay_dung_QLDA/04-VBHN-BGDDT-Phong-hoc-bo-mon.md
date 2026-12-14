@@ -31,6 +31,7 @@ tags:
   - nam/y2020
   - nguon/pdf-ban-luu
 aliases:
+  - "14/2020/TT-BGDĐT"
   - "04/VBHN-BGDDT-Phong-hoc-bo-mon"
   - "04/VBHN-BGDĐT"
 ---

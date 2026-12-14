@@ -30,6 +30,7 @@ tags:
   - nam/y2025
   - nguon/cong-bao-docx
 aliases:
+  - "16/2025/TT-BXD"
   - "59/VBHN-BXD-Hop-nhat-THONG-TU-"
   - "59/VBHN-BXD"
 ---
@@ -195,7 +196,7 @@ a) Sơ đồ vị trí và mối liên hệ trong quy hoạch tổng thể hệ 
 
 b) Bản đồ ranh giới và phạm vi lập quy hoạch chung; ^d4-k4-b
 
-c) Các bản vẽ của hồ sơ nhiệm vụ quy hoạch chung được thể hiện theo tỷ lệ thích hợp trên nền bản đồ định hướng phát triển hệ thống đô thị và nông thôn quốc gia; bản đồ phương hướng phát triển hệ thống đô thị, nông thôn và bản đồ phương án quy hoạch hệ thống đô thị, nông thôn. ^d4-k4-c
+c) Các bản vẽ của hồ sơ nhiệm vụ quy hoạch chung được thể hiện theo tỷ lệ thích hợp trên nền bản đồ định hướng phát triển hệ thống đô thị và nông thôn quốc gia; bản đồ phương hướng phát triển hệ thống đô thị, nông thôn và bản đồ phương án quy hoạch hệ thống đô thị, nông thôn. ^d4-k4-c
 
 5. Ngoài các yêu cầu trên, hồ sơ nhiệm vụ quy hoạch chung phải đồng thời đảm bảo các yêu cầu sau: ^d4-k5
 
@@ -427,7 +428,7 @@ c) Văn bản khác có liên quan. ^d10-k3-c
 
 4. Bản vẽ: ^d10-k4
 
-a) Sơ đồ vị trí và liên hệ vùng gồm: Vị trí, quy mô, ranh giới lập quy hoạch; các mối quan hệ về tự nhiên, kinh tế - xã hội, không gian phát triển đô thị, hạ tầng kỹ thuật và môi trường trong quy hoạch cấp quốc gia, quy hoạch vùng có ảnh hưởng tới thành phố được lập quy hoạch. Bản vẽ thể hiện theo tỷ lệ thích hợp trên nền bản đồ định hướng phát triển hệ thống đô thị và nông thôn quốc gia; bản đồ phương hướng phát triển hệ thống đô thị, nông thôn; ^d10-k4-a
+a) Sơ đồ vị trí và liên hệ vùng gồm: Vị trí, quy mô, ranh giới lập quy hoạch; các mối quan hệ về tự nhiên, kinh tế - xã hội, không gian phát triển đô thị, hạ tầng kỹ thuật và môi trường trong quy hoạch cấp quốc gia, quy hoạch vùng có ảnh hưởng tới thành phố được lập quy hoạch. Bản vẽ thể hiện theo tỷ lệ thích hợp trên nền bản đồ định hướng phát triển hệ thống đô thị và nông thôn quốc gia; bản đồ phương hướng phát triển hệ thống đô thị, nông thôn; ^d10-k4-a
 
 b) Sơ đồ hiện trạng phát triển không gian và hạ tầng kỹ thuật toàn thành phố: Vị trí, phạm vi các đô thị, khu chức năng; quy mô khu vực đô thị, khu vực nông thôn, khu chức năng, khu sản xuất nông nghiệp, khu lâm nghiệp và khu vực khác; hệ thống hạ tầng xã hội, hạ tầng kỹ thuật cấp quốc gia, cấp vùng, cấp thành phố. Bản vẽ thể hiện trên nền bản đồ địa hình tỷ lệ 1/25.000 hoặc 1/50.000; ^d10-k4-b
 
@@ -487,7 +488,7 @@ c) Văn bản khác có liên quan. ^d11-k3-c
 
 4. Bản vẽ: ^d11-k4
 
-a) Sơ đồ vị trí và liên hệ vùng gồm: Vị trí, phạm vi quy hoạch, quy mô, diện tích lập quy hoạch; các mối quan hệ về tự nhiên, kinh tế - xã hội, không gian phát triển đô thị, hạ tầng kỹ thuật và môi trường trong quy hoạch cấp quốc gia, quy hoạch vùng, quy hoạch tỉnh và thành phố trực thuộc trung ương (đối với đô thị thuộc thành phố trực thuộc trung ương) có ảnh hưởng tới phạm vi quy hoạch. Bản vẽ thể hiện theo tỷ lệ thích hợp trên nền bản đồ định hướng phát triển hệ thống đô thị quốc gia, bản đồ phương hướng phát triển hệ thống đô thị nông thôn và bản đồ phương án quy hoạch hệ thống đô thị, nông thôn trong quy hoạch tỉnh hoặc định hướng phát triển không gian toàn đô thị (đối với đô thị thuộc thành phố trực thuộc trung ương); ^d11-k4-a
+a) Sơ đồ vị trí và liên hệ vùng gồm: Vị trí, phạm vi quy hoạch, quy mô, diện tích lập quy hoạch; các mối quan hệ về tự nhiên, kinh tế - xã hội, không gian phát triển đô thị, hạ tầng kỹ thuật và môi trường trong quy hoạch cấp quốc gia, quy hoạch vùng, quy hoạch tỉnh và thành phố trực thuộc trung ương (đối với đô thị thuộc thành phố trực thuộc trung ương) có ảnh hưởng tới phạm vi quy hoạch. Bản vẽ thể hiện theo tỷ lệ thích hợp trên nền bản đồ định hướng phát triển hệ thống đô thị quốc gia, bản đồ phương hướng phát triển hệ thống đô thị nông thôn và bản đồ phương án quy hoạch hệ thống đô thị, nông thôn trong quy hoạch tỉnh hoặc định hướng phát triển không gian toàn đô thị (đối với đô thị thuộc thành phố trực thuộc trung ương); ^d11-k4-a
 
 b) Bản đồ hiện trạng: Hiện trạng sử dụng đất của các khu chức năng theo quy định tại Phụ lục I của Thông tư này; kiến trúc cảnh quan, hệ thống hạ tầng xã hội (giáo dục, y tế, văn hóa, thương mại, cây xanh, nhà ở, ...); hệ thống hạ tầng kỹ thuật (giao thông, cấp điện và chiếu sáng đô thị, thông tin liên lạc, cấp nước, cao độ nền và thoát nước mưa, thoát nước thải; quản lý chất thải rắn, nghĩa trang và môi trường). Bản vẽ thể hiện trên nền bản đồ địa hình tỷ lệ 1/10.000 hoặc 1/5.000 (trong trường hợp quy hoạch chung là căn cứ lập quy hoạch chi tiết); ^d11-k4-b
 
@@ -1245,7 +1246,7 @@ b) Ranh giới đo đạc lập hồ sơ cắm mốc phụ thuộc vào yêu c�
 
 2. Kinh phí của các tổ chức, cá nhân được sử dụng để lập hồ sơ cắm mốc và triển khai cắm mốc ngoài thực địa trong khu vực dự án đối với các quy hoạch thuộc dự án đầu tư xây dựng công trình theo hình thức kinh doanh. ^d31-k2
 
-3. Dự toán kinh phí lập, thực hiện cắm mốc theo hướng dẫn về phương pháp xác định dự toán chi phí khảo sát xây dựng tại Thông tư của Bộ Xây dựng hướng dẫn một số nội dung xác định và quản lý chi phí đầu tư xây dựng. ^d31-k3
+3. Dự toán kinh phí lập, thực hiện cắm mốc theo hướng dẫn về phương pháp xác định dự toán chi phí khảo sát xây dựng tại Thông tư của Bộ Xây dựng hướng dẫn một số nội dung xác định và quản lý chi phí đầu tư xây dựng. ^d31-k3
 
 ### Mục 2 – THỰC HIỆN CẮM MỐC
 

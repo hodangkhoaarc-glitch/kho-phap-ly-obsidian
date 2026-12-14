@@ -32,6 +32,7 @@ tags:
   - nam/y2023
   - nguon/cong-bao-docx
 aliases:
+  - "22/2023/QH15"
   - "74/VBHN-VPQH-Luat-Dau-thau"
   - "74/VBHN-VPQH"
 ---
@@ -102,7 +103,7 @@ Luật này áp dụng đối với các cơ quan, tổ chức, cá nhân tham g
 
 a) Thực hiện dự án đầu tư, dự toán mua sắm của cơ quan nhà nước, tổ chức chính trị, tổ chức chính trị - xã hội, tổ chức chính trị xã hội - nghề nghiệp, tổ chức xã hội - nghề nghiệp, tổ chức xã hội, đơn vị thuộc lực lượng vũ trang nhân dân, đơn vị sự nghiệp công lập và các tổ chức, cá nhân khác; ^d2-k1-a
 
-b) Cung cấp sản phẩm, dịch vụ công; mua thuốc, hóa chất, vật tư xét nghiệm, thiết bị y tế; mua hàng dự trữ quốc gia, thuê bảo quản hàng dự trữ quốc gia, trừ hoạt động mua trực tiếp rộng rãi của mọi đối tượng theo quy định của pháp luật về dự trữ quốc gia; ^d2-k1-b
+b) Cung cấp sản phẩm, dịch vụ công; mua thuốc, hóa chất, vật tư xét nghiệm, thiết bị y tế; mua hàng dự trữ quốc gia, thuê bảo quản hàng dự trữ quốc gia, trừ hoạt động mua trực tiếp rộng rãi của mọi đối tượng theo quy định của pháp luật về dự trữ quốc gia; ^d2-k1-b
 
 c) Thực hiện các công việc khác phải tổ chức đấu thầu theo quy định của pháp luật có liên quan; ^d2-k1-c
 
@@ -198,11 +199,11 @@ Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
 
 19. Hồ sơ mời quan tâm, hồ sơ mời sơ tuyển là toàn bộ tài liệu sử dụng cho hình thức đấu thầu rộng rãi có bước mời quan tâm, sơ tuyển, bao gồm các yêu cầu về năng lực và kinh nghiệm đối với nhà thầu làm căn cứ để chủ đầu tư lựa chọn danh sách nhà thầu trúng sơ tuyển, danh sách nhà thầu có hồ sơ quan tâm được đánh giá đáp ứng yêu cầu của hồ sơ mời quan tâm. Trường hợp lựa chọn nhà đầu tư, hồ sơ mời quan tâm là toàn bộ tài liệu sử dụng cho dự án cần xác định số lượng nhà đầu tư quan tâm theo quy định của pháp luật về đất đai, pháp luật về quản lý ngành, lĩnh vực, bao gồm yêu cầu sơ bộ về năng lực, kinh nghiệm đối với nhà đầu tư. ^d4-k19
 
-20. Hồ sơ quan tâm, hồ sơ dự sơ tuyển là toàn bộ tài liệu do nhà thầu lập và nộp cho chủ đầu tư theo yêu cầu của hồ sơ mời quan tâm, hồ sơ mời sơ tuyển. Trường hợp lựa chọn nhà đầu tư, hồ sơ đăng ký thực hiện dự án là toàn bộ tài liệu do nhà đầu tư lập và nộp theo yêu cầu của hồ sơ mời quan tâm. ^d4-k20
+20. Hồ sơ quan tâm, hồ sơ dự sơ tuyển là toàn bộ tài liệu do nhà thầu lập và nộp cho chủ đầu tư theo yêu cầu của hồ sơ mời quan tâm, hồ sơ mời sơ tuyển. Trường hợp lựa chọn nhà đầu tư, hồ sơ đăng ký thực hiện dự án là toàn bộ tài liệu do nhà đầu tư lập và nộp theo yêu cầu của hồ sơ mời quan tâm. ^d4-k20
 
-21. Hồ sơ mời thầu là toàn bộ tài liệu sử dụng cho hình thức đấu thầu rộng rãi, đấu thầu hạn chế, chào hàng cạnh tranh, bao gồm các yêu cầu cho một dự án, gói thầu, dự án đầu tư kinh doanh làm căn cứ để nhà thầu, nhà đầu tư chuẩn bị hồ sơ dự thầu và để chủ đầu tư, bên mời thầu tổ chức đánh giá hồ sơ dự thầu. ^d4-k21
+21. Hồ sơ mời thầu là toàn bộ tài liệu sử dụng cho hình thức đấu thầu rộng rãi, đấu thầu hạn chế, chào hàng cạnh tranh, bao gồm các yêu cầu cho một dự án, gói thầu, dự án đầu tư kinh doanh làm căn cứ để nhà thầu, nhà đầu tư chuẩn bị hồ sơ dự thầu và để chủ đầu tư, bên mời thầu tổ chức đánh giá hồ sơ dự thầu. ^d4-k21
 
-22. Hồ sơ yêu cầu là toàn bộ tài liệu sử dụng cho hình thức chỉ định thầu, mua sắm trực tiếp, đàm phán giá, bao gồm các yêu cầu cho gói thầu, làm căn cứ để nhà thầu chuẩn bị hồ sơ đề xuất và để chủ đầu tư tổ chức đánh giá hồ sơ đề xuất. ^d4-k22
+22. Hồ sơ yêu cầu là toàn bộ tài liệu sử dụng cho hình thức chỉ định thầu, mua sắm trực tiếp, đàm phán giá, bao gồm các yêu cầu cho gói thầu, làm căn cứ để nhà thầu chuẩn bị hồ sơ đề xuất và để chủ đầu tư tổ chức đánh giá hồ sơ đề xuất. ^d4-k22
 
 23. Hồ sơ dự thầu, hồ sơ đề xuất là toàn bộ tài liệu do nhà thầu, nhà đầu tư lập và nộp cho chủ đầu tư, bên mời thầu theo yêu cầu của hồ sơ mời thầu, hồ sơ yêu cầu. ^d4-k23
 
@@ -240,7 +241,7 @@ d) Có tên trên Hệ thống mạng đấu thầu quốc gia trước khi phê
 
 đ) Bảo đảm cạnh tranh trong đấu thầu theo quy định tại [[#Điều 6. Bảo đảm cạnh tranh trong đấu thầu|Điều 6]] của Luật này; ^d5-k1-dd
 
-e) Không đang trong thời gian bị cấm tham dự thầu theo quyết định của người có thẩm quyền, Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, cơ quan thuộc Chính phủ, cơ quan khác ở Trung ương, Chủ tịch Ủy ban nhân dân cấp tỉnh quy định tại [[#^d87-k3|khoản 3 Điều 87]] của Luật này; ^d5-k1-e
+e) Không đang trong thời gian bị cấm tham dự thầu theo quyết định của người có thẩm quyền, Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, cơ quan thuộc Chính phủ, cơ quan khác ở Trung ương, Chủ tịch Ủy ban nhân dân cấp tỉnh quy định tại [[#^d87-k3|khoản 3 Điều 87]] của Luật này; ^d5-k1-e
 
 g) Không đang bị truy cứu trách nhiệm hình sự; ^d5-k1-g
 
@@ -278,7 +279,7 @@ c) Nhà thầu tư vấn thẩm định kết quả mời quan tâm, kết quả
 
 d) Chủ đầu tư, trừ trường hợp: nhà thầu là đơn vị sự nghiệp công lập thuộc cơ quan quản lý nhà nước có chức năng, nhiệm vụ được giao phù hợp với tính chất gói thầu của cơ quan quản lý nhà nước đó; đơn vị sự nghiệp công lập và doanh nghiệp có cùng một cơ quan trực tiếp quản lý, góp vốn; các đơn vị sự nghiệp công lập có cùng một cơ quan trực tiếp quản lý và trường hợp quy định tại khoản 4a Điều này. ^d6-k1-d
 
-2. Nhà thầu tham dự thầu phải độc lập về pháp lý và độc lập về tài chính theo quy định tại [[#^d6-k1-d|điểm d khoản 1 Điều này]] và với các bên sau đây: ^d6-k2
+2. Nhà thầu tham dự thầu phải độc lập về pháp lý và độc lập về tài chính theo quy định tại [[#^d6-k1-d|điểm d khoản 1 Điều này]] và với các bên sau đây: ^d6-k2
 
 a) Các nhà thầu tư vấn quản lý dự án, tư vấn giám sát; nhà thầu tư vấn lập, thẩm tra, thẩm định hồ sơ thiết kế, dự toán; nhà thầu tư vấn lập, thẩm định nhiệm vụ khảo sát, thiết kế; nhà thầu tư vấn lập, thẩm định hồ sơ mời thầu; nhà thầu tư vấn đánh giá hồ sơ dự thầu, hồ sơ đề xuất; nhà thầu tư vấn thẩm định kết quả lựa chọn nhà thầu gói thầu đó; ^d6-k2-a
 
@@ -298,7 +299,7 @@ d) Nhà thầu tham dự thầu với nhà thầu tư vấn cho gói thầu đó
 
 4a. Công ty mẹ, công ty con, công ty thành viên trong tập đoàn kinh tế nhà nước, tổng công ty nhà nước được tham dự gói thầu của nhau nếu sản phẩm, dịch vụ thuộc gói thầu đó thuộc ngành, nghề sản xuất, kinh doanh chính của tập đoàn kinh tế nhà nước, tổng công ty nhà nước. Đối với gói thầu hỗn hợp mà tập đoàn kinh tế nhà nước hoặc công ty mẹ, công ty con, công ty thành viên trong tập đoàn kinh tế nhà nước làm chủ đầu tư, nhà thầu tham dự thầu và nhà thầu tư vấn lập, thẩm tra thiết kế kỹ thuật tổng thể, báo cáo nghiên cứu khả thi (trường hợp không lập thiết kế kỹ thuật tổng thể), báo cáo kinh tế kỹ thuật (trường hợp không lập báo cáo nghiên cứu khả thi, không lập thiết kế kỹ thuật tổng thể theo quy định của pháp luật về xây dựng) không được có cổ phần hoặc phần vốn góp của nhau, không cùng có cổ phần hoặc phần vốn góp trên 30% của một tổ chức, cá nhân khác với từng bên.
 
-5. Nhà đầu tư tham dự thầu phải độc lập về pháp lý và độc lập về tài chính với các bên sau đây: ^d6-k5
+5. Nhà đầu tư tham dự thầu phải độc lập về pháp lý và độc lập về tài chính với các bên sau đây: ^d6-k5
 
 a) Cơ quan có thẩm quyền, bên mời thầu; ^d6-k5-a
 
@@ -342,7 +343,7 @@ c) Thông báo mời thầu, hồ sơ mời thầu và các nội dung sửa đ�
 
 d) Kết quả lựa chọn nhà đầu tư; ^d7-k2-d
 
-đ) Thông tin chủ yếu của hợp đồng; ^d7-k2-dd
+đ) Thông tin chủ yếu của hợp đồng; ^d7-k2-dd
 
 e) Thông tin xử lý vi phạm pháp luật về đấu thầu; ^d7-k2-e
 
@@ -464,7 +465,7 @@ c) Gói thầu cung cấp dịch vụ tư vấn mà chủ đầu tư xét thấy
 
 d) Gói thầu mua sắm hàng hóa mà hàng hóa đó trong nước không sản xuất được hoặc sản xuất được nhưng không đáp ứng một trong các yêu cầu về kỹ thuật, chất lượng, giá. Trường hợp hàng hóa thông dụng đã được nhập khẩu và chào bán tại Việt Nam thì không tổ chức đấu thầu quốc tế. ^d11-k1-d
 
-2. Việc tổ chức đấu thầu quốc tế để lựa chọn nhà đầu tư được thực hiện đối với các dự án đầu tư kinh doanh quy định tại khoản 3 Điều 2 của Luật này, trừ trường hợp sau đây: ^d11-k2
+2. Việc tổ chức đấu thầu quốc tế để lựa chọn nhà đầu tư được thực hiện đối với các dự án đầu tư kinh doanh quy định tại khoản 3 Điều 2 của Luật này, trừ trường hợp sau đây: ^d11-k2
 
 a) Dự án thuộc danh mục ngành, nghề chưa được tiếp cận thị trường đối với nhà đầu tư nước ngoài theo quy định của pháp luật về đầu tư; ^d11-k2-a
 
@@ -540,7 +541,7 @@ a) Sau thời điểm đóng thầu và trong thời gian có hiệu lực của
 
 b) Nhà thầu, nhà đầu tư có hành vi vi phạm quy định tại [[#Điều 16. Các hành vi bị cấm trong hoạt động đấu thầu|Điều 16]] của Luật này hoặc vi phạm pháp luật về đấu thầu dẫn đến phải hủy thầu; ^d14-k9-b
 
-c) Nhà thầu, nhà đầu tư không thực hiện biện pháp bảo đảm thực hiện hợp đồng theo quy định tại [[#Điều 68. Bảo đảm thực hiện hợp đồng|Điều 68]] và [[#Điều 75. Bảo đảm thực hiện hợp đồng dự án đầu tư kinh doanh|Điều 75]] của Luật này; ^d14-k9-c
+c) Nhà thầu, nhà đầu tư không thực hiện biện pháp bảo đảm thực hiện hợp đồng theo quy định tại [[#Điều 68. Bảo đảm thực hiện hợp đồng|Điều 68]] và [[#Điều 75. Bảo đảm thực hiện hợp đồng dự án đầu tư kinh doanh|Điều 75]] của Luật này; ^d14-k9-c
 
 d) Nhà thầu không tiến hành hoặc từ chối thương thảo hợp đồng (nếu có) trong thời hạn 05 ngày làm việc đối với đấu thầu trong nước và 10 ngày đối với đấu thầu quốc tế kể từ ngày nhận được thông báo mời thương thảo hợp đồng hoặc đã thương thảo hợp đồng nhưng từ chối hoàn thiện, ký kết biên bản thương thảo hợp đồng, trừ trường hợp bất khả kháng; ^d14-k9-d
 
@@ -570,7 +571,7 @@ b) Hồ sơ mời thầu đối với đấu thầu quốc tế được phát h
 
 c) Chủ đầu tư chịu chi phí đăng tải thông tin về đấu thầu, chi phí liên quan đến tổ chức lựa chọn nhà thầu; ^d15-k1-c
 
-d) Nhà thầu chịu chi phí liên quan đến việc chuẩn bị hồ sơ quan tâm, hồ sơ dự sơ tuyển, hồ sơ dự thầu, hồ sơ đề xuất, tham dự thầu, chi phí giải quyết kiến nghị (nếu có). ^d15-k1-d
+d) Nhà thầu chịu chi phí liên quan đến việc chuẩn bị hồ sơ quan tâm, hồ sơ dự sơ tuyển, hồ sơ dự thầu, hồ sơ đề xuất, tham dự thầu, chi phí giải quyết kiến nghị (nếu có). ^d15-k1-d
 
 2. Chi phí trong lựa chọn nhà đầu tư được quy định như sau: ^d15-k2
 
@@ -578,7 +579,7 @@ a) Hồ sơ mời quan tâm, hồ sơ mời thầu đối với đấu thầu tr
 
 b) Hồ sơ mời thầu đối với đấu thầu quốc tế được phát hành trên Hệ thống mạng đấu thầu quốc gia; nhà đầu tư nộp tiền mua bản điện tử hồ sơ mời thầu khi nộp hồ sơ dự thầu; ^d15-k2-b
 
-c) Bên mời thầu chịu chi phí đăng tải thông tin về lựa chọn nhà đầu tư và các chi phí liên quan đến tổ chức lựa chọn nhà đầu tư; ^d15-k2-c
+c) Bên mời thầu chịu chi phí đăng tải thông tin về lựa chọn nhà đầu tư và các chi phí liên quan đến tổ chức lựa chọn nhà đầu tư; ^d15-k2-c
 
 d) Nhà đầu tư chịu chi phí liên quan đến việc chuẩn bị hồ sơ đăng ký thực hiện dự án, hồ sơ dự thầu, tham dự thầu, chi phí giải quyết kiến nghị (nếu có). ^d15-k2-d
 
@@ -618,15 +619,15 @@ d) Cố tình khiếu nại, tố cáo, kiến nghị sai sự thật để cả
 
 6. Không bảo đảm công bằng, minh bạch bao gồm các hành vi sau đây: ^d16-k6
 
-a) Tham dự thầu với tư cách là nhà thầu, nhà đầu tư đối với gói thầu, dự án đầu tư kinh doanh do mình làm bên mời thầu, chủ đầu tư hoặc thực hiện nhiệm vụ của bên mời thầu, chủ đầu tư không đúng quy định của Luật này; ^d16-k6-a
+a) Tham dự thầu với tư cách là nhà thầu, nhà đầu tư đối với gói thầu, dự án đầu tư kinh doanh do mình làm bên mời thầu, chủ đầu tư hoặc thực hiện nhiệm vụ của bên mời thầu, chủ đầu tư không đúng quy định của Luật này; ^d16-k6-a
 
-b) Tham gia lập, đồng thời tham gia thẩm định hồ sơ mời quan tâm, hồ sơ mời sơ tuyển, hồ sơ mời thầu, hồ sơ yêu cầu đối với cùng một gói thầu, dự án đầu tư kinh doanh; ^d16-k6-b
+b) Tham gia lập, đồng thời tham gia thẩm định hồ sơ mời quan tâm, hồ sơ mời sơ tuyển, hồ sơ mời thầu, hồ sơ yêu cầu đối với cùng một gói thầu, dự án đầu tư kinh doanh; ^d16-k6-b
 
 c) Tham gia đánh giá hồ sơ dự thầu, hồ sơ đề xuất đồng thời tham gia thẩm định kết quả lựa chọn nhà thầu, nhà đầu tư đối với cùng một gói thầu, dự án đầu tư kinh doanh; ^d16-k6-c
 
 d) Cá nhân thuộc bên mời thầu, chủ đầu tư trực tiếp tham gia quá trình lựa chọn nhà thầu, nhà đầu tư hoặc tham gia tổ chuyên gia, tổ thẩm định kết quả lựa chọn nhà thầu, nhà đầu tư hoặc là người có thẩm quyền, người đứng đầu chủ đầu tư, bên mời thầu đối với các gói thầu, dự án đầu tư kinh doanh do người có quan hệ gia đình theo quy định của Luật Doanh nghiệp đứng tên dự thầu hoặc là người đại diện hợp pháp của nhà thầu, nhà đầu tư tham dự thầu; ^d16-k6-d
 
-đ) Nhà thầu tham dự thầu gói thầu mua sắm hàng hóa, xây lắp, phi tư vấn do nhà thầu đó cung cấp dịch vụ tư vấn: lập, thẩm tra, thẩm định dự toán, thiết kế kỹ thuật, thiết kế bản vẽ thi công, thiết kế kỹ thuật tổng thể (thiết kế FEED); lập, thẩm định hồ sơ mời sơ tuyển, hồ sơ mời thầu; đánh giá hồ sơ dự sơ tuyển, hồ sơ dự thầu; kiểm định hàng hóa; thẩm định kết quả lựa chọn nhà thầu; giám sát thực hiện hợp đồng; ^d16-k6-dd
+đ) Nhà thầu tham dự thầu gói thầu mua sắm hàng hóa, xây lắp, phi tư vấn do nhà thầu đó cung cấp dịch vụ tư vấn: lập, thẩm tra, thẩm định dự toán, thiết kế kỹ thuật, thiết kế bản vẽ thi công, thiết kế kỹ thuật tổng thể (thiết kế FEED); lập, thẩm định hồ sơ mời sơ tuyển, hồ sơ mời thầu; đánh giá hồ sơ dự sơ tuyển, hồ sơ dự thầu; kiểm định hàng hóa; thẩm định kết quả lựa chọn nhà thầu; giám sát thực hiện hợp đồng; ^d16-k6-dd
 
 e) Đứng tên tham dự thầu gói thầu thuộc dự án, dự án đầu tư kinh doanh do chủ đầu tư, bên mời thầu là cơ quan, tổ chức nơi mình đã công tác và giữ chức vụ lãnh đạo, quản lý trong thời gian 12 tháng kể từ ngày không còn làm việc tại cơ quan, tổ chức đó; ^d16-k6-e
 
@@ -640,7 +641,7 @@ k) (được bãi bỏ) ^d16-k6-k
 
 l) Chia nhỏ dự án, dự toán mua sắm thành các gói thầu nhằm mục đích chỉ định thầu; chia dự án, dự toán mua sắm nhằm hạn chế sự tham gia của các nhà thầu. ^d16-k6-l
 
-7. Tiết lộ những tài liệu, thông tin về quá trình lựa chọn nhà thầu, nhà đầu tư, trừ trường hợp cung cấp thông tin theo quy định tại điểm b khoản 8 và [[#^d77-k9-g|điểm g khoản 9 Điều 77]], [[#^d78-k11|khoản 11 Điều 78]], [[#^d80-k4|khoản 4 Điều 80]], [[#^d81-k4|khoản 4 Điều 81]], [[#^d82-k2|khoản 2 Điều 82]] của Luật này, bao gồm: ^d16-k7
+7. Tiết lộ những tài liệu, thông tin về quá trình lựa chọn nhà thầu, nhà đầu tư, trừ trường hợp cung cấp thông tin theo quy định tại điểm b khoản 8 và [[#^d77-k9-g|điểm g khoản 9 Điều 77]], [[#^d78-k11|khoản 11 Điều 78]], [[#^d80-k4|khoản 4 Điều 80]], [[#^d81-k4|khoản 4 Điều 81]], [[#^d82-k2|khoản 2 Điều 82]] của Luật này, bao gồm: ^d16-k7
 
 a) Nội dung hồ sơ mời quan tâm, hồ sơ mời sơ tuyển, hồ sơ mời thầu, hồ sơ yêu cầu trước thời điểm phát hành theo quy định; ^d16-k7-a
 
@@ -666,11 +667,11 @@ d) Chủ đầu tư, tư vấn giám sát chấp thuận để nhà thầu chuy�
 
 1. Các trường hợp hủy thầu đối với lựa chọn nhà thầu bao gồm: ^d17-k1
 
-a) Tất cả hồ sơ quan tâm, hồ sơ dự sơ tuyển, hồ sơ dự thầu, hồ sơ đề xuất không đáp ứng được các yêu cầu của hồ sơ mời quan tâm, hồ sơ mời sơ tuyển, hồ sơ mời thầu, hồ sơ yêu cầu; ^d17-k1-a
+a) Tất cả hồ sơ quan tâm, hồ sơ dự sơ tuyển, hồ sơ dự thầu, hồ sơ đề xuất không đáp ứng được các yêu cầu của hồ sơ mời quan tâm, hồ sơ mời sơ tuyển, hồ sơ mời thầu, hồ sơ yêu cầu; ^d17-k1-a
 
 b) Thay đổi về mục tiêu, phạm vi đầu tư trong quyết định đầu tư đã được phê duyệt đối với dự án hoặc thay đổi về mục tiêu, phạm vi mua sắm đối với dự toán mua sắm do sắp xếp đơn vị hành chính, tổ chức bộ máy nhà nước và các trường hợp bất khả kháng khác làm thay đổi khối lượng công việc, tiêu chuẩn đánh giá đã ghi trong hồ sơ mời quan tâm, hồ sơ mời sơ tuyển, hồ sơ mời thầu, hồ sơ yêu cầu; ^d17-k1-b
 
-c) Hồ sơ mời quan tâm, hồ sơ mời sơ tuyển, hồ sơ mời thầu, hồ sơ yêu cầu không tuân thủ quy định của Luật này, quy định khác của pháp luật có liên quan dẫn đến nhà thầu được lựa chọn không đáp ứng yêu cầu để thực hiện gói thầu; ^d17-k1-c
+c) Hồ sơ mời quan tâm, hồ sơ mời sơ tuyển, hồ sơ mời thầu, hồ sơ yêu cầu không tuân thủ quy định của Luật này, quy định khác của pháp luật có liên quan dẫn đến nhà thầu được lựa chọn không đáp ứng yêu cầu để thực hiện gói thầu; ^d17-k1-c
 
 d) (được bãi bỏ) ^d17-k1-d
 
@@ -716,7 +717,7 @@ b) Bên mời quan tâm, bên mời thầu thành lập hoặc giao nhiệm vụ
 
 c) Đơn vị tư vấn thành lập đối với trường hợp thuê tư vấn để lập hồ sơ mời quan tâm, hồ sơ mời sơ tuyển, hồ sơ mời thầu, hồ sơ yêu cầu; đánh giá hồ sơ quan tâm, hồ sơ dự sơ tuyển, hồ sơ dự thầu, hồ sơ đề xuất, hồ sơ đăng ký thực hiện dự án đầu tư kinh doanh. ^d19-k1-c
 
-2. Tổ thẩm định gồm các cá nhân có năng lực, kinh nghiệm được chủ đầu tư hoặc đơn vị tư vấn đấu thầu thành lập hoặc giao nhiệm vụ để kiểm tra, xem xét sự phù hợp với quy định của pháp luật đối với một hoặc các nội dung: hồ sơ mời quan tâm, hồ sơ mời sơ tuyển, hồ sơ mời thầu, hồ sơ yêu cầu và kết quả mời quan tâm, kết quả sơ tuyển, kết quả lựa chọn nhà thầu, nhà đầu tư. ^d19-k2
+2. Tổ thẩm định gồm các cá nhân có năng lực, kinh nghiệm được chủ đầu tư hoặc đơn vị tư vấn đấu thầu thành lập hoặc giao nhiệm vụ để kiểm tra, xem xét sự phù hợp với quy định của pháp luật đối với một hoặc các nội dung: hồ sơ mời quan tâm, hồ sơ mời sơ tuyển, hồ sơ mời thầu, hồ sơ yêu cầu và kết quả mời quan tâm, kết quả sơ tuyển, kết quả lựa chọn nhà thầu, nhà đầu tư. ^d19-k2
 
 3. Thành viên tổ chuyên gia, tổ thẩm định phải có tối thiểu 03 năm công tác thuộc một trong các lĩnh vực liên quan đến nội dung pháp lý, kỹ thuật, tài chính của gói thầu, dự án đầu tư kinh doanh. ^d19-k3
 
@@ -730,9 +731,9 @@ c) Đơn vị tư vấn thành lập đối với trường hợp thuê tư vấ
 
 1. Các hình thức lựa chọn nhà thầu bao gồm: ^d20-k1
 
-a) Chỉ định thầu, lựa chọn nhà thầu trong trường hợp đặc biệt, đặt hàng, mua sắm trực tiếp; ^d20-k1-a
+a) Chỉ định thầu, lựa chọn nhà thầu trong trường hợp đặc biệt, đặt hàng, mua sắm trực tiếp; ^d20-k1-a
 
-b) Đấu thầu rộng rãi, chào hàng cạnh tranh, đấu thầu hạn chế; ^d20-k1-b
+b) Đấu thầu rộng rãi, chào hàng cạnh tranh, đấu thầu hạn chế; ^d20-k1-b
 
 c) Tự thực hiện, tham gia thực hiện của cộng đồng, đàm phán giá. ^d20-k1-c
 
@@ -770,7 +771,7 @@ e) Thuộc hạn mức áp dụng chỉ định thầu theo quy định của Ch
 
 g) Thuộc trường hợp chỉ định thầu theo quy định của pháp luật quản lý ngành, lĩnh vực; ^d23-k1-g
 
-h) Thuộc các lĩnh vực chiến lược, các dự án, nhiệm vụ nghiên cứu khoa học, công nghệ, đổi mới sáng tạo đặc biệt, chuyển đổi số; ^d23-k1-h
+h) Thuộc các lĩnh vực chiến lược, các dự án, nhiệm vụ nghiên cứu khoa học, công nghệ, đổi mới sáng tạo đặc biệt, chuyển đổi số; ^d23-k1-h
 
 i) Gói thầu cần đẩy nhanh tiến độ, bảo đảm chất lượng, hiệu quả. ^d23-k1-i
 
@@ -778,13 +779,13 @@ i) Gói thầu cần đẩy nhanh tiến độ, bảo đảm chất lượng, hi
 
 #### Điều 24. Chào hàng cạnh tranh
 
-1. Chào hàng cạnh tranh được áp dụng đối với gói thầu có giá gói thầu trong hạn mức theo quy định của Chính phủ thuộc một trong các trường hợp sau đây: ^d24-k1
+1. Chào hàng cạnh tranh được áp dụng đối với gói thầu có giá gói thầu trong hạn mức theo quy định của Chính phủ thuộc một trong các trường hợp sau đây: ^d24-k1
 
-a) Gói thầu dịch vụ phi tư vấn thông dụng, đơn giản; ^d24-k1-a
+a) Gói thầu dịch vụ phi tư vấn thông dụng, đơn giản; ^d24-k1-a
 
-b) Gói thầu mua sắm hàng hóa thông dụng, sẵn có trên thị trường với đặc tính kỹ thuật được tiêu chuẩn hóa và tương đương nhau về chất lượng; ^d24-k1-b
+b) Gói thầu mua sắm hàng hóa thông dụng, sẵn có trên thị trường với đặc tính kỹ thuật được tiêu chuẩn hóa và tương đương nhau về chất lượng; ^d24-k1-b
 
-c) Gói thầu xây lắp công trình đơn giản đã có thiết kế bản vẽ thi công được phê duyệt; ^d24-k1-c
+c) Gói thầu xây lắp công trình đơn giản đã có thiết kế bản vẽ thi công được phê duyệt; ^d24-k1-c
 
 d) Gói thầu hỗn hợp cung cấp hàng hóa và xây lắp, trong đó nội dung xây lắp đáp ứng quy định tại điểm c khoản này. ^d24-k1-d
 
@@ -860,17 +861,17 @@ Hàng hóa, dịch vụ đặt hàng theo quy định của pháp luật quản 
 
 1. Chủ đầu tư áp dụng một trong các hình thức lựa chọn nhà thầu quy định tại [[#^d20-k1|khoản 1 Điều 20]] của Luật này trong các trường hợp và đáp ứng điều kiện quy định tại các điều 21, 22, 23, 24, 25, 26, 27, 28, 29 và 29a của Luật này. ^d29b-k1
 
-2. Trường hợp gói thầu đáp ứng điều kiện áp dụng của một trong các hình thức lựa chọn nhà thầu quy định tại điểm a và [[#^d20-k1-c|điểm c khoản 1 Điều 20]] của Luật này nhưng chủ đầu tư quyết định không áp dụng các hình thức này thì được áp dụng một trong các hình thức quy định tại [[#^d20-k1-b|điểm b khoản 1 Điều 20]] của Luật này mà không phải tuân thủ điều kiện của hình thức tương ứng. ^d29b-k2
+2. Trường hợp gói thầu đáp ứng điều kiện áp dụng của một trong các hình thức lựa chọn nhà thầu quy định tại điểm a và [[#^d20-k1-c|điểm c khoản 1 Điều 20]] của Luật này nhưng chủ đầu tư quyết định không áp dụng các hình thức này thì được áp dụng một trong các hình thức quy định tại [[#^d20-k1-b|điểm b khoản 1 Điều 20]] của Luật này mà không phải tuân thủ điều kiện của hình thức tương ứng. ^d29b-k2
 
 3. Chính phủ quy định chi tiết Điều này. ^d29b-k3
 
 ### Mục 2 – PHƯƠNG THỨC LỰA CHỌN NHÀ THẦU
 
-#### Điều 30. Phương thức một giai đoạn một túi hồ sơ
+#### Điều 30. Phương thức một giai đoạn một túi hồ sơ
 
-1. Phương thức một giai đoạn một túi hồ sơ được áp dụng trong các trường hợp sau đây: ^d30-k1
+1. Phương thức một giai đoạn một túi hồ sơ được áp dụng trong các trường hợp sau đây: ^d30-k1
 
-a) Đấu thầu rộng rãi, đấu thầu hạn chế đối với gói thầu cung cấp dịch vụ phi tư vấn, mua sắm hàng hóa, xây lắp, hỗn hợp. Trường hợp gói thầu đáp ứng quy định tại điểm b, điểm c khoản 1 và khoản 1a [[#Điều 31. Phương thức một giai đoạn hai túi hồ sơ|Điều 31]] của Luật này thì được lựa chọn áp dụng phương thức một giai đoạn một túi hồ sơ hoặc một giai đoạn hai túi hồ sơ; ^d30-k1-a
+a) Đấu thầu rộng rãi, đấu thầu hạn chế đối với gói thầu cung cấp dịch vụ phi tư vấn, mua sắm hàng hóa, xây lắp, hỗn hợp. Trường hợp gói thầu đáp ứng quy định tại điểm b, điểm c khoản 1 và khoản 1a [[#Điều 31. Phương thức một giai đoạn hai túi hồ sơ|Điều 31]] của Luật này thì được lựa chọn áp dụng phương thức một giai đoạn một túi hồ sơ hoặc một giai đoạn hai túi hồ sơ; ^d30-k1-a
 
 b) Chào hàng cạnh tranh đối với gói thầu cung cấp dịch vụ phi tư vấn, mua sắm hàng hóa, xây lắp, gói thầu hỗn hợp cung cấp hàng hóa và xây lắp; ^d30-k1-b
 
@@ -882,17 +883,17 @@ d) Mua sắm trực tiếp đối với gói thầu mua sắm hàng hóa. ^d30-k
 
 3. Việc mở thầu được tiến hành một lần đối với toàn bộ hồ sơ dự thầu, hồ sơ đề xuất. ^d30-k3
 
-#### Điều 31. Phương thức một giai đoạn hai túi hồ sơ
+#### Điều 31. Phương thức một giai đoạn hai túi hồ sơ
 
-1. Phương thức một giai đoạn hai túi hồ sơ được áp dụng trong các trường hợp sau đây: ^d31-k1
+1. Phương thức một giai đoạn hai túi hồ sơ được áp dụng trong các trường hợp sau đây: ^d31-k1
 
-a) Đấu thầu rộng rãi, đấu thầu hạn chế đối với gói thầu cung cấp dịch vụ tư vấn; ^d31-k1-a
+a) Đấu thầu rộng rãi, đấu thầu hạn chế đối với gói thầu cung cấp dịch vụ tư vấn; ^d31-k1-a
 
 b) Đấu thầu rộng rãi đối với gói thầu hỗn hợp tổ chức đấu thầu quốc tế quy định tại [[#^d11-k1-b|điểm b khoản 1 Điều 11]], đấu thầu hạn chế đối với gói thầu quy định tại [[#^d22-k1|khoản 1 Điều 22]] của Luật này; ^d31-k1-b
 
 c) Đấu thầu rộng rãi, đấu thầu hạn chế đối với gói thầu mua thuốc, vật tư y tế, thiết bị y tế. ^d31-k1-c
 
-1a. Trường hợp chủ đầu tư tổ chức đấu thầu rộng rãi đối với gói thầu có yêu cầu sử dụng công nghệ hoặc sản phẩm thuộc Danh mục công nghệ cao được ưu tiên đầu tư phát triển, Danh mục sản phẩm công nghệ cao được khuyến khích phát triển, Danh mục công nghệ chiến lược và sản phẩm công nghệ chiến lược theo quy định của pháp luật về khoa học, công nghệ và đổi mới sáng tạo, pháp luật về công nghệ cao thì được áp dụng phương thức quy định tại Điều này.
+1a. Trường hợp chủ đầu tư tổ chức đấu thầu rộng rãi đối với gói thầu có yêu cầu sử dụng công nghệ hoặc sản phẩm thuộc Danh mục công nghệ cao được ưu tiên đầu tư phát triển, Danh mục sản phẩm công nghệ cao được khuyến khích phát triển, Danh mục công nghệ chiến lược và sản phẩm công nghệ chiến lược theo quy định của pháp luật về khoa học, công nghệ và đổi mới sáng tạo, pháp luật về công nghệ cao thì được áp dụng phương thức quy định tại Điều này.
 
 2. Nhà thầu nộp đồng thời hồ sơ đề xuất về kỹ thuật và hồ sơ đề xuất về tài chính riêng biệt theo yêu cầu của hồ sơ mời thầu. ^d31-k2
 
@@ -962,17 +963,17 @@ c) Có yêu cầu đặc thù về thủ tục đầu tư, lựa chọn nhà đ�
 
 #### Điều 35. Phương thức lựa chọn nhà đầu tư
 
-1. Phương thức một giai đoạn một túi hồ sơ: ^d35-k1
+1. Phương thức một giai đoạn một túi hồ sơ: ^d35-k1
 
-a) Phương thức một giai đoạn một túi hồ sơ được áp dụng trong trường hợp đấu thầu rộng rãi, đấu thầu hạn chế lựa chọn nhà đầu tư; ^d35-k1-a
+a) Phương thức một giai đoạn một túi hồ sơ được áp dụng trong trường hợp đấu thầu rộng rãi, đấu thầu hạn chế lựa chọn nhà đầu tư; ^d35-k1-a
 
 b) Nhà đầu tư nộp hồ sơ dự thầu gồm đề xuất về kỹ thuật và đề xuất về tài chính theo yêu cầu của hồ sơ mời thầu; ^d35-k1-b
 
 c) Việc mở thầu được tiến hành một lần đối với toàn bộ hồ sơ dự thầu. ^d35-k1-c
 
-2. Phương thức một giai đoạn hai túi hồ sơ: ^d35-k2
+2. Phương thức một giai đoạn hai túi hồ sơ: ^d35-k2
 
-a) Phương thức một giai đoạn hai túi hồ sơ được áp dụng trong trường hợp đấu thầu rộng rãi lựa chọn nhà đầu tư đối với dự án đầu tư kinh doanh có yêu cầu công trình kiến trúc có giá trị theo quy định của pháp luật về kiến trúc; ^d35-k2-a
+a) Phương thức một giai đoạn hai túi hồ sơ được áp dụng trong trường hợp đấu thầu rộng rãi lựa chọn nhà đầu tư đối với dự án đầu tư kinh doanh có yêu cầu công trình kiến trúc có giá trị theo quy định của pháp luật về kiến trúc; ^d35-k2-a
 
 b) Nhà đầu tư nộp đồng thời hồ sơ đề xuất về kỹ thuật và hồ sơ đề xuất về tài chính riêng biệt theo yêu cầu của hồ sơ mời thầu; ^d35-k2-b
 
@@ -980,7 +981,7 @@ c) Việc mở thầu được tiến hành hai lần. Hồ sơ đề xuất v�
 
 3. Phương thức hai giai đoạn một túi hồ sơ: ^d35-k3
 
-Phương thức hai giai đoạn một túi hồ sơ được áp dụng trong trường hợp đấu thầu rộng rãi lựa chọn nhà đầu tư thực hiện dự án đầu tư kinh doanh có yêu cầu đặc thù phát triển kinh tế, xã hội của ngành, vùng, địa phương nhưng chưa xác định được cụ thể tiêu chuẩn về kỹ thuật, kinh tế, xã hội, môi trường.
+Phương thức hai giai đoạn một túi hồ sơ được áp dụng trong trường hợp đấu thầu rộng rãi lựa chọn nhà đầu tư thực hiện dự án đầu tư kinh doanh có yêu cầu đặc thù phát triển kinh tế, xã hội của ngành, vùng, địa phương nhưng chưa xác định được cụ thể tiêu chuẩn về kỹ thuật, kinh tế, xã hội, môi trường.
 
 4. Chính phủ quy định chi tiết Điều này. ^d35-k4
 
@@ -1008,7 +1009,7 @@ d) Mục tiêu cụ thể của hoạt động đấu thầu; ^d36-k3-d
 
 #### Điều 37. Nguyên tắc lập kế hoạch lựa chọn nhà thầu
 
-1. Kế hoạch lựa chọn nhà thầu được lập cho toàn bộ dự án, dự toán mua sắm. Đối với dự toán mua sắm, kế hoạch lựa chọn nhà thầu có thể được lập trên cơ sở dự toán mua sắm của năm ngân sách và dự kiến dự toán mua sắm của các năm ngân sách tiếp theo. Trường hợp chưa đủ điều kiện lập kế hoạch lựa chọn nhà thầu cho toàn bộ dự án, dự toán mua sắm thì lập kế hoạch lựa chọn nhà thầu cho một hoặc một số gói thầu để thực hiện trước. ^d37-k1
+1. Kế hoạch lựa chọn nhà thầu được lập cho toàn bộ dự án, dự toán mua sắm. Đối với dự toán mua sắm, kế hoạch lựa chọn nhà thầu có thể được lập trên cơ sở dự toán mua sắm của năm ngân sách và dự kiến dự toán mua sắm của các năm ngân sách tiếp theo. Trường hợp chưa đủ điều kiện lập kế hoạch lựa chọn nhà thầu cho toàn bộ dự án, dự toán mua sắm thì lập kế hoạch lựa chọn nhà thầu cho một hoặc một số gói thầu để thực hiện trước. ^d37-k1
 
 2. Trường hợp gói thầu có thời gian thực hiện dài hơn 01 năm, kế hoạch lựa chọn nhà thầu phải nêu rõ thời gian thực hiện gói thầu, giá gói thầu trên cơ sở toàn bộ thời gian thực hiện gói thầu. ^d37-k2
 
@@ -1020,7 +1021,7 @@ d) Mục tiêu cụ thể của hoạt động đấu thầu; ^d36-k3-d
 
 #### Điều 38. Lập kế hoạch lựa chọn nhà thầu
 
-1. Căn cứ lập kế hoạch lựa chọn nhà thầu đối với dự án: ^d38-k1
+1. Căn cứ lập kế hoạch lựa chọn nhà thầu đối với dự án: ^d38-k1
 
 a) Quyết định phê duyệt dự án và tài liệu có liên quan, trừ trường hợp gói thầu cần thực hiện trước khi phê duyệt dự án; quyết định phê duyệt nhiệm vụ quy hoạch và tài liệu có liên quan đối với gói thầu tư vấn lập quy hoạch và các gói thầu phục vụ công tác lập quy hoạch, trừ trường hợp gói thầu cần thực hiện trước khi phê duyệt nhiệm vụ quy hoạch và trường hợp không phải phê duyệt nhiệm vụ quy hoạch theo quy định của pháp luật về quy hoạch. Đối với gói thầu cần thực hiện trước khi phê duyệt dự án thì căn cứ theo quyết định của người đứng đầu chủ đầu tư hoặc người đứng đầu đơn vị được giao nhiệm vụ chuẩn bị dự án trong trường hợp chưa xác định được chủ đầu tư; ^d38-k1-a
 
@@ -1034,9 +1035,9 @@ d) Kế hoạch bố trí vốn thực hiện dự án hoặc nguồn vốn th�
 
 e) Văn bản pháp lý có liên quan. ^d38-k1-e
 
-2. Căn cứ lập kế hoạch lựa chọn nhà thầu đối với dự toán mua sắm: ^d38-k2
+2. Căn cứ lập kế hoạch lựa chọn nhà thầu đối với dự toán mua sắm: ^d38-k2
 
-a) Tiêu chuẩn, định mức sử dụng tài sản công của cơ quan, tổ chức, đơn vị và cán bộ, công chức, viên chức, người lao động (nếu có); ^d38-k2-a
+a) Tiêu chuẩn, định mức sử dụng tài sản công của cơ quan, tổ chức, đơn vị và cán bộ, công chức, viên chức, người lao động (nếu có); ^d38-k2-a
 
 b) Dự toán mua sắm; ^d38-k2-b
 
@@ -1196,7 +1197,7 @@ e) Hoàn thiện, ký kết và quản lý thực hiện hợp đồng. ^d43-k1-
 
 2. Chính phủ quy định chi tiết Điều này. ^d43-k2
 
-#### Điều 44. Nội dung hồ sơ mời thầu đối với lựa chọn nhà thầu
+#### Điều 44. Nội dung hồ sơ mời thầu đối với lựa chọn nhà thầu
 
 1. Hồ sơ mời thầu bao gồm các yêu cầu cho gói thầu về chỉ dẫn nhà thầu, tiêu chuẩn đánh giá, dự thảo hợp đồng và các nội dung khác. ^d44-k1
 
@@ -1242,7 +1243,7 @@ e) Đàm phán, hoàn thiện, ký kết hợp đồng. ^d46-k1-e
 
 3. Chính phủ quy định chi tiết Điều này. ^d46-k3
 
-#### Điều 47. Công bố dự án đầu tư kinh doanh
+#### Điều 47. Công bố dự án đầu tư kinh doanh
 
 1. Cơ quan có thẩm quyền công bố dự án đầu tư kinh doanh trên Hệ thống mạng đấu thầu quốc gia làm cơ sở tổ chức lựa chọn nhà đầu tư. ^d47-k1
 
@@ -1256,7 +1257,7 @@ c) Địa điểm thực hiện dự án; hiện trạng sử dụng đất, di�
 
 d) Thời hạn, tiến độ thực hiện dự án; sơ bộ phương án phân kỳ đầu tư hoặc phân chia dự án thành phần (nếu có); tiến độ thực hiện dự án theo từng giai đoạn (nếu có); ^d47-k2-d
 
-đ) Tên bên mời thầu; hình thức và phương thức lựa chọn nhà đầu tư; thời gian bắt đầu tổ chức lựa chọn nhà đầu tư; ^d47-k2-dd
+đ) Tên bên mời thầu; hình thức và phương thức lựa chọn nhà đầu tư; thời gian bắt đầu tổ chức lựa chọn nhà đầu tư; ^d47-k2-dd
 
 e) Nội dung khác có liên quan. ^d47-k2-e
 
@@ -1446,7 +1447,7 @@ Ngoài các hình thức lựa chọn nhà thầu quy định tại Chương II 
 
 ## Chương VI – PHƯƠNG PHÁP ĐÁNH GIÁ HỒ SƠ DỰ THẦU VÀ XÉT DUYỆT TRÚNG THẦU
 
-### Mục 1 – PHƯƠNG PHÁP ĐÁNH GIÁ HỒ SƠ DỰ THẦU VÀ XÉT DUYỆT TRÚNG THẦU TRONG LỰA CHỌN NHÀ THẦU
+### Mục 1 – PHƯƠNG PHÁP ĐÁNH GIÁ HỒ SƠ DỰ THẦU VÀ XÉT DUYỆT TRÚNG THẦU TRONG LỰA CHỌN NHÀ THẦU
 
 #### Điều 58. Phương pháp đánh giá hồ sơ dự thầu đối với gói thầu cung cấp dịch vụ phi tư vấn, mua sắm hàng hóa, xây lắp, hỗn hợp
 
@@ -1468,13 +1469,13 @@ d) Nhà thầu có giá đánh giá thấp nhất được xếp hạng thứ nh
 
 3. Phương pháp kết hợp giữa kỹ thuật và giá: ^d58-k3
 
-a) Phương pháp kết hợp giữa kỹ thuật và giá có thể được áp dụng đối với gói thầu quy định tại điểm b, điểm c khoản 1 và khoản 1a [[#Điều 31. Phương thức một giai đoạn hai túi hồ sơ|Điều 31]] của Luật này; ^d58-k3-a
+a) Phương pháp kết hợp giữa kỹ thuật và giá có thể được áp dụng đối với gói thầu quy định tại điểm b, điểm c khoản 1 và khoản 1a [[#Điều 31. Phương thức một giai đoạn hai túi hồ sơ|Điều 31]] của Luật này; ^d58-k3-a
 
 b) Điểm tổng hợp được xây dựng trên cơ sở kết hợp giữa điểm kỹ thuật và điểm giá. Nhà thầu có điểm tổng hợp cao nhất được xếp hạng thứ nhất. ^d58-k3-b
 
 3a. Phương pháp dựa trên kỹ thuật:
 
-a) Phương pháp dựa trên kỹ thuật có thể được áp dụng đối với gói thầu có yêu cầu sử dụng công nghệ hoặc sản phẩm thuộc Danh mục công nghệ chiến lược và sản phẩm công nghệ chiến lược theo quy định của pháp luật về khoa học, công nghệ và đổi mới sáng tạo, pháp luật về công nghệ cao; ^d58-k3-a-r2
+a) Phương pháp dựa trên kỹ thuật có thể được áp dụng đối với gói thầu có yêu cầu sử dụng công nghệ hoặc sản phẩm thuộc Danh mục công nghệ chiến lược và sản phẩm công nghệ chiến lược theo quy định của pháp luật về khoa học, công nghệ và đổi mới sáng tạo, pháp luật về công nghệ cao; ^d58-k3-a-r2
 
 b) Nhà thầu có hồ sơ dự thầu đáp ứng yêu cầu về kỹ thuật và đạt điểm kỹ thuật cao nhất được xếp hạng thứ nhất, được mời đến mở hồ sơ đề xuất tài chính, làm cơ sở để thương thảo hợp đồng. ^d58-k3-b-r2
 
@@ -1544,7 +1545,7 @@ e) Có giá đề nghị trúng thầu không vượt giá gói thầu được 
 
 2. Đối với nhà thầu không được lựa chọn, thông báo kết quả lựa chọn nhà thầu phải nêu lý do nhà thầu không trúng thầu. ^d61-k2
 
-### Mục 2 – PHƯƠNG PHÁP ĐÁNH GIÁ HỒ SƠ DỰ THẦU VÀ XÉT DUYỆT TRÚNG THẦU TRONG LỰA CHỌN NHÀ ĐẦU TƯ
+### Mục 2 – PHƯƠNG PHÁP ĐÁNH GIÁ HỒ SƠ DỰ THẦU VÀ XÉT DUYỆT TRÚNG THẦU TRONG LỰA CHỌN NHÀ ĐẦU TƯ
 
 #### Điều 62. Phương pháp đánh giá hồ sơ dự thầu
 
@@ -1564,7 +1565,7 @@ c) Tiêu chuẩn đánh giá hiệu quả sử dụng đất, hiệu quả đầ
 
 3. Đối với dự án đầu tư kinh doanh có yêu cầu đặc thù về điều kiện đầu tư kinh doanh, quản lý, phát triển ngành, lĩnh vực theo quy định của pháp luật về đầu tư, quản lý ngành, lĩnh vực thì hồ sơ mời thầu xác định tiêu chí cố định trong số các tiêu chuẩn quy định tại [[#^d62-k2|khoản 2 Điều này]]. ^d62-k3
 
-4. Tiêu chuẩn đánh giá hồ sơ dự thầu được xây dựng theo thang điểm 100 hoặc 1.000. Điểm tổng hợp được xây dựng trên cơ sở kết hợp giữa điểm năng lực, kinh nghiệm, điểm phương án đầu tư kinh doanh và điểm hiệu quả sử dụng đất, hiệu quả đầu tư phát triển ngành, lĩnh vực, địa phương. Nhà đầu tư đáp ứng điểm tối thiểu của từng tiêu chuẩn quy định tại khoản 2 và khoản 3 Điều này và có điểm tổng hợp cao nhất được xếp hạng thứ nhất. ^d62-k4
+4. Tiêu chuẩn đánh giá hồ sơ dự thầu được xây dựng theo thang điểm 100 hoặc 1.000. Điểm tổng hợp được xây dựng trên cơ sở kết hợp giữa điểm năng lực, kinh nghiệm, điểm phương án đầu tư kinh doanh và điểm hiệu quả sử dụng đất, hiệu quả đầu tư phát triển ngành, lĩnh vực, địa phương. Nhà đầu tư đáp ứng điểm tối thiểu của từng tiêu chuẩn quy định tại khoản 2 và khoản 3 Điều này và có điểm tổng hợp cao nhất được xếp hạng thứ nhất. ^d62-k4
 
 4a. Đối với trường hợp dự án áp dụng lựa chọn nhà đầu tư quốc tế, nhà đầu tư nước ngoài cam kết chuyển giao công nghệ cho nhà đầu tư, đối tác trong nước thì được hưởng ưu đãi khi đánh giá hồ sơ dự thầu.
 
@@ -1588,7 +1589,7 @@ c) Đáp ứng yêu cầu về phương án đầu tư kinh doanh; ^d63-k1-c
 
 d) Đáp ứng yêu cầu về hiệu quả sử dụng đất, hiệu quả đầu tư phát triển ngành, lĩnh vực, địa phương; ^d63-k1-d
 
-đ) Có điểm tổng hợp về năng lực, kinh nghiệm, phương án đầu tư kinh doanh và hiệu quả sử dụng đất, hiệu quả đầu tư phát triển ngành, lĩnh vực, địa phương cao nhất. ^d63-k1-dd
+đ) Có điểm tổng hợp về năng lực, kinh nghiệm, phương án đầu tư kinh doanh và hiệu quả sử dụng đất, hiệu quả đầu tư phát triển ngành, lĩnh vực, địa phương cao nhất. ^d63-k1-dd
 
 2. Đối với nhà đầu tư không được lựa chọn, thông báo kết quả lựa chọn nhà đầu tư phải nêu lý do nhà đầu tư không trúng thầu. ^d63-k2
 
@@ -1738,13 +1739,13 @@ c) Theo yêu cầu của cơ quan nhà nước có thẩm quyền làm ảnh hư
 
 3. Trong quá trình thực hiện hợp đồng, các bên được điều chỉnh các mốc thời gian hoàn thành các nội dung quy định cụ thể trong hợp đồng trong các trường hợp sau đây: ^d70-k3
 
-a) Trường hợp bất khả kháng hoặc phát sinh các điều kiện bất lợi, cản trở nhà thầu trong việc thực hiện hợp đồng và không liên quan đến vi phạm hoặc sơ suất của các bên tham gia hợp đồng; ^d70-k3-a
+a) Trường hợp bất khả kháng hoặc phát sinh các điều kiện bất lợi, cản trở nhà thầu trong việc thực hiện hợp đồng và không liên quan đến vi phạm hoặc sơ suất của các bên tham gia hợp đồng; ^d70-k3-a
 
 b) Thay đổi, điều chỉnh dự án, phạm vi công việc, phạm vi cung cấp, thiết kế, giải pháp thi công chủ đạo, biện pháp cung cấp do yêu cầu khách quan làm ảnh hưởng đến tiến độ hợp đồng; ^d70-k3-b
 
 c) Một hoặc các bên đề xuất sáng kiến, cải tiến thực hiện hợp đồng mà cần thay đổi tiến độ nhằm mục đích mang lại lợi ích cao hơn cho chủ đầu tư; ^d70-k3-c
 
-d) Việc bàn giao mặt bằng không đúng với thỏa thuận trong hợp đồng, tạm dừng hợp đồng do lỗi của chủ đầu tư ảnh hưởng đến tiến độ hợp đồng mà không do lỗi của nhà thầu; ^d70-k3-d
+d) Việc bàn giao mặt bằng không đúng với thỏa thuận trong hợp đồng, tạm dừng hợp đồng do lỗi của chủ đầu tư ảnh hưởng đến tiến độ hợp đồng mà không do lỗi của nhà thầu; ^d70-k3-d
 
 đ) Tạm dừng thực hiện công việc theo yêu cầu của cơ quan nhà nước có thẩm quyền mà không do lỗi của chủ đầu tư, nhà thầu. ^d70-k3-dd
 
@@ -1762,13 +1763,13 @@ c) Phương pháp, công thức, hạng mục và các nội dung cần thiết 
 
 ### Mục 2 – HỢP ĐỒNG DỰ ÁN ĐẦU TƯ KINH DOANH VỚI NHÀ ĐẦU TƯ
 
-Điều 71. Ký kết hợp đồng và nguyên tắc thực hiện hợp đồng dự án đầu tư kinh doanh
+Điều 71. Ký kết hợp đồng và nguyên tắc thực hiện hợp đồng dự án đầu tư kinh doanh
 
-1. Việc ký kết hợp đồng dự án đầu tư kinh doanh phải đáp ứng đủ các điều kiện sau đây: ^d70-k1-r2
+1. Việc ký kết hợp đồng dự án đầu tư kinh doanh phải đáp ứng đủ các điều kiện sau đây: ^d70-k1-r2
 
 a) Tại thời điểm ký kết, hồ sơ dự thầu của nhà đầu tư được lựa chọn còn hiệu lực; ^d70-k1-a-r2
 
-b) Tại thời điểm ký kết, nhà đầu tư được lựa chọn phải bảo đảm đáp ứng năng lực kỹ thuật, tài chính để thực hiện dự án đầu tư kinh doanh theo yêu cầu của hồ sơ mời thầu. ^d70-k1-b-r2
+b) Tại thời điểm ký kết, nhà đầu tư được lựa chọn phải bảo đảm đáp ứng năng lực kỹ thuật, tài chính để thực hiện dự án đầu tư kinh doanh theo yêu cầu của hồ sơ mời thầu. ^d70-k1-b-r2
 
 2. Hợp đồng được ký kết giữa các bên phải phù hợp với nội dung trong hồ sơ mời thầu, hồ sơ dự thầu, quyết định phê duyệt kết quả lựa chọn nhà đầu tư và biên bản đàm phán, hoàn thiện hợp đồng. ^d70-k2-r2
 
@@ -1816,11 +1817,11 @@ e) Pháp luật điều chỉnh hợp đồng và cơ chế giải quyết tranh
 
 1. Thời hạn hợp đồng dự án đầu tư kinh doanh là khoảng thời gian thực hiện hợp đồng được xác định trong hợp đồng ký kết giữa các bên. ^d74-k1
 
-2. Thời hạn hợp đồng dự án đầu tư kinh doanh được tính từ thời điểm hợp đồng dự án đầu tư kinh doanh có hiệu lực cho đến khi nhà đầu tư hoàn thành nghĩa vụ thực hiện các cam kết đã đề xuất trong hồ sơ dự thầu và các nghĩa vụ khác theo thỏa thuận của các bên trong hợp đồng dự án đầu tư kinh doanh. ^d74-k2
+2. Thời hạn hợp đồng dự án đầu tư kinh doanh được tính từ thời điểm hợp đồng dự án đầu tư kinh doanh có hiệu lực cho đến khi nhà đầu tư hoàn thành nghĩa vụ thực hiện các cam kết đã đề xuất trong hồ sơ dự thầu và các nghĩa vụ khác theo thỏa thuận của các bên trong hợp đồng dự án đầu tư kinh doanh. ^d74-k2
 
 3. Hết thời hạn hợp đồng, nhà đầu tư thực hiện dự án đầu tư kinh doanh theo quy định của pháp luật về đầu tư và pháp luật có liên quan. ^d74-k3
 
-#### Điều 75. Bảo đảm thực hiện hợp đồng dự án đầu tư kinh doanh
+#### Điều 75. Bảo đảm thực hiện hợp đồng dự án đầu tư kinh doanh
 
 1. Nhà đầu tư phải thực hiện một trong các biện pháp sau đây để bảo đảm trách nhiệm thực hiện hợp đồng dự án đầu tư kinh doanh trước hoặc cùng thời điểm hợp đồng có hiệu lực: ^d75-k1
 
@@ -1872,9 +1873,9 @@ c) Nhà đầu tư nhận chuyển nhượng cam kết kế thừa toàn bộ c�
 
 4. Đình chỉ cuộc thầu, không công nhận kết quả lựa chọn nhà thầu, nhà đầu tư, xử lý vi phạm pháp luật về đấu thầu theo quy định của Luật này và quy định khác của pháp luật có liên quan. ^d77-k4
 
-5. Hủy thầu đối với trường hợp quy định tại các điểm b, c, đ khoản 1 và các điểm b, c, đ khoản 2 [[#Điều 17. Hủy thầu|Điều 17]] của Luật này. ^d77-k5
+5. Hủy thầu đối với trường hợp quy định tại các điểm b, c, đ khoản 1 và các điểm b, c, đ khoản 2 [[#Điều 17. Hủy thầu|Điều 17]] của Luật này. ^d77-k5
 
-6. Giải quyết kiến nghị trong lựa chọn nhà thầu, nhà đầu tư theo quy định của Luật này. ^d77-k6
+6. Giải quyết kiến nghị trong lựa chọn nhà thầu, nhà đầu tư theo quy định của Luật này. ^d77-k6
 
 7. Tổ chức kiểm tra, giám sát công tác đấu thầu, thực hiện hợp đồng. ^d77-k7
 
@@ -1892,11 +1893,11 @@ a) Đại diện cơ quan có thẩm quyền quyết định tổ chức đấu 
 
 b) Quyết định giao đơn vị có nhân sự đáp ứng yêu cầu thực hiện công tác lựa chọn nhà đầu tư làm bên mời thầu; trường hợp nhân sự không đáp ứng yêu cầu thì lựa chọn nhà thầu tư vấn để thực hiện một số nhiệm vụ của bên mời thầu; ^d77-k9-b
 
-c) Phê duyệt hồ sơ mời quan tâm; phê duyệt hồ sơ mời thầu hoặc ủy quyền phê duyệt hồ sơ mời thầu; ^d77-k9-c
+c) Phê duyệt hồ sơ mời quan tâm; phê duyệt hồ sơ mời thầu hoặc ủy quyền phê duyệt hồ sơ mời thầu; ^d77-k9-c
 
-d) Phê duyệt kết quả mời quan tâm, kết quả lựa chọn nhà đầu tư; ^d77-k9-d
+d) Phê duyệt kết quả mời quan tâm, kết quả lựa chọn nhà đầu tư; ^d77-k9-d
 
-đ) Quyết định xử lý tình huống trong đấu thầu; ^d77-k9-dd
+đ) Quyết định xử lý tình huống trong đấu thầu; ^d77-k9-dd
 
 e) Ký kết hợp đồng trên cơ sở chấp thuận của cơ quan có thẩm quyền; tổ chức quản lý hợp đồng với nhà đầu tư được lựa chọn; ^d77-k9-e
 
@@ -1930,7 +1931,7 @@ d) Kết quả lựa chọn nhà thầu. ^d78-k1-d
 
 5. Quyết định xử lý tình huống trong đấu thầu. ^d78-k5
 
-6. Giải quyết kiến nghị trong lựa chọn nhà thầu. ^d78-k6
+6. Giải quyết kiến nghị trong lựa chọn nhà thầu. ^d78-k6
 
 7. Bảo mật thông tin, tài liệu liên quan trong quá trình lựa chọn nhà thầu. ^d78-k7
 
@@ -1942,7 +1943,7 @@ d) Kết quả lựa chọn nhà thầu. ^d78-k1-d
 
 11. Cung cấp thông tin, tài liệu liên quan và giải trình việc thực hiện trách nhiệm quy định tại Điều này theo yêu cầu của người có thẩm quyền, cơ quan thanh tra, kiểm tra, cơ quan quản lý nhà nước về hoạt động đấu thầu. ^d78-k11
 
-12. Chịu trách nhiệm trước pháp luật và người có thẩm quyền về các nội dung sau: ^d78-k12
+12. Chịu trách nhiệm trước pháp luật và người có thẩm quyền về các nội dung sau: ^d78-k12
 
 a) Việc phê duyệt kế hoạch lựa chọn nhà thầu; ^d78-k12-a
 
@@ -1956,7 +1957,7 @@ c) Tiến độ, chất lượng, hiệu quả của gói thầu. ^d78-k12-c
 
 14. Trang bị cơ sở hạ tầng về công nghệ thông tin đáp ứng yêu cầu đấu thầu qua mạng. ^d78-k14
 
-15. Chịu trách nhiệm trước pháp luật về tính chính xác và trung thực của thông tin đã đăng ký, đăng tải lên Hệ thống mạng đấu thầu quốc gia khi sử dụng chứng thư số của mình. ^d78-k15
+15. Chịu trách nhiệm trước pháp luật về tính chính xác và trung thực của thông tin đã đăng ký, đăng tải lên Hệ thống mạng đấu thầu quốc gia khi sử dụng chứng thư số của mình. ^d78-k15
 
 16. Thực hiện trách nhiệm khác theo quy định của Luật này và quy định khác của pháp luật có liên quan. ^d78-k16
 
@@ -1964,31 +1965,31 @@ c) Tiến độ, chất lượng, hiệu quả của gói thầu. ^d78-k12-c
 
 1. (được bãi bỏ) ^d79-k1
 
-2. Đối với lựa chọn nhà đầu tư, bên mời thầu có trách nhiệm sau đây: ^d79-k2
+2. Đối với lựa chọn nhà đầu tư, bên mời thầu có trách nhiệm sau đây: ^d79-k2
 
-a) Chuẩn bị lựa chọn nhà đầu tư; tổ chức lựa chọn nhà đầu tư; tổ chức đánh giá hồ sơ dự thầu theo quy định của Luật này; ^d79-k2-a
+a) Chuẩn bị lựa chọn nhà đầu tư; tổ chức lựa chọn nhà đầu tư; tổ chức đánh giá hồ sơ dự thầu theo quy định của Luật này; ^d79-k2-a
 
 b) Quyết định thành lập tổ chuyên gia; ^d79-k2-b
 
-c) Yêu cầu nhà đầu tư làm rõ hồ sơ dự thầu trong quá trình đánh giá hồ sơ; ^d79-k2-c
+c) Yêu cầu nhà đầu tư làm rõ hồ sơ dự thầu trong quá trình đánh giá hồ sơ; ^d79-k2-c
 
-d) Trình duyệt hồ sơ mời thầu, kết quả lựa chọn nhà đầu tư; phê duyệt hồ sơ mời thầu trong trường hợp được ủy quyền; ^d79-k2-d
+d) Trình duyệt hồ sơ mời thầu, kết quả lựa chọn nhà đầu tư; phê duyệt hồ sơ mời thầu trong trường hợp được ủy quyền; ^d79-k2-d
 
-đ) Đàm phán hợp đồng với nhà đầu tư; ký kết và quản lý hợp đồng với nhà đầu tư trong trường hợp được ủy quyền; ^d79-k2-dd
+đ) Đàm phán hợp đồng với nhà đầu tư; ký kết và quản lý hợp đồng với nhà đầu tư trong trường hợp được ủy quyền; ^d79-k2-dd
 
-e) Hủy thầu theo quy định tại điểm a [[#^d17-k2|khoản 2 Điều 17]] của Luật này; ^d79-k2-e
+e) Hủy thầu theo quy định tại điểm a [[#^d17-k2|khoản 2 Điều 17]] của Luật này; ^d79-k2-e
 
 g) Bảo mật các thông tin, tài liệu liên quan trong quá trình lựa chọn nhà đầu tư; ^d79-k2-g
 
 h) Lưu trữ các thông tin liên quan trong quá trình lựa chọn nhà đầu tư theo quy định của pháp luật về lưu trữ và quy định của Luật này; ^d79-k2-h
 
-i) Giải quyết kiến nghị trong lựa chọn nhà đầu tư; ^d79-k2-i
+i) Giải quyết kiến nghị trong lựa chọn nhà đầu tư; ^d79-k2-i
 
-k) Báo cáo tình hình thực hiện công tác đấu thầu hằng năm; ^d79-k2-k
+k) Báo cáo tình hình thực hiện công tác đấu thầu hằng năm; ^d79-k2-k
 
 k1) Cung cấp thông tin trên Hệ thống mạng đấu thầu quốc gia; cung cấp thông tin, tài liệu liên quan và giải trình việc thực hiện trách nhiệm quy định tại khoản này theo yêu cầu của người có thẩm quyền, cơ quan thanh tra, kiểm tra, cơ quan quản lý nhà nước về hoạt động đấu thầu;
 
-l) Chịu trách nhiệm trước pháp luật và người có thẩm quyền trong phạm vi công việc được giao theo quy định tại khoản này. ^d79-k2-l
+l) Chịu trách nhiệm trước pháp luật và người có thẩm quyền trong phạm vi công việc được giao theo quy định tại khoản này. ^d79-k2-l
 
 3. Trang bị cơ sở hạ tầng về công nghệ thông tin đáp ứng yêu cầu đấu thầu qua mạng. ^d79-k3
 
@@ -2002,7 +2003,7 @@ l) Chịu trách nhiệm trước pháp luật và người có thẩm quyê�
 
 2. Đánh giá hồ sơ quan tâm, hồ sơ dự sơ tuyển, hồ sơ đăng ký thực hiện dự án đầu tư kinh doanh, hồ sơ dự thầu, hồ sơ đề xuất; đề xuất với chủ đầu tư, bên mời thầu phương án xử lý tình huống trong trường hợp phát sinh tình huống trong đấu thầu (nếu có). ^d80-k2
 
-2a. Trình duyệt hồ sơ mời sơ tuyển, hồ sơ mời quan tâm, hồ sơ yêu cầu, hồ sơ mời thầu, kết quả lựa chọn danh sách ngắn, kết quả lựa chọn nhà thầu.
+2a. Trình duyệt hồ sơ mời sơ tuyển, hồ sơ mời quan tâm, hồ sơ yêu cầu, hồ sơ mời thầu, kết quả lựa chọn danh sách ngắn, kết quả lựa chọn nhà thầu.
 
 3. Bảo mật thông tin, tài liệu liên quan trong quá trình lựa chọn nhà thầu, nhà đầu tư. ^d80-k3
 
@@ -2020,11 +2021,11 @@ l) Chịu trách nhiệm trước pháp luật và người có thẩm quyê�
 
 4. Cung cấp thông tin, tài liệu liên quan và giải trình việc thực hiện trách nhiệm quy định tại Điều này theo yêu cầu của người có thẩm quyền, chủ đầu tư, cơ quan thanh tra, kiểm tra, cơ quan quản lý nhà nước về hoạt động đấu thầu. ^d81-k4
 
-5. Chịu trách nhiệm trước pháp luật, người có thẩm quyền, chủ đầu tư về kết quả thẩm định và các công việc được giao theo quy định tại Điều này. ^d81-k5
+5. Chịu trách nhiệm trước pháp luật, người có thẩm quyền, chủ đầu tư về kết quả thẩm định và các công việc được giao theo quy định tại Điều này. ^d81-k5
 
 6. Thực hiện trách nhiệm khác theo quy định của Luật này và quy định khác của pháp luật có liên quan. ^d81-k6
 
-#### Điều 82. Trách nhiệm của nhà thầu, nhà đầu tư
+#### Điều 82. Trách nhiệm của nhà thầu, nhà đầu tư
 
 1. Yêu cầu chủ đầu tư, bên mời thầu làm rõ hồ sơ mời quan tâm, hồ sơ mời sơ tuyển, hồ sơ mời thầu, hồ sơ yêu cầu. ^d82-k1
 
@@ -2034,7 +2035,7 @@ l) Chịu trách nhiệm trước pháp luật và người có thẩm quyê�
 
 a) Trang bị cơ sở hạ tầng về công nghệ thông tin khi tham gia đấu thầu qua mạng; ^d82-k3-a
 
-b) Chịu trách nhiệm trước pháp luật về tính chính xác và trung thực của thông tin đã đăng ký, đăng tải trên Hệ thống mạng đấu thầu quốc gia. ^d82-k3-b
+b) Chịu trách nhiệm trước pháp luật về tính chính xác và trung thực của thông tin đã đăng ký, đăng tải trên Hệ thống mạng đấu thầu quốc gia. ^d82-k3-b
 
 4. Thực hiện các nội dung theo hợp đồng đã ký kết. ^d82-k4
 
@@ -2146,13 +2147,13 @@ c) Bộ trưởng Bộ Tài chính cấm tham gia hoạt động đấu thầu t
 
 #### Điều 88. Xử lý tình huống trong hoạt động đấu thầu
 
-1. Trường hợp phát sinh tình huống chưa được quy định cụ thể, rõ ràng trong kế hoạch lựa chọn nhà thầu; hồ sơ mời quan tâm, hồ sơ mời sơ tuyển, hồ sơ mời thầu, hồ sơ yêu cầu và các nội dung khác trong hoạt động đấu thầu, người có thẩm quyền, chủ đầu tư quyết định và chịu trách nhiệm trước pháp luật về việc xử lý tình huống theo nguyên tắc bảo đảm cạnh tranh, công bằng, minh bạch, hiệu quả kinh tế và trách nhiệm giải trình. ^d88-k1
+1. Trường hợp phát sinh tình huống chưa được quy định cụ thể, rõ ràng trong kế hoạch lựa chọn nhà thầu; hồ sơ mời quan tâm, hồ sơ mời sơ tuyển, hồ sơ mời thầu, hồ sơ yêu cầu và các nội dung khác trong hoạt động đấu thầu, người có thẩm quyền, chủ đầu tư quyết định và chịu trách nhiệm trước pháp luật về việc xử lý tình huống theo nguyên tắc bảo đảm cạnh tranh, công bằng, minh bạch, hiệu quả kinh tế và trách nhiệm giải trình. ^d88-k1
 
-2. Việc xử lý tình huống căn cứ vào kế hoạch lựa chọn nhà thầu; hồ sơ mời quan tâm, hồ sơ mời sơ tuyển, hồ sơ mời thầu, hồ sơ yêu cầu; hồ sơ quan tâm, hồ sơ dự sơ tuyển, hồ sơ đăng ký thực hiện dự án đầu tư kinh doanh, hồ sơ dự thầu, hồ sơ đề xuất; kết quả lựa chọn nhà thầu, nhà đầu tư; hợp đồng đã ký kết với nhà thầu, nhà đầu tư được lựa chọn; tình hình thực tế triển khai thực hiện gói thầu, dự án, dự án đầu tư kinh doanh. ^d88-k2
+2. Việc xử lý tình huống căn cứ vào kế hoạch lựa chọn nhà thầu; hồ sơ mời quan tâm, hồ sơ mời sơ tuyển, hồ sơ mời thầu, hồ sơ yêu cầu; hồ sơ quan tâm, hồ sơ dự sơ tuyển, hồ sơ đăng ký thực hiện dự án đầu tư kinh doanh, hồ sơ dự thầu, hồ sơ đề xuất; kết quả lựa chọn nhà thầu, nhà đầu tư; hợp đồng đã ký kết với nhà thầu, nhà đầu tư được lựa chọn; tình hình thực tế triển khai thực hiện gói thầu, dự án, dự án đầu tư kinh doanh. ^d88-k2
 
 3. Thẩm quyền xử lý tình huống trong đấu thầu được quy định như sau: ^d88-k3
 
-a) Đối với lựa chọn nhà thầu, người quyết định xử lý tình huống là chủ đầu tư. Trong trường hợp phức tạp, chủ đầu tư quyết định xử lý tình huống sau khi có ý kiến của người có thẩm quyền; ^d88-k3-a
+a) Đối với lựa chọn nhà thầu, người quyết định xử lý tình huống là chủ đầu tư. Trong trường hợp phức tạp, chủ đầu tư quyết định xử lý tình huống sau khi có ý kiến của người có thẩm quyền; ^d88-k3-a
 
 b) Đối với lựa chọn nhà đầu tư, người quyết định xử lý tình huống là người có thẩm quyền. ^d88-k3-b
 

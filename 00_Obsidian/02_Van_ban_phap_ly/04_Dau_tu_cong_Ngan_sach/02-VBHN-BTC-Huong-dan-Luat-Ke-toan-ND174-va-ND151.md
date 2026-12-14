@@ -16,7 +16,7 @@ do_tin_cay: "Văn bản gốc – PDF có lớp chữ (bản lưu máy)"
 so_dieu: 38
 ten_file_pdf: "02-VBHN-BTC-Huong-dan-Luat-Ke-toan-ND174-va-ND151.pdf"
 duong_dan_goc: "04. Đầu tư công – Ngân sách\\Kế toán BQLDA – Thanh toán và quyết toán vốn\\02-VBHN-BTC-Huong-dan-Luat-Ke-toan-ND174-va-ND151.pdf"
-ngay_cap_nhat: 2026-12-08
+ngay_cap_nhat: 2026-12-14
 co_quan_ban_hanh: "Bộ Tài chính"
 ma_linh_vuc: "04"
 tags:
@@ -28,6 +28,7 @@ tags:
   - nam/y2016
   - nguon/pdf-ban-luu
 aliases:
+  - "174/2016/NĐ-CP"
   - "02/VBHN-BTC-Huong-dan-Luat-Ke-toan-ND"
   - "02/VBHN-BTC"
 ---
@@ -106,7 +107,9 @@ Nghị định này quy định chi tiết một số điều của Luật kế 
 
 4. Cơ quan, tổ chức, cá nhân khác có liên quan đến kế toán và hoạt động kinh doanh dịch vụ kế toán tại Việt Nam. ^d2-k4
 
-#### Điều 3. Giải thích từ ngữ Trong Nghị định này, các từ ngữ dưới đây được hiểu như sau:
+#### Điều 3. Giải thích từ ngữ
+
+Trong Nghị định này, các từ ngữ dưới đây được hiểu như sau:
 
 1. Đơn vị kế toán trong lĩnh vực kinh doanh bao gồm doanh nghiệp được thành lập và hoạt động theo pháp luật Việt Nam; chi nhánh doanh nghiệp nước ngoài hoạt động tại Việt Nam; hợp tác xã, liên hiệp hợp tác xã; ban quản lý dự án, đơn vị khác có tư cách pháp nhân do doanh nghiệp thành lập. ^d3-k1
 
@@ -200,7 +203,9 @@ phải có chữ ký và dấu xác nhận (nếu có) của người đại di�
 
 Người đại diện theo pháp luật của đơn vị kế toán và người đại diện theo pháp luật (hoặc người được ủy quyền) của cơ quan nhà nước có thẩm quyền tạm giữ hoặc tịch thu tài liệu kế toán phải ký tên và đóng dấu (nếu có) vào "Biên bản giao nhận tài liệu kế toán", đồng thời đơn vị kế toán phải sao chụp tài liệu kế toán bị tạm giữ hoặc bị tịch thu. Trên tài liệu kế toán sao chụp phải có chữ ký và dấu xác nhận (nếu có) của người đại diện theo pháp luật (hoặc người được ủy quyền) của cơ quan nhà nước có thẩm quyền tạm giữ hoặc tịch thu tài liệu kế toán. Đối với tài liệu kế toán lập trên phương tiện điện tử thì đơn vị kế toán phải in ra giấy và ký xác nhận, đóng dấu (nếu có) để cung cấp cho cơ quan nhà nước có thẩm quyền tạm giữ hoặc tịch thu tài liệu kế toán.
 
-#### Điều 8. Loại tài liệu kế toán phải lưu trữ Loại tài liệu kế toán phải lưu trữ bao gồm:
+#### Điều 8. Loại tài liệu kế toán phải lưu trữ
+
+Loại tài liệu kế toán phải lưu trữ bao gồm:
 
 1. Chứng từ kế toán. ^d8-k1
 
@@ -306,7 +311,9 @@ Việc xác định tài liệu kế toán phải lưu trữ vĩnh viễn do ng�
 
 3. Thời hạn lưu trữ vĩnh viễn phải là thời hạn lưu trữ trên 10 năm cho đến khi tài liệu kế toán bị hủy hoại tự nhiên. ^d14-k3
 
-#### Điều 15. Thời điểm tính thời hạn lưu trữ tài liệu kế toán Thời điểm tính thời hạn lưu trữ tài liệu kế toán được quy định như sau:
+#### Điều 15. Thời điểm tính thời hạn lưu trữ tài liệu kế toán
+
+Thời điểm tính thời hạn lưu trữ tài liệu kế toán được quy định như sau:
 
 Thời điểm tính thời hạn lưu trữ tài liệu kế toán Thời điểm tính thời hạn lưu trữ tài liệu kế toán được quy định như sau:
 

@@ -30,6 +30,7 @@ tags:
   - nam/y2026
   - nguon/cong-bao-docx
 aliases:
+  - "117/2007/NĐ-CP"
   - "51/VBHN-BXD"
   - "51-VBHN-BXD-San-xuat-cung-cap-nuoc-sach"
 ---

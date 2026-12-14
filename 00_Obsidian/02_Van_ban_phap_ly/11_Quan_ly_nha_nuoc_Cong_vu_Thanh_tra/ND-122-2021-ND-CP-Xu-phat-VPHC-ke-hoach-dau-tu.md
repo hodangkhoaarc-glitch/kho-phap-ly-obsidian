@@ -75,13 +75,13 @@ aliases:
 
 #### Điều 1. Phạm vi điều chỉnh
 
-1. Nghị định này quy định về hành vi vi phạm hành chính, hình thức xử phạt, mức phạt, biện pháp khắc phục hậu quả, thâm quyên lập biên bản vi phạm hành chính và thâm quyên xử phạt vi phạm hành chính trong lĩnh vực kê hoạch và đâu tư. ^d1-k1
+1. Nghị định này quy định về hành vi vi phạm hành chính, hình thức xử phạt, mức phạt, biện pháp khắc phục hậu quả, thâm quyên lập biên bản vi phạm hành chính và thâm quyên xử phạt vi phạm hành chính trong lĩnh vực kê hoạch và đầu tư. ^d1-k1
 
 2. Vi phạm hành chính trong lĩnh vực kế hoạch và đầu tư là hành vi vi: phạm pháp luật có lôi do tô chức, cá nhân thực hiện mà không phải là tội phạm theo quy định của Bộ luật Hình sự và được quy định tại Nghị định này, bao ^d1-k2
 
 gồm:
 
-a) Vi phạm quy định trong lĩnh vực đầu tư (bao gồm: đầu tư công, đầu tư kinh doanh tại Việt Nam, đâu tư kinh doanh từ Việt Nam ra nước ngoài, đâu tư theo phương thức đôi tác công tư (PPP)); ^d1-k2-a
+a) Vi phạm quy định trong lĩnh vực đầu tư (bao gồm: đầu tư công, đầu tư kinh doanh tại Việt Nam, đầu tư kinh doanh từ Việt Nam ra nước ngoài, đầu tư theo phương thức đôi tác công tư (PPP)); ^d1-k2-a
 
 b) Vi phạm quy định trong lĩnh vực đấu thầu; ^d1-k2-b
 
@@ -89,7 +89,7 @@ c) Vi phạm quy định trong lĩnh vực đăng ký doanh nghiệp; ^d1-k2-c
 
 d) Vi phạm quy định trong lĩnh vực quy hoạch. ^d1-k2-d
 
-.. 3. Các hành vi vi phạm hành chính có liên quan đến lĩnh vực kế hoạch và đâu tư không quy định tại Nghị định này thì áp dụng theo quy định về xử phạt vi phạm hành chính trong lĩnh vực quản lý nhà nước có liên quan.
+.. 3. Các hành vi vi phạm hành chính có liên quan đến lĩnh vực kế hoạch và đầu tư không quy định tại Nghị định này thì áp dụng theo quy định về xử phạt vi phạm hành chính trong lĩnh vực quản lý nhà nước có liên quan.
 
 #### Điều 2. Đối tượng áp dụng
 
@@ -103,19 +103,19 @@ c) Cơ quan, tổ chức, cá nhân khác có liên quan đến việc xử ph�
 
 2. Tổ chức quy định tại [[#^d2-k1-a|điểm a khoản 1 Điều này]] gồm: ^d2-k2
 
-a) Công ty cổ phần, Công ty trách nhiệm hữu hạn, Công ty hợp danh, Doanh nghiệp tư nhân được thành lập và hoạt động theo Luật Doanh nghiệp, Luật Đâu tư, Luật Đâu tư theo phương thức đôi tác công tư và các văn bản quy phạm pháp luật khác; ^d2-k2-a
+a) Công ty cổ phần, Công ty trách nhiệm hữu hạn, Công ty hợp danh, Doanh nghiệp tư nhân được thành lập và hoạt động theo Luật Doanh nghiệp, Luật Đầu tư, Luật Đầu tư theo phương thức đôi tác công tư và các văn bản quy phạm pháp luật khác; ^d2-k2-a
 
-b) Chi nhánh, văn phòng đại diện, địa điểm kinh doanh của doanh nghiệp quy định tại điêm a [[#^d2-k2|khoản 2 Điều này]] vi phạm hành chính trong phạm vi và thời hạn được ủy quyên của doanh nghiệp và theo sự chỉ đạo, điều hành, phân công, châp thuận của doanh nghiệp thì đôi tượng bị xử phạt vi phạm hành chính là doanh nghiệp đó; mức phạt áp dụng đôi với tổ chức. ^d2-k2-b
+b) Chi nhánh, văn phòng đại diện, địa điểm kinh doanh của doanh nghiệp quy định tại điểm a [[#^d2-k2|khoản 2 Điều này]] vi phạm hành chính trong phạm vi và thời hạn được ủy quyên của doanh nghiệp và theo sự chỉ đạo, điều hành, phân công, châp thuận của doanh nghiệp thì đôi tượng bị xử phạt vi phạm hành chính là doanh nghiệp đó; mức phạt áp dụng đối với tổ chức. ^d2-k2-b
 
 Chỉ nhánh, văn phòng đại diện, địa điểm kinh doanh của doanh nghiệp thực hiện hành vi vi phạm hành chính không thuộc phạm vi, thời hạn được doanh nghiệp ủy quyên và không theo sự chỉ đạo, điều hành, phân công, chập thuận của doanh nghiệp thì người đứng đầu chi nhánh, văn phòng đại diện,
 
-địa điểm kinh doanh của doanh nghiệp phải chịu trách nhiệm và bị xử phạt vi phạm hành chính theo mức phạt áp dụng đôi với cá nhân về những hoạt động do chi nhánh, văn phòng đại diện, địa điêm kinh doanh của doanh nghiệp thực hiện;
+địa điểm kinh doanh của doanh nghiệp phải chịu trách nhiệm và bị xử phạt vi phạm hành chính theo mức phạt áp dụng đối với cá nhân về những hoạt động do chi nhánh, văn phòng đại diện, địa điểm kinh doanh của doanh nghiệp thực hiện;
 
 c) Tổ chức, doanh nghiệp nước ngoài, văn phòng điều hành của nhà đầu tư nước ngoài trong hợp đông BCC, văn phòng điều hành của nhà thâu nước ngoài tại Việt Nam; ^d2-k2-c
 
 d) Tổ chức được thành lập và hoạt động theo Luật Hợp tác xã; ^d2-k2-d
 
-đ) Các tổ chức khác có hành vi vi phạm hành chính trong lĩnh vực kế hoạch và đâu tư. ^d2-k2-dd
+đ) Các tổ chức khác có hành vi vi phạm hành chính trong lĩnh vực kế hoạch và đầu tư. ^d2-k2-dd
 
 #### Điều 3. Hình thức xử phạt và biện pháp khắc phục hậu quả
 
@@ -139,35 +139,35 @@ c) Trong lĩnh vực đăng ký doanh nghiệp là 100.000.000 đồng: ^d4-k1-c
 
 d) Trong lĩnh vực quy hoạch là 500.000.000 đồng. ^d4-k1-d
 
-„. 2. Mức phạt tiền quy định tại Nghị định này là mức phạt áp dụng đối với tô chức (trừ mức phạt quy định tại [[#^d28-k2-c|điểm c khoản 2 Điều 28]]; điềm a và điềm b [[#^d38-k2|khoản 2 Điều 38]]; [[#Điều 62. Vi phạm về đăng ký hộ kinh doanh|Điều 62]] và [[#Điều 63. Vi phạm về chế độ thông tin báo cáo của hộ kinh doanh|Điều 63]] Nghị định này là mức phạt áp dụng đôi với cá nhân). Đôi với cùng một hành vi vi phạm hành chính thì mức phạt tiên đôi với cá nhân băng 1/2 (một phân hai) mức phạt tiên đôi với tô chức.
+„. 2. Mức phạt tiền quy định tại Nghị định này là mức phạt áp dụng đối với tô chức (trừ mức phạt quy định tại [[#^d28-k2-c|điểm c khoản 2 Điều 28]]; điềm a và điềm b [[#^d38-k2|khoản 2 Điều 38]]; [[#Điều 62. Vi phạm về đăng ký hộ kinh doanh|Điều 62]] và [[#Điều 63. Vi phạm về chế độ thông tin báo cáo của hộ kinh doanh|Điều 63]] Nghị định này là mức phạt áp dụng đối với cá nhân). Đối với cùng một hành vi vi phạm hành chính thì mức phạt tiên đối với cá nhân băng 1/2 (một phân hai) mức phạt tiên đối với tô chức.
 
 #### Điều 5. Thời hiệu và thời điểm xác định thời hiệu xử phạt vi phạm hành chính
 
-1. Thời hiệu xử phạt vi phạm hành chính đối với lĩnh vực đầu tư, đầu thầu, đăng ký doanh nghiệp là 01 năm; đôi với lĩnh vực quy hoạch là 02 năm. ^d5-k1
+1. Thời hiệu xử phạt vi phạm hành chính đối với lĩnh vực đầu tư, đầu thầu, đăng ký doanh nghiệp là 01 năm; đối với lĩnh vực quy hoạch là 02 năm. ^d5-k1
 
 4 -_
 
 l 2. Các hành vi vi phạm hành chính quy định tại [[#Điều 7. Vi phạm về chế độ thông tin, báo cáo trong hoạt động đầu tư công|Điều 7]]; [[#Điều 9. Vi phạm về theo dõi, đánh giá, kiểm tra kế hoạch, chương trình, dự án đầu tư công|Điều 9]]; [[#Điều 10. Vi phạm về báo cáo giám sát, đánh giá đầu tư|Điều 10]]; Điều
 
-13; Điêu 14; khoản 2 Điêu 15; khoản 3 Điêu 16; Điêu 17; Điêu 18; Điêu 19; Điêu
+13; Điều 14; khoản 2 Điều 15; khoản 3 Điều 16; Điều 17; Điều 18; Điều 19; Điều
 
-20; [[#Điều 21. Vi phạm về thủ tục đầu tư ra nước ngoài|Điều 21]]; [[#Điều 22. Vi phạm về hoạt động đầu tư ra nước ngoài|Điều 22]]; [[#Điều 23. Vi phạm về chế độ thông tin, báo cáo trong hoạt động đầu tư PPP|Điều 23]]; Điêu 24; Điêu 30; [[#Điều 36. Vi phạm về đăng tải thông tin trong đầu thầu|Điều 36]]; [[#Điều 37. Vi phạm các điều cấm trong đấu thầu|Điều 37]]; Điêu 43;
+20; [[#Điều 21. Vi phạm về thủ tục đầu tư ra nước ngoài|Điều 21]]; [[#Điều 22. Vi phạm về hoạt động đầu tư ra nước ngoài|Điều 22]]; [[#Điều 23. Vi phạm về chế độ thông tin, báo cáo trong hoạt động đầu tư PPP|Điều 23]]; Điều 24; Điều 30; [[#Điều 36. Vi phạm về đăng tải thông tin trong đầu thầu|Điều 36]]; [[#Điều 37. Vi phạm các điều cấm trong đấu thầu|Điều 37]]; Điều 43;
 
-Điêu 44; Điêu 45; Điêu 46; Điêu 47; Điêu 48; Điêu 49; [[#Điều 50. Vi phạm các nghĩa vụ thông báo khác|Điều 50]]; Điêu 5 1; Điêu
+Điều 44; Điều 45; Điều 46; Điều 47; Điều 48; Điều 49; [[#Điều 50. Vi phạm các nghĩa vụ thông báo khác|Điều 50]]; Điều 51; Điều
 
-52; [[#Điều 53. Vi phạm về Ban kiểm soát|Điều 53]]; [[#Điều 54. Vi phạm về thành lập, chấm dứt hoạt động chỉ nhánh, văn phòng đại diện, địa điểm kinh doanh của doanh nghiệp|Điều 54]]; [[#Điều 55. Vi phạm về công ty hợp danh|Điều 55]]; Điêu 56; Điêu 57; [[#Điều 58. Vi phạm về giải thể doanh nghiệp|Điều 58]]; [[#Điều 59. Vi phạm đối với doanh nghiệp được tổ chức theo mô hình công ty mẹ, công ty con|Điều 59]]; Điêu 60;
+52; [[#Điều 53. Vi phạm về Ban kiểm soát|Điều 53]]; [[#Điều 54. Vi phạm về thành lập, chấm dứt hoạt động chỉ nhánh, văn phòng đại diện, địa điểm kinh doanh của doanh nghiệp|Điều 54]]; [[#Điều 55. Vi phạm về công ty hợp danh|Điều 55]]; Điều 56; Điều 57; [[#Điều 58. Vi phạm về giải thể doanh nghiệp|Điều 58]]; [[#Điều 59. Vi phạm đối với doanh nghiệp được tổ chức theo mô hình công ty mẹ, công ty con|Điều 59]]; Điều 60;
 
-Điêu 61; Điệu 62; Điêu 63; Điệu 64; [[#Điều 65. Vi phạm về hoạt động của hợp tác xã, liên hiệp hợp tác xã|Điều 65]]; [[#Điều 66. Vi phạm về thông tin báo cáo của hợp tác xã, liên hiệp hợp|Điều 66]]; [[#Điều 67. Vi phạm về góp vốn vào hợp tác xã, liên hiệp hợp tác xã|Điều 67]]; Điêu 68, Điều
+Điều 61; Điều 62; Điều 63; Điều 64; [[#Điều 65. Vi phạm về hoạt động của hợp tác xã, liên hiệp hợp tác xã|Điều 65]]; [[#Điều 66. Vi phạm về thông tin báo cáo của hợp tác xã, liên hiệp hợp|Điều 66]]; [[#Điều 67. Vi phạm về góp vốn vào hợp tác xã, liên hiệp hợp tác xã|Điều 67]]; Điều 68, Điều
 
-69; Điêu 70; [[#Điều 71. Vi phạm về lập, điều chỉnh quy hoạch|Điều 71]] và Điêu 72 của Nghị định này là hành vi vi phạm hành
+69; Điều 70; [[#Điều 71. Vi phạm về lập, điều chỉnh quy hoạch|Điều 71]] và Điều 72 của Nghị định này là hành vi vi phạm hành
 
 chính đang thực hiện.
 
-, Đối với hành vi vi phạm đang thực hiện thì thời hiệu được tính từ thời điêm phát hiện hành vi vi phạm.Trường hợp hành vi vi phạm đã kết thúc thì thời hiệu được tính từ thời điểm châm dứt hành vi vi phạm.
+, Đối với hành vi vi phạm đang thực hiện thì thời hiệu được tính từ thời điểm phát hiện hành vi vi phạm.Trường hợp hành vi vi phạm đã kết thúc thì thời hiệu được tính từ thời điểm chấm dứt hành vi vi phạm.
 
-3. Các hành vi vi phạm hành chính quy định tại Nghị định này (trừ các hành vi vi phạm hành chính quy định tại khoản 2 Điêu này, [[#Điều 12. Vi phạm trong lĩnh vực đầu tư sử dụng vốn đầu tư công có cấu phần xây dựng|Điều 12]] và [[#Điều 25. Vi phạm đối với dự án PPP có cấu phần xây dựng|Điều 25]]) là hành vi vi phạm hành chính đã kêt thúc. ^d5-k3
+3. Các hành vi vi phạm hành chính quy định tại Nghị định này (trừ các hành vi vi phạm hành chính quy định tại khoản 2 Điều này, [[#Điều 12. Vi phạm trong lĩnh vực đầu tư sử dụng vốn đầu tư công có cấu phần xây dựng|Điều 12]] và [[#Điều 25. Vi phạm đối với dự án PPP có cấu phần xây dựng|Điều 25]]) là hành vi vi phạm hành chính đã kêt thúc. ^d5-k3
 
-|. Đối với hành vi vi phạm đã kết thúc thì thời hiệu được tính từ thời điểm châm dứt hành vi vi phạm.
+|. Đối với hành vi vi phạm đã kết thúc thì thời hiệu được tính từ thời điểm chấm dứt hành vi vi phạm.
 
 \ \ Chương II ĩ Ì
 
@@ -183,7 +183,7 @@ HANH VI VI PHAM HÀNH CHINH TRONG LĨNH VỰC ĐAU TƯ CÔNG, HINH THỨC XỬ P
 
 1. Phạt tiền từ 20.000.000 đồng đến 30.000.000 đồng đối với một trong các hành vĩ sau: ^d6-k1
 
-a) Báo cáo đề xuất cấp có thẳm quyền xem xét, quyết định chủ trương đầu tư khi chương trình, dự án trùng lặp với chương trình, dự án đã có quyêt định chủ trương đâu tư hoặc đã có quyêt định đâu tư; ^d6-k1-a
+a) Báo cáo đề xuất cấp có thẳm quyền xem xét, quyết định chủ trương đầu tư khi chương trình, dự án trùng lặp với chương trình, dự án đã có quyết định chủ trương đầu tư hoặc đã có quyết định đầu tư; ^d6-k1-a
 
 b) Không tuân thủ trình tự lập Báo cáo đề xuất chủ trương đầu tư, Báo cáo nghiên cứu tiên khả thi, Báo cáo nghiên cứu khả thi; ^d6-k1-b
 
@@ -193,9 +193,9 @@ c) Không tuân thủ trình tự, thủ tục và điều kiện điều chỉn
 
 2. Phạt tiền từ 30.000.000 đồng đến 50.000.000 đồng đối với một trong các hành vi sau: ^d6-k2
 
-a) Lập dự toán, thanh toán, quyết toán chi phí lập Báo cáo đề xuất chủ trương đâu tư, Báo cáo nghiên cứu tiên khả thi, Báo cáo nghiên cứu khả thi không đúng đơn giá, định mức theo quy định; ^d6-k2-a
+a) Lập dự toán, thanh toán, quyết toán chi phí lập Báo cáo đề xuất chủ trương đầu tư, Báo cáo nghiên cứu tiên khả thi, Báo cáo nghiên cứu khả thi không đúng đơn giá, định mức theo quy định; ^d6-k2-a
 
-b) Lập Báo cáo đề xuất chủ trương đầu tư, Báo cáo nghiên cứu tiền khả thi, Báo cáo nghiên cứu khả thi không phù hợp với tiêu chuân quôc gia, quy chuân kỹ thuật quôc gia; ^d6-k2-b
+b) Lập Báo cáo đề xuất chủ trương đầu tư, Báo cáo nghiên cứu tiền khả thi, Báo cáo nghiên cứu khả thi không phù hợp với tiêu chuẩn quôc gia, quy chuân kỹ thuật quôc gia; ^d6-k2-b
 
 c) Lập Báo cáo đề xuất chủ trương đầu tư, Báo cáo nghiên cứu tiền khả thị, Báo cáo nghiên cứu khả thi không phù hợp với chiên lược, kê hoạch phát triên kinh tê - xã hội và quy hoạch có liên quan theo quy định của pháp luật vê quy hoạch; ^d6-k2-c
 
@@ -205,11 +205,11 @@ d) Lập Báo cáo đề xuất chủ trương đầu tư, Báo cáo nghiên c�
 
 3. Biện pháp khắc phục hậu quả: ^d6-k3
 
-a) Buộc hoàn trả các khoản chi phí bị tăng thêm khi đã thanh toán, quyết toán chi phí lập Báo cáo đê xuất chủ trương đâu tư, Báo cáo nghiên cứu tiên khả thi, Báo cáo nghiên cứu khả thi không đúng đơn giá, định mức đôi với hành vi vi phạm quy định tại [[#^d6-k2-a|điểm a khoản 2 Điều này]]; ^d6-k3-a
+a) Buộc hoàn trả các khoản chi phí bị tăng thêm khi đã thanh toán, quyết toán chi phí lập Báo cáo đê xuất chủ trương đầu tư, Báo cáo nghiên cứu tiên khả thi, Báo cáo nghiên cứu khả thi không đúng đơn giá, định mức đối với hành vi vi phạm quy định tại [[#^d6-k2-a|điểm a khoản 2 Điều này]]; ^d6-k3-a
 
-b) Buộc điều chỉnh Báo cáo đề xuất chủ trương đầu tư, Báo cáo nghiên cứu tiên khả thi, Báo cáo nghiên cứu khả thi cho phù hợp với tiêu chuân quốc gia, quy chuân kỹ thuật quốc gia đôi với hành vi vi phạm quy định tại điềm b khoản 2 Điêu này; ^d6-k3-b
+b) Buộc điều chỉnh Báo cáo đề xuất chủ trương đầu tư, Báo cáo nghiên cứu tiên khả thi, Báo cáo nghiên cứu khả thi cho phù hợp với tiêu chuẩn quốc gia, quy chuân kỹ thuật quốc gia đối với hành vi vi phạm quy định tại điềm b khoản 2 Điều này; ^d6-k3-b
 
-c) Buộc điều chỉnh Báo cáo đề xuất chủ trương đầu tư, Báo cáo nghiên cứu tiên khả thi, Báo cáo nghiên cứu khả thi phù hợp với chiên lược, kê hoạch phát triển kinh tê - xã hội và quy hoạch có liên quan đôi với hành vi vi phạm quy định tại điêm c [[#^d6-k2|khoản 2 Điều này]]. ^d6-k3-c
+c) Buộc điều chỉnh Báo cáo đề xuất chủ trương đầu tư, Báo cáo nghiên cứu tiên khả thi, Báo cáo nghiên cứu khả thi phù hợp với chiên lược, kê hoạch phát triển kinh tê - xã hội và quy hoạch có liên quan đối với hành vi vi phạm quy định tại điểm c [[#^d6-k2|khoản 2 Điều này]]. ^d6-k3-c
 
 #### Điều 7. Vi phạm về chế độ thông tin, báo cáo trong hoạt động đầu tư công
 
@@ -221,9 +221,9 @@ b) Không cung cấp hoặc cung cấp thông tin, tài liệu liên quan đến
 
 2. Biện pháp khắc phục hậu quả: ^d7-k2
 
-a) Buộc gửi báo cáo hoặc bố sung đầy đủ, chính xác tình hình triển khai thực hiện chương trình, dự án đôi với hành vi vi phạm quy định tại điểm a khoản 1 Điêu này; ^d7-k2-a
+a) Buộc gửi báo cáo hoặc bổ sung đầy đủ, chính xác tình hình triển khai thực hiện chương trình, dự án đối với hành vi vi phạm quy định tại điểm a khoản 1 Điều này; ^d7-k2-a
 
-b) Buộc cung cấp thông tin, tài liệu hoặc bỗ sung đầy đủ, chính xác thông tin, tài liệu liên quan đên chương trình, dự án đôi với hành vi vi phạm quy định tại điêm b [[#^d7-k1|khoản 1 Điều này]]. ^d7-k2-b
+b) Buộc cung cấp thông tin, tài liệu hoặc bỗ sung đầy đủ, chính xác thông tin, tài liệu liên quan đên chương trình, dự án đối với hành vi vi phạm quy định tại điểm b [[#^d7-k1|khoản 1 Điều này]]. ^d7-k2-b
 
 #### Điều 8. Vi phạm về thiết kế chương trình, dự án đầu tư công
 
@@ -235,9 +235,9 @@ b) Thiết kế vượt quá quy chuẩn, tiêu chuẩn, định mức quy đị
 
 2. Biện pháp khắc phục hậu quả: ^d8-k2
 
-a) Buộc điều chỉnh thiết kế theo đúng quy chuẩn, tiêu chuẩn, định mức và giải pháp kỹ thuật bảo đảm chât lượng đôi với hành vi vi phạm quy định tại điểm a khoản 1 Điều này; ^d8-k2-a
+a) Buộc điều chỉnh thiết kế theo đúng quy chuẩn, tiêu chuẩn, định mức và giải pháp kỹ thuật bảo đảm chât lượng đối với hành vi vi phạm quy định tại điểm a khoản 1 Điều này; ^d8-k2-a
 
-b) Buộc hoàn trả các chi phí thiết kế vượt quy chuẩn, tiêu chuẩn đối với hành vi vi phạm quy định tại điêm b [[#^d8-k1|khoản 1 Điều này]]. ^d8-k2-b
+b) Buộc hoàn trả các chi phí thiết kế vượt quy chuẩn, tiêu chuẩn đối với hành vi vi phạm quy định tại điểm b [[#^d8-k1|khoản 1 Điều này]]. ^d8-k2-b
 
 #### Điều 9. Vi phạm về theo dõi, đánh giá, kiểm tra kế hoạch, chương trình, dự án đầu tư công
 
@@ -255,7 +255,7 @@ Phạt tiền từ 20.000.000 đồng đến 30.000.000 đồng đối với m�
 
 _.a)Lập báo cáo giám sát, đánh giá đầu tư không đúng thời hạn hoặc không đây đủ nội dung theo quy định;
 
-._b) Không cập nhật Báo cáo giám sát, đánh giá đầu tư lên Cổng thông tin quốc gia vê giám sát và đánh giá đâu tư.
+._b) Không cập nhật Báo cáo giám sát, đánh giá đầu tư lên Cổng thông tin quốc gia vê giám sát và đánh giá đầu tư.
 
 2. Phạt tiền từ 30.000.000 đồng đến 50.000.000 đồng đối với một trong các hành vi sau: ^d10-k2
 
@@ -265,23 +265,23 @@ b) Lập báo cáo giám sát, đánh giá đầu tư không trung thực, khôn
 
 3. Biện pháp khắc phục hậu quả:; ^d10-k3
 
-a) Buộc bổ sung các nội dung còn thiếu trong trường hợp báo cáo giám sát, đánh giá đâu tư không đây đủ nội dung đôi với hành vi vi phạm quy định tại điệm a [[#^d10-k1|khoản 1 Điều này]]; ^d10-k3-a
+a) Buộc bổ sung các nội dung còn thiếu trong trường hợp báo cáo giám sát, đánh giá đầu tư không đây đủ nội dung đối với hành vi vi phạm quy định tại điệm a [[#^d10-k1|khoản 1 Điều này]]; ^d10-k3-a
 
-.._b) Buộc cập nhật Báo cáo giám sát, đánh giá đầu tư lên Cổng thông tin quc gia về giám sát và đánh giá đầu tư đôi với hành vi vi phạm quy định tại điêm b [[#^d10-k1|khoản 1 Điều này]];
+.._b) Buộc cập nhật Báo cáo giám sát, đánh giá đầu tư lên Cổng thông tin quc gia về giám sát và đánh giá đầu tư đối với hành vi vi phạm quy định tại điểm b [[#^d10-k1|khoản 1 Điều này]];
 
-c) Buộc thực hiện chế độ báo cáo giám sát, đánh giá đầu tư định kỳ theo quy định đôi với hành vi vi phạm quy định tại điểm a khoản 2 Điều này. ^d10-k3-c
+c) Buộc thực hiện chế độ báo cáo giám sát, đánh giá đầu tư định kỳ theo quy định đối với hành vi vi phạm quy định tại điểm a khoản 2 Điều này. ^d10-k3-c
 
 #### Điều 11. Vi phạm về sử dụng vốn đầu tư công
 
-1. Phạt tiền từ 100.000.000 đồng đến 200.000.000 đồng đối với hành vi sử dụng vôn đầu tư công vượt tiêu chuân, định mức theo quy định. ^d11-k1
+1. Phạt tiền từ 100.000.000 đồng đến 200.000.000 đồng đối với hành vi sử dụng vôn đầu tư công vượt tiêu chuẩn, định mức theo quy định. ^d11-k1
 
-2. Phạt tiền từ 200.000.000 đồng đến 300.000.000 đồng đồi với hành vi sử dụng vôn đâu tư công không đúng mục đích, không đúng đôi tượng. ^d11-k2
+2. Phạt tiền từ 200.000.000 đồng đến 300.000.000 đồng đồi với hành vi sử dụng vôn đầu tư công không đúng mục đích, không đúng đôi tượng. ^d11-k2
 
-3. Biện pháp khắc phục hậu quả: Buộc hoàn trả lại số vốn đã sử dụng vượt tiêu chuân, định mức hoặc sử dụng không đúng mục đích, không đúng đôi tượng đôi với hành vi vi phạm quy định tại khoản 1 và [[#^d11-k2|khoản 2 Điều này]]. ^d11-k3
+3. Biện pháp khắc phục hậu quả: Buộc hoàn trả lại số vốn đã sử dụng vượt tiêu chuẩn, định mức hoặc sử dụng không đúng mục đích, không đúng đôi tượng đối với hành vi vi phạm quy định tại khoản 1 và [[#^d11-k2|khoản 2 Điều này]]. ^d11-k3
 
 #### Điều 12. Vi phạm trong lĩnh vực đầu tư sử dụng vốn đầu tư công có cấu phần xây dựng
 
-Đ Đối với các hành vi vi phạm hành chính trong lĩnh vực đầu tư sử dụng vốn đâu tư công có cầu phân xây dựng về khảo sát, thiết kê, giám sát thì công, xây dựng công trình, quản lý chật lượng, nghiệm thu, thanh toán, quyết toán dự án đầu tư thì người có thâm quyên xử phạt vi phạm hành chính tại Nghị định này được xử phạt theo quy định của Chính phủ về xử phạt vi phạm hành chính trong hoạt động xây dựng. ^d12
+Đ Đối với các hành vi vi phạm hành chính trong lĩnh vực đầu tư sử dụng vốn đầu tư công có cầu phân xây dựng về khảo sát, thiết kê, giám sát thì công, xây dựng công trình, quản lý chật lượng, nghiệm thu, thanh toán, quyết toán dự án đầu tư thì người có thâm quyên xử phạt vi phạm hành chính tại Nghị định này được xử phạt theo quy định của Chính phủ về xử phạt vi phạm hành chính trong hoạt động xây dựng. ^d12
 
 8 -_
 
@@ -293,7 +293,7 @@ l 1. Phạt tiền từ 20.000.000 đồng đến 30.000.000 đồng đối vớ
 
 2. Phạt tiền từ 30.000.000 đồng đến 50.000.000 đồng đối với một trong các hành vi sau: ^d13-k2
 
-a) Triển khai chương trình, dự án không đúng các nội dung trong quyết định chủ trương đầu tư, quyêt định đầu tư chương trình, dự án, quyêt định chủ trương thực hiện, quyêt định phê duyệt Văn kiện dự án hô trợ kỹ thuật, phi dự án; ^d13-k2-a
+a) Triển khai chương trình, dự án không đúng các nội dung trong quyết định chủ trương đầu tư, quyết định đầu tư chương trình, dự án, quyết định chủ trương thực hiện, quyết định phê duyệt Văn kiện dự án hô trợ kỹ thuật, phi dự án; ^d13-k2-a
 
 b) Thực hiện chương trình, dự án chậm tiền độ không vì lý do khách quan hoặc sự kiện bât khả kháng. ^d13-k2-b
 
@@ -307,7 +307,7 @@ b) Thực hiện chương trình, dự án chậm tiền độ không vì lý do
 
 3. Biện pháp khắc phục hậu quả: ^d14-k3
 
-.. a2) Buộc lập báo cáo gửi cơ quan quản lý nhà nước có thẩm quyền theo quy định của pháp luật đôi với hành vi vi phạm quy định tại khoản 1 Điêu này;
+.. a2) Buộc lập báo cáo gửi cơ quan quản lý nhà nước có thẩm quyền theo quy định của pháp luật đối với hành vi vi phạm quy định tại khoản 1 Điều này;
 
 b) Buộc cung cấp thông tin, tài liệu chính xác về chương trình, dự án đối với hành vi vi phạm quy định tại [[#^d14-k2|khoản 2 Điều này]]. ^d14-k3-b
 
@@ -333,57 +333,57 @@ a) Không thực hiện chế độ báo cáo hoạt động đầu tư hoặc b
 
 b) Báo cáo không trung thực, không chính xác về hoạt động đầu tư; ^d15-k2-b
 
-c) Không gửi hồ sơ thông báo cho cơ quan đăng ký đầu tư nơi đặt văn phòng điều hành trong thời hạn 07 ngày làm việc kê từ ngày có quyêt định châm dứt hoạt động của văn phòng điều hành của nhà đầu tư nước ngoài trong hợp đông BCC; ^d15-k2-c
+c) Không gửi hồ sơ thông báo cho cơ quan đăng ký đầu tư nơi đặt văn phòng điều hành trong thời hạn 07 ngày làm việc kể từ ngày có quyết định chấm dứt hoạt động của văn phòng điều hành của nhà đầu tư nước ngoài trong hợp đông BCC; ^d15-k2-c
 
-d) Không gửi thông báo cho cơ quan đăng ký đầu tư trong thời hạn 05 ngày làm việc kê từ ngày quyết định ngừng hoạt động của dự án đâu tư; ^d15-k2-d
+d) Không gửi thông báo cho cơ quan đăng ký đầu tư trong thời hạn 05 ngày làm việc kể từ ngày quyết định ngừng hoạt động của dự án đầu tư; ^d15-k2-d
 
-..đ) Không thông báo hoặc không gửi quyết định chấm dứt hoạt động dự án đâu tư cho cơ quan đăng ký đầu tư trong thời hạn 15 ngày kê từ ngày châm đứt hoạt động dự án đầu tư đối với các trường hợp quy định tại khoản 1 Điêu 48 Luật Đâu tư.
+..đ) Không thông báo hoặc không gửi quyết định chấm dứt hoạt động dự án đầu tư cho cơ quan đăng ký đầu tư trong thời hạn 15 ngày kể từ ngày châm đứt hoạt động dự án đầu tư đối với các trường hợp quy định tại khoản 1 Điều 48 Luật Đầu tư.
 
 3. Biện pháp khắc phục hậu quả: ^d15-k3
 
-a) Buộc bổ sung các nội dung còn thiếu trong trường hợp báo cáo giám sát, đánh giá đâu tư không đây đủ nội dung đôi với hành vi vi phạm quy định tại điểm a khoản 1 Điều này; ^d15-k3-a
+a) Buộc bổ sung các nội dung còn thiếu trong trường hợp báo cáo giám sát, đánh giá đầu tư không đây đủ nội dung đối với hành vi vi phạm quy định tại điểm a khoản 1 Điều này; ^d15-k3-a
 
-b) Buộc thực hiện chế độ báo cáo giám sát, đánh giá đầu tư định kỳ theo quy định đôi với hành vi vi phạm quy định tại điệm b [[#^d15-k1|khoản 1 Điều này]]; ^d15-k3-b
+b) Buộc thực hiện chế độ báo cáo giám sát, đánh giá đầu tư định kỳ theo quy định đối với hành vi vi phạm quy định tại điệm b [[#^d15-k1|khoản 1 Điều này]]; ^d15-k3-b
 
-c) Buộc thực hiện chế độ báo cáo hoạt động đầu tư trong trường hợp không thực hiện chê độ báo cáo đôi với hành vi vi phạm quy định tại điểm a khoản 2 ^d15-k3-c
+c) Buộc thực hiện chế độ báo cáo hoạt động đầu tư trong trường hợp không thực hiện chê độ báo cáo đối với hành vi vi phạm quy định tại điểm a khoản 2 ^d15-k3-c
 
-Điêu này;
+Điều này;
 
-d) Buộc gửi thông báo hoặc quyết định chấm dứt hoạt động dự án đầu tư cho cơ quan đăng ký đâu tư đôi với hành vi vi phạm quy định tại điêm c, điệm d và điềm đ khoản 2 Điêu này. ^d15-k3-d
+d) Buộc gửi thông báo hoặc quyết định chấm dứt hoạt động dự án đầu tư cho cơ quan đăng ký đầu tư đối với hành vi vi phạm quy định tại điểm c, điệm d và điềm đ khoản 2 Điều này. ^d15-k3-d
 
 #### Điều 16. Vi phạm về điều kiện đầu tư kinh doanh tại Việt Nam
 
-1. Phạt tiền từ 80.000.000 đồng đến 100.000.000 đồng đồi với hành vi góp vôn, mua cô phân, mua phân vôn góp của tổ chức kinh tê không đáp ứng các, điêu kiện theo quy định. ^d16-k1
+1. Phạt tiền từ 80.000.000 đồng đến 100.000.000 đồng đồi với hành vi góp vôn, mua cô phân, mua phân vôn góp của tổ chức kinh tê không đáp ứng các, điều kiện theo quy định. ^d16-k1
 
 2: Phạt tiền từ 100.000.000 đồng đến 200.000.000 đồng đối với một trong các hành vi sau:;
 
 a) Nhà đầu tư chuyển nhượng một phần hoặc toàn bộ dự án đầu tư không đáp ứng các điều kiện theo quy định; ^d16-k1-a
 
-10. cu._b) Nhà đầu tư nước ngoài, tổ chức kinh tế quy định tại điểm a, điểm b và điệm c khoản 1 Điều 23 Luật Đâu tư năm 2020 nhận chuyên nhượng toàn bộ hoặc một phân dự án đâu tư không đáp ứng điều kiện theo quy định. ^d16-k10
+10. cu._b) Nhà đầu tư nước ngoài, tổ chức kinh tế quy định tại điểm a, điểm b và điệm c khoản 1 Điều 23 Luật Đầu tư năm 2020 nhận chuyên nhượng toàn bộ hoặc một phân dự án đầu tư không đáp ứng điều kiện theo quy định. ^d16-k10
 
-3. Phạt tiền từ 200.000.000 đồng đến 300.000.000 đồng đối với hành vi thực hiện hoạt động đâu tư kinh doanh trong các ngành, nghề câm đâu tư kinh doanh theo quy định của pháp luật. ^d16-k3
+3. Phạt tiền từ 200.000.000 đồng đến 300.000.000 đồng đối với hành vi thực hiện hoạt động đầu tư kinh doanh trong các ngành, nghề câm đầu tư kinh doanh theo quy định của pháp luật. ^d16-k3
 
-4. Biện pháp khắc phục hậu quả: Buộc chấm dứt hoạt động đầu tư kinh doanh và nộp lại sô lợi bật hợp pháp có được do đâu tư kinh doanh ngành, nghê cấm đầu tư kinh doanh đối với hành vi vi phạm quy định tại [[#^d16-k3|khoản 3 Điều này]]. ^d16-k4
+4. Biện pháp khắc phục hậu quả: Buộc chấm dứt hoạt động đầu tư kinh doanh và nộp lại sô lợi bật hợp pháp có được do đầu tư kinh doanh ngành, nghê cấm đầu tư kinh doanh đối với hành vi vi phạm quy định tại [[#^d16-k3|khoản 3 Điều này]]. ^d16-k4
 
 #### Điều 17. Vi phạm về việc cấp, điều chính
 
 Giấy chứng nhận đăng ký đầu tư, Giấy chứng nhận đăng ký hoạt động văn phòng điều hành của nhà đầu tư nước ngoài trong hợp đồng hợp tác kinh doanh (hợp đồng BCC), chấp thuận chủ trương đầu tư, chấp thuận chủ trương đầu tư đồng thời với chấp thuận nhà đầu tư, chấp thuận nhà đầu tư
 
-1. Phạt tiền từ 50.000.000 đồng đến 70.000.000 đồng đối với hành vi thành lập Văn phòng điều hành của nhà đâu tư nước ngoài trong hợp đông BCC nhưng không đăng ký với cơ quan đăng ký đâu tư nơi đặt Văn phòng điều hành. ^d17-k1
+1. Phạt tiền từ 50.000.000 đồng đến 70.000.000 đồng đối với hành vi thành lập Văn phòng điều hành của nhà đầu tư nước ngoài trong hợp đông BCC nhưng không đăng ký với cơ quan đăng ký đầu tư nơi đặt Văn phòng điều hành. ^d17-k1
 
 2. Phạt tiền từ 70.000.000 đồng đến 100.000.000 đồng đối với một trong các hành vi sau: ^d17-k2
 
-a) Lập hồ sơ dự án đầu tư không hợp pháp, không trung thực, không chính xác đê được cập Giây chứng nhận đăng ký đâu tư, chập thuận chủ trương đâu tư, chập thuận điêu chỉnh chủ trương đâu tư đồng thời với chập thuận nhà đâu tư, châp thuận nhà đâu tư; ^d17-k2-a
+a) Lập hồ sơ dự án đầu tư không hợp pháp, không trung thực, không chính xác đê được cập Giây chứng nhận đăng ký đầu tư, chập thuận chủ trương đầu tư, chập thuận điều chỉnh chủ trương đầu tư đồng thời với chập thuận nhà đầu tư, châp thuận nhà đầu tư; ^d17-k2-a
 
-b) Không thực hiện thủ tục điều chỉnh Giấy chứng nhận đăng ký đầu tư trong trường hợp việc điều chỉnh dự án đâu tư làm thay đôi nội dung Giây chứng nhận đăng ký đâu tư; ^d17-k2-b
+b) Không thực hiện thủ tục điều chỉnh Giấy chứng nhận đăng ký đầu tư trong trường hợp việc điều chỉnh dự án đầu tư làm thay đổi nội dung Giây chứng nhận đăng ký đầu tư; ^d17-k2-b
 
-e) Không thực hiện thủ tục chấp thuận điều chỉnh chủ trương đầu tư, chấp thuận điều chính chủ trương đâu tư đồng thời với châp thuận nhà đâu tư, chập thuận điều chỉnh nhà đâu tư đôi với các trường hợp phải điều chỉnh theo quy ^d17-k2-e
+e) Không thực hiện thủ tục chấp thuận điều chỉnh chủ trương đầu tư, chấp thuận điều chính chủ trương đầu tư đồng thời với châp thuận nhà đầu tư, chập thuận điều chỉnh nhà đầu tư đối với các trường hợp phải điều chỉnh theo quy ^d17-k2-e
 
 „. định pháp luật.!
 
 3. Biện pháp khắc phục hậu quả: ^d17-k3
 
-_. a) Buộc thực hiện thủ tục đăng ký thành lập Văn phòng điều hành của nhà | đầu tư nước ngoài trong hợp đồng BCC đôi với hành vi vi phạm quy định tại. [[#^d17-k1|khoản 1 Điều này]];
+_. a) Buộc thực hiện thủ tục đăng ký thành lập Văn phòng điều hành của nhà | đầu tư nước ngoài trong hợp đồng BCC đối với hành vi vi phạm quy định tại. [[#^d17-k1|khoản 1 Điều này]];
 
 b) Buộc thực hiện thủ tục điều chỉnh Giấy chứng nhận đăng ký đầu tư đối ^d17-k3-b
 
@@ -391,35 +391,35 @@ với hành vi vi phạm quy định tại điềm b [[#^d17-k2|khoản 2 Điề
 
 | c) Buộc thực hiện thủ tục chấp thuận điều chỉnh chủ trương đầu tư, chấp
 
-m 11 thuận điều chỉnh chủ trương đầu tư đồng thời với chấp thuận nhà đầu tư, chấp thuận điều chỉnh nhà đâu tư đôi với hành vi vi phạm quy định tại điểm c khoản 2 Điêu này.
+m 11 thuận điều chỉnh chủ trương đầu tư đồng thời với chấp thuận nhà đầu tư, chấp thuận điều chỉnh nhà đầu tư đối với hành vi vi phạm quy định tại điểm c khoản 2 Điều này.
 
 #### Điều 18. Vi phạm về ưu đãi đầu tư
 
-1. Phạt tiền từ 50.000.000 đồng đến 70.000.000 đồng đối với hành vi kê khai không chính xác, không trung thực các thông tin cân thiết đề được hưởng ưu đãi đâu tư. ^d18-k1
+1. Phạt tiền từ 50.000.000 đồng đến 70.000.000 đồng đối với hành vi kê khai không chính xác, không trung thực các thông tin cân thiết đề được hưởng ưu đãi đầu tư. ^d18-k1
 
 Trường hợp vi phạm để hưởng ưu đãi đầu tư về thuế và các khoản thu khác thuộc ngân sách thì bị xử lý theo quy định về xử phạt vi phạm hành chính trong lĩnh vực thuê và pháp luật có liên quan..
 
-2. Biện pháp khắc phục hậu quả: Buộc nộp lại số lợi bất hợp pháp có được do được hưởng ưu đãi đâu tư không đúng quy định đôi với hành vi vi phạm quy định tại [[#^d18-k1|khoản 1 Điều này]]. ^d18-k2
+2. Biện pháp khắc phục hậu quả: Buộc nộp lại số lợi bất hợp pháp có được do được hưởng ưu đãi đầu tư không đúng quy định đối với hành vi vi phạm quy định tại [[#^d18-k1|khoản 1 Điều này]]. ^d18-k2
 
 #### Điều 19. Vi phạm về thực hiện dự án đầu tư tại Việt Nam
 
 1. Phạt tiền từ 50.000.000 đồng đến 70.000.000 đồng đối với một trong các hành vi sau: ^d19-k1
 
-a) Không thực hiện ký quỹ hoặc không có bảo lãnh ngân hàng về nghĩa vụ ký quỹ đê bảo đảm thực hiện dự án đâu tư có đê nghị Nhà nước giao đât, cho ^d19-k1-a
+a) Không thực hiện ký quỹ hoặc không có bảo lãnh ngân hàng về nghĩa vụ ký quỹ đê bảo đảm thực hiện dự án đầu tư có đê nghị Nhà nước giao đât, cho ^d19-k1-a
 
 thuê đât, cho phép chuyên mục đích sử dụng đât, trừ trường hợp pháp luật quy định khác;
 
 b) Thực hiện thủ tục bảo đảm thực hiện dự án đầu tư không đúng thời gian quy định;. ^d19-k1-b
 
-c) Tăng vốn đầu tư của dự án mà không nộp bổ sung số tiền ký quỹ hoặc bồ sung bảo lãnh ký quỹ của tô chức tín dụng khi có yêu câu bô sung băng văn bản từ cơ quan quản lý đâu tư; ^d19-k1-c
+c) Tăng vốn đầu tư của dự án mà không nộp bổ sung số tiền ký quỹ hoặc bồ sung bảo lãnh ký quỹ của tô chức tín dụng khi có yêu câu bô sung băng văn bản từ cơ quan quản lý đầu tư; ^d19-k1-c
 
 .„. đd)Kê khai, lập hồ sơ không hợp pháp, không trung thực, không chính xác đê được giảm chi phí bảo đảm thực hiện dự án.
 
 2. Phạt tiền từ 70.000.000 đồng đến 100.000.000 đồng đối với một trong các hành vi sau: ^d19-k2
 
-.. a)Không thực hiện theo đúng nội dung tại văn bản chấp thuận chủ trương đâu tư, chấp thuận chủ trương đâu tư đồng thời với chấp thuận nhà đâu tư, châp thuận nhà đầu tư, Giấy chứng nhận đăng ký đầu tư;
+.. a)Không thực hiện theo đúng nội dung tại văn bản chấp thuận chủ trương đầu tư, chấp thuận chủ trương đầu tư đồng thời với chấp thuận nhà đầu tư, châp thuận nhà đầu tư, Giấy chứng nhận đăng ký đầu tư;
 
-„. b)Không thực hiện thủ tục thanh lý dự án đầu tư và các nghĩa vụ tài chính đôi với Nhà nước theo quy định của pháp luật;
+„. b)Không thực hiện thủ tục thanh lý dự án đầu tư và các nghĩa vụ tài chính đối với Nhà nước theo quy định của pháp luật;
 
 c) Ngừng hoạt động của dự án đầu tư với tổng thời gian quá 12 tháng. ^d19-k2-c
 
@@ -427,25 +427,25 @@ c) Ngừng hoạt động của dự án đầu tư với tổng thời gian qu�
 
 3. Phạt tiền từ 100.000.000 đồng đến 200.000.000 đồng đối với một trong các hành vi sau: ^d19-k3
 
-a) Thực hiện dự án trước khi được cấp Giấy chứng nhận đăng ký đầu tư hoặc chập thuận chủ trương đâu tư, chập thuận chủ trương đâu tư đông thời với châp thuận nhà đâu tư, chấp thuận nhà đâu tư; ^d19-k3-a
+a) Thực hiện dự án trước khi được cấp Giấy chứng nhận đăng ký đầu tư hoặc chập thuận chủ trương đầu tư, chập thuận chủ trương đầu tư đông thời với châp thuận nhà đầu tư, chấp thuận nhà đầu tư; ^d19-k3-a
 
-b) Không ngừng hoạt động sau khi cấp có thẩm quyền quyết định ngừng hoặc ngừng một phân hoạt động của dự án đâu tư. ^d19-k3-b
+b) Không ngừng hoạt động sau khi cấp có thẩm quyền quyết định ngừng hoặc ngừng một phân hoạt động của dự án đầu tư. ^d19-k3-b
 
 4. Biện pháp khắc phục hậu quả: ^d19-k4
 
-a) Buộc nộp bộ sung mức bảo đảm thực hiện dự án theo đúng quy định pháp luật đôi với hành vi vi phạm quy định tại [[#^d19-k1-c|điểm c khoản 1 Điều này]]; ^d19-k4-a
+a) Buộc nộp bộ sung mức bảo đảm thực hiện dự án theo đúng quy định pháp luật đối với hành vi vi phạm quy định tại [[#^d19-k1-c|điểm c khoản 1 Điều này]]; ^d19-k4-a
 
-b) Buộc nộp lại số lợi bất hợp pháp có được do việc kê khai lập hồ sơ không hợp pháp, không trung thực, không chính xác đôi với hành vi vi phạm quy định tại điệm d [[#^d19-k1|khoản 1 Điều này]]; ^d19-k4-b
+b) Buộc nộp lại số lợi bất hợp pháp có được do việc kê khai lập hồ sơ không hợp pháp, không trung thực, không chính xác đối với hành vi vi phạm quy định tại điệm d [[#^d19-k1|khoản 1 Điều này]]; ^d19-k4-b
 
-„. c)Buộc thực hiện thủ tục thanh lý dự án đầu tư và các nghĩa vụ tài chính đôi với hành vi vi phạm quy định tại điểm b khoản 2 Điều này;
+„. c)Buộc thực hiện thủ tục thanh lý dự án đầu tư và các nghĩa vụ tài chính đối với hành vi vi phạm quy định tại điểm b khoản 2 Điều này;
 
-d) Buộc tiếp tục thực hiện dự án đầu tư theo tiến độ quy định tại Giấy chứng nhận đăng ký đâu tư, văn bản châp thuận chủ trương đâu tư, văn bản châp thuận chủ trương đâu tư đồng thời với chấp thuận nhà đầu tư hoặc chấm dứt hoạt động của dự án đâu tư đôi với hành vi vi phạm quy định tại [[#^d19-k2-c|điểm c khoản 2 Điều này]]; ^d19-k4-d
+d) Buộc tiếp tục thực hiện dự án đầu tư theo tiến độ quy định tại Giấy chứng nhận đăng ký đầu tư, văn bản châp thuận chủ trương đầu tư, văn bản châp thuận chủ trương đầu tư đồng thời với chấp thuận nhà đầu tư hoặc chấm dứt hoạt động của dự án đầu tư đối với hành vi vi phạm quy định tại [[#^d19-k2-c|điểm c khoản 2 Điều này]]; ^d19-k4-d
 
 | đ) Buộc thực hiện thủ tục cấp Giấy chứng nhận đăng ký đầu tư, chấp thuận
 
-chủ trương đâu tư đông thời với châp thuận nhà đâu tư, chập thuận nhà đâu tư
+chủ trương đầu tư đông thời với châp thuận nhà đầu tư, chập thuận nhà đầu tư
 
-đôi với hành vi vi phạm quy định tại điệm a [[#^d19-k3|khoản 3 Điều này]].
+đối với hành vi vi phạm quy định tại điệm a [[#^d19-k3|khoản 3 Điều này]].
 
 Mục3 HANH VI VI PHẠM HÀNH CHÍNH TRONG i
 
@@ -457,7 +457,7 @@ LINH VỰC ĐAU TƯ KINH DOANH TỪ VIỆT NAM RA NƯỚC NGOÀI, HÌNH THỨC X
 
 a) Không thực hiện chế độ báo cáo hoạt động đầu tư ra nước ngoài hoặc báo cáo không đây đủ nội dung, không có tài liệu kèm theo theo quy định; ^d20-k1-a
 
-b) Không cập nhật hoặc cập nhật thông tin không đầy đủ, không chính xác, không đúng thời hạn quy định lên Hệ thông thông tin quốc gia về đâu tư; ^d20-k1-b
+b) Không cập nhật hoặc cập nhật thông tin không đầy đủ, không chính xác, không đúng thời hạn quy định lên Hệ thông thông tin quốc gia về đầu tư; ^d20-k1-b
 
 - 13
 
@@ -467,65 +467,65 @@ d) Không thực hiện chế độ báo cáo giám sát, đánh giá đầu tư
 
 2. Biện pháp khắc phục hậu quả: ^d20-k2
 
-a) Buộc thực hiện chế độ báo cáo hoặc bố sung nội dung, tài liệu vào báo cáo hoạt động đâu tư ra nước ngoài đôi với hành vi vi phạm quy định tại điểm a khoản 1 Điêu này; ^d20-k2-a
+a) Buộc thực hiện chế độ báo cáo hoặc bổ sung nội dung, tài liệu vào báo cáo hoạt động đầu tư ra nước ngoài đối với hành vi vi phạm quy định tại điểm a khoản 1 Điều này; ^d20-k2-a
 
-b) Buộc cập nhật thông tin hoặc cập nhật bồ sung đây đủ, chính xác thông tin lên Hệ thông thông tin quốc gia về đâu tư đôi với hành vi vi phạm quy định tại điệm b khoản 1 Điêu này; ^d20-k2-b
+b) Buộc cập nhật thông tin hoặc cập nhật bồ sung đây đủ, chính xác thông tin lên Hệ thông thông tin quốc gia về đầu tư đối với hành vi vi phạm quy định tại điệm b khoản 1 Điều này; ^d20-k2-b
 
-c) Buộc bổ sung các nội dung còn thiếu trong trường hợp báo cáo giám sát, đánh giá đâu tư không đây đủ nội dung đôi với hành vi vi phạm quy định tại [[#^d20-k1-c|điểm c khoản 1 Điều này]]; ^d20-k2-c
+c) Buộc bổ sung các nội dung còn thiếu trong trường hợp báo cáo giám sát, đánh giá đầu tư không đây đủ nội dung đối với hành vi vi phạm quy định tại [[#^d20-k1-c|điểm c khoản 1 Điều này]]; ^d20-k2-c
 
-_..d) Buộc thực hiện chế độ báo cáo giám sát, đánh giá đầu tư theo quy định đôi với hành vi vi phạm quy định tại [[#^d20-k1-d|điểm d khoản 1 Điều này]].
+_..d) Buộc thực hiện chế độ báo cáo giám sát, đánh giá đầu tư theo quy định đối với hành vi vi phạm quy định tại [[#^d20-k1-d|điểm d khoản 1 Điều này]].
 
 #### Điều 21. Vi phạm về thủ tục đầu tư ra nước ngoài
 
 1. Phạt tiền từ 20.000.000 đồng đến 30.000.000 đồng đối với hành vi ^d21-k1
 
-- không cập nhật lên Hệ thông thông tin quốc gia về đâu tư các nội dung thay đôi khi đã quá thời hạn 01 tháng kê từ thời điểm dự án đâu tư ra nước ngoài có nội dung thay đôi không thuộc diện phải điều chỉnh Giây chứng nhận đăng ký đâu tư ra nước ngoài.
+- không cập nhật lên Hệ thông thông tin quốc gia về đầu tư các nội dung thay đổi khi đã quá thời hạn 01 tháng kể từ thời điểm dự án đầu tư ra nước ngoài có nội dung thay đổi không thuộc diện phải điều chỉnh Giây chứng nhận đăng ký đầu tư ra nước ngoài.
 
 2. Phạt tiền từ 50.000.000 đồng đến 70.000.000 đồng đối với một trong các hành vi sau: ^d21-k2
 
-„ a3)Lập hồ sơ không hợp pháp, không trung thực, không chính xác để được cập Giây chứng nhận đăng ký đâu tư ra nước ngoài;
+„ a3)Lập hồ sơ không hợp pháp, không trung thực, không chính xác để được cập Giây chứng nhận đăng ký đầu tư ra nước ngoài;
 
-b) Dùng lợi nhuận thu được từ dự án đầu tư ở nước ngoài để thực hiện dự án đâu tư khác ở nước ngoài nhưng không thực hiện thủ tục đê được cấp Giây chứng nhận đăng ký đâu tư ra nước ngoài cho dự án đâu tư đó; ^d21-k2-b
+b) Dùng lợi nhuận thu được từ dự án đầu tư ở nước ngoài để thực hiện dự án đầu tư khác ở nước ngoài nhưng không thực hiện thủ tục đê được cấp Giây chứng nhận đăng ký đầu tư ra nước ngoài cho dự án đầu tư đó; ^d21-k2-b
 
 c) Nhà đầu tư Việt Nam dùng cổ phần, phần vốn góp hoặc dự án đầu tư ^d21-k2-c
 
-m của mình tại Việt Nam đề thanh toán hoặc hoán đôi cho việc mua cô phân, phân vôn góp hoặc dự án đâu tư của tô chức kinh tê ở nước ngoài nhưng không thực hiện thủ tục cập Giây chứng nhận đăng ký đâu tư ra nước ngoài theo quy định;
+m của mình tại Việt Nam đề thanh toán hoặc hoán đôi cho việc mua cô phân, phân vôn góp hoặc dự án đầu tư của tô chức kinh tê ở nước ngoài nhưng không thực hiện thủ tục cập Giây chứng nhận đăng ký đầu tư ra nước ngoài theo quy định;
 
 d) Không thực hiện thủ tục điều chỉnh Giấy chứng nhận đăng ký đầu tư ra. nước ngoài trong trường hợp pháp luật quy định phải điều chính; ^d21-k2-d
 
-14. <_ Kì Không thực hiện thủ tục chấm dứt hiệu lực của Giấy chứng nhận đăng ký đâu tư ra nước ngoài trong trường hợp pháp luật quy định phải châm dứt; ^d21-k14
+14. <_ Kì Không thực hiện thủ tục chấm dứt hiệu lực của Giấy chứng nhận đăng ký đầu tư ra nước ngoài trong trường hợp pháp luật quy định phải chấm dứt; ^d21-k14
 
-_..@) Nhà đầu tư Việt Nam thực hiện thủ tục cấp Giấy chứng nhận đăng ký đầu tư ra nước ngoài sau khi nhà đâu tư nước ngoài thực hiện thủ tục đâu tư tại Việt Nam trong trường hợp nhà đầu tư Việt Nam dùng cô phân, phân vôn góp hoặc dự án đâu tư của nhà đâu tư nước ngoài tại Việt Nam đê thanh toán hoặc hoán đôi cho việc mua cô phân, phân vôn góp hoặc dự án đâu tư của tô chức kinh tê ở nước ngoài.
+_..@) Nhà đầu tư Việt Nam thực hiện thủ tục cấp Giấy chứng nhận đăng ký đầu tư ra nước ngoài sau khi nhà đầu tư nước ngoài thực hiện thủ tục đầu tư tại Việt Nam trong trường hợp nhà đầu tư Việt Nam dùng cô phân, phân vôn góp hoặc dự án đầu tư của nhà đầu tư nước ngoài tại Việt Nam đê thanh toán hoặc hoán đôi cho việc mua cô phân, phân vôn góp hoặc dự án đầu tư của tô chức kinh tê ở nước ngoài.
 
-_.3. Phạt tiền từ 100.000.000 đồng đến 200.000.000 đồng đối với hành vi đâu tư ra nước ngoài khi chưa được cấp Giây chứng nhận đăng ký đâu tư ra nước ngoài theo quy định.
+_.3. Phạt tiền từ 100.000.000 đồng đến 200.000.000 đồng đối với hành vi đầu tư ra nước ngoài khi chưa được cấp Giây chứng nhận đăng ký đầu tư ra nước ngoài theo quy định.
 
-_..4. Phạt tiền từ 200.000.000 đồng đến 300.000.000 đồng đối với hành vi đâu tư ra nước ngoài các ngành, nghệ bị cầm đâu tư ra nước ngoài.
+_..4. Phạt tiền từ 200.000.000 đồng đến 300.000.000 đồng đối với hành vi đầu tư ra nước ngoài các ngành, nghệ bị cầm đầu tư ra nước ngoài.
 
 5. Biện pháp khắc phục hậu quả: ^d21-k5
 
-a) Buộc cập nhật các nội dung thay đổi của Giấy chứng nhận đăng ký đầu tư ra nước ngoài lên Hệ thông thông tin quốc gia về đâu tư đôi với hành vi vi phạm quy định tại [[#^d21-k1|khoản 1 Điều này]]; ^d21-k5-a
+a) Buộc cập nhật các nội dung thay đổi của Giấy chứng nhận đăng ký đầu tư ra nước ngoài lên Hệ thông thông tin quốc gia về đầu tư đối với hành vi vi phạm quy định tại [[#^d21-k1|khoản 1 Điều này]]; ^d21-k5-a
 
-„ b)Buộc thực hiện thủ tục cấp Giấy chứng nhận đăng ký đầu tư ra nước ngoài đôi với hành vi vi phạm quy định tại điểm b và [[#^d21-k2-c|điểm c khoản 2 Điều này]];
+„ b)Buộc thực hiện thủ tục cấp Giấy chứng nhận đăng ký đầu tư ra nước ngoài đối với hành vi vi phạm quy định tại điểm b và [[#^d21-k2-c|điểm c khoản 2 Điều này]];
 
 | | e) Buộc thực hiện thủ tục điều chỉnh Giấy chứng nhận đăng ký đầu tư ra
 
-nước ngoài đôi với hành vi vi phạm quy định tại điệm d [[#^d21-k2|khoản 2 Điều này]];
+nước ngoài đối với hành vi vi phạm quy định tại điệm d [[#^d21-k2|khoản 2 Điều này]];
 
-d) Buộc thực hiện thủ tục chấm dứt hiệu lực của Giấy chứng nhận đăng ký đâu tư ra nước ngoài đôi với hành vi vi phạm quy định tại điêm đ khoản 2 ^d21-k5-d
+d) Buộc thực hiện thủ tục chấm dứt hiệu lực của Giấy chứng nhận đăng ký đầu tư ra nước ngoài đối với hành vi vi phạm quy định tại điểm đ khoản 2 ^d21-k5-d
 
-Điêu này;
+Điều này;
 
-đ) Buộc thực hiện thủ tục cấp Giấy chứng nhận đăng ký đầu tư ra nước ngoài đôi với hành vi vi phạm quy định tại khoản 3 Điều này; ^d21-k5-dd
+đ) Buộc thực hiện thủ tục cấp Giấy chứng nhận đăng ký đầu tư ra nước ngoài đối với hành vi vi phạm quy định tại khoản 3 Điều này; ^d21-k5-dd
 
-e) Buộc chấm dứt hoạt động đầu tư ra nước ngoài và nộp lại số lợi bất hợp pháp có được do đâu tư ra nước ngoài ngành, nghề cầm đâu tư đôi với hành vi ^d21-k5-e
+e) Buộc chấm dứt hoạt động đầu tư ra nước ngoài và nộp lại số lợi bất hợp pháp có được do đầu tư ra nước ngoài ngành, nghề cầm đầu tư đối với hành vi ^d21-k5-e
 
 vi phạm quy định tại khoản 4 Điều này.
 
 #### Điều 22. Vi phạm về hoạt động đầu tư ra nước ngoài
 
-1. Phạt tiền từ 70.000.000 đồng đến 100.000.000 đồng đối với hành vi không thực hiện đúng các nội dung vê hoạt động đâu tư ra nước ngoài ghi trong ^d22-k1
+1. Phạt tiền từ 70.000.000 đồng đến 100.000.000 đồng đối với hành vi không thực hiện đúng các nội dung vê hoạt động đầu tư ra nước ngoài ghi trong ^d22-k1
 
-: Giây chứng nhận đăng ký đâu tư ra nước ngoài.
+: Giây chứng nhận đăng ký đầu tư ra nước ngoài.
 
 2. Phạt tiền từ 100.000.000 đồng đến 200.000.000 đồng đối với một trong các hành vi sau: - ^d22-k2
 
@@ -535,7 +535,7 @@ a) Không thực hiện đúng quy định về chuyên lợi nhuận và các k
 
 Trường hợp có vi phạm pháp luật về thuế thì xử lý theo quy định về xử phạt vi phạm hành chính trong lĩnh vực thuê;
 
-b) Không thực hiện đúng quy định về chuyển vốn, tài sản hợp pháp và toàn bộ các khoản thu từ việc thanh lý dự án đâu tư về Việt Nam sau khi kêt thúc hoạt động đâu tư ở nước ngoài. ^d22-k2-b
+b) Không thực hiện đúng quy định về chuyển vốn, tài sản hợp pháp và toàn bộ các khoản thu từ việc thanh lý dự án đầu tư về Việt Nam sau khi kêt thúc hoạt động đầu tư ở nước ngoài. ^d22-k2-b
 
 Trường hợp có vi phạm pháp luật về thuế thì xử lý theo quy định về xử phạt vi phạm hành chính trong lĩnh vực thuê.
 
@@ -543,9 +543,9 @@ Trường hợp có vi phạm pháp luật về thuế thì xử lý theo quy đ
 
 a) Buộc chuyển lợi nhuận và các khoản thu nhập khác từ việc đầu tư ở ^d22-k3-a
 
-nước ngoài về Việt Nam đôi với hành vi vi phạm quy định tại điểm a khoản 2 Điêu này; “,
+nước ngoài về Việt Nam đối với hành vi vi phạm quy định tại điểm a khoản 2 Điều này; “,
 
-b) Buộc chuyển vốn, tài sản hợp pháp và toàn bộ các khoản thu từ việc thanh lý dự án đâu tư về Việt Nam đôi với hành vi vi phạm quy định tại [[#^d22-k2-b|điểm b khoản 2 Điều này]]. ^d22-k3-b
+b) Buộc chuyển vốn, tài sản hợp pháp và toàn bộ các khoản thu từ việc thanh lý dự án đầu tư về Việt Nam đối với hành vi vi phạm quy định tại [[#^d22-k2-b|điểm b khoản 2 Điều này]]. ^d22-k3-b
 
 ; Mục 4 ‹
 
@@ -557,7 +557,7 @@ _ HẠNH VI VI PHẠM HÀNH CHÍNH TRONG LINH VỰC ĐẦU TƯ THEO PHƯƠN G TH
 
 a) Cung cấp thông tin, tài liệu liên quan đến dự án PPP không đầy đủ, không chính xác; ^d23-k1-a
 
-b) Không báo cáo hoặc báo cáo không đầy đủ, không chính xác tình hình thực hiện hoạt động đâu tư theo phương thức PPP; ^d23-k1-b
+b) Không báo cáo hoặc báo cáo không đầy đủ, không chính xác tình hình thực hiện hoạt động đầu tư theo phương thức PPP; ^d23-k1-b
 
 c) Thực hiện báo cáo giám sát, đánh giá đầu tư dự án PPP không đúng thời hạn hoặc không đây đủ nội dung theo quy định; ^d23-k1-c
 
@@ -565,13 +565,13 @@ d) Không thực hiện báo cáo giám sát, đánh giá đầu tư dự án PP
 
 2. Biện pháp khắc phục hậu quả: ^d23-k2
 
-a) Buộc cung cấp thông tin, tài liệu đầy đủ, chính xác liên quan đền dự án PPP đôi với hành vi vi phạm quy định tại [[#^d23-k1-a|điểm a khoản 1 Điều này]]; ^d23-k2-a
+a) Buộc cung cấp thông tin, tài liệu đầy đủ, chính xác liên quan đền dự án PPP đối với hành vi vi phạm quy định tại [[#^d23-k1-a|điểm a khoản 1 Điều này]]; ^d23-k2-a
 
 16.
 
-b) Buộc thực hiện chế độ báo cáo hoặc bổ sung nội dung đầy đủ, chính xác tình hình hoạt động đâu tư theo phương thức PPP đôi với hành vi vi phạm quy định tại điêm b khoản 1 Điêu này; ^d23-k2-b
+b) Buộc thực hiện chế độ báo cáo hoặc bổ sung nội dung đầy đủ, chính xác tình hình hoạt động đầu tư theo phương thức PPP đối với hành vi vi phạm quy định tại điểm b khoản 1 Điều này; ^d23-k2-b
 
-c) Buộc bổ sung các nội dung còn thiếu trong trường hợp báo cáo giám sát, đánh giá đầu tư không đây đủ nội dung đôi với hành vi vi phạm quy định tại điệm c khoản 1 Điêu này; ^d23-k2-c
+c) Buộc bổ sung các nội dung còn thiếu trong trường hợp báo cáo giám sát, đánh giá đầu tư không đây đủ nội dung đối với hành vi vi phạm quy định tại điệm c khoản 1 Điều này; ^d23-k2-c
 
 d) Buộc thực hiện báo cáo giám sát, đánh giá đầu tư theo quy định đối với hành vi vi phạm quy định tại điệm d [[#^d23-k1|khoản 1 Điều này]]. ^d23-k2-d
 
@@ -587,7 +587,7 @@ b) Đăng tải thông tin về dự án PPP không đầy đủ nội dung ho�
 
 3. Biện pháp khắc phục hậu quả: ^d24-k3
 
-„ a)Buộc đăng tải thông tin về dự án PPP đầy đủ, đúng nội dung được duyệt đôi với hành vi vi phạm quy định tại điềm b [[#^d24-k1|khoản 1 Điều này]];
+„ a)Buộc đăng tải thông tin về dự án PPP đầy đủ, đúng nội dung được duyệt đối với hành vi vi phạm quy định tại điềm b [[#^d24-k1|khoản 1 Điều này]];
 
 b) Buộc đăng tải các thông tin về dự án PPP đối với hành Vi vi phạm quy định tại [[#^d24-k2|khoản 2 Điều này]]. ^d24-k3-b
 
@@ -599,13 +599,13 @@ Các hành vi vi phạm liên quan đến công tác khảo sát, thiết kế, 
 
 1. Phạt tiền từ 20.000.000 đồng đến 30.000.000 đồng đối với một trong các hành vi sau: ^d26-k1
 
-_a) Không tuân thủ trình tự, thủ tục lập Báo cáo nghiên cứu tiền khả thi, quyêt định chủ trương đâu tư, Báo cáo nghiên cứu khả thi, quyêt định phê duyệt dự án PPP;
+_a) Không tuân thủ trình tự, thủ tục lập Báo cáo nghiên cứu tiền khả thi, quyết định chủ trương đầu tư, Báo cáo nghiên cứu khả thi, quyết định phê duyệt dự án PPP;
 
 m 17
 
 b) Không tuân thủ trình tự, thủ tục điều chỉnh chủ trương đầu tư dự án PPP, dự án PPP; ^d26-k1-b
 
-c) Điều chỉnh báo cáo nghiên cứu khả thi không thuộc một trong các trường hợp được điêu chỉnh theo quy định. ^d26-k1-c
+c) Điều chỉnh báo cáo nghiên cứu khả thi không thuộc một trong các trường hợp được điều chỉnh theo quy định. ^d26-k1-c
 
 2. Phạt tiền từ 30.000.000 đồng đến 50.000.000 đồng đối với một trong các hành vi sau: ^d26-k2
 
@@ -617,9 +617,9 @@ b) Lập Báo cáo nghiên cứu tiền khả thi, Báo cáo nghiên cứu khả
 
 3. Biện pháp khắc phục hậu quả: ^d26-k3
 
-a) Buộc hoàn trả các khoản chỉ phí bị tăng thêm khi đã thanh toán, quyết toán chi phí lập Báo cáo nghiên cứu tiên khả thi, Báo cáo nghiên cứu khả thi không đúng đơn giá, định mức đôi với hành vi vi phạm quy định tại điêm a khoản 2 Điêu này; ^d26-k3-a
+a) Buộc hoàn trả các khoản chỉ phí bị tăng thêm khi đã thanh toán, quyết toán chi phí lập Báo cáo nghiên cứu tiên khả thi, Báo cáo nghiên cứu khả thi không đúng đơn giá, định mức đối với hành vi vi phạm quy định tại điểm a khoản 2 Điều này; ^d26-k3-a
 
-b) Buộc điều chỉnh Báo cáo nghiên cứu tiền khả thị, Báo cáo nghiên cứu khả thi phù hợp với chiên lược, kê hoạch phát triên kinh tê - xã hội và quy hoạch có liên quan đôi với hành vi vi phạm quy định tại [[#^d26-k2-b|điểm b khoản 2 Điều này]]. ^d26-k3-b
+b) Buộc điều chỉnh Báo cáo nghiên cứu tiền khả thị, Báo cáo nghiên cứu khả thi phù hợp với chiên lược, kê hoạch phát triên kinh tê - xã hội và quy hoạch có liên quan đối với hành vi vi phạm quy định tại [[#^d26-k2-b|điểm b khoản 2 Điều này]]. ^d26-k3-b
 
 #### Điều 27. Vi phạm về lựa chọn nhà đầu tư dự án PPP
 
@@ -627,55 +627,55 @@ b) Buộc điều chỉnh Báo cáo nghiên cứu tiền khả thị, Báo cáo 
 
 a) Không tuân thủ quy trình lựa chọn nhà đầu tư theo quy định; ^d27-k1-a
 
-b) Lập, thẩm định, phê duyệt hồ sơ mời sơ tuyển, hồ sơ mời đàm phán, hồ sơ mời thâu, hô sơ yêu câu trong lựa chọn nhà đâu tư không phù hợp quy định về tư cách hợp lệ của nhà đâu tư, ưu đãi trong lựa chọn nhà đâu tư; ^d27-k1-b
+b) Lập, thẩm định, phê duyệt hồ sơ mời sơ tuyển, hồ sơ mời đàm phán, hồ sơ mời thâu, hồ sơ yêu câu trong lựa chọn nhà đầu tư không phù hợp quy định về tư cách hợp lệ của nhà đầu tư, ưu đãi trong lựa chọn nhà đầu tư; ^d27-k1-b
 
 c) Nội dung hồ sơ mời sơ tuyển, hồ sơ mời đàm phán, hồ sơ mời thầu, hồ sơ yêu câu không đúng quy định của pháp luật về PPP; ^d27-k1-c
 
-d) Không nêu hoặc nêu không đầy đủ hoặc không chính xác địa chỉ phát hành hô sơ mời sơ tuyên, hô sơ mời đàm phán, hô sơ mời thâu, hô sơ yêu câu trong thông báo mời sơ tuyên, thông báo mời thâu; ^d27-k1-d
+d) Không nêu hoặc nêu không đầy đủ hoặc không chính xác địa chỉ phát hành hồ sơ mời sơ tuyên, hồ sơ mời đàm phán, hồ sơ mời thâu, hồ sơ yêu câu trong thông báo mời sơ tuyên, thông báo mời thâu; ^d27-k1-d
 
-_.đ) Sửa đổi, làm rõ hồ sơ mời sơ tuyển, hồ sơ mời đàm phán, hồ sơ mời thâu, hô sơ yêu câu nhưng không thực hiện thông báo theo quy định;
+_.đ) Sửa đổi, làm rõ hồ sơ mời sơ tuyển, hồ sơ mời đàm phán, hồ sơ mời thâu, hồ sơ yêu câu nhưng không thực hiện thông báo theo quy định;
 
 18 c
 
-e) Không tiếp nhận hoặc tiếp nhận, quản lý hồ sơ dự sơ tuyến, hồ sơ mời đàm phán, hô sơ dự thâu của nhà đâu tư không đúng quy định; ^d27-k1-e
+e) Không tiếp nhận hoặc tiếp nhận, quản lý hồ sơ dự sơ tuyến, hồ sơ mời đàm phán, hồ sơ dự thâu của nhà đầu tư không đúng quy định; ^d27-k1-e
 
-_..g) Không phát hành hồ sơ mời đàm phán, hồ sơ mời thầu, hồ sơ yêu cầu cho nhà đâu tư theo đúng thời gian, địa điệm nêu trong thư mời thâu;
+_..g) Không phát hành hồ sơ mời đàm phán, hồ sơ mời thầu, hồ sơ yêu cầu cho nhà đầu tư theo đúng thời gian, địa điệm nêu trong thư mời thâu;
 
 h) Không đóng, mở thầu theo đúng thời gian quy định trong hồ sơ mời thâu, thông báo mời thâu, thư mời thâu. ^d27-k1-h
 
 2. Phạt tiền từ 30.000.000 đồng đến 50.000.000 đồng đối với một trong các hành vi sau: ^d27-k2
 
-a) Thẩm định, phê duyệt hồ sơ mời SƠ tuyển, hồ sơ mời đàm phán, hồ sơ mời thâu, hô sơ yêu câu không đúng thâm quyên; ^d27-k2-a
+a) Thẩm định, phê duyệt hồ sơ mời SƠ tuyển, hồ sơ mời đàm phán, hồ sơ mời thâu, hồ sơ yêu câu không đúng thâm quyên; ^d27-k2-a
 
-b) Nêu các điều kiện nhằm hạn chế sự tham gia của nhà đầu tư hoặc tạo lợi thê cho một hoặc một sô nhà đâu tư gây ra cạnh tranh không bình đăng: ^d27-k2-b
+b) Nêu các điều kiện nhằm hạn chế sự tham gia của nhà đầu tư hoặc tạo lợi thê cho một hoặc một sô nhà đầu tư gây ra cạnh tranh không bình đăng: ^d27-k2-b
 
-c) Không đánh giá hồ sơ dự SƠ tuyển, hồ sơ dự đàm phán, hồ sơ dự thầu của nhà đâu tư theo yêu câu của hô sơ mời sơ tuyên, hô sơ mời đàm phán, hô sơ mời thâu; ^d27-k2-c
+c) Không đánh giá hồ sơ dự SƠ tuyển, hồ sơ dự đàm phán, hồ sơ dự thầu của nhà đầu tư theo yêu câu của hồ sơ mời sơ tuyên, hồ sơ mời đàm phán, hồ sơ mời thâu; ^d27-k2-c
 
-d) Trình, thẳm định, phê duyệt và công khai danh sách ngắn, kết quả lựa chọn nhà đâu tư không đây đủ nội dung, không chính xác, không đúng thâm quyên; ^d27-k2-d
+d) Trình, thẳm định, phê duyệt và công khai danh sách ngắn, kết quả lựa chọn nhà đầu tư không đây đủ nội dung, không chính xác, không đúng thâm quyên; ^d27-k2-d
 
 đ) Không thực hiện hoặc thực hiện bảo đảm thực hiện hợp đồng dự án PPP không đúng quy định của pháp luật. ^d27-k2-dd
 
-3. Phạt tiền từ 50.000.000 đồng đến 70.000.000 đồng đồi với hành vi đánh giá hô sơ dự thâu của nhà đâu tư không đúng tiêu chuân đánh giá được phê duyệt trong hô sơ mời thâu nhưng không làm thay đôi kết quả lựa chọn nhà đầu tư. ^d27-k3
+3. Phạt tiền từ 50.000.000 đồng đến 70.000.000 đồng đồi với hành vi đánh giá hồ sơ dự thâu của nhà đầu tư không đúng tiêu chuẩn đánh giá được phê duyệt trong hồ sơ mời thâu nhưng không làm thay đổi kết quả lựa chọn nhà đầu tư. ^d27-k3
 
-4. Phạt tiền từ 100.000.000 đồng đến 150.000.000 đồng đối với hành vi đánh giá hô sơ dự thâu, hỗ sơ đề xuất không đúng tiêu chuân đánh giá được phê duyệt trong hô sơ mời thâu, hô sơ yêu câu dân đên thay đôi kết quả lựa chọn nhà đâu tư. ^d27-k4
+4. Phạt tiền từ 100.000.000 đồng đến 150.000.000 đồng đối với hành vi đánh giá hồ sơ dự thâu, hỗ sơ đề xuất không đúng tiêu chuẩn đánh giá được phê duyệt trong hồ sơ mời thâu, hồ sơ yêu câu dân đên thay đổi kết quả lựa chọn nhà đầu tư. ^d27-k4
 
-5. Biện pháp khắc phục hậu quả: Buộc thực hiện biện pháp bảo đảm thực hiện hợp đông theo quy định đôi với hành vi vi phạm quy định tại đim đ khoản 2 Điêu này. ^d27-k5
+5. Biện pháp khắc phục hậu quả: Buộc thực hiện biện pháp bảo đảm thực hiện hợp đông theo quy định đối với hành vi vi phạm quy định tại đim đ khoản 2 Điều này. ^d27-k5
 
 #### Điều 28. Vi phạm khác về lựa chọn nhà đầu tư thực hiện dự án PPP
 
 1, Phạt tiền từ 20.000.000 đồng đến 30.000.000 đồng đối với một trong các hành vi sau:
 
-a) Không lưu trữ hoặc lưu trữ không đầy đủ hồ sơ, tài liệu trong quá trình lựa chọn nhà đâu tư; ^d28-a
+a) Không lưu trữ hoặc lưu trữ không đầy đủ hồ sơ, tài liệu trong quá trình lựa chọn nhà đầu tư; ^d28-a
 
 - 19
 
-b) Không thực hiện đúng quy định về thời gian trong quá trình lựa chọn nhà đâu tư. ^d28-b
+b) Không thực hiện đúng quy định về thời gian trong quá trình lựa chọn nhà đầu tư. ^d28-b
 
 2. Phạt tiền từ 30.000.000 đồng đến 50.000.000 đồng đối với một trong các hành vi sau: ^d28-k2
 
 a) Hoàn trả hoặc giải tỏa bảo đảm dự thầu cho nhà đầu tư không đúng thời hạn quy định; ^d28-k2-a
 
-b) Thành lập Tổ chuyên gia không đủ thành phần theo tính chất, mức độ phức tạp của dự án và không đáp ứng tiêu chuân, điều kiện quy định; ^d28-k2-b
+b) Thành lập Tổ chuyên gia không đủ thành phần theo tính chất, mức độ phức tạp của dự án và không đáp ứng tiêu chuẩn, điều kiện quy định; ^d28-k2-b
 
 c) Cá nhân tham gia hoạt động đấu thầu nhưng không có chứng chỉ đào tạo về đâu thầu, chứng chỉ hành nghệ hoạt động đâu thâu theo quy định của pháp luật về đâu thâu. ^d28-k2-c
 
@@ -695,11 +695,11 @@ b) Phát hành trái phiếu doanh nghiệp không đúng quy định của phá
 
 Trường hợp vi phạm để hưởng ưu đãi đầu tư về thuế và các khoản thu khác thuộc ngân sách thì bị xử lý theo quy định về xử phạt vi phạm hành chính trong lĩnh vực thuê và pháp luật có liên quan.
 
-2. Biện pháp khắc phục hậu quả: Buộc nộp lại số lợi bất hợp pháp có được do được hưởng ưu đãi đâu tư không đúng quy định đôi với hành vi vi phạm quy định tại khoản 1 Điêu này. ^d30-k2
+2. Biện pháp khắc phục hậu quả: Buộc nộp lại số lợi bất hợp pháp có được do được hưởng ưu đãi đầu tư không đúng quy định đối với hành vi vi phạm quy định tại khoản 1 Điều này. ^d30-k2
 
 #### Điều 31. Vi phạm về thực hiện dự án PPP
 
-1. Phạt tiền từ 20.000.000 đồng đến 30.000.000 đồng đối với hành vi không ban hành quy định vê lựa chọn nhà đâu tư đề áp dụng thông nhất theo quy định. ^d31-k1
+1. Phạt tiền từ 20.000.000 đồng đến 30.000.000 đồng đối với hành vi không ban hành quy định vê lựa chọn nhà đầu tư đề áp dụng thông nhất theo quy định. ^d31-k1
 
 20 _
 
@@ -717,11 +717,11 @@ b) Cho phép thu phí khi chưa xác nhận hoàn thành công trình. ^d31-k3-b
 
 4. Biện pháp khắc phục hậu quả: ^d31-k4
 
-...a) Buộc ban hành quy định về lựa chọn nhà đầu tư để áp dụng thống nhất đôi với hành vi vi phạm quy định tại [[#^d31-k1|khoản 1 Điều này]];
+...a) Buộc ban hành quy định về lựa chọn nhà đầu tư để áp dụng thống nhất đối với hành vi vi phạm quy định tại [[#^d31-k1|khoản 1 Điều này]];
 
-b) Buộc thực hiện quyết toán vần đầu tư xây dựng công trình trong trường hợp chưa quyêt toán đôi với hành vi vi phạm quy định tại [[#^d31-k2-b|điểm b khoản 2 Điều này]]; ^d31-k4-b
+b) Buộc thực hiện quyết toán vần đầu tư xây dựng công trình trong trường hợp chưa quyêt toán đối với hành vi vi phạm quy định tại [[#^d31-k2-b|điểm b khoản 2 Điều này]]; ^d31-k4-b
 
-c) Buộc nộp lại số lợi bất hợp pháp có được do việc thu phí khi chưa xác nhận hoàn thành công trình đôi với hành vi vi phạm quy định tại [[#^d31-k3-b|điểm b khoản 3 Điều này]]. ^d31-k4-c
+c) Buộc nộp lại số lợi bất hợp pháp có được do việc thu phí khi chưa xác nhận hoàn thành công trình đối với hành vi vi phạm quy định tại [[#^d31-k3-b|điểm b khoản 3 Điều này]]. ^d31-k4-c
 
 Ì Ì Chương mm Đ, HAÀNH VI VI PHẠM HÀNH CHÍNH TRONG LĨNH vực ĐAU THAU,
 
@@ -757,19 +757,19 @@ b) Phân chia dự án, dự toán thành các gói thầu không đáp ứng y�
 
 a) Phát hành hồ sơ mời quan tâm, hồ SƠ mời sơ tuyển, hồ sơ mời thầu, hồ sơ yêu câu nhưng không thực hiện việc lập, thâm định, phê duyệt theo quy định; ^d33-k1-a
 
-b) Không tổ chức thầm định hồ sơ mời quan tâm, hồ sơ mời sơ tuyển, hồ sơ mời thâu, hô sơ yêu câu theo quy định của pháp luật vê đâu thâu trước khi phê duyệt. ^d33-k1-b
+b) Không tổ chức thầm định hồ sơ mời quan tâm, hồ sơ mời sơ tuyển, hồ sơ mời thâu, hồ sơ yêu câu theo quy định của pháp luật vê đâu thâu trước khi phê duyệt. ^d33-k1-b
 
 2. Phạt tiền từ 30.000.000 đồng đến 50.000.000 đồng đối với một trong các hành vi sau: ^d33-k2
 
-a) Thẩm định, phê duyệt hồ sơ mời quan tâm, hồ sơ mời sơ tuyển, hồ sơ mời thâu, hô sơ yêu câu không đúng thâm quyên; ^d33-k2-a
+a) Thẩm định, phê duyệt hồ sơ mời quan tâm, hồ sơ mời sơ tuyển, hồ sơ mời thâu, hồ sơ yêu câu không đúng thâm quyên; ^d33-k2-a
 
 „ b) Nêu các điều kiện nhằm hạn chế sự tham gia của nhà thầu hoặc tạo lợi thê cho một hoặc một sô nhà thâu gây ra cạnh tranh không bình đăng;
 
-„ e)Tiêu chuẩn đánh giá hồ sơ mời quan tâm, hồ SƠ mời sơ tuyển, hồ sơ mời thâu, hô sơ yêu câu không phù hợp với quy mô, tính chất kỹ thuật của gói thâu;
+„ e)Tiêu chuẩn đánh giá hồ sơ mời quan tâm, hồ SƠ mời sơ tuyển, hồ sơ mời thâu, hồ sơ yêu câu không phù hợp với quy mô, tính chất kỹ thuật của gói thâu;
 
 2.
 
-..d) Yêu cầu nhà thầu phải nộp giấy phép bán hàng của nhà sản xuất hoặc giây chứng nhận quan hệ đôi tác hoặc tài liệu khác có giá trị tương đương giấy phép bán hàng đôi với hàng hóa thông thường, thông dụng, sẵn có trên thị trường, đã được tiêu chuân hóa và được bảo hành theo quy định của nhà sản xuât.
+..d) Yêu cầu nhà thầu phải nộp giấy phép bán hàng của nhà sản xuất hoặc giây chứng nhận quan hệ đôi tác hoặc tài liệu khác có giá trị tương đương giấy phép bán hàng đối với hàng hóa thông thường, thông dụng, sẵn có trên thị trường, đã được tiêu chuẩn hóa và được bảo hành theo quy định của nhà sản xuât.
 
 3. Phạt tiền từ 50.000.000 đồng đến 70.000.000 đồng đối với một trong các hành vi sau: ^d33-k3
 
@@ -783,21 +783,21 @@ b) Phát hành hồ sơ mời thầu, hồ sơ yêu cầu khi chưa đủ điề
 
 1. Phạt tiền từ 20.000.000 đồng đến 30.000.000 đồng đối với một trong các hành vi sau: ^d34-k1
 
-_.a) Không nêu, nêu không đầy đủ hoặc không chính xác địa chỉ phát hành hô sơ mời quan tâm, hô sơ mời sơ tuyên, hô sơ mời thâu, hô sơ yêu câu trong thông báo mời quan tâm, thông báo mời sơ tuyên, thông báo mời chào hàng, thông báo mời thâu, thư mời thâu;
+_.a) Không nêu, nêu không đầy đủ hoặc không chính xác địa chỉ phát hành hồ sơ mời quan tâm, hồ sơ mời sơ tuyên, hồ sơ mời thâu, hồ sơ yêu câu trong thông báo mời quan tâm, thông báo mời sơ tuyên, thông báo mời chào hàng, thông báo mời thâu, thư mời thâu;
 
-b) Sửa đi, làm rõ hồ sơ mời thầu, hồ sơ yêu cầu nhưng không gửi quyết định sửa đôi kèm theo những nội dung sửa đôi đên các nhà thâu đã mua hoặc nhận hô sơ mời thâu, hô sơ yêu câu theo quy định của pháp luật về đâu thâu; ^d34-k1-b
+b) Sửa đi, làm rõ hồ sơ mời thầu, hồ sơ yêu cầu nhưng không gửi quyết định sửa đổi kèm theo những nội dung sửa đổi đên các nhà thâu đã mua hoặc nhận hồ sơ mời thâu, hồ sơ yêu câu theo quy định của pháp luật về đâu thâu; ^d34-k1-b
 
 c) Không gửi thông báo kết quả đánh giá hồ sơ đề xuất về kỹ thuật hoặc thông báo không nêu rõ hoặc không đây đủ nội dung theo quy định của pháp luật vê đâu thâu; ^d34-k1-c
 
-. d) Không tiếp nhận hoặc tiếp nhận, quản lý hồ sơ quan tâm, hồ sơ dự tuyên, hô sơ dự thâu, hô sơ đề xuất của nhà thâu không đúng quy định pháp luật vê đâu thâu;
+. d) Không tiếp nhận hoặc tiếp nhận, quản lý hồ sơ quan tâm, hồ sơ dự tuyên, hồ sơ dự thâu, hồ sơ đề xuất của nhà thâu không đúng quy định pháp luật vê đâu thâu;
 
-: đ) Không phát hành hồ sơ mời quan tâm, hồ sơ mời SƠ tuyển, hồ sơ mời thâu, hô sơ yêu câu cho nhà thâu theo đúng thời gian, địa điểm nêu trong thông báo mời quan tâm, thông báo mời thâu, thông báo mời chào hàng;
+: đ) Không phát hành hồ sơ mời quan tâm, hồ sơ mời SƠ tuyển, hồ sơ mời thâu, hồ sơ yêu câu cho nhà thâu theo đúng thời gian, địa điểm nêu trong thông báo mời quan tâm, thông báo mời thâu, thông báo mời chào hàng;
 
 e) Hoàn trả hoặc giải tỏa bảo đảm dự thầu cho nhà thầu không đúng thời hạn quy định. ^d34-k1-e
 
 2. Phạt tiền từ 30.000.000 đồng đến 50.000.000 đồng đối với một trong các hành vi sau: ^d34-k2
 
-a) Không thực hiện gia hạn thời. điểm đóng. thầu khi việc sửa đổi hồ sơ mời quan tâm, hô sơ mời sơ tuyên, hô sơ mời thâu, hô sơ yêu câu không đáp ứng thời gian quy định; ^d34-k2-a
+a) Không thực hiện gia hạn thời. điểm đóng. thầu khi việc sửa đổi hồ sơ mời quan tâm, hồ sơ mời sơ tuyên, hồ sơ mời thâu, hồ sơ yêu câu không đáp ứng thời gian quy định; ^d34-k2-a
 
 _ 23
 
@@ -811,21 +811,21 @@ không đầy đủ nội dung, không chính xác, không đúng thẩm quyền
 
 3. Phạt tiền từ 50.000.000 đồng đến 70.000.000 đồng đối với một trong các hành vi sau: ^d34-k3
 
-a) Không tổ chức thẩm định danh sách nhà thầu đáp ứng yêu cầu về kỹ thuật đôi với trường hợp áp dụng phương thức một giai đoạn hai túi hỗ sơ, hai giai đoạn hai túi hô sơ; ^d34-k3-a
+a) Không tổ chức thẩm định danh sách nhà thầu đáp ứng yêu cầu về kỹ thuật đối với trường hợp áp dụng phương thức một giai đoạn hai túi hỗ sơ, hai giai đoạn hai túi hồ sơ; ^d34-k3-a
 
 b) Không tổ chức thẳm định kết quả lựa chọn nhà thầu trước khi phê duyệt; ^d34-k3-b
 
-c) Không tiến hành làm rõ, yêu cầu bổ sung tài liệu chứng minh tư cách hợp lệ, năng lực và kinh nghiệm của nhà thâu nhưng không làm thay đôi kêt quả đánh giá đôi với nhà thâu; ^d34-k3-c
+c) Không tiến hành làm rõ, yêu cầu bổ sung tài liệu chứng minh tư cách hợp lệ, năng lực và kinh nghiệm của nhà thâu nhưng không làm thay đổi kêt quả đánh giá đối với nhà thâu; ^d34-k3-c
 
-_d) Đánh giá hồ sơ dự thầu, hồ sơ đề xuất của nhà thầu không đúng tiêu chuân đánh giá được phê duyệt trong hô sơ mời thâu, hô sơ yêu câu, quy định pháp luật về đâu thâu nhưng không làm thay đôi kết quả lựa chọn nhà thâu.
+_d) Đánh giá hồ sơ dự thầu, hồ sơ đề xuất của nhà thầu không đúng tiêu chuẩn đánh giá được phê duyệt trong hồ sơ mời thâu, hồ sơ yêu câu, quy định pháp luật về đâu thâu nhưng không làm thay đổi kết quả lựa chọn nhà thâu.
 
 4. Phạt tiền từ 100.000.000 đồng đến 150.000.000 đồng đối với một trong các hành vi sau: ^d34-k4
 
-_a) Đánh giá hồ sơ dự thầu, hồ sơ đề xuất của nhà thầu không đúng tiêu chuân đánh giá được phê duyệt trong hô sơ mời thâu, hô sơ yêu câu, quy định pháp luật về đâu thâu dân đên thay đôi kêt quả lựa chọn nhà thâu;
+_a) Đánh giá hồ sơ dự thầu, hồ sơ đề xuất của nhà thầu không đúng tiêu chuẩn đánh giá được phê duyệt trong hồ sơ mời thâu, hồ sơ yêu câu, quy định pháp luật về đâu thâu dân đên thay đổi kêt quả lựa chọn nhà thâu;
 
-b) Không tiến hành làm rõ, yêu cầu bồ sung tài liệu chứng minh tư cách hợp lệ, năng lực và kinh nghiệm của nhà thâu dân đên làm thay đôi kết quả đánh giá đôi với nhà thâu; ^d34-k4-b
+b) Không tiến hành làm rõ, yêu cầu bồ sung tài liệu chứng minh tư cách hợp lệ, năng lực và kinh nghiệm của nhà thâu dân đên làm thay đổi kết quả đánh giá đối với nhà thâu; ^d34-k4-b
 
-.©) Cho phép nhà thầu làm rõ, bỗ sung nội dung hồ sơ dự thầu, hồ sơ đề xuất không đúng quy định làm thay đôi bản chất của hô sơ dự thâu, hô sơ đê xuât dân đên làm thay đôi kết quả lựa chọn nhà thâu.
+.©) Cho phép nhà thầu làm rõ, bỗ sung nội dung hồ sơ dự thầu, hồ sơ đề xuất không đúng quy định làm thay đổi bản chất của hồ sơ dự thâu, hồ sơ đê xuât dân đên làm thay đổi kết quả lựa chọn nhà thâu.
 
 #### Điều 35. Vi phạm về thương thảo hợp đồng, thông báo kết quả lựa chọn nhà thầu và hợp đồng
 
@@ -851,7 +851,7 @@ a) Ký hợp đồng trước khi phê duyệt kết quả lựa chọn nhà th�
 
 b) Triển khai thực hiện gói thầu trước khi ký hợp đồng. ^d35-k3-b
 
-4. Biện pháp khắc phục hậu quả: Buộc yêu cầu nhà thầu trúng thầu nộp bảo đảm thực hiện hợp đông theo đúng quy định đôi với hành vi vi phạm quy định tại [[#^d35-k2-a|điểm a khoản 2 Điều này]].! ^d35-k4
+4. Biện pháp khắc phục hậu quả: Buộc yêu cầu nhà thầu trúng thầu nộp bảo đảm thực hiện hợp đông theo đúng quy định đối với hành vi vi phạm quy định tại [[#^d35-k2-a|điểm a khoản 2 Điều này]].! ^d35-k4
 
 #### Điều 36. Vi phạm về đăng tải thông tin trong đầu thầu
 
@@ -867,7 +867,7 @@ b) Đăng tải hồ sơ mời thầu không thống nhất với nội dung đ�
 
 #### Điều 37. Vi phạm các điều cấm trong đấu thầu
 
-Phạt tiền từ 200.000.000 đồng đến 300.000.000 đồng đối với một trong các hành vì sau mà không phải là tội phạm theo quy định tại Điêu 222 Bộ luật Hình sự:
+Phạt tiền từ 200.000.000 đồng đến 300.000.000 đồng đối với một trong các hành vì sau mà không phải là tội phạm theo quy định tại Điều 222 Bộ luật Hình sự:
 
 . 25 /
 
@@ -895,7 +895,7 @@ b) Không tuân thủ quy định về thời gian trong quá trình lựa chọ
 
 c) Không báo cáo tình hình thực hiện công tác đấu thầu định kỳ theo quy định pháp luật vê đâu thâu; ^d38-k1-c
 
-d) Không cung cấp, cung cấp không đầy đủ hoặc cung cấp không đúng thời hạn thông tin, hô sơ, tài liệu về công tác đầu thâu đề phục vụ công tác thanh tra, kiêm tra, theo dõi, giám sát hoạt động đâu thâu. ^d38-k1-d
+d) Không cung cấp, cung cấp không đầy đủ hoặc cung cấp không đúng thời hạn thông tin, hồ sơ, tài liệu về công tác đầu thâu đề phục vụ công tác thanh tra, kiêm tra, theo dõi, giám sát hoạt động đâu thâu. ^d38-k1-d
 
 2. Phạt tiền từ 30.000.000 đồng đến 50.000.000 đồng đối với một trong các hành vi sau: ^d38-k2
 
@@ -921,7 +921,7 @@ HAÀNH VI VI PHẠM HÀANH CHÍNH TRONG LĨNH VỰC ĐÁU THẦU LỰA CHỌN NH
 
 #### Điều 39. Vi phạm về lập, phê duyệt danh mục dự án đầu tư có sử dụng đất
 
-Phạt tiền từ 20.000.000 đồng đến 30.000.000 đồng đối với hành vi lập, phê duyệt danh mục dự án đâu tư có sử dụng đật không đáp ứng điều kiện dự án có sử dụng đât theo quy định của pháp luật về đâu thâu. ^d39
+Phạt tiền từ 20.000.000 đồng đến 30.000.000 đồng đối với hành vi lập, phê duyệt danh mục dự án đầu tư có sử dụng đật không đáp ứng điều kiện dự án có sử dụng đât theo quy định của pháp luật về đâu thâu. ^d39
 
 #### Điều 40. Vi phạm về hồ sơ mời thầu, hồ sơ yêu cầu
 
@@ -929,15 +929,15 @@ Phạt tiền từ 20.000.000 đồng đến 30.000.000 đồng đối với hà
 
 a) Phát hành hồ sơ mời thầu, hồ sơ yêu cầu khi chưa đủ các điều kiện theo quy định; ^d40-k1-a
 
-b) Không lập, thẩm định, phê duyệt hồ sơ mời thầu, hồ sơ yêu cầu trước khi tô chức lựa chọn nhà đâu tư; ^d40-k1-b
+b) Không lập, thẩm định, phê duyệt hồ sơ mời thầu, hồ sơ yêu cầu trước khi tô chức lựa chọn nhà đầu tư; ^d40-k1-b
 
 c) Thẩm định, phê duyệt hỗ sơ mời thầu, hồ sơ yêu cầu không đúng thẳm quyền; ^d40-k1-c
 
-d)Lập, thẩm định, phê duyệt hồ SƠ mời thầu, hồ sơ yêu cầu trong lựa chọn nhà đâu tư không phù hợp quy định vê tư cách hợp lệ của nhà đâu tư, ưu đãi trong lựa chọn nhà đâu tư, tiêu chuân đánh giá hô sơ;
+d)Lập, thẩm định, phê duyệt hồ SƠ mời thầu, hồ sơ yêu cầu trong lựa chọn nhà đầu tư không phù hợp quy định vê tư cách hợp lệ của nhà đầu tư, ưu đãi trong lựa chọn nhà đầu tư, tiêu chuẩn đánh giá hồ sơ;
 
-đì Phê duyệt hồ sơ mời thầu, hồ sơ yêu cầu không phù hợp với kế hoạch lựa chọn nhà đâu tư đã được phê duyệt.
+đì Phê duyệt hồ sơ mời thầu, hồ sơ yêu cầu không phù hợp với kế hoạch lựa chọn nhà đầu tư đã được phê duyệt.
 
-2. Phạt tiền từ 30.000.000 đồng đến 50.000.000 đồng đối với hành vi nêu các điều kiện nhăm hạn chê sự tham gia của nhà đầu tư hoặc tạo lợi thê cho một hoặc một sô nhà đâu tư gây ra cạnh tranh không bình đăng. ^d40-k2
+2. Phạt tiền từ 30.000.000 đồng đến 50.000.000 đồng đối với hành vi nêu các điều kiện nhăm hạn chê sự tham gia của nhà đầu tư hoặc tạo lợi thê cho một hoặc một sô nhà đầu tư gây ra cạnh tranh không bình đăng. ^d40-k2
 
 #### Điều 41. Vi phạm về tổ chức lựa chọn nhà đầu tư và đánh giá hồ sơ dự thầu, hồ sơ đề xuất
 
@@ -945,7 +945,7 @@ d)Lập, thẩm định, phê duyệt hồ SƠ mời thầu, hồ sơ yêu cầu
 
 _ | 27
 
-a) Không nêu hoặc nêu không đầy đủ hoặc không chính xác địa chỉ phát hành hô sơ mời thâu, hô sơ yêu câu trong thông báo mời thâu, thư mời thâu; ^d41-k1-a
+a) Không nêu hoặc nêu không đầy đủ hoặc không chính xác địa chỉ phát hành hồ sơ mời thâu, hồ sơ yêu câu trong thông báo mời thâu, thư mời thâu; ^d41-k1-a
 
 b) Sửa đồi, làm rõ hồ sơ mời thầu, hồ sơ yêu cầu nhưng không thực hiện thông báo theo quy định; ^d41-k1-b
 
@@ -965,15 +965,15 @@ I b) Không gửi biên bản mở thầu cho nhà đầu tư tham gia dự th�
 
 c) Trình, thẩm định, phê duyệt và công khai danh sách ngắn, kết quả lựa chọn nhà đầu tư không đây đủ nội dung, không chính xác, không đúng thẩm quyền; ^d41-k2-c
 
-d) Trình, thấm định, phê duyệt kết quả lựa chọn nhà đầu tư không phù hợp với kê hoạch lựa chọn nhà đâu tư. ^d41-k2-d
+d) Trình, thấm định, phê duyệt kết quả lựa chọn nhà đầu tư không phù hợp với kê hoạch lựa chọn nhà đầu tư. ^d41-k2-d
 
 3. Phạt tiền từ 50.000.000 đồng đến 70.000.000 đồng đối với một trong các hành vi sau: ^d41-k3
 
-_a) Đánh giá hồ sơ dự thầu, hồ sơ đề xuất của nhà đầu tư không đúng tiêu chuân đánh giá được phê duyệt trong hô sơ mời thâu, hô sơ yêu câu nhưng không làm thay đôi kêt quả lựa chọn nhà đâu tư;
+_a) Đánh giá hồ sơ dự thầu, hồ sơ đề xuất của nhà đầu tư không đúng tiêu chuẩn đánh giá được phê duyệt trong hồ sơ mời thâu, hồ sơ yêu câu nhưng không làm thay đổi kêt quả lựa chọn nhà đầu tư;
 
-b) Cho phép nhà đầu tư làm rõ đối với các nội dung về tư cách hợp lệ, năng lực, kinh nghiệm nhưng không làm thay đôi bản chât vê tư cách hợp lệ, ^d41-k3-b
+b) Cho phép nhà đầu tư làm rõ đối với các nội dung về tư cách hợp lệ, năng lực, kinh nghiệm nhưng không làm thay đổi bản chât vê tư cách hợp lệ, ^d41-k3-b
 
-năng lực, kinh nghiệm của nhà đâu tư tham dự thâu;
+năng lực, kinh nghiệm của nhà đầu tư tham dự thâu;
 
 c) Không tổ chức thắm định kết quả lựa chọn nhà đầu tư trước khi phê duyệt; ^d41-k3-c
 
@@ -987,13 +987,13 @@ a) Lựa chọn nhà đầu tư khi chưa đáp ứng các điều kiện theo q
 
 28. cu ^d41-k28
 
-b) Chỉ định nhà đầu tư thực hiện dự án đầu tư có sử dụng đất khi chưa đáp ứng điêu kiện theo quy định. ^d41-k28-b
+b) Chỉ định nhà đầu tư thực hiện dự án đầu tư có sử dụng đất khi chưa đáp ứng điều kiện theo quy định. ^d41-k28-b
 
 5. Phạt tiền từ 100.000.000 đồng đến 150.000.000 đồng đối với một trong các hành vi sau: ^d41-k5
 
-_a) Đánh giá hồ sơ dự thầu, hồ sơ đề xuất của nhà đầu tư không đúng tiêu chuân đánh giá được phê duyệt trong hô sơ mời thâu, hô sơ yêu câu dẫn đến thay đôi kết quả lựa chọn nhà đâu tư;
+_a) Đánh giá hồ sơ dự thầu, hồ sơ đề xuất của nhà đầu tư không đúng tiêu chuẩn đánh giá được phê duyệt trong hồ sơ mời thâu, hồ sơ yêu câu dẫn đến thay đổi kết quả lựa chọn nhà đầu tư;
 
-b) Cho phép nhà đầu tư làm rõ đối với các nội dung về tư cách hợp lệ, năng lực, kinh nghiệm dân đên làm thay đôi bản chât về tư cách hợp lệ, năng lực, kinh nghiệm của của nhà đâu tư tham dự thâu. ^d41-k5-b
+b) Cho phép nhà đầu tư làm rõ đối với các nội dung về tư cách hợp lệ, năng lực, kinh nghiệm dân đên làm thay đổi bản chât về tư cách hợp lệ, năng lực, kinh nghiệm của của nhà đầu tư tham dự thâu. ^d41-k5-b
 
 #### Điều 42. Vi phạm về hợp đồng lựa chọn nhà đầu tư
 
@@ -1015,33 +1015,33 @@ b) Triển khai thi công trước khi ký hợp đồng. ^d42-k2-b
 
 #### Điều 43. Vi phạm về kê khai hồ sơ đăng ký doanh nghiệp
 
-Phạt tiền từ 20.000.000 đồng đến 30.000.000 đồng đối với hành vi kê khai không trung thực, không chính xác nội dung hô sơ đăng ký doanh nghiệp, hô sơ đăng ký thay đôi nội dung đăng ký doanh nghiệp đề được cập Giây chứng nhận đăng ký doanh nghiệp, Giây chứng nhận thay đôi nội dung đăng ký doanh nghiệp. ^d43
+Phạt tiền từ 20.000.000 đồng đến 30.000.000 đồng đối với hành vi kê khai không trung thực, không chính xác nội dung hồ sơ đăng ký doanh nghiệp, hồ sơ đăng ký thay đổi nội dung đăng ký doanh nghiệp đề được cập Giây chứng nhận đăng ký doanh nghiệp, Giây chứng nhận thay đổi nội dung đăng ký doanh nghiệp. ^d43
 
 #### Điều 44. Vi phạm về thời hạn đăng ký thay đỗi nội dung Giấy chứng nhận đăng ký doanh nghiệp
 
 1. Cảnh cáo đối với hành vi vi phạm thời hạn đăng ký thay đổi nội dung ^d44-k1
 
-Giấy chứng nhận đăng ký doanh nghiệp, đăng ký thay đôi nội dung đăng ký hoạt động chỉ nhánh, văn phòng đại diện, địa điêm kinh doanh quá thời hạn quy định từ 01 ngày đên 10 ngày.
+Giấy chứng nhận đăng ký doanh nghiệp, đăng ký thay đổi nội dung đăng ký hoạt động chi nhánh, văn phòng đại diện, địa điểm kinh doanh quá thời hạn quy định từ 01 ngày đên 10 ngày.
 
 vn 29
 
-2. Phạt tiền từ 3.000.000 đồng đến 5.000.000 đồng đối với hành vi vi phạm thời hạn đăng ký thay đôi nội dung Giây chứng nhận đăng ký doanh nghiệp, đăng ký thay đôi nội dung đăng ký hoạt động chỉ nhánh, văn phòng đại diện, địa điêm kinh doanh quá thời hạn quy định từ 11 ngày đên 30 ngày. ^d44-k2
+2. Phạt tiền từ 3.000.000 đồng đến 5.000.000 đồng đối với hành vi vi phạm thời hạn đăng ký thay đổi nội dung Giây chứng nhận đăng ký doanh nghiệp, đăng ký thay đổi nội dung đăng ký hoạt động chi nhánh, văn phòng đại diện, địa điểm kinh doanh quá thời hạn quy định từ 11 ngày đên 30 ngày. ^d44-k2
 
-3. Phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng đối với hành vi vi phạm thời hạn đăng ký thay đôi nội dung Giây chứng nhận đăng ký doanh nghiệp, đăng ký thay đôi nội dung đăng ký hoạt động chi nhánh, văn phòng đại diện, địa điêm kinh doanh quá thời hạn quy định từ 31 ngày đên 90 ngày. ^d44-k3
+3. Phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng đối với hành vi vi phạm thời hạn đăng ký thay đổi nội dung Giây chứng nhận đăng ký doanh nghiệp, đăng ký thay đổi nội dung đăng ký hoạt động chi nhánh, văn phòng đại diện, địa điểm kinh doanh quá thời hạn quy định từ 31 ngày đên 90 ngày. ^d44-k3
 
-4. Phạt tiền từ 10.000.000 đồng đến 20.000.000 đồng đối với hành vi vi phạm thời hạn đăng ký thay đôi nội dung Giây chứng nhận đăng ký doanh nghiệp, đăng ký thay đôi nội dung đăng ký hoạt động chi nhánh, văn phòng đại diện, địa điệm kinh doanh quá thời hạn quy định từ 91 ngày trở lên. ^d44-k4
+4. Phạt tiền từ 10.000.000 đồng đến 20.000.000 đồng đối với hành vi vi phạm thời hạn đăng ký thay đổi nội dung Giây chứng nhận đăng ký doanh nghiệp, đăng ký thay đổi nội dung đăng ký hoạt động chi nhánh, văn phòng đại diện, địa điệm kinh doanh quá thời hạn quy định từ 91 ngày trở lên. ^d44-k4
 
 5. Phạt tiền từ 20.000.000 đồng đến 30.000.000 đồng đối với hành vi ^d44-k5
 
-không đăng ký thay đôi nội dung Giây chứng nhận đăng ký doanh nghiệp, đăng
+không đăng ký thay đổi nội dung Giây chứng nhận đăng ký doanh nghiệp, đăng
 
-. ký thay đôi nội dung đăng ký hoạt động chỉ nhánh, văn phòng đại diện, địa điểm kinh doanh.
+. ký thay đổi nội dung đăng ký hoạt động chi nhánh, văn phòng đại diện, địa điểm kinh doanh.
 
 6. Biện pháp khắc phục hậu quả: ^d44-k6
 
-a) Buộc đăng ký thay đối nội dung Giấy chứng nhận đăng ký doanh nghiệp, đăng ký thay đôi nội dung đăng ký hoạt động chỉ nhánh, văn phòng đại diện, địa điệm kinh doanh đôi với hành vi vi phạm quy định tại khoản 1, khoản 2, khoản 3 và khoản 4 Điêu này trong trường hợp chưa đăng ký thay đôi theo quy định; ^d44-k6-a
+a) Buộc đăng ký thay đối nội dung Giấy chứng nhận đăng ký doanh nghiệp, đăng ký thay đổi nội dung đăng ký hoạt động chi nhánh, văn phòng đại diện, địa điệm kinh doanh đối với hành vi vi phạm quy định tại khoản 1, khoản 2, khoản 3 và khoản 4 Điều này trong trường hợp chưa đăng ký thay đổi theo quy định; ^d44-k6-a
 
-b) Buộc đăng ký thay đối nội dung Giấy chứng nhận đăng ký doanh nghiệp, đăng ký thay đôi nội dung đăng ký hoạt động chi nhánh; văn phòng đại diện, địa điêm kinh doanh đôi với hành vi vi phạm quy định tại [[#^d44-k5|khoản 5 Điều này]].: ^d44-k6-b
+b) Buộc đăng ký thay đối nội dung Giấy chứng nhận đăng ký doanh nghiệp, đăng ký thay đổi nội dung đăng ký hoạt động chi nhánh; văn phòng đại diện, địa điểm kinh doanh đối với hành vi vi phạm quy định tại [[#^d44-k5|khoản 5 Điều này]].: ^d44-k6-b
 
 #### Điều 45. Vi phạm về công bố nội dung đăng ký doanh nghiệp
 
@@ -1051,7 +1051,7 @@ a) Không thông báo công khai nội dung đăng ký doanh nghiệp trên Cổ
 
 b) Thông báo công khai nội dung đăng ký doanh nghiệp trên Cổng thông tin quốc gia về đăng ký doanh nghiệp không đúng thời hạn quy định. ^d45-k1-b
 
-2. Biện pháp khắc phục hậu quả: Buộc thông báo nội dung đăng ký doanh nghiệp trên Công thông tin quộc gia về đăng ký doanh nghiệpđôi với hành vi vi phạm quy định tại điêm a [[#^d45-k1|khoản 1 Điều này]]. ^d45-k2
+2. Biện pháp khắc phục hậu quả: Buộc thông báo nội dung đăng ký doanh nghiệp trên Công thông tin quộc gia về đăng ký doanh nghiệpđôi với hành vi vi phạm quy định tại điểm a [[#^d45-k1|khoản 1 Điều này]]. ^d45-k2
 
 30 _
 
@@ -1067,7 +1067,7 @@ b) Không có quyền góp vốn, mua cổ phần, phần vốn góp nhưng vẫ
 
 3. Phạt tiền từ 30.000.000 đồng đến 50.000.000 đồng đối với một trong các hành vi sau: ^d46-k3
 
-a) Không thực hiện thủ tục điều chỉnh vốn hoặc thay đổi thành viên, cô đông sáng lập theo quy định tại cơ quan đăng ký kinh doanh khi đã kết thúc thời hạn góp vôn và hệt thời gian điêu chỉnh vôn do thành viên, cô đông sáng lập không góp đủ vôn nhưng không có thành viên, cô đông sáng lập nào thực hiện cam kêt góp vôn; ^d46-k3-a
+a) Không thực hiện thủ tục điều chỉnh vốn hoặc thay đổi thành viên, cô đông sáng lập theo quy định tại cơ quan đăng ký kinh doanh khi đã kết thúc thời hạn góp vôn và hệt thời gian điều chỉnh vôn do thành viên, cô đông sáng lập không góp đủ vôn nhưng không có thành viên, cô đông sáng lập nào thực hiện cam kêt góp vôn; ^d46-k3-a
 
 b) Cố ý định giá tài sản góp vốn không đúng giá trị. ^d46-k3-b
 
@@ -1075,7 +1075,7 @@ b) Cố ý định giá tài sản góp vốn không đúng giá trị. ^d46-k3-
 
 a) Hoạt động kinh doanh dưới hình thức doanh nghiệp mà không đăng ký; ^d46-k4-a
 
-b)Tiếp tục kinh doanh khi đã bị thu hồi Giấy chứng nhận đăng ký doanh nghiệp hoặc bị cơ quan nhà nước có thâm quyền yêu câu tạm ngừng kinh doanh, đình chí hoạt động, châm dứt kinh doanh.
+b)Tiếp tục kinh doanh khi đã bị thu hồi Giấy chứng nhận đăng ký doanh nghiệp hoặc bị cơ quan nhà nước có thẩm quyền yêu câu tạm ngừng kinh doanh, đình chí hoạt động, chấm dứt kinh doanh.
 
 Trường hợp có vi phạm pháp luật về thuế thì xử lý theo quy định về xử phạt vi phạm hành chính trong lĩnh vực thuê.
 
@@ -1083,7 +1083,7 @@ Trường hợp có vi phạm pháp luật về thuế thì xử lý theo quy đ
 
 a) Buộc thay đổi thành viên góp vốn, mua cổ phần, phần vốn góp đối với hành vi vi phạm quy định tại [[#^d46-k2-b|điểm b khoản 2 Điều này]]; ^d46-k5-a
 
-b) Buộc thực hiện thủ tục điều chỉnh vốn hoặc thay đổi thành viên, cổ đông sáng lập đôi với hành vi vi phạm quy định tại điềm a [[#^d46-k3|khoản 3 Điều này]]; ^d46-k5-b
+b) Buộc thực hiện thủ tục điều chỉnh vốn hoặc thay đổi thành viên, cổ đông sáng lập đối với hành vi vi phạm quy định tại điềm a [[#^d46-k3|khoản 3 Điều này]]; ^d46-k5-b
 
 c) Buộc đăng ký thành lập doanh nghiệp đối với hành vi vi phạm quy định tại điệm a [[#^d46-k4|khoản 4 Điều này]]. ^d46-k5-c
 
@@ -1093,15 +1093,15 @@ c) Buộc đăng ký thành lập doanh nghiệp đối với hành vi vi phạm
 
 1. Phạt tiền từ 20.000.000 đồng đến 30.000.000 đồng đối với hành vi kê khai không vôn điều lệ có giá trị dưới 10 tỷ đông. ^d47-k1
 
-2. Phạt tiền từ 30.000.000 đồng đến 40.000.000 đồng đối với hành vì kê khai không vôn điêu lệ có giá trị từ 10 tỷ đông đên dưới 20 tỷ đông... ^d47-k2
+2. Phạt tiền từ 30.000.000 đồng đến 40.000.000 đồng đối với hành vì kê khai không vôn điều lệ có giá trị từ 10 tỷ đông đên dưới 20 tỷ đông... ^d47-k2
 
-3. Phạt tiền từ 40.000.000 đồng đến 60.000.000 đồng đối với hành vi kê khai không vôn điêu lệ có giá trị từ 20 tỷ đồng đên dưới 50 tỷ đông. ^d47-k3
+3. Phạt tiền từ 40.000.000 đồng đến 60.000.000 đồng đối với hành vi kê khai không vôn điều lệ có giá trị từ 20 tỷ đồng đên dưới 50 tỷ đông. ^d47-k3
 
-4. Phạt tiền từ 60.000.000 đồng đến 80.000.000 đồng đối với hành vi kê khai không vôn điêu lệ có giá trị từ 50 tỷ đông đên dưới 100 tỷ đông. ^d47-k4
+4. Phạt tiền từ 60.000.000 đồng đến 80.000.000 đồng đối với hành vi kê khai không vôn điều lệ có giá trị từ 50 tỷ đông đên dưới 100 tỷ đông. ^d47-k4
 
-5. Phạt tiền từ 80.000.000 đồng đến 100.000.000 đồng đối với hành vi kê khai không vôn điêu lệ có giá trị từ 100 tỷ đông trở lên. -_- ^d47-k5
+5. Phạt tiền từ 80.000.000 đồng đến 100.000.000 đồng đối với hành vi kê khai không vôn điều lệ có giá trị từ 100 tỷ đông trở lên. -_- ^d47-k5
 
-6. Biện pháp khắc phục hậu quả: Buộc đăng ký điều chỉnh vốn điều lệ bằng với sô vôn thực góp đôi với hành vi vi phạm quy định tại khoản 1, khoản 2, khoản 3, khoản 4 và [[#^d47-k5|khoản 5 Điều này]]. ^d47-k6
+6. Biện pháp khắc phục hậu quả: Buộc đăng ký điều chỉnh vốn điều lệ bằng với sô vôn thực góp đối với hành vi vi phạm quy định tại khoản 1, khoản 2, khoản 3, khoản 4 và [[#^d47-k5|khoản 5 Điều này]]. ^d47-k6
 
 #### Điều 48. Vi phạm về chế độ báo cáo và thực hiện yêu cầu của cơ quan đăng ký kinh doanh
 
@@ -1115,35 +1115,35 @@ b) Báo cáo không đầy đủ nội dung, không chính xác theo yêu cầu 
 
 _..a) Tiếp tục kinh doanh ngành, nghề kinh doanh có điều kiện khi có yêu câu tạm ngừng của cơ quan đăng ký kinh doanh;
 
-b) Không đăng ký thay đổi tên doanh nghiệp theo yêu cầu của cơ quan đăng ký kinh doanh đôi với trường hợp doanh nghiệp có tên xâm phạm quyên sở hữu công nghiệp. ^d48-k2-b
+b) Không đăng ký thay đổi tên doanh nghiệp theo yêu cầu của cơ quan đăng ký kinh doanh đối với trường hợp doanh nghiệp có tên xâm phạm quyên sở hữu công nghiệp. ^d48-k2-b
 
 3. Biện pháp khắc phục hậu quả: ^d48-k3
 
 a) Buộc gửi báo cáo cho cơ quan đăng ký kinh doanh trong trường hợp ^d48-k3-a
 
-| không báo cáo đôi với hành vi vi phạm quy định tại điểm a khoản 1 Điều này;
+| không báo cáo đối với hành vi vi phạm quy định tại điểm a khoản 1 Điều này;
 
-b) Buộc bỗ sung nội dung đầy đủ, chính xác vào báo cáo gửi cơ quan đăng ký kinh doanh đôi với hành vi vi phạm quy định tại [[#^d48-k1-b|điểm b khoản 1 Điều này]]; ^d48-k3-b
+b) Buộc bỗ sung nội dung đầy đủ, chính xác vào báo cáo gửi cơ quan đăng ký kinh doanh đối với hành vi vi phạm quy định tại [[#^d48-k1-b|điểm b khoản 1 Điều này]]; ^d48-k3-b
 
 32 -_
 
-c) Buộc thay đổi tên doanh nghiệp hoặc buộc loại bỏ yếu tố vi phạm trong tên doanh nghiệp đôi với hành vi vi phạm quy định tại [[#^d48-k2-b|điểm b khoản 2 Điều này]]. ^d48-k3-c
+c) Buộc thay đổi tên doanh nghiệp hoặc buộc loại bỏ yếu tố vi phạm trong tên doanh nghiệp đối với hành vi vi phạm quy định tại [[#^d48-k2-b|điểm b khoản 2 Điều này]]. ^d48-k3-c
 
 #### Điều 49. Vi phạm về thông báo thay đổi nội dung đăng ký doanh nghiệp
 
 1. Cảnh cáo đối với hành vi vi phạm thời hạn thông báo thay đổi nội dung đăng ký doanh nghiệp từ 01 ngày đên 10 ngày. ^d49-k1
 
-2. Phạt tiền từ 3.000.000 đồng đến 5.000.000 đồng đối với hành vi vi phạm thời hạn thông báo thay đôi nội dung đăng ký doanh nghiệp từ 11 ngày đến 30 ngày. ^d49-k2
+2. Phạt tiền từ 3.000.000 đồng đến 5.000.000 đồng đối với hành vi vi phạm thời hạn thông báo thay đổi nội dung đăng ký doanh nghiệp từ 11 ngày đến 30 ngày. ^d49-k2
 
-3. Phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng đối với hành vi vi phạm thời hạn thông báo thay đôi nội dung đăng ký doanh nghiệp từ 31 ngày đên 90 ngày. ^d49-k3
+3. Phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng đối với hành vi vi phạm thời hạn thông báo thay đổi nội dung đăng ký doanh nghiệp từ 31 ngày đên 90 ngày. ^d49-k3
 
-4. Phạt tiền từ 10.000.000 đồng đến 20.000.000 đồng đối với hành vi vi phạm thời hạn thông báo thay đôi nội dung đăng ký doanh nghiệp từ 91 ngày trở lên. ^d49-k4
+4. Phạt tiền từ 10.000.000 đồng đến 20.000.000 đồng đối với hành vi vi phạm thời hạn thông báo thay đổi nội dung đăng ký doanh nghiệp từ 91 ngày trở lên. ^d49-k4
 
 5. Phạt tiền từ 20.000.000 đồng đến 30.000.000 đồng đối với hành vi không thông báo thay đổi nội dung đăng ký doanh nghiệp theo quy định. ^d49-k5
 
 6. Biện pháp khắc phục hậu quả: ^d49-k6
 
-a) Buộc gửi thông báo đến cơ quan đăng ký kinh doanh đối với hành vi vi phạm quy định tại khoản 1, khoản 2, khoản 3 và [[#^d49-k4|khoản 4 Điều này]] trong trường hợp chưa thông báo thay đôi theo quy định; ^d49-k6-a
+a) Buộc gửi thông báo đến cơ quan đăng ký kinh doanh đối với hành vi vi phạm quy định tại khoản 1, khoản 2, khoản 3 và [[#^d49-k4|khoản 4 Điều này]] trong trường hợp chưa thông báo thay đổi theo quy định; ^d49-k6-a
 
 b) Buộc gửi thông báo đến cơ quan đăng ký kinh doanh đối với hành vi vi phạm quy định tại [[#^d49-k5|khoản 5 Điều này]]. ^d49-k6-b
 
@@ -1151,23 +1151,23 @@ b) Buộc gửi thông báo đến cơ quan đăng ký kinh doanh đối với h
 
 1. Phạt tiền từ 10.000.000 đồng đến 15.000.000 đồng đối với một trong các hành vi sau: ^d50-k1
 
-a) Không thông báo hoặc thông báo không đúng thời hạn đến cơ quan đăng ký kinh doanh, cơ quan thuê về việc cho thuê doanh nghiệp đôi với doanh nghiệp tư nhân. ^d50-k1-a
+a) Không thông báo hoặc thông báo không đúng thời hạn đến cơ quan đăng ký kinh doanh, cơ quan thuê về việc cho thuê doanh nghiệp đối với doanh nghiệp tư nhân. ^d50-k1-a
 
 Trường hợp có vi phạm pháp luật về thuế thì xử lý theo quy định về xử phạt vi phạm hành chính trong lĩnh vực thuê;
 
-b) Không thông báo hoặc thông báo không đúng thời hạn đến cơ quan đăng ký kinh doanh nơi doanh nghiệp đặt trụ sở chính khi có thay đôi thông tin về người đại diện theo ủy quyên của chủ sở hữu, thành viên công ty trách nhiệm hữu hạn là tô chức, công ty; ^d50-k1-b
+b) Không thông báo hoặc thông báo không đúng thời hạn đến cơ quan đăng ký kinh doanh nơi doanh nghiệp đặt trụ sở chính khi có thay đổi thông tin về người đại diện theo ủy quyên của chủ sở hữu, thành viên công ty trách nhiệm hữu hạn là tô chức, công ty; ^d50-k1-b
 
 vn 3
 
-c) Không thông báo hoặc thông báo không đúng thời hạn đến cơ quan đăng ký kinh doanh vê thời điêm và thời hạn tạm dừng kinh doanh hoặc tiêp tục kinh doanh. ^d50-k1-c
+c) Không thông báo hoặc thông báo không đúng thời hạn đến cơ quan đăng ký kinh doanh vê thời điểm và thời hạn tạm dừng kinh doanh hoặc tiêp tục kinh doanh. ^d50-k1-c
 
 2. Biện pháp khắc phục hậu quả: ^d50-k2
 
-a) Buộc thông báo về việc cho thuê doanh nghiệp tư nhân đến cơ quan đăng ký kinh doanh, cơ quan thuê trong trường hợp không thông báo đối với hành vi vi phạm quy định tại điêm a [[#^d50-k1|khoản 1 Điều này]]; ^d50-k2-a
+a) Buộc thông báo về việc cho thuê doanh nghiệp tư nhân đến cơ quan đăng ký kinh doanh, cơ quan thuê trong trường hợp không thông báo đối với hành vi vi phạm quy định tại điểm a [[#^d50-k1|khoản 1 Điều này]]; ^d50-k2-a
 
-_b) Buộc thông báo khi có thay đổi thông tin về người đại diện theo ủy quyên của chủ sở hữu, thành viên công ty trách nhiệm hữu hạn là tô chức, công ty đên cơ quan đăng ký kinh doanh trong trường hợp không thông báo đôi với hành vi vi phạm quy định tại điệm b khoản 1 Điêu này;
+_b) Buộc thông báo khi có thay đổi thông tin về người đại diện theo ủy quyên của chủ sở hữu, thành viên công ty trách nhiệm hữu hạn là tô chức, công ty đên cơ quan đăng ký kinh doanh trong trường hợp không thông báo đối với hành vi vi phạm quy định tại điệm b khoản 1 Điều này;
 
-..©) Buộc thông báo về thời điểm và thời hạn tạm dừng kinh doanh hoặc tiếp tục kinh doanh đên cơ quan đăng ký kinh doanh trong trường hợp không thông báo đôi với hành vi vi phạm quy định tại điệm c [[#^d50-k1|khoản 1 Điều này]].
+..©) Buộc thông báo về thời điểm và thời hạn tạm dừng kinh doanh hoặc tiếp tục kinh doanh đên cơ quan đăng ký kinh doanh trong trường hợp không thông báo đối với hành vi vi phạm quy định tại điệm c [[#^d50-k1|khoản 1 Điều này]].
 
 #### Điều 51. Vi phạm về người đại diện theo pháp luật và người đại diện
 
@@ -1185,11 +1185,11 @@ d) Ủy quyền vượt quá số lượng người được ủy quyền tối 
 
 2. Biện pháp khắc phục hậu quả: ^d51-k2
 
-a) Buộc đăng ký người đang cư trú tại Việt Nam làm người đại diện của doanh nghiệp đôi với hành vi vi phạm quy định tại điêm a [[#^d51-k1|khoản 1 Điều này]]; ^d51-k2-a
+a) Buộc đăng ký người đang cư trú tại Việt Nam làm người đại diện của doanh nghiệp đối với hành vi vi phạm quy định tại điểm a [[#^d51-k1|khoản 1 Điều này]]; ^d51-k2-a
 
 b) Buộc ủy quyền cho người khác làm đại diện đối với hành vi vi phạm quy định tại điệm b [[#^d51-k1|khoản 1 Điều này]]; ^d51-k2-b
 
-c) Buộc thay đổi người đại diện đáp ứng các tiêu chuẩn theo quy định đối với hành vi vi phạm quy định tại điêm c khoản 1 Điêu này. ^d51-k2-c
+c) Buộc thay đổi người đại diện đáp ứng các tiêu chuẩn theo quy định đối với hành vi vi phạm quy định tại điểm c khoản 1 Điều này. ^d51-k2-c
 
 #### Điều 52. Vi phạm khác liên quan đến tổ chức, quản lý doanh nghiệp
 
@@ -1211,21 +1211,21 @@ a) Không cấp giấy chứng nhận phần vốn góp cho thành viên công t
 
 b) Không lập sổ đăng ký thành viên, số đăng ký cỏ đông phát hành cả phiếu; ^d52-k2-b
 
-c) Không gắn tên doanh nghiệp tại trụ sở chính, không viết hoặc gắn tên chỉ nhánh, văn phòng đại diện, địa điệm kinh doanh tại trụ sở chi nhánh, văn phòng đại diện, địa điểm kinh doanh; ^d52-k2-c
+c) Không gắn tên doanh nghiệp tại trụ sở chính, không viết hoặc gắn tên chi nhánh, văn phòng đại diện, địa điệm kinh doanh tại trụ sở chi nhánh, văn phòng đại diện, địa điểm kinh doanh; ^d52-k2-c
 
-d) Không lưu giữ các tài liệu tại trụ sở chính hoặc địa điểm khác được quy định trong Điêu lệ công ty. ^d52-k2-d
+d) Không lưu giữ các tài liệu tại trụ sở chính hoặc địa điểm khác được quy định trong Điều lệ công ty. ^d52-k2-d
 
 3. Biện pháp khắc phục hậu quả: ^d52-k3
 
-a) Buộc miễn nhiệm chức danh quán lý của người không được quyền quản lý doanh nghiệp đôi với hành vi vi phạm quy định tại điệm a [[#^d52-k1|khoản 1 Điều này]]; ^d52-k3-a
+a) Buộc miễn nhiệm chức danh quán lý của người không được quyền quản lý doanh nghiệp đối với hành vi vi phạm quy định tại điệm a [[#^d52-k1|khoản 1 Điều này]]; ^d52-k3-a
 
-b) Buộc miễn nhiệm chức danh Giám đốc (Tông Giám đốc) đối với người không đủ tiêu chuân và điều kiện đôi với hành vi vi phạm quy định tại điêm b [[#^d52-k1|khoản 1 Điều này]]; ^d52-k3-b
+b) Buộc miễn nhiệm chức danh Giám đốc (Tông Giám đốc) đối với người không đủ tiêu chuẩn và điều kiện đối với hành vi vi phạm quy định tại điểm b [[#^d52-k1|khoản 1 Điều này]]; ^d52-k3-b
 
-c) Buộc cấp giấy chứng nhận phần vốn góp cho thành viên công ty theo quy định đôi với hành vi vi phạm quy định tại [[#^d52-k2-a|điểm a khoản 2 Điều này]]; ^d52-k3-c
+c) Buộc cấp giấy chứng nhận phần vốn góp cho thành viên công ty theo quy định đối với hành vi vi phạm quy định tại [[#^d52-k2-a|điểm a khoản 2 Điều này]]; ^d52-k3-c
 
 d) Buộc lập sổ đăng ký thành viên, số đăng ký cổ đông theo quy định đối với hành vi vi phạm quy định tại điệm b [[#^d52-k2|khoản 2 Điều này]]; ^d52-k3-d
 
-đ) Buộc gắn tên doanh nghiệp tại trụ SỞ chính, viết hoặc gắn tên chi nhánh, văn phòng đại diện, địa điêm kinh doanh đôi với hành vi vi phạm quy định tại điêm c khoản 2 Điêu này. ^d52-k3-dd
+đ) Buộc gắn tên doanh nghiệp tại trụ SỞ chính, viết hoặc gắn tên chi nhánh, văn phòng đại diện, địa điểm kinh doanh đối với hành vi vi phạm quy định tại điểm c khoản 2 Điều này. ^d52-k3-dd
 
 #### Điều 53. Vi phạm về Ban kiểm soát
 
@@ -1247,21 +1247,21 @@ a) Buộc tổ chức lại Ban kiểm soát theo đúng quy định của pháp
 
 b) Buộc thành lập Ban kiểm soát theo quy định của pháp luật đối với hành vi vi phạm quy định tại điểm a khoản 2 Điều này; ^d53-k3-b
 
-, c) Buộc miễn nhiệm Trưởng ban Kiểm soát, Kiểm soát viên không đủ tiêu chuân và điều kiện đôi với hành vì vì phạm quy định tại [[#^d53-k2-b|điểm b khoản 2 Điều này]].
+, c) Buộc miễn nhiệm Trưởng ban Kiểm soát, Kiểm soát viên không đủ tiêu chuẩn và điều kiện đối với hành vì vì phạm quy định tại [[#^d53-k2-b|điểm b khoản 2 Điều này]].
 
-#### Điều 54. Vi phạm về thành lập, chấm dứt hoạt động chỉ nhánh, văn phòng đại diện, địa điểm kinh doanh của doanh nghiệp
+#### Điều 54. Vi phạm về thành lập, chấm dứt hoạt động chi nhánh, văn phòng đại diện, địa điểm kinh doanh của doanh nghiệp
 
 1. Phạt tiền từ 20.000.000 đồng đến 30.000.000 đồng đối với một trong - các hành vi sau: ^d54-k1
 
-a) Kinh doanh ở địa điểm mà không thông báo với cơ quan đăng ký kinh doanh nơi doanh nghiệp (trường hợp địa điêm kinh doanh trực thuộc doanh nghiệp) hoặc chỉ nhánh (trường hợp địa điểm kinh doanh trực thuộc chỉ nhánh) thực hiện hoạt động kinh doanh. ^d54-k1-a
+a) Kinh doanh ở địa điểm mà không thông báo với cơ quan đăng ký kinh doanh nơi doanh nghiệp (trường hợp địa điểm kinh doanh trực thuộc doanh nghiệp) hoặc chi nhánh (trường hợp địa điểm kinh doanh trực thuộc chi nhánh) thực hiện hoạt động kinh doanh. ^d54-k1-a
 
 Trường hợp có vi phạm pháp luật về thuế thì xử lý theo quy định về xử phạt vi phạm hành chính trong lĩnh vực thuê;
 
 b) Chấm dứt hoạt động của chi nhánh, văn phòng đại diện, địa điểm kinh doanh nhưng không thông báo cho cơ quan đăng ký kinh doanh; ^d54-k1-b
 
-c) Chuyển trụ sở chi nhánh, văn phòng đại diện sang tỉnh, thành phố trực thuộc trung ương khác nơi chỉ nhánh, văn phòng đại diện đã đăng ký nhưng không thông báo với cơ quan đăng ký kinh doanh nơi chỉ nhánh, văn phòng đại diện chuyên đên. ^d54-k1-c
+c) Chuyển trụ sở chi nhánh, văn phòng đại diện sang tỉnh, thành phố trực thuộc trung ương khác nơi chi nhánh, văn phòng đại diện đã đăng ký nhưng không thông báo với cơ quan đăng ký kinh doanh nơi chi nhánh, văn phòng đại diện chuyên đên. ^d54-k1-c
 
-2. Biện pháp khắc phục hậu quả: Buộc thông báo cho cơ quan đăng ký kinh doanh đôi với hành vi vi phạm quy định tại [[#^d54-k1|khoản 1 Điều này]]. ^d54-k2
+2. Biện pháp khắc phục hậu quả: Buộc thông báo cho cơ quan đăng ký kinh doanh đối với hành vi vi phạm quy định tại [[#^d54-k1|khoản 1 Điều này]]. ^d54-k2
 
 #### Điều 55. Vi phạm về công ty hợp danh
 
@@ -1271,7 +1271,7 @@ a) Không có ít nhất 02 thành viên là chủ sở hữu chung của công 
 
 b) Thành viên hợp danh đồng thời là chủ doanh nghiệp tư nhân hoặc là thành viên hợp danh của công ty hợp danh khác (trừ trường hợp được sự nhât trí của các thành viên hợp danh còn lại); ^d55-k1-b
 
--.. ©) Thành viên hợp danh hoặc thành viên góp vốn không nộp đủ số vốn cam kêt góp vào công ty trong thời hạn 15 ngày kê từ ngày được chập thuận, trừ trường hợp Hội đông thành viên quyêt định thời hạn khác.
+-.. ©) Thành viên hợp danh hoặc thành viên góp vốn không nộp đủ số vốn cam kêt góp vào công ty trong thời hạn 15 ngày kể từ ngày được chập thuận, trừ trường hợp Hội đông thành viên quyết định thời hạn khác.
 
 36 _
 
@@ -1291,7 +1291,7 @@ d) Thành lập nhiều doanh nghiệp tư nhân hoặc đồng thời là chủ
 
 đ) Mua doanh nghiệp tư nhân nhưng không đăng ký thay đổi chủ doanh nghiệp tư nhân. ^d56-k1-dd
 
-2. Biện pháp khắc phục hậu quả: Buộc đăng ký thay đổi chủ doanh nghiệp tư nhân đôi với hành vi vi phạm quy định tại điêm đ [[#^d56-k1|khoản 1 Điều này]]. ^d56-k2
+2. Biện pháp khắc phục hậu quả: Buộc đăng ký thay đổi chủ doanh nghiệp tư nhân đối với hành vi vi phạm quy định tại điểm đ [[#^d56-k1|khoản 1 Điều này]]. ^d56-k2
 
 #### Điều 57. Vi phạm về việc chia, tách, hợp nhất, sáp nhập doanh nghiệp
 
@@ -1299,9 +1299,9 @@ d) Thành lập nhiều doanh nghiệp tư nhân hoặc đồng thời là chủ
 
 a) Không gửi hoặc gửi không đúng thời hạn Nghị quyết, Quyết định chia công ty đên tật cả chủ nợ và thông báo cho người lao động biêt; ^d57-a
 
-b) Không đăng ký thay đôi vốn điều lệ, số lượng thành viên, cổ đông tương ứng với phân vôn góp, cô phân và sô lượng thành viên, cô đông giảm xuông ^d57-b
+b) Không đăng ký thay đổi vốn điều lệ, số lượng thành viên, cổ đông tương ứng với phân vôn góp, cô phân và sô lượng thành viên, cô đông giảm xuông ^d57-b
 
-(nêu có) đôi với doanh nghiệp bị tách hoặc không đăng ký doanh nghiệp đối với các doanh nghiệp được tách;
+(nêu có) đối với doanh nghiệp bị tách hoặc không đăng ký doanh nghiệp đối với các doanh nghiệp được tách;
 
 c) Không gửi hoặc gửi không đúng thời hạn Nghị quyết, Quyết định tách công ty đên tật cả chủ nợ và thông báo cho người lao động biêt; ^d57-c
 
@@ -1311,39 +1311,39 @@ c) Không gửi hoặc gửi không đúng thời hạn Nghị quyết, Quyết 
 
 Đ me".
 
-e) Không gửi hoặc gửi không đúng thời hạn thông báo bằng văn bản đến cơ quan đăng ký kinh doanh nơi doanh nghiệp bị sáp nhập đặt trụ sở chính đề thực hiện châm dứt tôn tại của doanh nghiệp bị sáp nhập kê từ ngày hoàn thành việc sáp nhập doanh nghiệp. ^d57-e
+e) Không gửi hoặc gửi không đúng thời hạn thông báo bằng văn bản đến cơ quan đăng ký kinh doanh nơi doanh nghiệp bị sáp nhập đặt trụ sở chính đề thực hiện chấm dứt tôn tại của doanh nghiệp bị sáp nhập kể từ ngày hoàn thành việc sáp nhập doanh nghiệp. ^d57-e
 
 2. Biện pháp khắc phục hậu quả: ^d57-k2
 
-a) Buộc phải gửi Nghị quyết, Quyết định chia công ty cho tất cả chủ nợ và thông báo cho người lao động trong trường hợp không gửi Nghị quyêt, Quyêt định, thông báo đôi với hành vi vi phạm quy định tại điểm a khoản 1 Điều này; ^d57-k2-a
+a) Buộc phải gửi Nghị quyết, Quyết định chia công ty cho tất cả chủ nợ và thông báo cho người lao động trong trường hợp không gửi Nghị quyêt, Quyêt định, thông báo đối với hành vi vi phạm quy định tại điểm a khoản 1 Điều này; ^d57-k2-a
 
-b) Buộc doanh nghiệp bị tách đăng ký thay đôi vốn điều lệ, số lượng thành viên, cô đông tương ứng với phân vôn góp, cô phân và sô lượng thành viên, cô đông giảm xuống (nêu có) hoặc đăng ký doanh nghiệp được tách đôi với hành vi vi phạm quy định tại điệm b khoản 1 Điều này;: ^d57-k2-b
+b) Buộc doanh nghiệp bị tách đăng ký thay đổi vốn điều lệ, số lượng thành viên, cô đông tương ứng với phân vôn góp, cô phân và sô lượng thành viên, cô đông giảm xuống (nêu có) hoặc đăng ký doanh nghiệp được tách đối với hành vi vi phạm quy định tại điệm b khoản 1 Điều này;: ^d57-k2-b
 
-c) Buộc gửi Nghị quyết, Quyết định tách công ty cho các chủ nợ và thông báo cho người lao động trong trường hợp không gửi Nghị quyết, Quyết định, thông báo đôi với hành vi vi phạm quy định tại điểm c khoản 1 Điều này; ^d57-k2-c
+c) Buộc gửi Nghị quyết, Quyết định tách công ty cho các chủ nợ và thông báo cho người lao động trong trường hợp không gửi Nghị quyết, Quyết định, thông báo đối với hành vi vi phạm quy định tại điểm c khoản 1 Điều này; ^d57-k2-c
 
-d) Buộc gửi Hợp đồng hợp nhất cho các chủ nợ và thông báo cho người lao động trong trường hợp không gửi Hợp đông hợp nhât, thông báo đôi với hành vi vi phạm quy định tại điểm d khoản 1 Điều này; ^d57-k2-d
+d) Buộc gửi Hợp đồng hợp nhất cho các chủ nợ và thông báo cho người lao động trong trường hợp không gửi Hợp đông hợp nhât, thông báo đối với hành vi vi phạm quy định tại điểm d khoản 1 Điều này; ^d57-k2-d
 
-đ) Buộc gửi Hợp đồng sáp nhập cho các chủ nợ và thông báo cho người lao động trong trường hợp không gửi Hợp đông sáp nhập, thông báo đôi với hành vi vi phạm quy định tại điểm đ khoản 1 Điều này; ^d57-k2-dd
+đ) Buộc gửi Hợp đồng sáp nhập cho các chủ nợ và thông báo cho người lao động trong trường hợp không gửi Hợp đông sáp nhập, thông báo đối với hành vi vi phạm quy định tại điểm đ khoản 1 Điều này; ^d57-k2-dd
 
-e) Buộc gửi thông báo bằng văn bản về việc chấm dứt hoạt động đến cơ quan đăng ký kinh doanh nơi doanh nghiệp bị sáp nhập đặt trụ sở chính trong trường hợp không gửi thông báo đôi với hành vi vi phạm quy định tại điêm c khoản 1 Điều này. ^d57-k2-e
+e) Buộc gửi thông báo bằng văn bản về việc chấm dứt hoạt động đến cơ quan đăng ký kinh doanh nơi doanh nghiệp bị sáp nhập đặt trụ sở chính trong trường hợp không gửi thông báo đối với hành vi vi phạm quy định tại điểm c khoản 1 Điều này. ^d57-k2-e
 
 #### Điều 58. Vi phạm về giải thể doanh nghiệp
 
 1. Phạt tiền từ 20.000.000 đồng đến 30.000.000 đồng đối với một trong các hành vi sau: ^d58-k1
 
-a) Không thực hiện thủ tục giải thể khi kết thúc thời hạn hoạt động đã ghi trong Điêu lệ công ty mà không có quyêt định gia hạn; ^d58-k1-a
+a) Không thực hiện thủ tục giải thể khi kết thúc thời hạn hoạt động đã ghi trong Điều lệ công ty mà không có quyết định gia hạn; ^d58-k1-a
 
 b) Không thực hiện thủ tục giải thể khi công ty không còn đủ số lượng thành viên tôi thiêu theo quy định trong thời hạn 06 tháng liên tục mà không làm thủ tục chuyên đôi loại hình doanh nghiệp; ^d58-k1-b
 
-c) Không thực hiện thủ tục chấm dứt hoạt động của chi nhánh, văn phòng đại diện, địa điểm kinh doanh trước khi nộp hô sơ đăng ký giải thê doanh nghiệp. ^d58-k1-c
+c) Không thực hiện thủ tục chấm dứt hoạt động của chi nhánh, văn phòng đại diện, địa điểm kinh doanh trước khi nộp hồ sơ đăng ký giải thê doanh nghiệp. ^d58-k1-c
 
 38 l c
 
 2. Biện pháp khắc phục hậu quả: ^d58-k2
 
-a) Buộc thực hiện thủ tục giải thể doanh nghiệp đối với hành vi vi phạm quy định tại điêm a và điêm b [[#^d58-k1|khoản 1 Điều này]]; ^d58-k2-a
+a) Buộc thực hiện thủ tục giải thể doanh nghiệp đối với hành vi vi phạm quy định tại điểm a và điểm b [[#^d58-k1|khoản 1 Điều này]]; ^d58-k2-a
 
-b) Buộc thực hiện thủ tục chấm dứt hoạt động của chi nhánh, văn phòng đại diện, địa điểm kinh doanh đôi với hành vi vi phạm quy định tại điểm c khoản 1 Điêu này. ^d58-k2-b
+b) Buộc thực hiện thủ tục chấm dứt hoạt động của chi nhánh, văn phòng đại diện, địa điểm kinh doanh đối với hành vi vi phạm quy định tại điểm c khoản 1 Điều này. ^d58-k2-b
 
 #### Điều 59. Vi phạm đối với doanh nghiệp được tổ chức theo mô hình công ty mẹ, công ty con
 
@@ -1353,7 +1353,7 @@ Phạt tiền từ 50.000.000 đồng đến 70.000.000 đồng đối với m�
 
 2. Cùng góp vốn, mua cô phần để sở hữu chéo lẫn nhau. ^d59-k2
 
-3. Cùng góp vốn, mua cổ phần của doanh nghiệp khác hoặc thành lập doanh nghiệp mới (đôi với các công ty con có cùng một công ty mẹ là doanh nghiệp có sở hữu ít nhất 65% vôn nhà nước). ^d59-k3
+3. Cùng góp vốn, mua cổ phần của doanh nghiệp khác hoặc thành lập doanh nghiệp mới (đối với các công ty con có cùng một công ty mẹ là doanh nghiệp có sở hữu ít nhất 65% vôn nhà nước). ^d59-k3
 
 -. Điều 60. Vi phạm đối với doanh nghiệp xã hội
 
@@ -1365,7 +1365,7 @@ b) Sử dụng không đúng mục đích các khoản tài trợ được huy �
 
 c) Không gửi cam kết, thông báo hoặc gửi cam kết, thông báo không đúng thời hạn tới cơ quan đăng ký kinh doanh nơi doanh nghiệp đặt trụ sở chính khi ^d59-k1-c
 
-. có sự thay đôi nội dung, châm dứt cam kêt thực hiện mục tiêu xã hội, môi trường;
+. có sự thay đổi nội dung, chấm dứt cam kêt thực hiện mục tiêu xã hội, môi trường;
 
 d) Không thực hiện duy trì mục tiêu hoạt động và điều kiện theo quy định trong quá trình hoạt động. ^d59-k1-d
 
@@ -1375,7 +1375,7 @@ a) Buộc bổ sung đủ vần để tái đầu tư thực hiện mục tiêu 
 
 b) Buộc hoàn trả các khoản tài trợ được sử dụng không đúng mục đích đối với hành vi vi phạm quy định tại [[#^d59-k1-b|điểm b khoản 1 Điều này]]; ^d59-k2-b
 
-c) Buộc gửi cam kết, thông báo tới cơ quan đăng ký kinh doanh theo quy định trong trường hợp không gửi cam kêt, thông báo đôi với hành vi vi phạm quy định tại điêm c [[#^d59-k1|khoản 1 Điều này]]; ^d59-k2-c
+c) Buộc gửi cam kết, thông báo tới cơ quan đăng ký kinh doanh theo quy định trong trường hợp không gửi cam kêt, thông báo đối với hành vi vi phạm quy định tại điểm c [[#^d59-k1|khoản 1 Điều này]]; ^d59-k2-c
 
 ˆ 39
 
@@ -1389,7 +1389,7 @@ a) Không thực hiện hoặc thực hiện không đầy đủ, không đúng 
 
 b) Có nhiều hơn 01 người đại diện theo pháp luật nhưng không thông báo với cơ quan đại diện chủ sở hữu nhà nước hoặc không công khai trên công thông tin hoặc trang thông tin điện tử của doanh nghiệp; ^d61-k1-b
 
-c) Thực hiện công bố thông tin qua người được ủy quyền công bố thông tin nhưng không gửi thông báo ủy quyên tới cơ quan đại diện chủ sở hữu nhà nước, Bộ Kê hoạch và Đâu tư; ^d61-k1-c
+c) Thực hiện công bố thông tin qua người được ủy quyền công bố thông tin nhưng không gửi thông báo ủy quyên tới cơ quan đại diện chủ sở hữu nhà nước, Bộ Kê hoạch và Đầu tư; ^d61-k1-c
 
 d) Tạm hoãn công bố thông tin nhưng không báo cáo lý do của việc tạm hoãn hoặc không gửi thông báo đê nghị tạm hoãn công bô thông tin cho cơ quan đại diện chủ sở hữu nhà nước. ^d61-k1-d
 
@@ -1403,15 +1403,15 @@ b) Không xây dựng Quy chế công bố thông tin của doanh nghiệp theo 
 
 3. Biện pháp khắc phục hậu quả: ^d61-k3
 
-.. a) Buộc thực hiện công bố thông tin trong trường hợp không công bố hoặc bô sung, sửa đôi nội dung thông tin đã công bô đôi với hành vi vi phạm quy định tại điêm a [[#^d61-k1|khoản 1 Điều này]];
+.. a) Buộc thực hiện công bố thông tin trong trường hợp không công bố hoặc bô sung, sửa đổi nội dung thông tin đã công bô đối với hành vi vi phạm quy định tại điểm a [[#^d61-k1|khoản 1 Điều này]];
 
-b) Buộc báo cáo, thông báo thông tin theo quy định đối với hành vi vi phạm quy định tại điêm b, điềm c, điêm d [[#^d61-k1|khoản 1 Điều này]]; ^d61-k3-b
+b) Buộc báo cáo, thông báo thông tin theo quy định đối với hành vi vi phạm quy định tại điểm b, điềm c, điểm d [[#^d61-k1|khoản 1 Điều này]]; ^d61-k3-b
 
-c) Buộc lập trang thông tin điện tử của doanh nghiệp theo quy định đối với hành vi vi phạm quy định tại điêm a [[#^d61-k2|khoản 2 Điều này]]; ^d61-k3-c
+c) Buộc lập trang thông tin điện tử của doanh nghiệp theo quy định đối với hành vi vi phạm quy định tại điểm a [[#^d61-k2|khoản 2 Điều này]]; ^d61-k3-c
 
-d) Buộc xây dựng Quy chế công bố thông tin theo quy định đối với hành vi vi phạm quy định tại điêm b khoản 2 Điêu này; ^d61-k3-d
+d) Buộc xây dựng Quy chế công bố thông tin theo quy định đối với hành vi vi phạm quy định tại điểm b khoản 2 Điều này; ^d61-k3-d
 
-đ) Buộc công bố trên trang thông tin điện tử của doanh nghiệp, cổng hoặc trang thông tin điện tử của cơ quan đại diện chủ sở hữu và Công thông tin doanh nghiệp đôi với hành vi vi phạm quy định tại điêm c [[#^d61-k3|khoản 3 Điều này]]. ^d61-k3-dd
+đ) Buộc công bố trên trang thông tin điện tử của doanh nghiệp, cổng hoặc trang thông tin điện tử của cơ quan đại diện chủ sở hữu và Công thông tin doanh nghiệp đối với hành vi vi phạm quy định tại điểm c [[#^d61-k3|khoản 3 Điều này]]. ^d61-k3-dd
 
 40 „
 
@@ -1425,11 +1425,11 @@ b) Không được quyền thành lập hộ kinh doanh nhưng vẫn thành lậ
 
 c) Không đăng ký thành lập hộ kinh doanh trong những trường hợp phải đăng ký theo quy định; ^d62-k1-c
 
-d) Không đăng ký thay đổi nội dung Giấy chứng nhận đăng ký hộ kinh doanh với cơ quan đăng ký kinh doanh cập huyện trong thời hạn 10 ngày kê từ ngày có thay đôi. ^d62-k1-d
+d) Không đăng ký thay đổi nội dung Giấy chứng nhận đăng ký hộ kinh doanh với cơ quan đăng ký kinh doanh cập huyện trong thời hạn 10 ngày kể từ ngày có thay đổi. ^d62-k1-d
 
 2. Phạt tiền từ 10.000.000 đồng đến 20.000.000 đồng đối với một trong các hành vi sau: ^d62-k2
 
-a) Kê khai không trung thực, không chính xác hồ sơ đăng ký hộ kinh doanh hoặc hô sơ đăng ký thay đôi nội dung đăng ký hộ kinh doanh. ^d62-k2-a
+a) Kê khai không trung thực, không chính xác hồ sơ đăng ký hộ kinh doanh hoặc hồ sơ đăng ký thay đổi nội dung đăng ký hộ kinh doanh. ^d62-k2-a
 
 Trường hợp có vi phạm pháp luật về thuế thì xử lý theo quy định về xử phạt vì phạm hành chính trong lĩnh vực thuê;
 
@@ -1437,9 +1437,9 @@ Trường hợp có vi phạm pháp luật về thuế thì xử lý theo quy đ
 
 3. Biện pháp khắc phục hậu quả: ^d62-k3
 
-a) Buộc đăng ký thành lập hộ kinh doanh theo quy định đối với hành vi vi phạm quy định tại điêm c [[#^d62-k1|khoản 1 Điều này]]; ^d62-k3-a
+a) Buộc đăng ký thành lập hộ kinh doanh theo quy định đối với hành vi vi phạm quy định tại điểm c [[#^d62-k1|khoản 1 Điều này]]; ^d62-k3-a
 
-b) Buộc đăng ký thay đổi nội dung Giấy chứng nhận đăng ký hộ kinh doanh trong trường hợp chưa đăng ký đôi với hành vi vi phạm quy định tại điêm d [[#^d62-k1|khoản 1 Điều này]]. ^d62-k3-b
+b) Buộc đăng ký thay đổi nội dung Giấy chứng nhận đăng ký hộ kinh doanh trong trường hợp chưa đăng ký đối với hành vi vi phạm quy định tại điểm d [[#^d62-k1|khoản 1 Điều này]]. ^d62-k3-b
 
 #### Điều 63. Vi phạm về chế độ thông tin báo cáo của hộ kinh doanh
 
@@ -1465,31 +1465,31 @@ Trường hợp có vi phạm pháp luật về thuế thì xử lý theo quy đ
 
 2. Biện pháp khắc phục hậu quả: ^d63-k2
 
-a) Buộc báo cáo tình hình kinh doanh theo yêu cầu đối với hành vi vi phạm quy định tại điêm a [[#^d63-k1|khoản 1 Điều này]]; ^d63-k2-a
+a) Buộc báo cáo tình hình kinh doanh theo yêu cầu đối với hành vi vi phạm quy định tại điểm a [[#^d63-k1|khoản 1 Điều này]]; ^d63-k2-a
 
-b) Buộc thông báo với cơ quan đăng ký kinh doanh cấp huyện đối với hành vi vi phạm quy định tại điểm b, điểm c, điểm d, điêm đ, điểm e và điểm g khoản 1 Điêu này. ^d63-k2-b
+b) Buộc thông báo với cơ quan đăng ký kinh doanh cấp huyện đối với hành vi vi phạm quy định tại điểm b, điểm c, điểm d, điểm đ, điểm e và điểm g khoản 1 Điều này. ^d63-k2-b
 
 #### Điều 64. Vi phạm về đăng ký, đăng ký thay đối nội dung đăng ký hợp tác xã, liên hiệp hợp tác xã
 
 1. Phạt tiền từ 10.000.000 đồng đến 20.000.000 đồng đối với một trong các hành vi sau:;: ^d64-k1
 
-..a) Không đăng ký theo quy định với cơ quan nhà nước có thẩm quyền đã cập Giây chứng nhận đăng ký trong trường hợp hợp tác xã, liên hiệp hợp tác xã thay đôi một trong các nội dung về tên, địa chỉ trụ sở chính, ngành, nghê sản
+..a) Không đăng ký theo quy định với cơ quan nhà nước có thẩm quyền đã cập Giây chứng nhận đăng ký trong trường hợp hợp tác xã, liên hiệp hợp tác xã thay đổi một trong các nội dung về tên, địa chỉ trụ sở chính, ngành, nghê sản
 
-i xuất, kinh doanh, vôn điêu lệ, người đại diện theo pháp luật; tên, địa chí, người đại diện chi nhánh, văn phòng đại diện;
+i xuất, kinh doanh, vôn điều lệ, người đại diện theo pháp luật; tên, địa chí, người đại diện chi nhánh, văn phòng đại diện;
 
-„ b) Đăng ký không đúng thời hạn theo quy định với cơ quan nhà nước có thâm quyên đã cấp Giây chứng nhận đăng ký trong trường hợp hợp tác xã, liên hiệp hợp tác xã thay đôi một trong các nội dung về tên, địa chỉ trụ sở chính, ngành, nghê sản xuât, kinh doanh, vôn điêu lệ, người đại diện theo pháp luật; tên, địa chỉ, người đại diện chị nhánh, văn phòng đại diện.
+„ b) Đăng ký không đúng thời hạn theo quy định với cơ quan nhà nước có thâm quyên đã cấp Giây chứng nhận đăng ký trong trường hợp hợp tác xã, liên hiệp hợp tác xã thay đổi một trong các nội dung về tên, địa chỉ trụ sở chính, ngành, nghê sản xuât, kinh doanh, vôn điều lệ, người đại diện theo pháp luật; tên, địa chỉ, người đại diện chị nhánh, văn phòng đại diện.
 
 42 w | 2. Phạt tiền từ 20.000.000 đồng đến 30.000.000 đồng đối với hành vi kê
 
--. khai không trung thực, không chính xác hô sơ cập Giây chứng nhận đăng ký hợp tác xã, liên hiệp hợp tác xã hoặc Giây chứng nhận thay đôi nội dung đăng ký hợp tác xã, liên hiệp hợp tác xã.
+-. khai không trung thực, không chính xác hồ sơ cập Giây chứng nhận đăng ký hợp tác xã, liên hiệp hợp tác xã hoặc Giây chứng nhận thay đổi nội dung đăng ký hợp tác xã, liên hiệp hợp tác xã.
 
-3. Biện pháp khắc phục hậu quả: Buộc đăng ký thay đổi nội dung Giấy chứng nhận đăng ký hợp tác xã, liên hiệp hợp tác xã đôi với hành vi vi phạm quy định tại điệm a khoản 1 Điêu này. ^d64-k3
+3. Biện pháp khắc phục hậu quả: Buộc đăng ký thay đổi nội dung Giấy chứng nhận đăng ký hợp tác xã, liên hiệp hợp tác xã đối với hành vi vi phạm quy định tại điệm a khoản 1 Điều này. ^d64-k3
 
 #### Điều 65. Vi phạm về hoạt động của hợp tác xã, liên hiệp hợp tác xã
 
 1. Phạt tiền từ 10.000.000 đồng đến 20.000.000 đồng đối với một trong các hành vi sau: ^d65-k1
 
-a) Không tổ chức Đại hội thành viên thường niên của hợp tác xã, liên hiệp hợp tác xã trong thời hạn 03 tháng, kê từ ngày kết thúc năm tài chính; ^d65-k1-a
+a) Không tổ chức Đại hội thành viên thường niên của hợp tác xã, liên hiệp hợp tác xã trong thời hạn 03 tháng, kể từ ngày kết thúc năm tài chính; ^d65-k1-a
 
 b) Không lập số đăng ký thành viên sau khi được cấp Giấy chứng nhận đăng ký hợp tác xã, liên hiệp hợp tác xã hoặc sô đăng ký thành viên không đây đủ nội dung theo quy định; ^d65-k1-b
 
@@ -1515,13 +1515,13 @@ d) Kinh doanh ngành, nghề có điều kiện khi chưa đủ điều kiện k
 
 3. Biện pháp khắc phục hậu quả: ^d65-k3
 
-a) Buộc lập số đăng ký thành viên theo quy định hoặc bổ sung nội dung còn thiệu vào sô đăng ký thành viên đôi với hành vi vi phạm quy định tại điềm b [[#^d65-k1|khoản 1 Điều này]]; ^d65-k3-a
+a) Buộc lập số đăng ký thành viên theo quy định hoặc bổ sung nội dung còn thiệu vào sô đăng ký thành viên đối với hành vi vi phạm quy định tại điềm b [[#^d65-k1|khoản 1 Điều này]]; ^d65-k3-a
 
-b) Buộc cung cấp thông tin hoặc bổ sung thông tin đầy đủ, chính xác về hoạt động sản xuât, kinh doanh, tài chính, phân phôi thu nhập và những nội dung khác theo quy định đôi với hành vi vi phạm quy định tại điềm c khoản 1 Điêu này; ^d65-k3-b
+b) Buộc cung cấp thông tin hoặc bổ sung thông tin đầy đủ, chính xác về hoạt động sản xuât, kinh doanh, tài chính, phân phôi thu nhập và những nội dung khác theo quy định đối với hành vi vi phạm quy định tại điềm c khoản 1 Điều này; ^d65-k3-b
 
-c) Buộc lưu trữ các tài liệu của hợp tác xã, liên hiệp hợp tác xã theo quy định đôi với hành vi vi phạm quy định tại điệm d khoản 1 Điêu này; ^d65-k3-c
+c) Buộc lưu trữ các tài liệu của hợp tác xã, liên hiệp hợp tác xã theo quy định đối với hành vi vi phạm quy định tại điệm d khoản 1 Điều này; ^d65-k3-c
 
-d) Buộc đăng ký thành lập hợp tác xã, liên hiệp hợp tác xã đối với hành vi vi phạm quy định tại điêm a [[#^d65-k2|khoản 2 Điều này]]. ^d65-k3-d
+d) Buộc đăng ký thành lập hợp tác xã, liên hiệp hợp tác xã đối với hành vi vi phạm quy định tại điểm a [[#^d65-k2|khoản 2 Điều này]]. ^d65-k3-d
 
 #### Điều 66. Vi phạm về thông tin báo cáo của hợp tác xã, liên hiệp hợp
 
@@ -1531,19 +1531,19 @@ d) Buộc đăng ký thành lập hợp tác xã, liên hiệp hợp tác xã đ
 
 a) Không thực hiện chế độ báo cáo về tình hình hoạt động theo quy định; ^d66-k1-a
 
-b) Không gửi thông báo đến cơ quan nhà nước có thẩm quyền đã cấp Giấy chứng nhận đăng ký trong thời hạn 15 ngày làm việc, kê từ ngày hợp tác xã, liên hiệp hợp tác xã thay đôi nội dung điêu lệ, sô lượng thành viên, hợp tác xã thành viên, thành viên hội đông quản trị, ban kiêm soát hoặc kiểm soát viên, địa điêm kinh doanh. ^d66-k1-b
+b) Không gửi thông báo đến cơ quan nhà nước có thẩm quyền đã cấp Giấy chứng nhận đăng ký trong thời hạn 15 ngày làm việc, kể từ ngày hợp tác xã, liên hiệp hợp tác xã thay đổi nội dung điều lệ, sô lượng thành viên, hợp tác xã thành viên, thành viên hội đông quản trị, ban kiêm soát hoặc kiểm soát viên, địa điểm kinh doanh. ^d66-k1-b
 
 2. Biện pháp khắc phục hậu quả: ^d66-k2
 
-i a) Buộc báo cáo tình hình hoạt động của hợp tác xã, liên hiệp hợp tác xã đôi với hành vi vi phạm quy định tại điêm a [[#^d66-k1|khoản 1 Điều này]];
+i a) Buộc báo cáo tình hình hoạt động của hợp tác xã, liên hiệp hợp tác xã đối với hành vi vi phạm quy định tại điểm a [[#^d66-k1|khoản 1 Điều này]];
 
-b) Buộc gửi thông báo đến cơ quan nhà nước có thẩm quyền đối với hành vi vi phạm quy định tại điêm b [[#^d66-k1|khoản 1 Điều này]]. ^d66-k2-b
+b) Buộc gửi thông báo đến cơ quan nhà nước có thẩm quyền đối với hành vi vi phạm quy định tại điểm b [[#^d66-k1|khoản 1 Điều này]]. ^d66-k2-b
 
 #### Điều 67. Vi phạm về góp vốn vào hợp tác xã, liên hiệp hợp tác xã
 
 1. Phạt tiền từ 10.000.000 đồng đến 20.000.000 đồng đối với một trong các hành vi sau: ^d67-k1
 
-a) Không huy động đủ số vốn đã đăng ký theo quy định của Điều lệ hoặc thời hạn góp đủ vôn vượt quá 06 tháng kê từ ngày hợp tác xã, liên hiệp hợp tác xã được cập Giây chứng nhận đăng ký; ^d67-k1-a
+a) Không huy động đủ số vốn đã đăng ký theo quy định của Điều lệ hoặc thời hạn góp đủ vôn vượt quá 06 tháng kể từ ngày hợp tác xã, liên hiệp hợp tác xã được cập Giây chứng nhận đăng ký; ^d67-k1-a
 
 b) Không duy trì mức vốn pháp định đối với hợp tác xã kinh doanh ngành, nghệ phải có vôn pháp định; ^d67-k1-b
 
@@ -1553,7 +1553,7 @@ c) Không cấp giấy chứng nhận góp vốn cho thành viên hợp tác xã
 
 d) Sử dụng các nguồn vốn thuộc tài sản không chia của hợp tác xã, liên hiệp hợp tác xã để góp vốn, mua cổ phần, thành lập doanh nghiệp; ^d67-k1-d
 
-đ) Góp vốn, mua cổ phần, thành lập doanh nghiệp có tổng mức đầu tư vượt quá 50% vốn điều lệ của hợp tác xã, liên hiệp hợp tác xã được ghi trong báo cáo tài chính gân nhât trước thời điêm thực hiện góp vôn, mua cô phân, thành lập doanh nghiệp; ^d67-k1-dd
+đ) Góp vốn, mua cổ phần, thành lập doanh nghiệp có tổng mức đầu tư vượt quá 50% vốn điều lệ của hợp tác xã, liên hiệp hợp tác xã được ghi trong báo cáo tài chính gân nhât trước thời điểm thực hiện góp vôn, mua cô phân, thành lập doanh nghiệp; ^d67-k1-dd
 
 e) Không thông báo hoặc thông báo không đúng thời hạn với cơ quan cấp ^d67-k1-e
 
@@ -1561,7 +1561,7 @@ e) Không thông báo hoặc thông báo không đúng thời hạn với cơ qu
 
 2. Phạt tiền từ 20.000.000 đồng đến 30.000.000 đồng đối với một trong các hành vi sau: ^d67-k2
 
-a) Góp vốn, mua cổ phần, thành lập doanh nghiệp của hợp tác xã, liên hiệp hợp tác xã khi chưa được Đại hội thành viên quyêt định, thông qua; ^d67-k2-a
+a) Góp vốn, mua cổ phần, thành lập doanh nghiệp của hợp tác xã, liên hiệp hợp tác xã khi chưa được Đại hội thành viên quyết định, thông qua; ^d67-k2-a
 
 b) Cho phép một thành viên góp vốn lớn hơn 20% tổng số vốn góp của hợp tác xã hoặc một hợp tác xã thành viên góp vốn lớn hơn 30% tổng số vốn góp của liên hiệp hợp tác xã. ^d67-k2-b
 
@@ -1571,45 +1571,45 @@ Trường hợp có vi phạm pháp luật về thuế thì xử lý theo quy đ
 
 4. Biện pháp khắc phục hậu quả: ^d67-k4
 
-a) Buộc bồ sung đủ số vốn như đã đăng ký trong trường hợp không huy động đủ sô vôn đôi với hành vi vi phạm quy định tại điêm a [[#^d67-k1|khoản 1 Điều này]]; ^d67-k4-a
+a) Buộc bồ sung đủ số vốn như đã đăng ký trong trường hợp không huy động đủ sô vôn đối với hành vi vi phạm quy định tại điểm a [[#^d67-k1|khoản 1 Điều này]]; ^d67-k4-a
 
-b) Buộc cấp Giấy chứng nhận góp vốn cho thành viên hợp tác xã hoặc hợp tác xã thành viên đôi với hành vi vi phạm quy định tại điểm c khoản 1 Điêu này;! ^d67-k4-b
+b) Buộc cấp Giấy chứng nhận góp vốn cho thành viên hợp tác xã hoặc hợp tác xã thành viên đối với hành vi vi phạm quy định tại điểm c khoản 1 Điều này;! ^d67-k4-b
 
-c) Buộc hoàn trả các nguồn vốn thuộc tài sản không chia của hợp tác xã, liên hiệp hợp tác xã đôi với hành vi vi phạm quy định tại [[#^d67-k1-d|điểm d khoản 1 Điều này]]; ^d67-k4-c
+c) Buộc hoàn trả các nguồn vốn thuộc tài sản không chia của hợp tác xã, liên hiệp hợp tác xã đối với hành vi vi phạm quy định tại [[#^d67-k1-d|điểm d khoản 1 Điều này]]; ^d67-k4-c
 
-d) Buộc điều chỉnh tổng mức đầu tư của việc góp vốn, mua cổ phần, thành lập doanh nghiệp đôi với hành vi vi phạm quy định tại điệm đ [[#^d67-k1|khoản 1 Điều này]]; ^d67-k4-d
+d) Buộc điều chỉnh tổng mức đầu tư của việc góp vốn, mua cổ phần, thành lập doanh nghiệp đối với hành vi vi phạm quy định tại điệm đ [[#^d67-k1|khoản 1 Điều này]]; ^d67-k4-d
 
 - 45
 
-đ) Buộc thông báo với cơ quan cấp Giấy chứng nhận đăng ký hợp tác xã, liên hiệp hợp tác xã trong trường hợp không thông báo đôi với hành vi vi phạm quy định tại điêm e [[#^d67-k1|khoản 1 Điều này]]; ^d67-k4-dd
+đ) Buộc thông báo với cơ quan cấp Giấy chứng nhận đăng ký hợp tác xã, liên hiệp hợp tác xã trong trường hợp không thông báo đối với hành vi vi phạm quy định tại điểm e [[#^d67-k1|khoản 1 Điều này]]; ^d67-k4-dd
 
-e) Buộc điều chỉnh lại tỷ lệ vốn góp phù hợp với quy định đối với hành vi vi phạm quy định tại điệm b khoán 2 Điêu này. ^d67-k4-e
+e) Buộc điều chỉnh lại tỷ lệ vốn góp phù hợp với quy định đối với hành vi vi phạm quy định tại điệm b khoán 2 Điều này. ^d67-k4-e
 
 #### Điều 68. Vi phạm về chia, tách, sáp nhập hợp tác xã, liên hiệp hợp tác xã
 
 1. Phạt tiền từ 10.000.000 đồng đến 20.000.000 đồng đối với một trong các hành vi sau: ^d68-k1
 
-a) Không thông báo bằng văn bản cho các chủ nợ, các tổ chức và cá nhân có quan hệ kinh tê với hợp tác xã, liên hiệp hợp tác xã về quyêt định chia, tách và giải quyêt các vân đê có liên quan trước khi tiên hành thủ tục thành lập hợp tác xã, liên hiệp hợp tác xã mới; ^d68-k1-a
+a) Không thông báo bằng văn bản cho các chủ nợ, các tổ chức và cá nhân có quan hệ kinh tê với hợp tác xã, liên hiệp hợp tác xã về quyết định chia, tách và giải quyêt các vân đê có liên quan trước khi tiên hành thủ tục thành lập hợp tác xã, liên hiệp hợp tác xã mới; ^d68-k1-a
 
-b) Không thông báo bằng văn bản cho các chủ nợ, các tổ chức và cá nhân có quan hệ kinh tê với hợp tác xã, liên hiệp hợp tác xã về quyêt định hợp nhât, phương án hợp nhât; ^d68-k1-b
+b) Không thông báo bằng văn bản cho các chủ nợ, các tổ chức và cá nhân có quan hệ kinh tê với hợp tác xã, liên hiệp hợp tác xã về quyết định hợp nhât, phương án hợp nhât; ^d68-k1-b
 
 c) Không thông báo bằng văn bản cho các chủ nợ, các tổ chức và cá nhân có quan hệ kinh tê với hợp tác xã, liên hiệp hợp tác xã về quyết định sáp nhập. ^d68-k1-c
 
-2. Biện pháp khắc phục hậu quả: Buộc thông báo bằng văn bản cho các chủ nợ, các tô chức và cá nhân có quan hệ kinh tê với hợp tác xã, liên hiệp hợp tác xã đôi với hành vi vi phạm quy định tại [[#^d68-k1|khoản 1 Điều này]]. ^d68-k2
+2. Biện pháp khắc phục hậu quả: Buộc thông báo bằng văn bản cho các chủ nợ, các tô chức và cá nhân có quan hệ kinh tê với hợp tác xã, liên hiệp hợp tác xã đối với hành vi vi phạm quy định tại [[#^d68-k1|khoản 1 Điều này]]. ^d68-k2
 
-#### Điều 69. Vi phạm về hoạt động chỉ nhánh, văn phòng đại diện, địa điểm kinh doanh của hợp tác xã, liên hiệp hợp tác xã
+#### Điều 69. Vi phạm về hoạt động chi nhánh, văn phòng đại diện, địa điểm kinh doanh của hợp tác xã, liên hiệp hợp tác xã
 
 1. Phạt tiền từ 10.000.000 đồng đến 20.000.000 đồng đối với một trong các hành vi sau: ^d69-k1
 
-a) Ngành, nghề kinh doanh của chỉ nhánh không phù hợp với ngành, nghề kinh doanh của hợp tác xã, liên hiệp hợp tác xã; ^d69-k1-a
+a) Ngành, nghề kinh doanh của chi nhánh không phù hợp với ngành, nghề kinh doanh của hợp tác xã, liên hiệp hợp tác xã; ^d69-k1-a
 
 b) Chi nhánh, văn phòng đại diện và địa điểm kinh doanh không mang tên của hợp tác xã, liên hiệp hợp tác xã. ^d69-k1-b
 
 2. Phạt tiền từ 20.000.000 đồng đến 30.000.000 đồng đối với hành vi đăng ^d69-k2
 
-.. ký không trung thực, không chính xác những thay đôi nội dung đăng ký của chi nhánh, văn phòng đại diện, địa điệm kinh doanh.
+.. ký không trung thực, không chính xác những thay đổi nội dung đăng ký của chi nhánh, văn phòng đại diện, địa điệm kinh doanh.
 
-3. Biện pháp khắc phục hậu quả: Buộc điều chỉnh tên chi nhánh, văn phòng đại diện đôi với hành vi vi phạm quy định tại điêm b khoản 1 Điêu này. ^d69-k3
+3. Biện pháp khắc phục hậu quả: Buộc điều chỉnh tên chi nhánh, văn phòng đại diện đối với hành vi vi phạm quy định tại điểm b khoản 1 Điều này. ^d69-k3
 
 Đ „› Chương V _
 
@@ -1623,7 +1623,7 @@ a) Cung cấp thông tin quy hoạch không đúng hình thức theo quy định
 
 b) Đăng tải thông tin về quy hoạch không đúng quy định; ^d70-k1-b
 
-c) Trong thời hạn 10 ngày kể từ ngày quy hoạch được phê duyệt nhưng không cập nhật thông tin và cơ sở dữ liệu về hô sơ quy hoạch vào hệ thông thông tin và cơ sở dữ liệu quôc gia vê quy hoạch trên môi trường mạng. ^d70-k1-c
+c) Trong thời hạn 10 ngày kể từ ngày quy hoạch được phê duyệt nhưng không cập nhật thông tin và cơ sở dữ liệu về hồ sơ quy hoạch vào hệ thông thông tin và cơ sở dữ liệu quôc gia vê quy hoạch trên môi trường mạng. ^d70-k1-c
 
 2. Phạt tiền từ 50.000.000 đến 70.000.000 đồng đối với một trong các hành vi sau: ^d70-k2
 
@@ -1643,15 +1643,15 @@ c) Cản trở việc tham gia ý kiến về hoạt động quy hoạch của c
 
 4. Biện pháp khắc phục hậu quả:: ^d70-k4
 
-a) Buộc cập nhật thông tin và cơ sở dữ liệu về hồ sơ quy hoạch vào hệ thông thông tin và cơ sở dữ liệu quôc gia vê quy hoạch trên môi trường mạng trong trường hợp không cập nhật thông tin và cơ sở dữ liệu đôi với hành vi vi phạm quy định tại điêm c khoản 1 Điêu này; ^d70-k4-a
+a) Buộc cập nhật thông tin và cơ sở dữ liệu về hồ sơ quy hoạch vào hệ thông thông tin và cơ sở dữ liệu quôc gia vê quy hoạch trên môi trường mạng trong trường hợp không cập nhật thông tin và cơ sở dữ liệu đối với hành vi vi phạm quy định tại điểm c khoản 1 Điều này; ^d70-k4-a
 
-b) Buộc cung cấp thông tin đối với hành vi vi phạm quy định tại điểm b khoản 2 Điêu này;: ^d70-k4-b
+b) Buộc cung cấp thông tin đối với hành vi vi phạm quy định tại điểm b khoản 2 Điều này;: ^d70-k4-b
 
 V 47
 
 c) Buộc lưu trữ hoặc bồ sung đầy đủ hồ sơ lưu trữ quy hoạch đối với hành vi vi phạm quy định tại [[#^d70-k2-c|điểm c khoản 2 Điều này]]; ^d70-k4-c
 
-d) Buộc đính chính thông tin về quy hoạch đối với hành vi vi phạm quy định tại điêm a [[#^d70-k3|khoản 3 Điều này]]. ^d70-k4-d
+d) Buộc đính chính thông tin về quy hoạch đối với hành vi vi phạm quy định tại điểm a [[#^d70-k3|khoản 3 Điều này]]. ^d70-k4-d
 
 #### Điều 71. Vi phạm về lập, điều chỉnh quy hoạch
 
@@ -1665,9 +1665,9 @@ d) Buộc đính chính thông tin về quy hoạch đối với hành vi vi ph�
 
 1. Phạt tiền từ 50.000.000 đồng đến 70.000.000 đồng đối với hành vi lập kê hoạch thực hiện quy hoạch không đúng nội dung quy hoạch. ^d72-k1
 
-2. Phạt tiền từ 70.000.000 đồng đến 100.000.000 đồng đối với hành vi không thực hiện hoặc thực hiện không đúng quy hoạch đã được quyêt định hoặc phê duyệt. ^d72-k2
+2. Phạt tiền từ 70.000.000 đồng đến 100.000.000 đồng đối với hành vi không thực hiện hoặc thực hiện không đúng quy hoạch đã được quyết định hoặc phê duyệt. ^d72-k2
 
-3. Biện pháp khắc phục hậu quả: buộc lập lại kế hoạch thực hiện đúng nội dung quy hoạch đôi với hành vi vi phạm quy định tại khoản 1 Điêu này. ^d72-k3
+3. Biện pháp khắc phục hậu quả: buộc lập lại kế hoạch thực hiện đúng nội dung quy hoạch đối với hành vi vi phạm quy định tại khoản 1 Điều này. ^d72-k3
 
 Ì Ì Chương VI i
 
@@ -1687,7 +1687,7 @@ a) Phạt cảnh cáo; ^d73-k2-a
 
 48 =_
 
-b) Phạt tiền đến 50.000.000 đồng đối với hành vi vi phạm trong lĩnh vực đăng ký doanh nghiệp; đến 100.000.000 đông đôi với hành vi vi phạm trong lĩnh vực đâu thâu, đâu tư, quy hoạch; ^d73-k2-b
+b) Phạt tiền đến 50.000.000 đồng đối với hành vi vi phạm trong lĩnh vực đăng ký doanh nghiệp; đến 100.000.000 đông đối với hành vi vi phạm trong lĩnh vực đâu thâu, đầu tư, quy hoạch; ^d73-k2-b
 
 c) Áp dụng các biện pháp khắc phục hậu quả được quy định tại Nghị định này. ^d73-k2-c
 
@@ -1695,7 +1695,7 @@ c) Áp dụng các biện pháp khắc phục hậu quả được quy định t
 
 a) Phạt cảnh cáo; ^d73-k3-a
 
-b) Phạt tiền đến 70.000.000 đồng đồi với hành vi vi phạm trong lĩnh vực đăng ký doanh nghiệp; đên 200.000.000 đông đôi với hành vi vi phạm trong lĩnh vực đầu thầu, đầu tư; đến 350.000.000 đồng đối với hành vi vi phạm trong lĩnh vực quy hoạch; ^d73-k3-b
+b) Phạt tiền đến 70.000.000 đồng đồi với hành vi vi phạm trong lĩnh vực đăng ký doanh nghiệp; đên 200.000.000 đông đối với hành vi vi phạm trong lĩnh vực đầu thầu, đầu tư; đến 350.000.000 đồng đối với hành vi vi phạm trong lĩnh vực quy hoạch; ^d73-k3-b
 
 c) Áp dụng các biện pháp khắc phục hậu quả được quy định tại Nghị định ^d73-k3-c
 
@@ -1705,7 +1705,7 @@ này.
 
 a) Phạt cảnh cáo; ^d73-k4-a
 
-b) Phạt tiền đến 100.000.000 đồng đồi với hành vi vi phạm trong lĩnh vực đăng ký doanh nghiệp; đên 300.000.000 đông đôi với hành vi vi phạm trong lĩnh vực đấu thầu, đầu tư; đến 500.000.000 đồng đôi với hành vi vi phạm trong lĩnh vực quy hoạch; ^d73-k4-b
+b) Phạt tiền đến 100.000.000 đồng đồi với hành vi vi phạm trong lĩnh vực đăng ký doanh nghiệp; đên 300.000.000 đông đối với hành vi vi phạm trong lĩnh vực đấu thầu, đầu tư; đến 500.000.000 đồng đối với hành vi vi phạm trong lĩnh vực quy hoạch; ^d73-k4-b
 
 c) Áp dụng các biện pháp khắc phục hậu quả được quy định tại Nghị định này. ^d73-k4-c
 
@@ -1721,7 +1721,7 @@ b) Phạt tiền đến 10.000.000 đồng. ^d74-k1-b
 
 a) Phạt cảnh cáo; ^d74-k2-a
 
-b) Phạt tiền đến 50.000.000 đồng đối với hành vi vi phạm trong lĩnh vực đăng ký doanh nghiệp; đên 150.000.000 đồng đôi với hành vi vi phạm trong lĩnh vực đâu thầu, đâu tư; đên 200.000.000 đông đôi với hành vi vi phạm trong lĩnh vực quy hoạch; ^d74-k2-b
+b) Phạt tiền đến 50.000.000 đồng đối với hành vi vi phạm trong lĩnh vực đăng ký doanh nghiệp; đên 150.000.000 đồng đối với hành vi vi phạm trong lĩnh vực đâu thầu, đầu tư; đên 200.000.000 đông đối với hành vi vi phạm trong lĩnh vực quy hoạch; ^d74-k2-b
 
 . 49
 
@@ -1731,7 +1731,7 @@ c) Áp dụng các biện pháp khắc phục hậu quả được quy định t
 
 a) Phạt cảnh cáo; ^d74-k3-a
 
-b) Phạt tiền đến 100.000.000 đồng đối với hành vi vi phạm trong lĩnh vực đăng ký doanh nghiệp; đên 300.000.000 đông đôi với hành vi vi phạm trong lĩnh vực đâu thâu, đâu tư; đên 500.000.000 đông đôi với hành vi vi phạm trong lĩnh vực quy hoạch; ^d74-k3-b
+b) Phạt tiền đến 100.000.000 đồng đối với hành vi vi phạm trong lĩnh vực đăng ký doanh nghiệp; đên 300.000.000 đông đối với hành vi vi phạm trong lĩnh vực đâu thâu, đầu tư; đên 500.000.000 đông đối với hành vi vi phạm trong lĩnh vực quy hoạch; ^d74-k3-b
 
 c) Áp dụng các biện pháp khắc phục hậu quả được quy định tại Nghị định này. ^d74-k3-c
 
@@ -1753,7 +1753,7 @@ b) Phạt tiền đến 5.000.000 đồng. ^d75-k2-b
 
 a) Phạt cảnh cáo; ^d75-k3-a
 
-: b) Phạt tiền đến 50.000.000 đồng đối với hành vi vi phạm trong lĩnh vực đăng ký doanh nghiệp, đâu tư;
+: b) Phạt tiền đến 50.000.000 đồng đối với hành vi vi phạm trong lĩnh vực đăng ký doanh nghiệp, đầu tư;
 
 c) Áp dụng các biện pháp khắc phục hậu quả được quy định tại Nghị định này. ^d75-k3-c
 
@@ -1763,7 +1763,7 @@ a) Phạt cảnh cáo; ^d75-k4-a
 
 b) Phạt tiền đến 100.000.000 đồng đối với hành vi vi phạm trong lĩnh vực ^d75-k4-b
 
-: đăng ký doanh nghiệp; đến 140.000.000 đồng đôi với hành vi vi phạm trong lĩnh vực đâu tư;,
+: đăng ký doanh nghiệp; đến 140.000.000 đồng đối với hành vi vi phạm trong lĩnh vực đầu tư;,
 
 c) Áp dụng các biện pháp khắc phục hậu quả được quy định tại Nghị định ^d75-k4-c
 
@@ -1775,7 +1775,7 @@ l 50 cu
 
 a) Phạt cảnh cáo; ^d75-k5-a
 
-b) Phạt tiền đến 100.000.000 đồng đối với hành vi vi phạm trong lĩnh vực đăng ký doanh nghiệp; đên 300.000.000 đồng đôi với hành vi vi phạm trong lĩnh vực đâu tư; ^d75-k5-b
+b) Phạt tiền đến 100.000.000 đồng đối với hành vi vi phạm trong lĩnh vực đăng ký doanh nghiệp; đên 300.000.000 đồng đối với hành vi vi phạm trong lĩnh vực đầu tư; ^d75-k5-b
 
 c) Áp dụng các biện pháp khắc phục hậu quả được quy định tại Nghị định này. ^d75-k5-c
 
@@ -1799,7 +1799,7 @@ c) Áp dụng các biện pháp khắc phục hậu quả được quy định t
 
 a) Phạt cảnh cáo; ^d76-k3-a
 
-b) Phạt tiền đến 100.000.000 đồng đối với hành vi vi phạm trong lĩnh vực đăng ký doanh nghiệp, đâu tư; ^d76-k3-b
+b) Phạt tiền đến 100.000.000 đồng đối với hành vi vi phạm trong lĩnh vực đăng ký doanh nghiệp, đầu tư; ^d76-k3-b
 
 c) Áp dụng các biện pháp khắc phục hậu quả được quy định tại Nghị định này. ^d76-k3-c
 
@@ -1807,7 +1807,7 @@ c) Áp dụng các biện pháp khắc phục hậu quả được quy định t
 
 a) Phạt cảnh cáo; ^d76-k3-a-r2
 
-b) Phạt tiền đến 100.000.000 đồng đối với hành vi vi phạm trong lĩnh vực đăng ký doanh nghiệp; đên 300.000.000 đông đôi với hành vi vi phạm trong lĩnh vực đâu tư; ^d76-k3-b-r2
+b) Phạt tiền đến 100.000.000 đồng đối với hành vi vi phạm trong lĩnh vực đăng ký doanh nghiệp; đên 300.000.000 đông đối với hành vi vi phạm trong lĩnh vực đầu tư; ^d76-k3-b-r2
 
 c) Áp dụng các biện pháp khắc phục hậu quả được quy định tại Nghị định này. ^d76-k3-c-r2
 
@@ -1815,23 +1815,23 @@ _ 51
 
 #### Điều 77. Phân định thắm quyền xử phạt
 
-1. Những người có thẩm quyền của Thanh tra Kế hoạch và Đầu tư có quyên xử phạt vi phạm hành chính đôi với hành vi vi phạm hành chính quy định tại Nghị định này theo thâm quyên quy định tại Điêu 73 Nghị định này và chức năng, nhiệm vụ, quyên hạn được giao. ^d77-k1
+1. Những người có thẩm quyền của Thanh tra Kế hoạch và Đầu tư có quyên xử phạt vi phạm hành chính đối với hành vi vi phạm hành chính quy định tại Nghị định này theo thâm quyên quy định tại Điều 73 Nghị định này và chức năng, nhiệm vụ, quyên hạn được giao. ^d77-k1
 
-„ 2.Chủ tịch Ủy ban nhân dân các cấp có quyền xử phạt vi phạm hành chính đôi với hành vi vi phạm hành chính quy định tại Nghị định này theo thâm quyên quy định tại [[#Điều 74. Thẫm quyền xử phạt của Ủy ban nhân dân các cấp|Điều 74]] Nghị định này và chức năng, nhiệm vụ, quyên hạn được g1ao.
+„ 2.Chủ tịch Ủy ban nhân dân các cấp có quyền xử phạt vi phạm hành chính đối với hành vi vi phạm hành chính quy định tại Nghị định này theo thâm quyên quy định tại [[#Điều 74. Thẫm quyền xử phạt của Ủy ban nhân dân các cấp|Điều 74]] Nghị định này và chức năng, nhiệm vụ, quyên hạn được g1ao.
 
-3. Những người có thẩm quyền của cơ quan Thuế có quyền xử phạt vi phạm hành chính đôi với hành vi vi phạm hành chính quy định tại khoản 2 Điêu 16; [[#Điều 18. Vi phạm về ưu đãi đầu tư|Điều 18]]; khoản 2 Điêu 22; Điêu 30; Điêu 43; khoản 4 Điêu 46; điêm a khoản 2 Điêu 48; [[#^d50-k1-a|điểm a khoản 1 Điều 50]]; điệm a khoản 1 Điêu 54; Điêu 56; Điêu 62; Điêu 64; điệm c khoản 1 và khoản 2 Điệu 65; [[#Điều 66. Vi phạm về thông tin báo cáo của hợp tác xã, liên hiệp hợp|Điều 66]]; khoản 3 Điêu 67 và Điêu 69 Nghị định này theo thâm quyên quy định tại Điều 75 và chức năng, nhiệm vụ, quyên hạn được giao. ^d77-k3
+3. Những người có thẩm quyền của cơ quan Thuế có quyền xử phạt vi phạm hành chính đối với hành vi vi phạm hành chính quy định tại khoản 2 Điều 16; [[#Điều 18. Vi phạm về ưu đãi đầu tư|Điều 18]]; khoản 2 Điều 22; Điều 30; Điều 43; khoản 4 Điều 46; điểm a khoản 2 Điều 48; [[#^d50-k1-a|điểm a khoản 1 Điều 50]]; điệm a khoản 1 Điều 54; Điều 56; Điều 62; Điều 64; điệm c khoản 1 và khoản 2 Điều 65; [[#Điều 66. Vi phạm về thông tin báo cáo của hợp tác xã, liên hiệp hợp|Điều 66]]; khoản 3 Điều 67 và Điều 69 Nghị định này theo thâm quyên quy định tại Điều 75 và chức năng, nhiệm vụ, quyên hạn được giao. ^d77-k3
 
-4. Những người có thẩm quyền của cơ quan Quản lý thị trường có quyền xử phạt vi phạm hành chính đôi với hành vi vi phạm hành chính quy định tại khoản 3 Điêu 16; khoản 1 Điêu 17; khoản 3 Điêu 19; [[#Điều 43. Vi phạm về kê khai hồ sơ đăng ký doanh nghiệp|Điều 43]]; Điêu 44; khoản 4 Điêu 46; [[#Điều 48. Vi phạm về chế độ báo cáo và thực hiện yêu cầu của cơ quan đăng ký kinh doanh|Điều 48]]; [[#Điều 49. Vi phạm về thông báo thay đổi nội dung đăng ký doanh nghiệp|Điều 49]]; [[#Điều 50. Vi phạm các nghĩa vụ thông báo khác|Điều 50]]; điêm c khoản 2 Điệu 52; [[#Điều 54. Vi phạm về thành lập, chấm dứt hoạt động chỉ nhánh, văn phòng đại diện, địa điểm kinh doanh của doanh nghiệp|Điều 54]]; điệm d và điểm đ khoản 1 Điêu 56; điệm d khoản 1 Điêu 60; Điêu 62; Điêu 63; [[#Điều 64. Vi phạm về đăng ký, đăng ký thay đối nội dung đăng ký hợp tác xã, liên hiệp hợp tác xã|Điều 64]]; điểm c và điệm d khoản 1, khoán 2 [[#Điều 65. Vi phạm về hoạt động của hợp tác xã, liên hiệp hợp tác xã|Điều 65]]; [[#Điều 66. Vi phạm về thông tin báo cáo của hợp tác xã, liên hiệp hợp|Điều 66]] và [[#Điều 69. Vi phạm về hoạt động chỉ nhánh, văn phòng đại diện, địa điểm kinh doanh của hợp tác xã, liên hiệp hợp tác xã|Điều 69]] Nghị định này theo thâm quyên quy định tại [[#Điều 76. Thẫm quyền xử phạt của cơ quan Quản lý thị trường|Điều 76]] và chức năng, nhiệm vụ, quyên hạn được giao. ^d77-k4
+4. Những người có thẩm quyền của cơ quan Quản lý thị trường có quyền xử phạt vi phạm hành chính đối với hành vi vi phạm hành chính quy định tại khoản 3 Điều 16; khoản 1 Điều 17; khoản 3 Điều 19; [[#Điều 43. Vi phạm về kê khai hồ sơ đăng ký doanh nghiệp|Điều 43]]; Điều 44; khoản 4 Điều 46; [[#Điều 48. Vi phạm về chế độ báo cáo và thực hiện yêu cầu của cơ quan đăng ký kinh doanh|Điều 48]]; [[#Điều 49. Vi phạm về thông báo thay đổi nội dung đăng ký doanh nghiệp|Điều 49]]; [[#Điều 50. Vi phạm các nghĩa vụ thông báo khác|Điều 50]]; điểm c khoản 2 Điều 52; [[#Điều 54. Vi phạm về thành lập, chấm dứt hoạt động chỉ nhánh, văn phòng đại diện, địa điểm kinh doanh của doanh nghiệp|Điều 54]]; điệm d và điểm đ khoản 1 Điều 56; điệm d khoản 1 Điều 60; Điều 62; Điều 63; [[#Điều 64. Vi phạm về đăng ký, đăng ký thay đối nội dung đăng ký hợp tác xã, liên hiệp hợp tác xã|Điều 64]]; điểm c và điệm d khoản 1, khoán 2 [[#Điều 65. Vi phạm về hoạt động của hợp tác xã, liên hiệp hợp tác xã|Điều 65]]; [[#Điều 66. Vi phạm về thông tin báo cáo của hợp tác xã, liên hiệp hợp|Điều 66]] và [[#Điều 69. Vi phạm về hoạt động chỉ nhánh, văn phòng đại diện, địa điểm kinh doanh của hợp tác xã, liên hiệp hợp tác xã|Điều 69]] Nghị định này theo thâm quyên quy định tại [[#Điều 76. Thẫm quyền xử phạt của cơ quan Quản lý thị trường|Điều 76]] và chức năng, nhiệm vụ, quyên hạn được giao. ^d77-k4
 
 5. Trong trường hợp vi phạm hành chính thuộc thẩm quyền xử phạt của nhiều người thì việc xử phạt vi phạm hành chính do người thụ lý đâu tiên thực hiện. ^d77-k5
 
 #### Điều 78. Xác định thẩm quyền xử phạt
 
-Thắm quyền phạt tiền của các chức danh được quy định tại [[#Điều 73. Thắm quyền xử phạt của Thanh tra Kế hoạch và Đầu tư|Điều 73]], [[#Điều 74. Thẫm quyền xử phạt của Ủy ban nhân dân các cấp|Điều 74]], Điêu 75 và [[#Điều 76. Thẫm quyền xử phạt của cơ quan Quản lý thị trường|Điều 76]] của Nghị định này là thâm quyên phạt tiên đôi với một hành vi vi phạm hành chính của tổ chức, thâm quyên phạt tiên đôi với cá nhân băng 1/2 lân thâm quyên phạt tiên tô chức. ^d78
+Thắm quyền phạt tiền của các chức danh được quy định tại [[#Điều 73. Thắm quyền xử phạt của Thanh tra Kế hoạch và Đầu tư|Điều 73]], [[#Điều 74. Thẫm quyền xử phạt của Ủy ban nhân dân các cấp|Điều 74]], Điều 75 và [[#Điều 76. Thẫm quyền xử phạt của cơ quan Quản lý thị trường|Điều 76]] của Nghị định này là thâm quyên phạt tiên đối với một hành vi vi phạm hành chính của tổ chức, thâm quyên phạt tiên đối với cá nhân băng 1/2 lân thâm quyên phạt tiên tô chức. ^d78
 
 #### Điều 79. Thắm quyền lập biên bản vi phạm hành chính
 
-1, Người có thẩm quyền xử phạt quy định tại [[#Điều 73. Thắm quyền xử phạt của Thanh tra Kế hoạch và Đầu tư|Điều 73]], [[#Điều 74. Thẫm quyền xử phạt của Ủy ban nhân dân các cấp|Điều 74]], Điều 75 và Điêu 76 của Nghị định này.
+1, Người có thẩm quyền xử phạt quy định tại [[#Điều 73. Thắm quyền xử phạt của Thanh tra Kế hoạch và Đầu tư|Điều 73]], [[#Điều 74. Thẫm quyền xử phạt của Ủy ban nhân dân các cấp|Điều 74]], Điều 75 và Điều 76 của Nghị định này.
 
 2. Công chức thuộc Ủy ban nhân dân các cấp được giao nhiệm vụ kiểm tra, phát hiện vĩ phạm hành chính trong những lĩnh vực quy định tại Nghị định này. ^d79-k2
 
@@ -1839,9 +1839,9 @@ Thắm quyền phạt tiền của các chức danh được quy định tại [
 
 3. Công chức thuộc cơ quan thanh tra Kế hoạch và Đầu tư được phân công thực hiện nhiệm vụ thanh tra, kiệm tra chuyên ngành độc lập hoặc theo đoàn thanh tra. ^d79-k3
 
-4. Công chức thuộc các cơ quan quản lý nhà nước được giao nhiệm vụ kiểm tra trong các lĩnh vực quản lý nhà nước về: đầu tư (bao gồm: đầu tư công, đầu tư kinh doanh tại Việt Nam, đâu tư kinh doanh từ Việt Nam ra nước ngoài, đầu tư theo phương thức đối tác công tư (PPP)), đấu thầu, đăng ký doanh nghiệp, quy hoạch. ^d79-k4
+4. Công chức thuộc các cơ quan quản lý nhà nước được giao nhiệm vụ kiểm tra trong các lĩnh vực quản lý nhà nước về: đầu tư (bao gồm: đầu tư công, đầu tư kinh doanh tại Việt Nam, đầu tư kinh doanh từ Việt Nam ra nước ngoài, đầu tư theo phương thức đối tác công tư (PPP)), đấu thầu, đăng ký doanh nghiệp, quy hoạch. ^d79-k4
 
-5. Trong một vụ việc có nhiều hành vi vi phạm, người có thẩm quyền đang thi hành công vụ, nhiệm vụ phải lập ngay biên bản vi phạm hành chính đôi với hành vi đã được xác định là vi phạm hành chính thuộc lĩnh vực, địa bàn quản lý của mình. ^d79-k5
+5. Trong một vụ việc có nhiều hành vi vi phạm, người có thẩm quyền đang thi hành công vụ, nhiệm vụ phải lập ngay biên bản vi phạm hành chính đối với hành vi đã được xác định là vi phạm hành chính thuộc lĩnh vực, địa bàn quản lý của mình. ^d79-k5
 
 Trường hợp vụ việc vượt quá thắm quyền xử phạt của người lập biên bản thì chuyên bản gôc biên bản vi phạm hành chính cùng tang vật, phương tiện vi phạm hành chính (nêu có) đên người có thâm quyên xử phạt đê tiên hành xử phạt theo quy định tại khoản 5 Điều 58 Luật Xử lý vi phạm hành chính.
 
@@ -1853,15 +1853,15 @@ Trường hợp vụ việc vượt quá thắm quyền xử phạt của ngư�
 
 #### Điều 80. Hiệu lực thi hành
 
-Nghị định này có hiệu lực từ ngày 01 tháng 01 năm 2022 và thay thế Nghị định sô 50/2016/NĐ-CP ngày 01 tháng 6 năm 2016 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực kê hoạch và đâu tư.
+Nghị định này có hiệu lực từ ngày 01 tháng 01 năm 2022 và thay thế Nghị định sô 50/2016/NĐ-CP ngày 01 tháng 6 năm 2016 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực kê hoạch và đầu tư.
 
 _ Điều 81. Điều khoản chuyển tiếp
 
-1. Đối với hành vi vi phạm xảy ra trước thời điểm Nghị định này có hiệu lực mà bị phát hiện hoặc xem xét ra quyêt định xử phạt khi Nghị định này đã có hiệu lực thì áp dụng quy định của Nghị định này đề xử lý nêu Nghị định này không quy định trách nhiệm pháp lý hoặc quy định trách nhiệm pháp lý ^d80-k1
+1. Đối với hành vi vi phạm xảy ra trước thời điểm Nghị định này có hiệu lực mà bị phát hiện hoặc xem xét ra quyết định xử phạt khi Nghị định này đã có hiệu lực thì áp dụng quy định của Nghị định này đề xử lý nêu Nghị định này không quy định trách nhiệm pháp lý hoặc quy định trách nhiệm pháp lý ^d80-k1
 
 nhẹ hơn.
 
-2. Đối với các quyết định xử phạt vi phạm hành chính trong lĩnh vực kế hoạch và đầu tư đã được ban hành hoặc được thi hành xong trước thời điệm Nghị định này có hiệu lực thi hành mà cá nhân, tô chức bị xử phạt vi phạm hành chính còn khiêu nại thì áp dụng quy định của Nghị định sô 50/2016/NĐ-CP ngày 01 tháng 6 năm 2016 của Chính phủ về xử phạt vi phạm hành chính trong lĩnh vực kê hoạch và đâu tư đê xử lý. ^d80-k2
+2. Đối với các quyết định xử phạt vi phạm hành chính trong lĩnh vực kế hoạch và đầu tư đã được ban hành hoặc được thi hành xong trước thời điệm Nghị định này có hiệu lực thi hành mà cá nhân, tô chức bị xử phạt vi phạm hành chính còn khiêu nại thì áp dụng quy định của Nghị định sô 50/2016/NĐ-CP ngày 01 tháng 6 năm 2016 của Chính phủ về xử phạt vi phạm hành chính trong lĩnh vực kê hoạch và đầu tư đê xử lý. ^d80-k2
 
 ` `
 

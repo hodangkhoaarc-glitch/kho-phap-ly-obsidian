@@ -34,6 +34,7 @@ tags:
   - nam/y2020
   - nguon/cong-bao-pdf
 aliases:
+  - "13/2020/TT-BGDĐT"
   - "14/VBHN-BGDDT-Co-so-vat-chat-truong-hoc"
   - "14/VBHN-BGDĐT"
 ---

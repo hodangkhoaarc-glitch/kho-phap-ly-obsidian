@@ -60,7 +60,7 @@ Ban hành Quy định về quản lý, khai thác và bảo vệ công trình th
 
 Căn cứ Luật Tổ chức chính quyên địa phương sô 72/2025/QH15;
 
-Căn cứ Luật Thủy lợi sô 08/2017/QH14, được sửa đổi, bổ sung một sô điêu tại Luật sô 146/2025/QH15;
+Căn cứ Luật Thủy lợi sô 08/2017/QH14, được sửa đổi, bổ sung một sô điều tại Luật sô 146/2025/QH15;
 
 Căn cứ Luật Tài nguyên nước sô 28/2023/QH15;
 
@@ -68,19 +68,19 @@ Căn cứ Luật Phòng, chông thiên tai sô 33/2013/QH13;
 
 Căn cứ Nghị quyết sô 202/2025/QH15 vê sắp xếp đơn vị hành chính câp tỉnh;
 
-Căn cứ Nghị định sô 40/2026/NĐ-CP quy định chi tiết một sô điêu của Luật Thủy lợi;
+Căn cứ Nghị định sô 40/2026/NĐ-CP quy định chi tiết một sô điều của Luật Thủy lợi;
 
 Căn cứ Nghị định sô 114/2018/NĐ-CP vê quản lý an toàn đập, hồ chứa nước;
 
-Căn cứ Nghị định sô 53/2024/NĐ-CP quy định chi tiết thi hành một sô điêu của Luật Tài nguyên nước;
+Căn cứ Nghị định sô 53/2024/NĐ-CP quy định chi tiết thi hành một sô điều của Luật Tài nguyên nước;
 
 Căn cứ Nghị định sô 74/2026/NĐ-CP quy định việc quản lý, sử dụng và khai thác tài sản kết câu hạ tầng thủy lợi;
 
 Căn cứ Nghị định sô 131/2025/NĐ-CP quy định phân định thẩm quyên của chính quyên địa phương 02 câp trong lĩnh vực quản lý nhà nước của bộ nông nghiệp và môi trường;
 
-Căn cứ Nghị định sô 200/2025/NĐ-CP quy định chi tiết một sô điêu của luật phòng thủ dân sự;
+Căn cứ Nghị định sô 200/2025/NĐ-CP quy định chi tiết một sô điều của luật phòng thủ dân sự;
 
-Căn cứ Thông tư sô 08/2026/TT-BNNMT quy định chi tiết một sô điêu của Luật Thủy lợi;
+Căn cứ Thông tư sô 08/2026/TT-BNNMT quy định chi tiết một sô điều của Luật Thủy lợi;
 
 Theo đê nghị của Giám đôc Sở Nông nghiệp và Môi trường tại Tờ trình sô
 
@@ -151,7 +151,7 @@ Sở Nông nghiệp và Môi trường, Ủy ban nhân dân cấp xã có công 
 
 Luật Thủy lợi, Luật Tài nguyên nước và các quy định pháp luật liên quan. Sử dụng nước tiết kiệm, an toàn, hiệu quả; thực hiện các biện pháp phòng, chống cạn kiệt, suy thoái chất lượng nguồn nước. Không gây cản trở hay gây thiệt hại đến việc khai thác, sử dụng tài nguyên nước hợp pháp của tổ chức, cá nhân khác. ^d4-p1
 
-Tổ chức, cá nhân khai thác công trình thủy lợi thực hiện trách nhiệm theo quy định tại khoản 2 Điêu 42 Luật Thủy lợi số 08/2017/QH14 (được sửa đổi, bổ sung bởi điểm d khoản 8 Điêu 13 Luật số 146/2025/QH15). ^d4-p2
+Tổ chức, cá nhân khai thác công trình thủy lợi thực hiện trách nhiệm theo quy định tại khoản 2 Điều 42 Luật Thủy lợi số 08/2017/QH14 (được sửa đổi, bổ sung bởi điểm d khoản 8 Điều 13 Luật số 146/2025/QH15). ^d4-p2
 
 CHƯƠNG II QUẢN LÝ, KHAI THÁC VÀ BẢO VỆ CÔNG TRÌNH THỦY LỢI MỤC 1 GIAO QUẢN LÝ TÀI SẢN KẾT CẤU HẠ TẦNG THỦY LỢI ^d4-p3
 
@@ -176,31 +176,31 @@ CHƯƠNG II QUẢN LÝ, KHAI THÁC VÀ BẢO VỆ CÔNG TRÌNH THỦY LỢI MỤ
 Điều 14 và Điều15 [[ND-74-2026-ND-CP-Tai-san-ket-cau-ha-tang-thuy-loi|Nghị định số 74/2026/NĐ-CP]].
 
 %% trang 6 %%
-e) Phương thức khai thác tài sản kết cấu hạ tầng thủy lợi được thực hiện theo quy định tại khoản 3 Điêu 23 Luật Thủy lợi số 08/2017/QH14, Điêu 16 [[ND-74-2026-ND-CP-Tai-san-ket-cau-ha-tang-thuy-loi|Nghị định số 74/2026/NĐ-CP]] và quy định hiện hành khác có liên quan. ^p1-d6-e
+e) Phương thức khai thác tài sản kết cấu hạ tầng thủy lợi được thực hiện theo quy định tại khoản 3 Điều 23 Luật Thủy lợi số 08/2017/QH14, Điều 16 [[ND-74-2026-ND-CP-Tai-san-ket-cau-ha-tang-thuy-loi|Nghị định số 74/2026/NĐ-CP]] và quy định hiện hành khác có liên quan. ^p1-d6-e
 
-g) Phân loại sản phẩm, dịch vụ thủy lợi thực hiện theo quy định tại Điêu 30 Luật Thủy lợi số 08/2017/QH14 và các quy định pháp luật khác có liên quan. ^p1-d6-g
+g) Phân loại sản phẩm, dịch vụ thủy lợi thực hiện theo quy định tại Điều 30 Luật Thủy lợi số 08/2017/QH14 và các quy định pháp luật khác có liên quan. ^p1-d6-g
 
-h) Cơ quan, đơn vị, doanh nghiệp được giao hoặc phân cấp quản lý tài sản kết cấu hạ tầng thủy lợi thực hiện tạm bàn giao tài sản cho chủ đầu tư trong thời gian nâng cấp, mở rộng tài sản kết cấu hạ tầng thủy lợi theo dự án sử dụng vốn nhà nước được cơ quan, người có thẩm quyên phê duyệt theo quy định tại Điêu 14 [[ND-74-2026-ND-CP-Tai-san-ket-cau-ha-tang-thuy-loi|Nghị định số 74/2026/NĐ-CP]]. ^p1-d6-h
+h) Cơ quan, đơn vị, doanh nghiệp được giao hoặc phân cấp quản lý tài sản kết cấu hạ tầng thủy lợi thực hiện tạm bàn giao tài sản cho chủ đầu tư trong thời gian nâng cấp, mở rộng tài sản kết cấu hạ tầng thủy lợi theo dự án sử dụng vốn nhà nước được cơ quan, người có thẩm quyên phê duyệt theo quy định tại Điều 14 [[ND-74-2026-ND-CP-Tai-san-ket-cau-ha-tang-thuy-loi|Nghị định số 74/2026/NĐ-CP]]. ^p1-d6-h
 
 #### Điều 7. Báo cáo và cơ sở dữ liệu tài sản kết cấu hạ tầng thủy lợi
 
-1. Báo cáo tài sản kết cấu hạ tầng thủy lợi: thực hiện theo quy định tại Điêu 29 [[ND-74-2026-ND-CP-Tai-san-ket-cau-ha-tang-thuy-loi|Nghị định số 74/2026/NĐ-CP]]. ^p1-d7-k1
+1. Báo cáo tài sản kết cấu hạ tầng thủy lợi: thực hiện theo quy định tại Điều 29 [[ND-74-2026-ND-CP-Tai-san-ket-cau-ha-tang-thuy-loi|Nghị định số 74/2026/NĐ-CP]]. ^p1-d7-k1
 
-2. Cơ sở dữ liệu tài sản kết cấu hạ tầng thủy lợi: thực hiện theo quy định tại Điêu 30 [[ND-74-2026-ND-CP-Tai-san-ket-cau-ha-tang-thuy-loi|Nghị định số 74/2026/NĐ-CP]]. ^p1-d7-k2
+2. Cơ sở dữ liệu tài sản kết cấu hạ tầng thủy lợi: thực hiện theo quy định tại Điều 30 [[ND-74-2026-ND-CP-Tai-san-ket-cau-ha-tang-thuy-loi|Nghị định số 74/2026/NĐ-CP]]. ^p1-d7-k2
 
 MỤC 2 VẬN HÀNH CÔNG TRÌNH THỦY LỢI
 
 #### Điều 8. Quy trình vận hành công trình thủy lợi
 
-1. Nội dung quy trình vận hành công trình thủy lợi: thực hiện theo quy định tại Điêu 3 đến Điêu 12 Thông tư số 08/2026/TT-BNNMT. ^p1-d8-k1
+1. Nội dung quy trình vận hành công trình thủy lợi: thực hiện theo quy định tại Điều 3 đến Điều 12 Thông tư số 08/2026/TT-BNNMT. ^p1-d8-k1
 
-2. Kinh phí thực hiện lập, điêu chỉnh quy trình vận hành công trình thủy lợi: thực hiện theo quy định tại Điêu 13 Thông tư số 08/2026/TT-BNNMT. ^p1-d8-k2
+2. Kinh phí thực hiện lập, điều chỉnh quy trình vận hành công trình thủy lợi: thực hiện theo quy định tại Điều 13 Thông tư số 08/2026/TT-BNNMT. ^p1-d8-k2
 
 #### Điều 9. Quy trình vận hành đập, hồ chứa
 
-1. Nội dung quy trình vận hành: thực hiện theo quy định tại Điêu 11, Điêu 12, Điêu 13 [[ND-114-2018-ND-CP-Quan-ly-an-toan-dap-ho-chua|Nghị định số 114/2018/NĐ-CP]] (được sửa đổi, bổ sung bởi khoản 6, khoản 7 Điêu 16, khoản 2 Điêu 17 Nghị định số 131/2025/NĐ-CP, điểm a khoản 3 Điêu 52 Nghị định số 200/2025/NĐ-CP ngày 09 tháng 7 năm 2025 của Chính phủ) và quy định hiện hành khác có liên quan. ^p1-d9-k1
+1. Nội dung quy trình vận hành: thực hiện theo quy định tại Điều 11, Điều 12, Điều 13 [[ND-114-2018-ND-CP-Quan-ly-an-toan-dap-ho-chua|Nghị định số 114/2018/NĐ-CP]] (được sửa đổi, bổ sung bởi khoản 6, khoản 7 Điều 16, khoản 2 Điều 17 Nghị định số 131/2025/NĐ-CP, điểm a khoản 3 Điều 52 Nghị định số 200/2025/NĐ-CP ngày 09 tháng 7 năm 2025 của Chính phủ) và quy định hiện hành khác có liên quan. ^p1-d9-k1
 
-2. Kinh phí thực hiện lập, điêu chỉnh quy trình vận hành hồ chứa nước: thực hiện theo quy định tại điểm a khoản 1 Điêu 30 [[ND-114-2018-ND-CP-Quan-ly-an-toan-dap-ho-chua|Nghị định số 114/2018/NĐ-CP]]. ^p1-d9-k2
+2. Kinh phí thực hiện lập, điều chỉnh quy trình vận hành hồ chứa nước: thực hiện theo quy định tại điểm a khoản 1 Điều 30 [[ND-114-2018-ND-CP-Quan-ly-an-toan-dap-ho-chua|Nghị định số 114/2018/NĐ-CP]]. ^p1-d9-k2
 
 %% trang 7 %%
 MỤC 3 BẢO VỆ VÀ BẢO ĐẢM AN TOÀN CÔNG TRÌNH THỦY LỢI
@@ -298,15 +298,15 @@ b) Ủy ban nhân dân cấp xã tổ chức thẩm định, phê duyệt phươ
 
 động trong phạm vi bảo vệ công trình thủy lợi, đập và hồ chứa thủy lợi
 
-1. Trình tự thủ tục cấp, cấp gia hạn, điêu chỉnh nội dung giấy phép thực hiện theo quy định tại Điêu 22, Điêu 24 và Điêu 26 [[ND-40-2026-ND-CP-Huong-dan-Luat-Thuy-loi|Nghị định số 40/2026/NĐ-CP]]. ^p1-d16-k1
+1. Trình tự thủ tục cấp, cấp gia hạn, điều chỉnh nội dung giấy phép thực hiện theo quy định tại Điều 22, Điều 24 và Điều 26 [[ND-40-2026-ND-CP-Huong-dan-Luat-Thuy-loi|Nghị định số 40/2026/NĐ-CP]]. ^p1-d16-k1
 
-2. Thành phần hồ sơ cấp, cấp lại, cấp gia hạn, điêu chỉnh nội dung giấy phép công trình thủy lợi, hồ, đập và công trình đê điêu: thực hiện theo quy định tại Điêu 23, Điêu 25 và Điêu 26 [[ND-40-2026-ND-CP-Huong-dan-Luat-Thuy-loi|Nghị định số 40/2026/NĐ-CP]]. ^p1-d16-k2
+2. Thành phần hồ sơ cấp, cấp lại, cấp gia hạn, điều chỉnh nội dung giấy phép công trình thủy lợi, hồ, đập và công trình đê điều: thực hiện theo quy định tại Điều 23, Điều 25 và Điều 26 [[ND-40-2026-ND-CP-Huong-dan-Luat-Thuy-loi|Nghị định số 40/2026/NĐ-CP]]. ^p1-d16-k2
 
-3. Đình chỉ hiệu lực, thu hồi giấy phép thực hiện theo quy định tại Điêu 30 và Điêu 31 [[ND-40-2026-ND-CP-Huong-dan-Luat-Thuy-loi|Nghị định số 40/2026/NĐ-CP]]. ^p1-d16-k3
+3. Đình chỉ hiệu lực, thu hồi giấy phép thực hiện theo quy định tại Điều 30 và Điều 31 [[ND-40-2026-ND-CP-Huong-dan-Luat-Thuy-loi|Nghị định số 40/2026/NĐ-CP]]. ^p1-d16-k3
 
 #### Điều 17. Các hành vi bị nghiêm cấm trong phạm vi bảo vệ công trình thủy lợi
 
-Thực hiện theo quy định tại Điêu 8 Luật Thủy lợi số 08/2017/QH14. ^d17
+Thực hiện theo quy định tại Điều 8 Luật Thủy lợi số 08/2017/QH14. ^d17
 
 #### Điều 18. Tổ chức quản lý, khai thác công trình thủy lợi nhỏ, thủy lợi nội
 

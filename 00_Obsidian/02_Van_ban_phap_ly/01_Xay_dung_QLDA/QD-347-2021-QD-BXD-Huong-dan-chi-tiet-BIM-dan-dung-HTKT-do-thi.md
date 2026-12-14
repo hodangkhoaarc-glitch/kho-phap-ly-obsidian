@@ -122,19 +122,19 @@ Quyết định này có hiệu lực kể từ ngày ký./. ^d2
 
 ### 1. Lời giới thiệu
 
-Hướng dẫn chi tiết áp dụng Mô hình thông tin công trình (BIM) đối với công trình dân dụng và hạ tầng kỹ thuật đô thị do Viện Kinh tế xây dựng tổ chức biên soạn, Bộ Xây dựng công bố trong khuôn khổ Đề án áp dụng Mô hình thông tin công trình (BIM) trong hoạt động xây dựng và quản lý vận hành công trình theo Quyết định số 2500/QĐ-TTg ngày
+Hướng dẫn chi tiết áp dụng Mô hình thông tin công trình (BIM) đối với công trình dân dụng và hạ tầng kỹ thuật đô thị do Viện Kinh tế xây dựng tổ chức biên soạn, Bộ Xây dựng công bố trong khuôn khổ Đề án áp dụng Mô hình thông tin công trình (BIM) trong hoạt động xây dựng và quản lý vận hành công trình theo Quyết định số 2500/QĐ-TTg ngày
 
 22/12/2016 của Thủ tướng Chính phủ.
 
-Trong Hướng dẫn này làm rõ thêm một số nội dung có tính chất đặc thù liên quan đến tạo dựng Mô hình BIM trong công trình dân dụng (nhà ở, văn phòng, trụ sở,…) và công trình hạ tầng kỹ thuật đô thị (liên quan đến giao thông, cấp thoát, nước). Các nội dung hướng dẫn áp dụng Mô hình thông tin công trình (BIM) tổng thể trong dự án đầu tư xây dựng tham khảo theo Hướng dẫn chung áp dụng Mô hình thông tin công trình (BIM).
+Trong Hướng dẫn này làm rõ thêm một số nội dung có tính chất đặc thù liên quan đến tạo dựng Mô hình BIM trong công trình dân dụng (nhà ở, văn phòng, trụ sở,…) và công trình hạ tầng kỹ thuật đô thị (liên quan đến giao thông, cấp thoát, nước). Các nội dung hướng dẫn áp dụng Mô hình thông tin công trình (BIM) tổng thể trong dự án đầu tư xây dựng tham khảo theo Hướng dẫn chung áp dụng Mô hình thông tin công trình (BIM).
 
 ### 2. Phạm vi hướng dẫn
 
-Hướng dẫn này để các cơ quan, tổ chức, cá nhân có liên quan tham khảo khi triển khai áp dụng BIM cho công trình dân dụng (nhà ở, văn phòng, trụ sở,…) và công trình hạ tầng kỹ thuật đô thị (công trình cầu, đường bộ, cấp thoát nước).
+Hướng dẫn này để các cơ quan, tổ chức, cá nhân có liên quan tham khảo khi triển khai áp dụng BIM cho công trình dân dụng (nhà ở, văn phòng, trụ sở,…) và công trình hạ tầng kỹ thuật đô thị (công trình cầu, đường bộ, cấp thoát nước).
 
 ### 3. Tài liệu viện dẫn
 
-Các tài liệu viện dẫn sau là cần thiết khi áp dụng Hướng dẫn này. Đối với các tài liệu viện dẫn ghi năm công bố thì áp dụng theo phiên bản được nêu. Đối với các tài liệu viện dẫn không ghi năm công bố thì áp dụng phiên bản mới nhất, bao gồm cả các sửa đổi, bổ sung (nếu có).
+Các tài liệu viện dẫn sau là cần thiết khi áp dụng Hướng dẫn này. Đối với các tài liệu viện dẫn ghi năm công bố thì áp dụng theo phiên bản được nêu. Đối với các tài liệu viện dẫn không ghi năm công bố thì áp dụng phiên bản mới nhất, bao gồm cả các sửa đổi, bổ sung (nếu có).
 
 - Luật Xây dựng số 50/2014/QH13 ngày 18 tháng 6 năm 2014;
 
@@ -142,13 +142,13 @@ Các tài liệu viện dẫn sau là cần thiết khi áp dụng Hướng dẫ
 
 - Nghị định số 59/2015/NĐ-CP ngày 18 tháng 6 năm 2015 của Chính phủ về Quản lý dự án đầu tư xây dựng (sau đây viết tắt là Nghị định 59/2015/NĐ-CP);
 
-- Nghị định số 06/2021/NĐ-CP ngày 26 tháng 1 năm 2021 của Chính phủ Quy định chi tiết một số nội dung về quản lý chất lượng thi công xây dựng và bảo trì công trình xây dựng;
+- Nghị định số 06/2021/NĐ-CP ngày 26 tháng 1 năm 2021 của Chính phủ Quy định chi tiết một số nội dung về quản lý chất lượng thi công xây dựng và bảo trì công trình xây dựng;
 
 - Các tiêu chuẩn Hệ thống tài liệu thiết kế xây dựng;
 
 - BIMForum, Level of Development (LOD) Specification 2019 Part I &
 
-Commentary - For Building Information Models and Data (Chỉ dẫn về Mức độ phát triển thông tin cấu kiện 2019 Phần 1 và chú thích - Dành cho Mô hình thông tin công trình và dữ liệu).
+Commentary - For Building Information Models and Data (Chỉ dẫn về Mức độ phát triển thông tin cấu kiện 2019 Phần 1 và chú thích - Dành cho Mô hình thông tin công trình và dữ liệu).
 
 ### 4. Thuật ngữ và định nghĩa
 
@@ -158,41 +158,41 @@ Một số thuật ngữ, định nghĩa sử dụng trong Hướng dẫn này �
 
 | STT | Thuật ngữ | Định nghĩa | Từ tiếng Anh | Viết tắt |
 | --- | --- | --- | --- | --- |
-| 1 | Mô hình khối | Mô hình thể hiện hình dạng, kích thước, không gian kiến trúc của công trình ở giai đoạn sơ bộ. | Massing |  |
-| 2 | Mô hình liên hợp | Mô hình liên hợp là mô hình BIM được tổng hợp từ các mô hình thành phần. | Federated Model |  |
-| 3 | Mô hình thành phần | Mô hình thành phần là mô hình được phân chia theo gói thầu hoặc hạng mục hoặc bộ môn hoặc tuyến, … nhằm tối ưu trong quá trình tạo lập mô hình. |  |  |
+| 1 | Mô hình khối | Mô hình thể hiện hình dạng, kích thước, không gian kiến trúc của công trình ở giai đoạn sơ bộ. | Massing |  |
+| 2 | Mô hình liên hợp | Mô hình liên hợp là mô hình BIM được tổng hợp từ các mô hình thành phần. | Federated Model |  |
+| 3 | Mô hình thành phần | Mô hình thành phần là mô hình được phân chia theo gói thầu hoặc hạng mục hoặc bộ môn hoặc tuyến, … nhằm tối ưu trong quá trình tạo lập mô hình. |  |  |
 
 ## PHẦN 1: MỘT SỐ NỘI DUNG TRIỂN KHAI BIM TRONG CÔNG TRÌNH DÂN DỤNG
 
 ### 1. Định dạng trao đổi dữ liệu
 
-Định dạng trao đổi dữ liệu trong quá trình tạo lập và chuyển giao mô hình BIM có thể ở định dạng gốc và định dạng mở. Dưới dây là một số định dạng mở thông dụng:
+Định dạng trao đổi dữ liệu trong quá trình tạo lập và chuyển giao mô hình BIM có thể ở định dạng gốc và định dạng mở. Dưới dây là một số định dạng mở thông dụng:
 
-- Mô hình kiến trúc, kết cấu, Cơ điện… (IFC, DXF…)
+- Mô hình kiến trúc, kết cấu, Cơ điện… (IFC, DXF…)
 
-- Mô hình phân tích năng lượng (gbXML, DXF, IFC,EPW,…)
+- Mô hình phân tích năng lượng (gbXML, DXF, IFC,EPW,…)
 
 - Phối hợp, theo dõi va chạm (BCF)
 
 ### 2. Mức độ phát triển thông tin
 
-Khi thực hiện áp dụng BIM, việc xây dựng Bảng các thành phần mô hình có thể tham khảo phần Thành phần hình học trong tài liệu BIM Forum (2019) Level of Development Specification phát hành tháng 4 năm 2019.
+Khi thực hiện áp dụng BIM, việc xây dựng Bảng các thành phần mô hình có thể tham khảo phần Thành phần hình học trong tài liệu BIM Forum (2019) Level of Development Specification phát hành tháng 4 năm 2019.
 
-Mức độ phát triển thông tin hình học của một số loại cấu kiện theo các giai đoạn thực
+Mức độ phát triển thông tin hình học của một số loại cấu kiện theo các giai đoạn thực
 
 **hiện dự án tham khảo Phụ lục 01: Mức độ phát triển thông tin hình học của một số loại**
 
 **cấu kiện trong công trình xây dựng dân dựng dân dụng.**
 
-Mức độ phát triển thông tin phi hình học của cấu kiện được xây dựng dựa trên các yêu cầu kỹ thuật cần thể hiện về vật liệu, sản phẩm và các thông tin liên quan khác sử dụng trong công tác thiết kế, thi công, quản lý vận hành. Mức độ chi tiết các thông tin cần phù hợp với từng giai đoạn thực hiện dự án.
+Mức độ phát triển thông tin phi hình học của cấu kiện được xây dựng dựa trên các yêu cầu kỹ thuật cần thể hiện về vật liệu, sản phẩm và các thông tin liên quan khác sử dụng trong công tác thiết kế, thi công, quản lý vận hành. Mức độ chi tiết các thông tin cần phù hợp với từng giai đoạn thực hiện dự án.
 
-Mức độ phát triển thông tin phi hình học của một số loại cấu kiện theo giai đoạn thực
+Mức độ phát triển thông tin phi hình học của một số loại cấu kiện theo giai đoạn thực
 
 **hiện tham khảo Phụ lục 02: Mức độ phát triển thông tin phi hình học của một số cấu kiện trong công trình xây dựng dân dụng.**
 
 ### 3. Bảng gán màu cấu kiện
 
-Để thuận lợi cho việc sàng lọc, nhận diện, kiểm tra trực quan, cần thiết phải gán mã màu cho từng loại cấu kiện/ hệ thống trong mô hình. Việc gán màu cần được thống nhất trước khi triển khai mô hình hoá.
+Để thuận lợi cho việc sàng lọc, nhận diện, kiểm tra trực quan, cần thiết phải gán mã màu cho từng loại cấu kiện/ hệ thống trong mô hình. Việc gán màu cần được thống nhất trước khi triển khai mô hình hoá.
 
 Quy định về màu sắc áp dụng cho từng loại cấu kiện/ hệ thống trong công trình cần tuân thủ quy định của cơ quan nhà nước có thẩm quyền (nếu có) hoặc yêu cầu chung của dự án. Dưới đây là Bảng mã màu cho một số hệ thống Cơ điện (Bảng 2), các dự án có thể tham khảo (Tham khảo bảng mã màu tại tài liệu của tổ chức Quản lý dịch vụ hành chính Hoa Kỳ (U.S general service administration)).
 
@@ -227,7 +227,7 @@ Quy định về màu sắc áp dụng cho từng loại cấu kiện/ hệ th�
 | Phòng cháy chữa cháy - Khí trơ |  | 189,0,141 |  |
 | Hệ thống hơi nước |  |  |  |
 | Hơi nước - Áp suất cao |  | 0,94,189 |  |
-| Hơi nước - Áp suất trung bình |  | 126,157,189 |  |
+| Hơi nước - Áp suất trung bình |  | 126,157,189 |  |
 | Hơi nước - Áp suất thấp |  | 170,212,255 |  |
 | Hệ thống sưởi ấm và làm mát |  |  |  |
 | Hệ hồi nước cấp lạnh |  | 191,0,255 |  |
@@ -246,27 +246,27 @@ Quy định về màu sắc áp dụng cho từng loại cấu kiện/ hệ th�
 
 #### 4.1. Trách nhiệm trong việc phối hợp đa bộ môn ở giai đoạn thiết kế
 
-Thực hiện trong quá trình phối hợp đa bộ môn liên quan đến nhiệm vụ của một số thành viên trong nhóm thực hiện bao gồm: Điều phối BIM (BIM Coordinator) và các Kỹ thuật viên BIM (BIM Modeller). Vai trò và trách nhiệm của Quản lý BIM, Điều phối BIM,
+Thực hiện trong quá trình phối hợp đa bộ môn liên quan đến nhiệm vụ của một số thành viên trong nhóm thực hiện bao gồm: Điều phối BIM (BIM Coordinator) và các Kỹ thuật viên BIM (BIM Modeller). Vai trò và trách nhiệm của Quản lý BIM, Điều phối BIM,
 
-Kỹ thuật viên BIM được hướng dẫn tại tại Hướng dẫn chung áp dụng Mô hình thông tin công trình (BIM).
+Kỹ thuật viên BIM được hướng dẫn tại tại Hướng dẫn chung áp dụng Mô hình thông tin công trình (BIM).
 
 Trách nhiệm cụ thể của từng thành viên trong việc phối hợp xử lý xung đột có thể được quy định khác nhau trong từng dự án. Dưới đây là một số trách nhiệm chính để các dự án có thể tham khảo:
 
 a. Điều phối BIM
 
-- Chủ trì cuộc họp phối hợp;
+- Chủ trì cuộc họp phối hợp;
 
-- Tạo lập mô hình phối hợp, kiểm tra các lỗi xung đột trước buổi họp phối hợp;
+- Tạo lập mô hình phối hợp, kiểm tra các lỗi xung đột trước buổi họp phối hợp;
 
 - Thực hiện phát hiện xung đột và xuất báo cáo;
 
 - Gửi báo cáo lỗi xung đột đến các nhóm thực hiện;
 
-- Điều phối BIM chịu trách nhiệm duy trì việc tạo lập và đảm bảo chất lượng Mô hình thông tin các bộ môn.
+- Điều phối BIM chịu trách nhiệm duy trì việc tạo lập và đảm bảo chất lượng Mô hình thông tin các bộ môn.
 
 b. Kỹ thuật viên BIM
 
-Cập nhật các mô hình thành phần từ kết quả buổi họp phối hợp.
+Cập nhật các mô hình thành phần từ kết quả buổi họp phối hợp.
 
 #### 4.2. Phương pháp phối hợp
 
@@ -274,15 +274,15 @@ Phối hợp đa bộ môn cần được thực hiện theo đúng kế hoạch
 
 a. Phối hợp giai đoạn thiết kế sơ bộ
 
-Trong giai đoạn thiết kế sơ bộ, đơn vị tư vấn khảo sát chuyển các thông tin cần thiết về vị trí, toạ độ, bề mặt địa hình (nếu có)… của công trình cho bộ phận thiết kế (thông thường là bộ phận thiết kế kiến trúc). Từ đó, bộ phận thiết kế kiến trúc thiết lập toạ độ gốc, hệ lưới, trục, cao trình, lập mô hình khối.
+Trong giai đoạn thiết kế sơ bộ, đơn vị tư vấn khảo sát chuyển các thông tin cần thiết về vị trí, toạ độ, bề mặt địa hình (nếu có)… của công trình cho bộ phận thiết kế (thông thường là bộ phận thiết kế kiến trúc). Từ đó, bộ phận thiết kế kiến trúc thiết lập toạ độ gốc, hệ lưới, trục, cao trình, lập mô hình khối.
 
-Ở giai đoạn này, các kiến trúc sư có thể thực hiện cả mô hình kết cấu. Tuy nhiên cần tham khảo thêm ý kiến về chuyên môn của các kỹ sư kết cấu.
+Ở giai đoạn này, các kiến trúc sư có thể thực hiện cả mô hình kết cấu. Tuy nhiên cần tham khảo thêm ý kiến về chuyên môn của các kỹ sư kết cấu.
 
 b. Phối hợp thiết kế giai đoạn thiết kế cơ sở
 
-Trong giai đoạn thiết kế cơ sở, phối hợp mô hình chủ yếu giữa mô hình kiến trúc và mô hình kết cấu. Bộ phận thiết kế kiến trúc, kết cấu và cơ điện tham gia phối hợp trao đổi thông tin và đưa ra các yêu cầu về không gian, kỹ thuật,…
+Trong giai đoạn thiết kế cơ sở, phối hợp mô hình chủ yếu giữa mô hình kiến trúc và mô hình kết cấu. Bộ phận thiết kế kiến trúc, kết cấu và cơ điện tham gia phối hợp trao đổi thông tin và đưa ra các yêu cầu về không gian, kỹ thuật,…
 
-Trong quá trình mô hình hoá bộ môn kết cấu, mô hình kiến trúc cần được liên kết để thuận tiện trong quá trình lên phương án, lập mô hình. Quy trình phối hợp giữa mô hình kiến trúc và kết cấu thể hiện tại Hình 1
+Trong quá trình mô hình hoá bộ môn kết cấu, mô hình kiến trúc cần được liên kết để thuận tiện trong quá trình lên phương án, lập mô hình. Quy trình phối hợp giữa mô hình kiến trúc và kết cấu thể hiện tại Hình 1
 
 ![](_hinh/QD-347-2021-BIM/QD-347-2021-BIM-tr012-001.jpg)
 
@@ -290,9 +290,9 @@ Trong quá trình mô hình hoá bộ môn kết cấu, mô hình kiến trú
 
 c. Phối hợp thiết kế giai đoạn thiết kế kỹ thuật, bản vẽ thi công
 
-Mô hình kiến trúc/ kết cấu sẽ được liên kết vào mô hình cơ điện. Bộ phận thiết kế cơ điện sẽ đặt các cấu kiện, đường ống, máng cáp, bố trí lỗ mở xuyên tầng,… vào vị trí dự kiến. Quản lý BIM cần xác định các khu vực quan trọng ưu tiên phối hợp.
+Mô hình kiến trúc/ kết cấu sẽ được liên kết vào mô hình cơ điện. Bộ phận thiết kế cơ điện sẽ đặt các cấu kiện, đường ống, máng cáp, bố trí lỗ mở xuyên tầng,… vào vị trí dự kiến. Quản lý BIM cần xác định các khu vực quan trọng ưu tiên phối hợp.
 
-Trong quá trình mô hình hoá, các bộ phận thiết kế cần chủ động xử lý các lỗi va chạm (nếu có). Quá trình phối hợp giữa các bộ môn trong giai đoạn thiết kế kỹ thuật/ bản vẽ thi công được thể hiện tại Hình 2.
+Trong quá trình mô hình hoá, các bộ phận thiết kế cần chủ động xử lý các lỗi va chạm (nếu có). Quá trình phối hợp giữa các bộ môn trong giai đoạn thiết kế kỹ thuật/ bản vẽ thi công được thể hiện tại Hình 2.
 
 ![](_hinh/QD-347-2021-BIM/QD-347-2021-BIM-tr013-002.jpg)
 
@@ -310,25 +310,25 @@ Thời gian, tần suất, nội dung và thời điểm phối hợp cần đư
 
 a. Quy trình xử lý xung đột
 
-Việc phối hợp xử lý xung đột tổng thể được thực hiện theo Hình 4
+Việc phối hợp xử lý xung đột tổng thể được thực hiện theo Hình 4
 
 ![](_hinh/QD-347-2021-BIM/QD-347-2021-BIM-tr014-004.jpg)
 
 *Hình 4 Sơ đồ tổng thể quá trình xử lý xung đột*
 
-Trước khi thực hiện kiểm tra xung đột, các cá nhân/ đơn vị phải đảm bảo mô hình của mình đạt các yêu cầu/ quy định của dự án và ở phiên bản phù hợp cho việc phối hợp đa bộ môn. Sau khi mô hình được gửi đến Quản lý BIM, Quản lý BIM cần kiểm tra lại thông tin như sau:
+Trước khi thực hiện kiểm tra xung đột, các cá nhân/ đơn vị phải đảm bảo mô hình của mình đạt các yêu cầu/ quy định của dự án và ở phiên bản phù hợp cho việc phối hợp đa bộ môn. Sau khi mô hình được gửi đến Quản lý BIM, Quản lý BIM cần kiểm tra lại thông tin như sau:
 
-- Kiểm tra sơ bộ mô hình (toạ độ gốc, các lỗi trong mô hình, tiêu chuẩn của dự án…);
+- Kiểm tra sơ bộ mô hình (toạ độ gốc, các lỗi trong mô hình, tiêu chuẩn của dự án…);
 
-- Kiểm tra các lỗi/ va chạm trong lần kiểm tra trước đã được sửa trong mô hình chưa?;
+- Kiểm tra các lỗi/ va chạm trong lần kiểm tra trước đã được sửa trong mô hình chưa?;
 
-- So sánh mô hình với các bản vẽ để đảm bảo các bản vẽ xuất ra tương ứng với mô hình;
+- So sánh mô hình với các bản vẽ để đảm bảo các bản vẽ xuất ra tương ứng với mô hình;
 
 - Các nội dung khác theo yêu cầu.
 
-Sau khi đã kiểm tra thông tin được đưa vào, Quản lý BIM cần ghi lại báo cáo các kiểm tra này. Trong trường hợp cần thiết, Quản lý BIM có thể gửi lại các báo cáo này cho các cá nhân/ đơn vị phụ trách để cập nhật lại mô hình trước khi đưa vào phối hợp.
+Sau khi đã kiểm tra thông tin được đưa vào, Quản lý BIM cần ghi lại báo cáo các kiểm tra này. Trong trường hợp cần thiết, Quản lý BIM có thể gửi lại các báo cáo này cho các cá nhân/ đơn vị phụ trách để cập nhật lại mô hình trước khi đưa vào phối hợp.
 
-Sau khi các mô hình thành phần đạt chất lượng, Quản lý BIM sẽ tiến hành phối hợp đa bộ môn theo các thiết lập phù hợp với từng giai đoạn, từng loại cấu kiện. Với một số xung đột có thể xử lý trực tiếp sau này trong quá trình thi công, Quản lý BIM có thể bỏ qua mà không thực hiện báo cáo. Dưới đây (Hình 5) là quy trình kiểm tra và xử lý xung đột.
+Sau khi các mô hình thành phần đạt chất lượng, Quản lý BIM sẽ tiến hành phối hợp đa bộ môn theo các thiết lập phù hợp với từng giai đoạn, từng loại cấu kiện. Với một số xung đột có thể xử lý trực tiếp sau này trong quá trình thi công, Quản lý BIM có thể bỏ qua mà không thực hiện báo cáo. Dưới đây (Hình 5) là quy trình kiểm tra và xử lý xung đột.
 
 ![](_hinh/QD-347-2021-BIM/QD-347-2021-BIM-tr016-005.jpg)
 
@@ -340,7 +340,7 @@ Sau khi các mô hình thành phần đạt chất lượng, Quản lý BIM sẽ
 
 Để đảm bảo các bên có thể phối hợp xem xét, phản hồi thuận tiện, cần quy định các nền tảng sử dụng chung trong việc quản lý va chạm. Quản lý BIM có thể lựa chọn các giải pháp khác nhau để thực hiện việc quản lý va chạm, trong đó có thể chia thành 2 giải pháp chính như sau:
 
-- Quản lý bằng các công cụ (phần mềm): các công cụ này sẽ tự động trích xuất các va chạm từ công cụ phối hợp mô hình, gửi thông báo đến các cá nhân/ tổ chức có trách nhiệm, cập nhật tình hình chỉnh sửa mô hình.
+- Quản lý bằng các công cụ (phần mềm): các công cụ này sẽ tự động trích xuất các va chạm từ công cụ phối hợp mô hình, gửi thông báo đến các cá nhân/ tổ chức có trách nhiệm, cập nhật tình hình chỉnh sửa mô hình.
 
 - Quản lý bằng bảng biểu: Các báo cáo về va chạm sẽ được Quản lý BIM cập nhật, gửi đến các cá nhân/ đơn vị có trách nhiệm và tổ chức các buổi họp phối hợp để thống nhất phương án giải quyết. Khi các điều chỉnh được thực hiện, các bên sẽ báo cáo với Quản lý BIM để cập nhật trạng thái của các va chạm này trong báo cáo.
 
@@ -348,15 +348,15 @@ Báo cáo va chạm cần thể hiện các nội dung sau: vị trí, mô tả,
 
 b. Thiết lập ma trận va chạm
 
-Trong quá trình phối hợp cần lập ma trận phối hợp mô hình trong Kế hoạch thực hiện
+Trong quá trình phối hợp cần lập ma trận phối hợp mô hình trong Kế hoạch thực hiện
 
 BIM để xác định thứ tự ưu tiên khi kiểm tra và xử lý xung đột/ va chạm.
 
 Ma trận này xác định các thành phần sẽ phối hợp với nhau, mức độ ưu tiên của các thành phần khi phối hợp. Tuy nhiên, yêu cầu phối hợp sẽ khác nhau trong từng giai đoạn.
 
-Ví dụ: trong giai đoạn thiết kế cơ sở và thiết kế kỹ thuật, có thể phối hợp mô hình dựa trên các mô hình bộ môn, tuy nhiên, ở giai đoạn thiết kế bản vẽ thi công cần phối hợp dựa trên các đối tượng cụ thể.
+Ví dụ: trong giai đoạn thiết kế cơ sở và thiết kế kỹ thuật, có thể phối hợp mô hình dựa trên các mô hình bộ môn, tuy nhiên, ở giai đoạn thiết kế bản vẽ thi công cần phối hợp dựa trên các đối tượng cụ thể.
 
-Một số va chạm có thể phát hiện trong quá trình kiểm tra, tuy nhiên việc giải quyết các va chạm đó có thể không cần thiết xử lý trực tiếp trên mô hình (ví dụ: đèn led gắn trần không cần kiểm tra va chạm với ống gió hoặc cửa vì trong quá trình thi công có thể dễ dàng xử lý).
+Một số va chạm có thể phát hiện trong quá trình kiểm tra, tuy nhiên việc giải quyết các va chạm đó có thể không cần thiết xử lý trực tiếp trên mô hình (ví dụ: đèn led gắn trần không cần kiểm tra va chạm với ống gió hoặc cửa vì trong quá trình thi công có thể dễ dàng xử lý).
 
 Dưới đây là ví dụ Bảng ma trận phối hợp trong giai đoạn thiết kế bản vẽ thi công (Bảng 3). Các dự án có thể tham khảo, chỉnh sửa cho phù hợp với yêu cầu của dự án.
 
@@ -366,7 +366,7 @@ Dưới đây là ví dụ Bảng ma trận phối hợp trong giai đoạn thi�
 
 c. Các đối tượng không cần kiểm tra xử lý va chạm
 
-Trong quá trình phát hiện và xử lý xung đột, một số cặp đối tượng không cần thực hiện xử lý va chạm. Các va chạm này có thể trực tiếp xử lý tại công trường mà không cần chỉnh sửa lại mô hình. Một số va chạm có thể bỏ qua như sau:
+Trong quá trình phát hiện và xử lý xung đột, một số cặp đối tượng không cần thực hiện xử lý va chạm. Các va chạm này có thể trực tiếp xử lý tại công trường mà không cần chỉnh sửa lại mô hình. Một số va chạm có thể bỏ qua như sau:
 
 - Các đường ống có đường kính <50mm sẽ không được kiểm tra va chạm;
 
@@ -384,25 +384,25 @@ Trong quá trình phát hiện và xử lý xung đột, một số cặp đố
 
 d. Thiết lập các nhóm va chạm
 
-Trong quá trình thực hiện phối hợp đa bộ môn, Quản lý BIM cần thiết lập quy tắc với từng nhóm đối tượng. Các loại va chạm bao gồm1:
+Trong quá trình thực hiện phối hợp đa bộ môn, Quản lý BIM cần thiết lập quy tắc với từng nhóm đối tượng. Các loại va chạm bao gồm1:
 
 - Va chạm cứng là khi hai vật thể có các bộ phận giao nhau trực tiếp (ví dụ các đường ống đâm xuyên qua dầm…). Các va chạm này thường sẽ rất tốn kém để khắc phục trên công trường nếu không được xử lý tốt trong giai đoạn thiết kế;
 
-- Va chạm mềm là khi một đối tượng nằm trong phạm vi ảnh hưởng của đối tượng khác và sẽ gây ảnh hưởng đến việc sử dụng, bảo trì của các đối tượng (ví dụ:va chạm mở cửa và tường hoặc kết cấu; các hệ thống HVAC cần không gian để thực hiện bảo trì, nếu trong khi thiết kế các vùng không gian không đủ sẽ gây ảnh hưởng đến công tác bảo trì hệ thống);
+- Va chạm mềm là khi một đối tượng nằm trong phạm vi ảnh hưởng của đối tượng khác và sẽ gây ảnh hưởng đến việc sử dụng, bảo trì của các đối tượng (ví dụ:va chạm mở cửa và tường hoặc kết cấu; các hệ thống HVAC cần không gian để thực hiện bảo trì, nếu trong khi thiết kế các vùng không gian không đủ sẽ gây ảnh hưởng đến công tác bảo trì hệ thống);
 
-- Va chạm 4D là xung đột liên quan đến quá trình xây dựng, khi các công việc không được lên kế hoạch thực hiện hợp lý, các đối tượng được xây dựng trước sẽ gây khó khăn trong quá trình thực hiện đối tượng sau đó (ví dụ: bố trí không gian không hợp lý dẫn đến quá trình vận chuyển thiết bị vào vị trí lắp đặt không thực hiện được).
+- Va chạm 4D là xung đột liên quan đến quá trình xây dựng, khi các công việc không được lên kế hoạch thực hiện hợp lý, các đối tượng được xây dựng trước sẽ gây khó khăn trong quá trình thực hiện đối tượng sau đó (ví dụ: bố trí không gian không hợp lý dẫn đến quá trình vận chuyển thiết bị vào vị trí lắp đặt không thực hiện được).
 
-Việc phân chia loại va chạm để phục vụ cho việc thiết lập quy tắc (Rules) kiểm tra và tìm kiếm trong quá trình tìm kiếm tự động và quản lý va chạm bằng phần mềm.
+Việc phân chia loại va chạm để phục vụ cho việc thiết lập quy tắc (Rules) kiểm tra và tìm kiếm trong quá trình tìm kiếm tự động và quản lý va chạm bằng phần mềm.
 
 e. Quy tắc đặt tên
 
-Việc đặt tên góc nhìn, tên va chạm, báo cáo, ghi chú… tuân thủ yêu cầu về quy tắc đặt tên của chủ đầu tư hoặc quy định của cơ quan nhà nước có thẩm quyền (nếu có).
+Việc đặt tên góc nhìn, tên va chạm, báo cáo, ghi chú… tuân thủ yêu cầu về quy tắc đặt tên của chủ đầu tư hoặc quy định của cơ quan nhà nước có thẩm quyền (nếu có).
 
 f. Định dạng tập tin trong quá trình xử lý xung đột
 
-- Mô hình phối hợp cần được định dạng theo hướng “chỉ đọc” nhằm cho các bên không phải là tác giả sẽ không thể điều chỉnh tập tin mô hình;
+- Mô hình phối hợp cần được định dạng theo hướng “chỉ đọc” nhằm cho các bên không phải là tác giả sẽ không thể điều chỉnh tập tin mô hình;
 
-- Báo cáo va chạm, ghi chú, đánh dấu có thể được định dạng dưới hình thức 2D hoặc
+- Báo cáo va chạm, ghi chú, đánh dấu có thể được định dạng dưới hình thức 2D hoặc
 
 3D hoặc kết hợp cả hai.
 
@@ -412,11 +412,11 @@ f. Định dạng tập tin trong quá trình xử lý xung đột
 
 a. Yêu cầu đầu vào
 
-- Hiểu rõ yêu cầu về công năng sử dụng, yêu cầu áp dụng BIM đối với công trình;
+- Hiểu rõ yêu cầu về công năng sử dụng, yêu cầu áp dụng BIM đối với công trình;
 
 - Thông tin dự kiến thời gian thực hiện dự án;
 
-- Các điều kiện hiện có (ví dụ: địa chất, địa hình khu đất, công trình hiện có);
+- Các điều kiện hiện có (ví dụ: địa chất, địa hình khu đất, công trình hiện có);
 
 - Thông tin vị trí khu đất, kinh độ, vĩ độ;
 
@@ -426,9 +426,9 @@ a. Yêu cầu đầu vào
 
 b. Yêu cầu về mô hình thông tin
 
-- Tạo mô hình thiết kế sơ bộ có thể tính toán diện tích, khối tích của công trình;
+- Tạo mô hình thiết kế sơ bộ có thể tính toán diện tích, khối tích của công trình;
 
-- Hình ảnh 3D để trực quan ý tưởng thiết kế;
+- Hình ảnh 3D để trực quan ý tưởng thiết kế;
 
 - Chuẩn bị các phương án thiết kế ý tưởng khác nhau để thảo luận;
 
@@ -440,11 +440,11 @@ b. Yêu cầu về mô hình thông tin
 
 c. Đầu ra / Sản phẩm
 
-- Mô hình và bản vẽ hiện trạng (hạ tầng xung quanh, cao độ quy hoạch, chỉ giới xây dựng, phân chia khu vực,…);
+- Mô hình và bản vẽ hiện trạng (hạ tầng xung quanh, cao độ quy hoạch, chỉ giới xây dựng, phân chia khu vực,…);
 
-- Mô hình khối (diện tích xây dựng, diện tích sàn,…);
+- Mô hình khối (diện tích xây dựng, diện tích sàn,…);
 
-- Bộ hồ sơ bản vẽ thiết kế sơ bộ trích xuất trực tiếp từ mô hình khối bao gồm: tổng mặt bằng dự án, mặt bằng, mặt đứng, mặt cắt chính của công trình.
+- Bộ hồ sơ bản vẽ thiết kế sơ bộ trích xuất trực tiếp từ mô hình khối bao gồm: tổng mặt bằng dự án, mặt bằng, mặt đứng, mặt cắt chính của công trình.
 
 ![](_hinh/QD-347-2021-BIM/QD-347-2021-BIM-tr020-008.jpg)
 
@@ -460,17 +460,17 @@ a. Yêu cầu đầu vào
 
 - Phương án thiết kế sơ bộ và sơ bộ tổng mức đầu tư, sản phẩm đầu ra thiết kế sơ bộ (nếu có);
 
-- Hồ sơ khảo sát xây dựng phục vụ lập dự án (ví dụ: địa chất, địa hình khu đất, công trình hiện có, thông tin vị trí khu đất, kinh độ, vĩ độ);
+- Hồ sơ khảo sát xây dựng phục vụ lập dự án (ví dụ: địa chất, địa hình khu đất, công trình hiện có, thông tin vị trí khu đất, kinh độ, vĩ độ);
 
-- Hiểu rõ yêu cầu về thực hiện BIM đối với công trình;
+- Hiểu rõ yêu cầu về thực hiện BIM đối với công trình;
 
 - Quy chuẩn, tiêu chuẩn kỹ thuật có liên quan.
 
 b. Yêu cầu về mô hình thông tin
 
-- Tạo mô hình thiết kế kiến trúc cơ sở;
+- Tạo mô hình thiết kế kiến trúc cơ sở;
 
-- Mô hình thể hiện chính xác hệ lưới trục và đảm bảo các bộ môn khác sử dụng hệ lưới trục này;
+- Mô hình thể hiện chính xác hệ lưới trục và đảm bảo các bộ môn khác sử dụng hệ lưới trục này;
 
 - Thể hiện rõ vị trí khu vực, không gian, phòng phù hợp với yêu cầu về công năng sử dụng;
 
@@ -478,9 +478,9 @@ b. Yêu cầu về mô hình thông tin
 
 - Thể hiện yêu cầu thông tin cơ bản về PCCC (thang máy PCCC, bể nước PCCC, cửa thoát hiểm,…);
 
-- Đảm bảo yêu cầu phối hợp mô hình kiến trúc với mô hình kết cấu và cơ điện;
+- Đảm bảo yêu cầu phối hợp mô hình kiến trúc với mô hình kết cấu và cơ điện;
 
-- Mô hình về các kết cấu, bộ phận chính của công trình, có thể bao gồm:
+- Mô hình về các kết cấu, bộ phận chính của công trình, có thể bao gồm:
 
 + Tường (ở mức chiều dày, loại tường)
 
@@ -502,7 +502,7 @@ b. Yêu cầu về mô hình thông tin
 
 c. Đầu ra / Sản phẩm
 
-- Mô hình thiết kế cơ sở đã được phối hợp giữa các bộ môn phù hợp với BEP;
+- Mô hình thiết kế cơ sở đã được phối hợp giữa các bộ môn phù hợp với BEP;
 
 - Bảng diện tích phòng;
 
@@ -520,27 +520,27 @@ c. Đầu ra / Sản phẩm
 
 a. Yêu cầu đầu vào
 
-- Mô hình kiến trúc giai đoạn thiết kế cơ sở (nếu có);
+- Mô hình kiến trúc giai đoạn thiết kế cơ sở (nếu có);
 
 - Hồ sơ giai đoạn thiết kế cơ sở kèm các quyết định phê duyệt dự án;
 
 - Kế hoạch thực hiện BIM (BEP);
 
-- Hồ sơ khảo sát xây dựng phục vụ lập thiết kế kỹ thuật (ví dụ: địa chất, địa hình khu đất, công trình hiện có, thông tin vị trí khu đất, kinh độ, vĩ độ);
+- Hồ sơ khảo sát xây dựng phục vụ lập thiết kế kỹ thuật (ví dụ: địa chất, địa hình khu đất, công trình hiện có, thông tin vị trí khu đất, kinh độ, vĩ độ);
 
 - Yêu cầu kỹ thuật khác của Chủ đầu tư (nếu có).
 
 b. Yêu cầu về mô hình thông tin
 
-- Tạo mô hình thiết kế kiến trúc giai đoạn thiết kế kỹ thuật đảm bảo các yêu cầu về mức độ thể hiện thông tin, thể hiện chính xác ý định thiết kế, giải pháp thiết kế;
+- Tạo mô hình thiết kế kiến trúc giai đoạn thiết kế kỹ thuật đảm bảo các yêu cầu về mức độ thể hiện thông tin, thể hiện chính xác ý định thiết kế, giải pháp thiết kế;
 
 - Thể hiện mặt bằng, mặt cắt, mặt đứng đảm bảo tiêu chuẩn, quy chuẩn kỹ thuật phù hợp với giai đoạn thiết kế kỹ thuật;
 
 - Thông tin chi tiết khu vực, không gian, phòng phù hợp với yêu cầu về công năng của Chủ đầu tư;
 
-- Đảm bảo yêu cầu về phối hợp mô hình kiến trúc với mô hình kết cấu và cơ điện; xử lý các xung đột;
+- Đảm bảo yêu cầu về phối hợp mô hình kiến trúc với mô hình kết cấu và cơ điện; xử lý các xung đột;
 
-- Mô hình đầy đủ các thành phần, cấu kiện của công trình đảm bảo yêu cầu về mức độ thể hiện thông tin. Yêu cầu đối với một số cấu kiện, bộ phận công trình cụ thể như sau:
+- Mô hình đầy đủ các thành phần, cấu kiện của công trình đảm bảo yêu cầu về mức độ thể hiện thông tin. Yêu cầu đối với một số cấu kiện, bộ phận công trình cụ thể như sau:
 
 + Tường (chính xác kích thước, các lớp vật liệu)
 
@@ -562,7 +562,7 @@ b. Yêu cầu về mô hình thông tin
 
 c. Đầu ra / Sản phẩm
 
-- Mô hình đầy đủ thông tin phối hợp hoàn chỉnh giữa các bộ môn với nhau phù hợp với BEP;
+- Mô hình đầy đủ thông tin phối hợp hoàn chỉnh giữa các bộ môn với nhau phù hợp với BEP;
 
 - Bộ bản vẽ thiết kế kỹ thuật phần kiến trúc trích xuất trực tiếp từ mô hình;
 
@@ -580,7 +580,7 @@ a. Yêu cầu đầu vào
 
 - Kế hoạch thực hiện BIM (BEP);
 
-- Mô hình kiến trúc giai đoạn thiết kế kỹ thuật (nếu có);
+- Mô hình kiến trúc giai đoạn thiết kế kỹ thuật (nếu có);
 
 - Hồ sơ thiết kế kỹ thuật;
 
@@ -588,15 +588,15 @@ a. Yêu cầu đầu vào
 
 b. Yêu cầu về mô hình thông tin
 
-- Mô hình thiết kế bản vẽ thi công được phát triển từ mô hình thiết kế kỹ thuật, với mức độ phát triển thông tin cao hơn, thể hiện chi tiết các thành phần, cấu kiện công trình phù hợp với giai đoạn thiết kế bản vẽ thi công;
+- Mô hình thiết kế bản vẽ thi công được phát triển từ mô hình thiết kế kỹ thuật, với mức độ phát triển thông tin cao hơn, thể hiện chi tiết các thành phần, cấu kiện công trình phù hợp với giai đoạn thiết kế bản vẽ thi công;
 
-- Phối hợp đa bộ môn xử lý triệt để xung đột đảm bảo cho quá trình thi công ngoài công trường;
+- Phối hợp đa bộ môn xử lý triệt để xung đột đảm bảo cho quá trình thi công ngoài công trường;
 
-- Trích xuất khối lượng chi tiết các thành phần cấu kiện trong mô hình.
+- Trích xuất khối lượng chi tiết các thành phần cấu kiện trong mô hình.
 
 c. Đầu ra / Sản phẩm
 
-- Mô hình đầy đủ thông tin phối hợp hoàn chỉnh giữa các bộ môn với nhau phù hợp với BEP;
+- Mô hình đầy đủ thông tin phối hợp hoàn chỉnh giữa các bộ môn với nhau phù hợp với BEP;
 
 - Bộ hồ sơ bản vẽ thiết kế bản vẽ thi công trích xuất trực tiếp từ mô hình;
 
@@ -612,17 +612,17 @@ môn giai đoạn thiết kế bản vẽ thi công
 
 | Nội dung | Đạt | Không đạt | Ghi chú |
 | --- | --- | --- | --- |
-| Đáp ứng các yêu cầu chung trong việc mô hình hoá đối tượng |  |  |  |
-| Mô hình ở định dạng đã được thống nhất, bao gồm các tầng đã được xác định. Các thành phần được thể hiện riêng biệt, sử dụng chính xác đối tượng thuộc hệ thống phù hợp. |  |  |  |
-| Mô hình bao gồm các bộ phận công trình cần thiết |  |  |  |
-| Bộ phận công trình được mô hình hóa bằng cách sử dụng đúng đối tượng đã được thống nhất cho dự án. |  |  |  |
+| Đáp ứng các yêu cầu chung trong việc mô hình hoá đối tượng |  |  |  |
+| Mô hình ở định dạng đã được thống nhất, bao gồm các tầng đã được xác định. Các thành phần được thể hiện riêng biệt, sử dụng chính xác đối tượng thuộc hệ thống phù hợp. |  |  |  |
+| Mô hình bao gồm các bộ phận công trình cần thiết |  |  |  |
+| Bộ phận công trình được mô hình hóa bằng cách sử dụng đúng đối tượng đã được thống nhất cho dự án. |  |  |  |
 | Không có thành phần thừa, chồng chéo hoặc trùng lặp |  |  |  |
 | Không có xung đột đáng kể hoặc có nhưng trong phạm vi dung sai cho phép đã được thống nhất giữa các đối tượng. |  |  |  |
 | Tên và loại không gian theo sự thống nhất cho toàn dự án |  |  |  |
 | Không gian, tường và cột khớp với tổng diện tích sàn. |  |  |  |
 | Dự kiến trước không gian cho việc bố trí hệ thống cơ điện và các bộ phận kết cấu |  |  |  |
 | Chiều cao không gian được xác định phù hợp (bao gồm cả trần treo) |  |  |  |
-| Hình dạng và kích thước của không gian phù hợp với tường, vách |  |  |  |
+| Hình dạng và kích thước của không gian phù hợp với tường, vách |  |  |  |
 | Các khoảng không gian không chồng lấn nhau |  |  |  |
 | Tất cả các không gian đều có định danh |  |  |  |
 
@@ -632,11 +632,11 @@ môn giai đoạn thiết kế bản vẽ thi công
 
 a. Yêu cầu đầu vào
 
-- Mô hình kiến trúc sơ bộ;
+- Mô hình kiến trúc sơ bộ;
 
 - Thông tin dự kiến thời gian thực hiện dự án;
 
-- Các điều kiện hiện có (ví dụ: địa chất, địa hình khu đất, công trình hiện có);
+- Các điều kiện hiện có (ví dụ: địa chất, địa hình khu đất, công trình hiện có);
 
 - Thông tin vị trí khu đất, kinh độ, vĩ độ.
 
@@ -644,17 +644,17 @@ b. Yêu cầu về mô hình thông tin
 
 - Đưa ra được kích thước sơ bộ ban đầu của các phần tử chịu lực chính;
 
-- Mô hình kết cấu sơ bộ, trong đó các cấu kiện kết cấu chính chứa các tham biến để cập nhật vào giai đoạn sau;
+- Mô hình kết cấu sơ bộ, trong đó các cấu kiện kết cấu chính chứa các tham biến để cập nhật vào giai đoạn sau;
 
 - Chuẩn bị các phương án kết cấu để thảo luận.
 
 c. Đầu ra / Sản phẩm
 
-- Trong giai đoạn thiết kế sơ bộ, đơn vị thiết kế kết cấu không bắt buộc phải mô hình hóa kết cấu công trình. Tùy thuộc vào từng dự án cụ thể đơn vị thiết kế kết cấu có thể lập mô hình để tăng khả năng tương tác hoặc theo yêu cầu của dự án. Mức độ chi tiết và độ chính xác của mô hình trong giai đoạn này dựa theo mục đích của việc dựng mô hình;
+- Trong giai đoạn thiết kế sơ bộ, đơn vị thiết kế kết cấu không bắt buộc phải mô hình hóa kết cấu công trình. Tùy thuộc vào từng dự án cụ thể đơn vị thiết kế kết cấu có thể lập mô hình để tăng khả năng tương tác hoặc theo yêu cầu của dự án. Mức độ chi tiết và độ chính xác của mô hình trong giai đoạn này dựa theo mục đích của việc dựng mô hình;
 
-- Ngoài ra, trong giai đoạn này việc mô hình hóa có thể sử dụng để mô phỏng các giải pháp kết cấu khác nhau nhằm xác định chi phí. Mức độ chi tiết và độ chính các của mô hình phải tuân thủ;
+- Ngoài ra, trong giai đoạn này việc mô hình hóa có thể sử dụng để mô phỏng các giải pháp kết cấu khác nhau nhằm xác định chi phí. Mức độ chi tiết và độ chính các của mô hình phải tuân thủ;
 
-- Bộ hồ sơ bản vẽ sơ bộ trích xuất từ mô hình bao gồm: mặt bằng, mặt đứng, mặt cắt chính của công trình.
+- Bộ hồ sơ bản vẽ sơ bộ trích xuất từ mô hình bao gồm: mặt bằng, mặt đứng, mặt cắt chính của công trình.
 
 #### 6.2. Trong giai đoạn thiết kế cơ sở
 
@@ -662,9 +662,9 @@ a. Yêu cầu đầu vào
 
 - Phương án thiết kế sơ bộ, sản phẩm đầu ra thiết kế sơ bộ (nếu có);
 
-- Hồ sơ khảo sát xây dựng phục vụ lập dự án (ví dụ: địa chất, địa hình khu đất, công trình hiện có, thông tin vị trí khu đất, kinh độ, vĩ độ);
+- Hồ sơ khảo sát xây dựng phục vụ lập dự án (ví dụ: địa chất, địa hình khu đất, công trình hiện có, thông tin vị trí khu đất, kinh độ, vĩ độ);
 
-- Hiểu rõ yêu cầu về thực hiện BIM đối với công trình;
+- Hiểu rõ yêu cầu về thực hiện BIM đối với công trình;
 
 - Hệ lưới trục chung;
 
@@ -672,25 +672,25 @@ a. Yêu cầu đầu vào
 
 b. Yêu cầu về mô hình thông tin
 
-- Tạo mô hình kết cấu theo yêu cầu trong giai đoạn thiết kế cơ sở;
+- Tạo mô hình kết cấu theo yêu cầu trong giai đoạn thiết kế cơ sở;
 
 - Thể hiện rõ vị trí định vị cọc, cột, dầm…;
 
-- Thể hiện các phương án sơ bộ kết cấu chính, nền móng cho công trình;
+- Thể hiện các phương án sơ bộ kết cấu chính, nền móng cho công trình;
 
-- Đảm bảo phối hợp mô hình kết cấu với mô hình phân tích tính toán kết cấu;
+- Đảm bảo phối hợp mô hình kết cấu với mô hình phân tích tính toán kết cấu;
 
 - Thể hiện yêu cầu thông tin cơ bản về PCCC;
 
-- Mô hình về các kết cấu, bộ phận chính của công trình.
+- Mô hình về các kết cấu, bộ phận chính của công trình.
 
 c. Đầu ra / Sản phẩm
 
-- Mô hình thiết kế cơ sở đã được phối hợp giữa các bộ môn phù hợp với BEP;
+- Mô hình thiết kế cơ sở đã được phối hợp giữa các bộ môn phù hợp với BEP;
 
 - Bộ hồ sơ bản vẽ phục vụ thẩm duyệt phòng cháy chữa cháy trích xuất trực tiếp từ mô hình;
 
-- Bộ hồ sơ bản vẽ thiết kế cơ sở trích xuất trực tiếp từ mô hình đảm bảo yêu cầu theo quy định của pháp luật hiện hành.
+- Bộ hồ sơ bản vẽ thiết kế cơ sở trích xuất trực tiếp từ mô hình đảm bảo yêu cầu theo quy định của pháp luật hiện hành.
 
 ![](_hinh/QD-347-2021-BIM/QD-347-2021-BIM-tr027-013.jpg)
 
@@ -700,11 +700,11 @@ c. Đầu ra / Sản phẩm
 
 a. Yêu cầu đầu vào
 
-- Mô hình kết cấu giai đoạn thiết kế cơ sở (nếu có);
+- Mô hình kết cấu giai đoạn thiết kế cơ sở (nếu có);
 
 - Hồ sơ giai đoạn thiết kế cơ sở kèm các quyết định phê duyệt dự án;
 
-- Hồ sơ khảo sát xây dựng phục vụ lập thiết kế kỹ thuật (ví dụ: địa chất, địa hình khu đất, công trình hiện có, thông tin vị trí khu đất, kinh độ, vĩ độ);
+- Hồ sơ khảo sát xây dựng phục vụ lập thiết kế kỹ thuật (ví dụ: địa chất, địa hình khu đất, công trình hiện có, thông tin vị trí khu đất, kinh độ, vĩ độ);
 
 - Yêu cầu kỹ thuật khác của Chủ đầu tư (nếu có).
 
@@ -712,13 +712,13 @@ b. Yêu cầu về mô hình thông tin
 
 - Phù hợp với thiết kế cơ sở được duyệt;
 
-- Thể hiện các giải pháp kết cấu công trình phải bảo đảm an toàn, phù hợp với nội dung dự án được duyệt và phù hợp tiêu chuẩn kỹ thuật;
+- Thể hiện các giải pháp kết cấu công trình phải bảo đảm an toàn, phù hợp với nội dung dự án được duyệt và phù hợp tiêu chuẩn kỹ thuật;
 
 - Thể hiện đầy đủ các thông số kỹ thuật của tất cả các phần tử. Là cơ sở để triển khai thiết kế thi công;
 
-- Đảm bảo yêu cầu phối hợp mô hình kết cấu với mô hình kiến trúc và mô hình cơ điện, phát hiện và xử lý các xung đột;
+- Đảm bảo yêu cầu phối hợp mô hình kết cấu với mô hình kiến trúc và mô hình cơ điện, phát hiện và xử lý các xung đột;
 
-- Mô hình về các kết cấu, bộ phận của công trình, có thể bao gồm:
+- Mô hình về các kết cấu, bộ phận của công trình, có thể bao gồm:
 
 + Phần móng (chính xác kích thước, vật liệu...)
 
@@ -760,13 +760,13 @@ o Dầm giàn
 
 o …
 
-- Trích xuất khối lượng chủ yếu từ mô hình.
+- Trích xuất khối lượng chủ yếu từ mô hình.
 
 c. Đầu ra / Sản phẩm
 
-- Trong giai đoạn thiết kế kỹ thuật, đơn vị thiết kế kết cấu xây dựng mô hình nhằm đảm bảo sự an toàn, đầy đủ thông tin phù hợp với thiết kế cơ sở đã được phê duyệt, đảm bảo điều kiện để triển khai mô hình thiết kế thi công;
+- Trong giai đoạn thiết kế kỹ thuật, đơn vị thiết kế kết cấu xây dựng mô hình nhằm đảm bảo sự an toàn, đầy đủ thông tin phù hợp với thiết kế cơ sở đã được phê duyệt, đảm bảo điều kiện để triển khai mô hình thiết kế thi công;
 
-- Mô hình đầy đủ thông tin phối hợp hoàn chỉnh giữa các bộ môn với nhau phù hợp với BEP;
+- Mô hình đầy đủ thông tin phối hợp hoàn chỉnh giữa các bộ môn với nhau phù hợp với BEP;
 
 - Bộ bản vẽ thiết kế kỹ thuật trích xuất trực tiếp từ mô hình;
 
@@ -782,7 +782,7 @@ thiết kế kỹ thuật
 
 a. Yêu cầu đầu vào
 
-- Mô hình kết cấu giai đoạn thiết kế kỹ thuật (nếu có);
+- Mô hình kết cấu giai đoạn thiết kế kỹ thuật (nếu có);
 
 - Hồ sơ thiết kế kỹ thuật;
 
@@ -792,19 +792,19 @@ b. Yêu cầu về mô hình thông tin
 
 - Thể hiện đầy đủ vị trí, các thông số kỹ thuật, vật liệu sử dụng và chi tiết cấu tạo của tất cả các phần tử;
 
-- Gia cố xử lý nền - móng, kết cấu chịu lực chính, hệ thống kỹ thuật công trình, công trình xây dựng dân dụng… (nếu có);
+- Gia cố xử lý nền - móng, kết cấu chịu lực chính, hệ thống kỹ thuật công trình, công trình xây dựng dân dụng… (nếu có);
 
 - Chi tiết thiết kế các liên kết chính, liên kết quan trọng của kết cấu chịu lực chính và các cấu tạo bắt buộc (cấu tạo để an toàn khi sử dụng – vận hành – khai thác, cấu tạo để kháng chấn, cấu tạo để chống ăn mòn, xâm thực);
 
 - Thể hiện mặt bằng, mặt cắt, mặt đứng đầy đủ thông tin đảm bảo tiêu chuẩn xây dựng của Việt Nam ở giai đoạn thiết kế bản vẽ thi công;
 
-- Phối hợp mô hình kết cấu với mô hình kiến trúc và mô hình cơ điện và xử lý triệt để xung đột;
+- Phối hợp mô hình kết cấu với mô hình kiến trúc và mô hình cơ điện và xử lý triệt để xung đột;
 
-- Mô hình về các kết cấu, bộ phận của công trình đảm bảo mức độ phát triển thông tin phù hợp trong giai đoạn triển khai thi công.
+- Mô hình về các kết cấu, bộ phận của công trình đảm bảo mức độ phát triển thông tin phù hợp trong giai đoạn triển khai thi công.
 
 c. Đầu ra / Sản phẩm
 
-- Mô hình thiết kế bản vẽ thi công phần kết cấu là cơ sở để triển khai quá trình thi công xây dựng công trình phù hợp với BEP;
+- Mô hình thiết kế bản vẽ thi công phần kết cấu là cơ sở để triển khai quá trình thi công xây dựng công trình phù hợp với BEP;
 
 - Bộ bản vẽ thiết kế bản vẽ thi công trích xuất trực tiếp từ mô hình;
 
@@ -820,13 +820,13 @@ thiết kế bản vẽ thi công
 
 | Nội dung kiểm tra | Đạt | Không đạt | Ghi chú |
 | --- | --- | --- | --- |
-| Đáp ứng các yêu cầu chung trong việc mô hình hoá đối tượng |  |  |  |
-| Mô hình ở định dạng đã được thống nhất. |  |  |  |
-| Các cấu kiện được mô hình hoá bằng chính xác loại đối tượng được quy định trong phần mềm hoặc trong quy định của dự án. |  |  |  |
-| Mô hình bao gồm các bộ phận công trình cần thiết |  |  |  |
+| Đáp ứng các yêu cầu chung trong việc mô hình hoá đối tượng |  |  |  |
+| Mô hình ở định dạng đã được thống nhất. |  |  |  |
+| Các cấu kiện được mô hình hoá bằng chính xác loại đối tượng được quy định trong phần mềm hoặc trong quy định của dự án. |  |  |  |
+| Mô hình bao gồm các bộ phận công trình cần thiết |  |  |  |
 | Không có thành phần thừa, chồng chéo hoặc trùng lặp |  |  |  |
-| Không có va chạm giữa mô hình kết cấu và các mô hình khác |  |  |  |
-| Không có xung đột giữa các cấu trúc và sự xuyên qua trong các mô hình kiến trúc/ kết cấu |  |  |  |
+| Không có va chạm giữa mô hình kết cấu và các mô hình khác |  |  |  |
+| Không có xung đột giữa các cấu trúc và sự xuyên qua trong các mô hình kiến trúc/ kết cấu |  |  |  |
 | Các lỗ mở và vị trí dành riêng cho hệ thống cơ điện trong các cấu kiện kết cấu |  |  |  |
 
 ### 7. Yêu cầu thông tin trao đổi đối với bộ môn cơ điện
@@ -841,19 +841,19 @@ a. Yêu cầu đầu vào
 
 - Hệ lưới trục chung;
 
-- Hiểu rõ yêu cầu về thực hiện BIM đối với công trình;
+- Hiểu rõ yêu cầu về thực hiện BIM đối với công trình;
 
 - Điện chiếu sáng và nguồn điện (nếu có).
 
 b. Yêu cầu về mô hình thông tin
 
-- Thiết lập mô hình năng lượng, đánh dấu khu vực và luồng không khí (nếu có);
+- Thiết lập mô hình năng lượng, đánh dấu khu vực và luồng không khí (nếu có);
 
-- Mô hình hệ thống HVAC cơ sở và xác định các yêu cầu đặc biệt (nếu có);
+- Mô hình hệ thống HVAC cơ sở và xác định các yêu cầu đặc biệt (nếu có);
 
 - Xác nhận yêu cầu không gian phòng/ vị trí và tuyến ống;
 
-- Xác định các yêu cầu giao diện với các mô hình khác.
+- Xác định các yêu cầu giao diện với các mô hình khác.
 
 c. Đầu ra/ sản phẩm
 
@@ -863,7 +863,7 @@ a. Yêu cầu đầu vào
 
 - Phương án thiết kế sơ bộ, sản phẩm đầu ra thiết kế sơ bộ (nếu có);
 
-- Hiểu rõ yêu cầu về thực hiện BIM đối với công trình;
+- Hiểu rõ yêu cầu về thực hiện BIM đối với công trình;
 
 - Điện chiếu sáng và nguồn điện (nếu có).
 
@@ -875,7 +875,7 @@ b. Yêu cầu về mô hình thông tin
 
 - Kích thước dự tính phòng máy chính (máy biến áp, máy phát điện, máy tổng);
 
-- Xác định các yêu cầu giao diện với các mô hình khác;
+- Xác định các yêu cầu giao diện với các mô hình khác;
 
 - Phương pháp phân phối điện khu vực.
 
@@ -887,7 +887,7 @@ a. Yêu cầu đầu vào
 
 - Phương án thiết kế sơ bộ, sản phẩm đầu ra thiết kế sơ bộ (nếu có);
 
-- Hiểu rõ yêu cầu về thực hiện BIM đối với công trình;
+- Hiểu rõ yêu cầu về thực hiện BIM đối với công trình;
 
 - Cập nhật báo cáo kỹ thuật PCCC (nếu có), đặc biệt là khói.
 
@@ -899,7 +899,7 @@ b. Yêu cầu về mô hình thông tin
 
 - Xác nhận yêu cầu không gian phòng/ vị trí và tuyến đường ống;
 
-- Xác định các yêu cầu giao diện với các mô hình khác.
+- Xác định các yêu cầu giao diện với các mô hình khác.
 
 c. Đầu ra / Sản phẩm
 
@@ -909,7 +909,7 @@ a. Yêu cầu đầu vào
 
 - Phương án thiết kế sơ bộ, sản phẩm đầu ra thiết kế sơ bộ (nếu có);
 
-- Hiểu rõ yêu cầu về thực hiện BIM đối với công trình.
+- Hiểu rõ yêu cầu về thực hiện BIM đối với công trình.
 
 b. Yêu cầu về mô hình thông tin
 
@@ -919,7 +919,7 @@ b. Yêu cầu về mô hình thông tin
 
 - Xác nhận yêu cầu không gian phòng/ vị trí và tuyến đường ống;
 
-- Xác định các yêu cầu giao diện với các mô hình khác.
+- Xác định các yêu cầu giao diện với các mô hình khác.
 
 c. Đầu ra / Sản phẩm
 
@@ -939,7 +939,7 @@ a. Yêu cầu đầu vào
 
 b. Yêu cầu về mô hình thông tin
 
-- Phối hợp với mô hình kiến trúc, kết cấu và các mô hình khác, phát hiện và xử lý xung đột;
+- Phối hợp với mô hình kiến trúc, kết cấu và các mô hình khác, phát hiện và xử lý xung đột;
 
 - Kết hợp các yêu cầu báo cáo phòng cháy, âm thanh hoặc báo cáo khác có liên quan (nếu có);
 
@@ -949,7 +949,7 @@ b. Yêu cầu về mô hình thông tin
 
 c. Đầu ra / Sản phẩm
 
-Bản vẽ và mô hình đầy đủ thông tin liên quan đến hệ thống HVAC phù hợp với BEP. 7.2.2. Hệ thống điện
+Bản vẽ và mô hình đầy đủ thông tin liên quan đến hệ thống HVAC phù hợp với BEP. 7.2.2. Hệ thống điện
 
 a. Yêu cầu đầu vào
 
@@ -961,7 +961,7 @@ a. Yêu cầu đầu vào
 
 b. Yêu cầu về mô hình thông tin
 
-- Phối hợp với Kết cấu, Kiến trúc và các mô hình khác, phát hiện và xử lý xung đột;
+- Phối hợp với Kết cấu, Kiến trúc và các mô hình khác, phát hiện và xử lý xung đột;
 
 - Thể hiện rõ kích thước thiết bị và máy móc;
 
@@ -971,7 +971,7 @@ b. Yêu cầu về mô hình thông tin
 
 c. Đầu ra / Sản phẩm
 
-Bản vẽ và mô hình đầy đủ thông tin liên quan đến hệ thống điện phù hợp với BEP. 7.2.3. Hệ thống phòng cháy chữa cháy
+Bản vẽ và mô hình đầy đủ thông tin liên quan đến hệ thống điện phù hợp với BEP. 7.2.3. Hệ thống phòng cháy chữa cháy
 
 a. Yêu cầu đầu vào
 
@@ -985,7 +985,7 @@ b. Yêu cầu về mô hình thông tin
 
 - Thể hiện rõ bố trí hệ thống đường ống phun nước, bao gồm các kích cỡ;
 
-- Phối hợp với kết cấu, kiến trúc và các mô hình khác, phát hiện và xử lý xung đột;
+- Phối hợp với kết cấu, kiến trúc và các mô hình khác, phát hiện và xử lý xung đột;
 
 - Kết hợp các yêu cầu Báo cáo phòng cháy, âm thanh hoặc báo cáo khác có liên quan (nếu có);
 
@@ -993,7 +993,7 @@ b. Yêu cầu về mô hình thông tin
 
 c. Đầu ra / Sản phẩm
 
-Bản vẽ và mô hình đầy đủ thông tin liên quan đến hệ thống PCCC phù hợp với BEP. 7.2.4. Hệ thống cấp thoát nước
+Bản vẽ và mô hình đầy đủ thông tin liên quan đến hệ thống PCCC phù hợp với BEP. 7.2.4. Hệ thống cấp thoát nước
 
 a. Yêu cầu đầu vào
 
@@ -1007,7 +1007,7 @@ b. Yêu cầu về mô hình thông tin
 
 - Thể hiện bố trí đường ống, bao gồm các kích cỡ;
 
-- Phối hợp với kết cấu, kiến trúc và các mô hình khác, phát hiện và xử lý xung đột;
+- Phối hợp với kết cấu, kiến trúc và các mô hình khác, phát hiện và xử lý xung đột;
 
 - Kết hợp các yêu cầu báo cáo phòng cháy, âm thanh hoặc báo cáo khác có liên quan (nếu có);
 
@@ -1015,7 +1015,7 @@ b. Yêu cầu về mô hình thông tin
 
 c. Đầu ra / Sản phẩm
 
-Bản vẽ và mô hình đầy đủ thông tin liên quan đến hệ thống phù hợp với BEP.
+Bản vẽ và mô hình đầy đủ thông tin liên quan đến hệ thống phù hợp với BEP.
 
 #### 7.3. Trong giai đoạn thiết kế bản vẽ thi công
 
@@ -1033,7 +1033,7 @@ b. Yêu cầu về mô hình thông tin
 
 - Thể hiện hệ thống chi tiết bao gồm thiết bị, ống dẫn và đường ống;
 
-- Phối hợp với mô hình kiến trúc, kết cấu và các mô hình khác, xử lý triệt để các xung đột;
+- Phối hợp với mô hình kiến trúc, kết cấu và các mô hình khác, xử lý triệt để các xung đột;
 
 - Kiểm tra và xem xét các giao diện cơ / điện;
 
@@ -1041,7 +1041,7 @@ b. Yêu cầu về mô hình thông tin
 
 c. Đầu ra / Sản phẩm
 
-Bản vẽ và mô hình đầy đủ thông tin đảm bảo khả năng thi công ngoài công trường phù hợp với BEP.
+Bản vẽ và mô hình đầy đủ thông tin đảm bảo khả năng thi công ngoài công trường phù hợp với BEP.
 
 ![](_hinh/QD-347-2021-BIM/QD-347-2021-BIM-tr034-016.jpg)
 
@@ -1061,7 +1061,7 @@ a. Yêu cầu đầu vào
 
 b. Yêu cầu về mô hình thông tin
 
-- Phối hợp với kết cấu, kiến trúc sư và các mô hình khác, xử lý triệt để các xung đột;
+- Phối hợp với kết cấu, kiến trúc sư và các mô hình khác, xử lý triệt để các xung đột;
 
 - Hoàn thiện sơ đồ hệ thống và xác định các yêu cầu đặc biệt (nếu có);
 
@@ -1075,7 +1075,7 @@ b. Yêu cầu về mô hình thông tin
 
 c. Đầu ra / Sản phẩm
 
-Bản vẽ và mô hình đầy đủ thông tin đảm bảo khả năng thi công ngoài công trường phù hợp với BEP.
+Bản vẽ và mô hình đầy đủ thông tin đảm bảo khả năng thi công ngoài công trường phù hợp với BEP.
 
 ![](_hinh/QD-347-2021-BIM/QD-347-2021-BIM-tr035-017.jpg)
 
@@ -1097,7 +1097,7 @@ b. Yêu cầu về mô hình thông tin
 
 - Thể hiện hệ thống chi tiết bao gồm thiết bị và đường ống;
 
-- Phối hợp với kết cấu, kiến trúc và các mô hình khác, xử lý triệt để các xung đột;
+- Phối hợp với kết cấu, kiến trúc và các mô hình khác, xử lý triệt để các xung đột;
 
 - Kiểm tra và xem xét các giao diện cơ/ điện;
 
@@ -1107,7 +1107,7 @@ b. Yêu cầu về mô hình thông tin
 
 c. Đầu ra / Sản phẩm
 
-Bản vẽ và mô hình đầy đủ thông tin đảm bảo khả năng thi công ngoài công trường phù hợp với BEP.
+Bản vẽ và mô hình đầy đủ thông tin đảm bảo khả năng thi công ngoài công trường phù hợp với BEP.
 
 ![](_hinh/QD-347-2021-BIM/QD-347-2021-BIM-tr036-018.jpg)
 
@@ -1129,7 +1129,7 @@ b. Yêu cầu về mô hình thông tin
 
 - Thể hiện hệ thống chi tiết bao gồm thiết bị và đường ống;
 
-- Phối hợp với kết cấu, kiến trúc sư và các mô hình khác, xử lý triệt để các xung đột;
+- Phối hợp với kết cấu, kiến trúc sư và các mô hình khác, xử lý triệt để các xung đột;
 
 - Kiểm tra và xem xét các giao diện cơ/ điện;
 
@@ -1139,7 +1139,7 @@ b. Yêu cầu về mô hình thông tin
 
 c. Đầu ra / Sản phẩm
 
-Bản vẽ và mô hình đầy đủ thông tin đảm bảo khả năng thi công ngoài công trường phù hợp với BEP.
+Bản vẽ và mô hình đầy đủ thông tin đảm bảo khả năng thi công ngoài công trường phù hợp với BEP.
 
 ![](_hinh/QD-347-2021-BIM/QD-347-2021-BIM-tr037-019.jpg)
 
@@ -1170,35 +1170,35 @@ bản vẽ thi công
 | Giai đoạn | Mức độ mô hình hoá | Nội dung | Yêu cầu kiểm tra xung đột |
 | --- | --- | --- | --- |
 | Thiết kế sơ bộ | 10% | Phòng máy và không gian thiết bị chính | Không |
-| Thiết kế cơ sở | 30% | Các hạng mục chính, phòng máy và các tuyến, lưới tuyến chính được mô hình hóa để phối hợp | Không |
-| Thiết kế kỹ thuật | 60% | Các hạng mục chính, phụ, phòng máy, các tuyến, lưới tuyến chính và các tuyến nhỏ được mô hình hóa để phối hợp ở cấp độ trung bình. | Phát hiện va chạm đến dung sai 100mm. |
-| Giai đoạn đấu thầu | 90% | Các hạng mục chính, phụ, phòng máy, các tuyến, lưới tuyến chính và các tuyến nhỏ được mô hình hóa để phối hợp ở cấp độ cao. | Phát hiện xung đột đến dung sai 50mm. |
+| Thiết kế cơ sở | 30% | Các hạng mục chính, phòng máy và các tuyến, lưới tuyến chính được mô hình hóa để phối hợp | Không |
+| Thiết kế kỹ thuật | 60% | Các hạng mục chính, phụ, phòng máy, các tuyến, lưới tuyến chính và các tuyến nhỏ được mô hình hóa để phối hợp ở cấp độ trung bình. | Phát hiện va chạm đến dung sai 100mm. |
+| Giai đoạn đấu thầu | 90% | Các hạng mục chính, phụ, phòng máy, các tuyến, lưới tuyến chính và các tuyến nhỏ được mô hình hóa để phối hợp ở cấp độ cao. | Phát hiện xung đột đến dung sai 50mm. |
 | Giai đoạn thi công | 100% | Theo chi tiết giai đoạn đấu thầu được cập nhật để chuẩn bị cho giai đoạn thi công. | Xử lý triệt để các xung đột |
 
 #### 7.5. Danh sách kiểm tra chủ yếu cho mô hình cơ điện
 
 | Nội dung | Đạt | Không đạt | Ghi chú |
 | --- | --- | --- | --- |
-| Mô hình ở định dạng đã được thống nhất |  |  |  |
+| Mô hình ở định dạng đã được thống nhất |  |  |  |
 | Tiêu chuẩn BIM của dự án |  |  |  |
-| Mô hình có tuân thủ định dạng file của dự án |  |  |  |
+| Mô hình có tuân thủ định dạng file của dự án |  |  |  |
 | Mô hình có sàn |  |  |  |
 | Các cấu kiện được gắn với sàn |  |  |  |
-| Các cấu kiện được yêu cầu ứng với giai đoạn đã được mô hình hoá |  |  |  |
-| Các cấu kiện được mô hình hoá bằng đúng công cụ trong phần mềm |  |  |  |
+| Các cấu kiện được yêu cầu ứng với giai đoạn đã được mô hình hoá |  |  |  |
+| Các cấu kiện được mô hình hoá bằng đúng công cụ trong phần mềm |  |  |  |
 | Hệ thống được định nghĩa với tất cả các cấu kiện của chúng |  |  |  |
 | Tên hệ thống được đặt theo quy định |  |  |  |
 | Màu sắc của hệ thống được đặt theo đúng quy định |  |  |  |
-| Mô hình không chứa các loại cấu kiện khác |  |  |  |
-| Mô hình không chứa các cấu kiện bị trùng lặp |  |  |  |
-| Không có va chạm với mô hình kiến trúc/ kết cấu |  |  |  |
+| Mô hình không chứa các loại cấu kiện khác |  |  |  |
+| Mô hình không chứa các cấu kiện bị trùng lặp |  |  |  |
+| Không có va chạm với mô hình kiến trúc/ kết cấu |  |  |  |
 | Hệ thống có các thông tin cần thiết theo từng giai đoạn |  |  |  |
 
 ## PHẦN 2: MỘT SỐ NỘI DUNG TRIỂN KHAI BIM TRONG CÔNG TRÌNH HẠ TẦNG KỸ THUẬT ĐÔ THỊ
 
 ### 1. Định dạng trao đổi dữ liệu
 
-Trong quá trình thực hiện dự án, định dạng sử dụng để trao đổi dữ liệu của từng loại mô hình cần được thống nhất giữa các đơn vị tham gia thực hiện, đảm bảo trao đổi thông tin được xuyên suốt.
+Trong quá trình thực hiện dự án, định dạng sử dụng để trao đổi dữ liệu của từng loại mô hình cần được thống nhất giữa các đơn vị tham gia thực hiện, đảm bảo trao đổi thông tin được xuyên suốt.
 
 Một số định dạng trao đổi dữ liệu thông dụng sử dụng trong các dự án đầu tư xây dựng hạ tầng kỹ thuật đô thị:
 
@@ -1210,25 +1210,25 @@ Một số định dạng trao đổi dữ liệu thông dụng sử dụng tron
 
 - Ảnh (TIFF, BMP, GEOTIFF)
 
-- Mô hình hiện trạng (IFC, OKSTRA)
+- Mô hình hiện trạng (IFC, OKSTRA)
 
-- Mô hình địa hình (XYZ, IFC, LANDXML)
+- Mô hình địa hình (XYZ, IFC, LANDXML)
 
-- Mô hình đất (GNDXML, AGS, LANDXML)
+- Mô hình đất (GNDXML, AGS, LANDXML)
 
 - Mô hình GIS (GML, LANDXML, ARCGIS)
 
-- Mô hình cầu, hầm (IFC)
+- Mô hình cầu, hầm (IFC)
 
-- Mô hình phục vụ lập tiến độ thi công, bóc tách khối lượng-chi phí, phân tích (IFC)
+- Mô hình phục vụ lập tiến độ thi công, bóc tách khối lượng-chi phí, phân tích (IFC)
 
 ### 2. Mức độ phát triển thông tin
 
-Mức độ phát triển thông tin một số bộ phận cấu kiện công trình hạ tầng kỹ thuật đô
+Mức độ phát triển thông tin một số bộ phận cấu kiện công trình hạ tầng kỹ thuật đô
 
 **thị tham khảo Phụ lục 03: Mức độ phát triển thông tin của một số loại cấu kiện trong công trình hạ tầng kỹ thuật đô thị (giao thông, cấp thoát nước).**
 
-Mức độ phát triển thông tin phi hình học cho các bộ phận của cầu tham khảo Phụ lục
+Mức độ phát triển thông tin phi hình học cho các bộ phận của cầu tham khảo Phụ lục
 
 **04: Mức độ phát triển thông tin phi hình học của một số cấu kiện trong công trình**
 
@@ -1256,15 +1256,15 @@ Dưới đây là Bảng mã màu cho một số hệ thống để tham khảo 
 
 #### 4.1. Các yêu cầu độ chính xác của đối tượng là bề mặt ( bao gồm đường, địa hình)
 
-Các yêu cầu độ chính xác của mô hình thiết kế gồm:
+Các yêu cầu độ chính xác của mô hình thiết kế gồm:
 
 - Các yêu cầu nội dung về thông tin và thuộc tính;
 
 - Yêu cầu tính liên tục đối với các Breaklines và Surface (đường ngắt (đường dẫn)
 
-và bề mặt) : tại các vị trí bề mặt có sự thay đổi theo dạng dải như lề đường, chân taluy thì phải có đường breakline (đường dẫn hướng) để đảm bảo mô hình bề mặt được chính xác, đảm bảo lưới tam giác không được cắt qua đường breakline;
+và bề mặt) : tại các vị trí bề mặt có sự thay đổi theo dạng dải như lề đường, chân taluy thì phải có đường breakline (đường dẫn hướng) để đảm bảo mô hình bề mặt được chính xác, đảm bảo lưới tam giác không được cắt qua đường breakline;
 
-- Yêu cầu hình học đối với đường ngắt, bề mặt, các đối tượng và các đối tượng điểm, cũng như tính đều đặn của lưới tam giác. Các vị trí đường ngắt phải trùng với khoảng cách ngắn nhất là 0.5m, các vị trí điểm đặt biệt, các vị trí nút giao, vị trí cong nằm trên mặt bằng và cong đứng trên trắc dọc.
+- Yêu cầu hình học đối với đường ngắt, bề mặt, các đối tượng và các đối tượng điểm, cũng như tính đều đặn của lưới tam giác. Các vị trí đường ngắt phải trùng với khoảng cách ngắn nhất là 0.5m, các vị trí điểm đặt biệt, các vị trí nút giao, vị trí cong nằm trên mặt bằng và cong đứng trên trắc dọc.
 
 #### 4.2. Tính liên tục của các đối tượng đường ngắt (Breaklines) và bề mặt (Surface)
 
@@ -1276,7 +1276,7 @@ Tất cả các đường ngắt và bề mặt trong thiết kế cuối cùng 
 
 Các đường ngắt (Breaklines) phải liên tục. Không được có bất kỳ giật cấp (bậc đứng)
 
-giữa các đường ngắt trên bề mặt tại vị trí có khoảng hở. Tính liên tục của bề mặt có thể được đánh giá nhờ hỗ trợ của các đường đồng mức, các mặt cắt ngang và các mô hình (3D views). Lý do của việc không có bất kỳ giật cấp của các đường breakline vì trong các thuật toán xây dựng mô hình từ các điểm và đường thẳng không cho phép xây dựng các bề mặt thẳng đứng. Như ví dụ dưới đây, đường bó vỉa không được thẳn đứng với đường chân lề mà phải lùi vào 1-3mm.
+giữa các đường ngắt trên bề mặt tại vị trí có khoảng hở. Tính liên tục của bề mặt có thể được đánh giá nhờ hỗ trợ của các đường đồng mức, các mặt cắt ngang và các mô hình (3D views). Lý do của việc không có bất kỳ giật cấp của các đường breakline vì trong các thuật toán xây dựng mô hình từ các điểm và đường thẳng không cho phép xây dựng các bề mặt thẳng đứng. Như ví dụ dưới đây, đường bó vỉa không được thẳn đứng với đường chân lề mà phải lùi vào 1-3mm.
 
 ![](_hinh/QD-347-2021-BIM/QD-347-2021-BIM-tr042-023.jpg)
 
@@ -1286,7 +1286,7 @@ giữa các đường ngắt trên bề mặt tại vị trí có khoảng hở.
 
 #### 4.3. Tính đều đặn của lưới tam giác
 
-Lưới tam giác trong các mô hình thiết kế cuối cùng cần phải đều nhất có thể, nghĩa là các tam giác phải được kết nối với cùng một đường ngắt theo cự ly bằng nhau. Cách tốt nhất để đáp ứng yêu cầu này là cài đặt những điểm đường ngắt ở những lý trình đều, ví dụ năm hay mười mét. Mô hình tam giác đều cho phép dễ dàng nhận biết bề mặt kết cấu. Tư liệu đường nét và lưới tam giác phải tương ứng với nhau sao cho một tam giác được đặt ở từng điểm đường nét. Đường nét không được chứa những điểm không thuộc phần của lưới tam giác.
+Lưới tam giác trong các mô hình thiết kế cuối cùng cần phải đều nhất có thể, nghĩa là các tam giác phải được kết nối với cùng một đường ngắt theo cự ly bằng nhau. Cách tốt nhất để đáp ứng yêu cầu này là cài đặt những điểm đường ngắt ở những lý trình đều, ví dụ năm hay mười mét. Mô hình tam giác đều cho phép dễ dàng nhận biết bề mặt kết cấu. Tư liệu đường nét và lưới tam giác phải tương ứng với nhau sao cho một tam giác được đặt ở từng điểm đường nét. Đường nét không được chứa những điểm không thuộc phần của lưới tam giác.
 
 Yêu cầu tính đều đặn của lưới tam giác được thỏa mãn nếu tuân thủ các chiều dài đường ngắt được quy định trong hướng dẫn này.
 
@@ -1298,13 +1298,13 @@ Yêu cầu tính đều đặn của lưới tam giác được thỏa mãn nế
 
 **Yêu cầu**
 
-Các đường ngắt không được lệch ra khỏi đường hình học đã tính nhiều hơn 3mm và cự ly điểm đường nét không được vượt quá 10m.
+Các đường ngắt không được lệch ra khỏi đường hình học đã tính nhiều hơn 3mm và cự ly điểm đường nét không được vượt quá 10m.
 
 **Hướng dẫn**
 
-Các vùng lệch ra khỏi đường hình học đã được tính được mô hình trong những đường cong tròn (đường cong đứng và đường cong bình diện). Độ chính xác lý thuyết khoảng 3mm được coi là phù hợp. Khi lập các mô hình tuyến, cả hai giá trị hình học bình diện và thẳng đứng đều phải được xem xét. Giá trị bán kính thấp hơn là giá trị được quy định.
+Các vùng lệch ra khỏi đường hình học đã được tính được mô hình trong những đường cong tròn (đường cong đứng và đường cong bình diện). Độ chính xác lý thuyết khoảng 3mm được coi là phù hợp. Khi lập các mô hình tuyến, cả hai giá trị hình học bình diện và thẳng đứng đều phải được xem xét. Giá trị bán kính thấp hơn là giá trị được quy định.
 
-Cự ly điểm của các đường nét tối thiểu là 0,5m, trừ khi một đối tượng cụ thể (ví dụ một đường cong trên đỉnh cần yêu cầu đường ngắt bố trí dày hơn để đảm bảo mô hình hóa có chất lượng).
+Cự ly điểm của các đường nét tối thiểu là 0,5m, trừ khi một đối tượng cụ thể (ví dụ một đường cong trên đỉnh cần yêu cầu đường ngắt bố trí dày hơn để đảm bảo mô hình hóa có chất lượng).
 
 *Bảng 5 Cự ly điểm đường ngắt tối đa ở các bán kính cong khác nhau (R) và bán*
 
@@ -1333,7 +1333,7 @@ giá trị đường "clothoids" khác nhau
 | 500 - 999 | 5 m |
 | > 1,000 | 10 m |
 
-mái dốc đào hoặc mép dưới cùng của một nền đắp), cự ly điểm đường ngắt vào khoảng 1m có thể được dùng để đảm bảo rằng đường ngắt sẽ đi theo địa hình với độ chính xác cần thiết.
+mái dốc đào hoặc mép dưới cùng của một nền đắp), cự ly điểm đường ngắt vào khoảng 1m có thể được dùng để đảm bảo rằng đường ngắt sẽ đi theo địa hình với độ chính xác cần thiết.
 
 ### 5. Yêu cầu thông tin trao đổi đối với công trình giao thông (cầu, đường)
 
@@ -1343,17 +1343,17 @@ Dữ liệu ban đầu được thu thập hoặc khảo sát từ nhiều ngu�
 
 - Mô hình quy hoạch;
 
-- Mô hình địa hình;
+- Mô hình địa hình;
 
-- Mô hình địa chất và địa kỹ thuật;
+- Mô hình địa chất và địa kỹ thuật;
 
 - Mô hình từ các giai đoạn trước;
 
-- Mô hình công trình hiện trạng… Tài liệu liên quan khác như: Văn bản pháp lý, hồ sơ thông tin ở các giai đoạn trước, hồ sơ công trình hiện trạng...
+- Mô hình công trình hiện trạng… Tài liệu liên quan khác như: Văn bản pháp lý, hồ sơ thông tin ở các giai đoạn trước, hồ sơ công trình hiện trạng...
 
-Mô hình dữ liệu được thu thập từ các nguồn tài liệu khác nhau nên cần có biện pháp tổng hợp, phân loại và hiệu chỉnh nhằm hỗ trợ tốt nhất nhiệm vụ thiết kế dựa trên mô hình.
+Mô hình dữ liệu được thu thập từ các nguồn tài liệu khác nhau nên cần có biện pháp tổng hợp, phân loại và hiệu chỉnh nhằm hỗ trợ tốt nhất nhiệm vụ thiết kế dựa trên mô hình.
 
-Mô hình sẽ liên tục được cập nhật các số liệu mới qua các giai đoạn dự án, trong suốt vòng đời công trình.
+Mô hình sẽ liên tục được cập nhật các số liệu mới qua các giai đoạn dự án, trong suốt vòng đời công trình.
 
 Công tác tổng hợp, phân loại, hiệu chỉnh thường gồm các công việc sau:
 
@@ -1365,19 +1365,19 @@ Công tác tổng hợp, phân loại, hiệu chỉnh thường gồm các công
 
 - Cắt bỏ để phân định khu vực dự án;
 
-- Mô hình hóa bề mặt khảo sát, địa chất công trình, công trình hiện hữu... khu vực dự án.
+- Mô hình hóa bề mặt khảo sát, địa chất công trình, công trình hiện hữu... khu vực dự án.
 
-Người hiệu chỉnh cần trình bày thuyết minh chi tiết phương pháp hiệu chỉnh dữ liệu thô, phần mềm công cụ và các phiên bản được sử dụng trong quá trình tạo lập mô hình dữ liệu trong Hồ sơ mô hình dữ liệu.
+Người hiệu chỉnh cần trình bày thuyết minh chi tiết phương pháp hiệu chỉnh dữ liệu thô, phần mềm công cụ và các phiên bản được sử dụng trong quá trình tạo lập mô hình dữ liệu trong Hồ sơ mô hình dữ liệu.
 
-Hồ sơ mô hình dữ liệu ban đầu gồm: danh mục dữ liệu đầu vào và thuyết minh mô hình dữ liệu.
+Hồ sơ mô hình dữ liệu ban đầu gồm: danh mục dữ liệu đầu vào và thuyết minh mô hình dữ liệu.
 
 #### 5.2. Giai đoạn lập quy hoạch
 
-Trong giai đoạn lập quy hoạch, mục tiêu mô hình hóa là thể hiện hiện trạng và chiếm dụng không gian của các công trình, gồm:
+Trong giai đoạn lập quy hoạch, mục tiêu mô hình hóa là thể hiện hiện trạng và chiếm dụng không gian của các công trình, gồm:
 
-- Mô hình hiện trạng trên nền hệ thống thông tin địa lý GIS như bề mặt địa hình, hình khối các công trình hiện hữu, hệ thóng giao thông, hạ tầng, nước, sử dụng đất...;
+- Mô hình hiện trạng trên nền hệ thống thông tin địa lý GIS như bề mặt địa hình, hình khối các công trình hiện hữu, hệ thóng giao thông, hạ tầng, nước, sử dụng đất...;
 
-- Mô hình các bộ môn kỹ thuật trong quy hoạch: Thể hiện các đối tượng hình học, hình khối 3D;
+- Mô hình các bộ môn kỹ thuật trong quy hoạch: Thể hiện các đối tượng hình học, hình khối 3D;
 
 - Quy định và mô tả màu sắc để phân biệt các bộ môn kỹ thuật, hệ thống và các thành phần khác nhau;
 
@@ -1385,37 +1385,37 @@ Mức độ chi tiết LOD tương ứng khoảng 100~200.
 
 #### 5.3. Thiết kế cơ sở
 
-Mô hình khảo sát bao gồm các thông tin: Hiện trạng và điều kiện tự nhiên khu vực, hiện trạng các công trình, khu vực, khu vực địa chất đặc biệt...Mô hình khảo sát, hồ sơ đánh giá và phân tích các thông tin thu thập đều được chuyển giao và trở thành mô hình dữ liệu ban đầu cho giai đoạn thiết kế tiếp theo.
+Mô hình khảo sát bao gồm các thông tin: Hiện trạng và điều kiện tự nhiên khu vực, hiện trạng các công trình, khu vực, khu vực địa chất đặc biệt...Mô hình khảo sát, hồ sơ đánh giá và phân tích các thông tin thu thập đều được chuyển giao và trở thành mô hình dữ liệu ban đầu cho giai đoạn thiết kế tiếp theo.
 
-Mô hình hóa bước thiết kế cơ sở nhằm phục vụ phân tích và đánh giá sự cần thiết đầu tư dự án, phân tích so sánh các phương án và tính khả thi của các giải pháp. Mô hình có thể cung cấp các dữ liệu thông tin về: khối lượng - chi phí ước tính, sự tác động tới môi trường và các thông tin liên quan khác ảnh hưởng đến dự án.
+Mô hình hóa bước thiết kế cơ sở nhằm phục vụ phân tích và đánh giá sự cần thiết đầu tư dự án, phân tích so sánh các phương án và tính khả thi của các giải pháp. Mô hình có thể cung cấp các dữ liệu thông tin về: khối lượng - chi phí ước tính, sự tác động tới môi trường và các thông tin liên quan khác ảnh hưởng đến dự án.
 
-Mô hình thiết kế cơ sở thể hiện các giải pháp thiết kế (vị trí, quy mô, cao trình, chức năng hệ thống...). Đồng thời xác định phạm vi sử dụng của công trình và phạm vi giải phóng mặt bằng nhằm đảm bảo công trình sẽ được xây dựng phù hợp với việc sử dụng đất và hệ thống giao thông ở các khu vực xung quanh. Ngoài ra, đánh giá tác động về môi trường cũng là ứng dụng cơ bản khi sử dụng mô hình ở giai đoạn này.
+Mô hình thiết kế cơ sở thể hiện các giải pháp thiết kế (vị trí, quy mô, cao trình, chức năng hệ thống...). Đồng thời xác định phạm vi sử dụng của công trình và phạm vi giải phóng mặt bằng nhằm đảm bảo công trình sẽ được xây dựng phù hợp với việc sử dụng đất và hệ thống giao thông ở các khu vực xung quanh. Ngoài ra, đánh giá tác động về môi trường cũng là ứng dụng cơ bản khi sử dụng mô hình ở giai đoạn này.
 
 Mô hình thiết kế cơ sở đáp ứng được các yêu cầu về thiết kế cơ sở trong Luật Xây dựng, các nghị định, thông tư hiện hành và yêu cầu kỹ thuật của dự án
 
 **Mô hình các phương án**
 
-Thiết kế, phân tích so sánh các phương án khác nhau và lựa chọn phương án khả thi là phần quan trọng thiết kế cơ sở. Việc mô hình hóa các phương án thiết kế khác nhau để dễ dàng so sánh về các chỉ tiêu kinh tế - kỹ thuật của các phương án là cần thiết. Do vậy độ chính xác của mô hình phải được xem xét, điều chỉnh tùy theo từng dự án cụ thể. Mô hình hiện trạng khu vực có ảnh hưởng đến độ chính xác của mô hình thiết kế. Cần cẩn trọng xem xét vấn đề này trong quá trình đấu thầu và các giai đoạn hợp đồng.
+Thiết kế, phân tích so sánh các phương án khác nhau và lựa chọn phương án khả thi là phần quan trọng thiết kế cơ sở. Việc mô hình hóa các phương án thiết kế khác nhau để dễ dàng so sánh về các chỉ tiêu kinh tế - kỹ thuật của các phương án là cần thiết. Do vậy độ chính xác của mô hình phải được xem xét, điều chỉnh tùy theo từng dự án cụ thể. Mô hình hiện trạng khu vực có ảnh hưởng đến độ chính xác của mô hình thiết kế. Cần cẩn trọng xem xét vấn đề này trong quá trình đấu thầu và các giai đoạn hợp đồng.
 
-Mô hình thiết kế cơ sở trong giai đoạn nghiên cứu khả thi có thể được tinh giản nhưng để sử dụng được phải đảm bảo đầy đủ các yếu tố hình học chủ yếu. Bề mặt hoàn thiện của mô hình cũng có thể được xem xét thực hiện để phục vụ báo cáo trình diễn trực quan.
+Mô hình thiết kế cơ sở trong giai đoạn nghiên cứu khả thi có thể được tinh giản nhưng để sử dụng được phải đảm bảo đầy đủ các yếu tố hình học chủ yếu. Bề mặt hoàn thiện của mô hình cũng có thể được xem xét thực hiện để phục vụ báo cáo trình diễn trực quan.
 
 ![](_hinh/QD-347-2021-BIM/QD-347-2021-BIM-tr046-026.jpg)
 
 *Hình 24 Phối cảnh và minh hoạ phương án sử dụng đất*
 
-Các phương án và thông tin so sánh được mô hình hóa trong mô hình thiết kế cơ sở là những vấn đề có ảnh hưởng lớn khi so sánh giá thành xây dựng và tác động về môi trường giữa các phương án.
+Các phương án và thông tin so sánh được mô hình hóa trong mô hình thiết kế cơ sở là những vấn đề có ảnh hưởng lớn khi so sánh giá thành xây dựng và tác động về môi trường giữa các phương án.
 
-Mô hình hóa các bộ môn thiết kế trong giai đoạn thiết kế cơ sở (đường bộ, đường sắt, phố và quảng trường, công trình, cảnh quan,...) phải hỗ trợ chủ yếu cho những mục tiêu quan trọng trong giai đoạn thiết kế như mục đích tính toán chi phí đầu tư, đánh giá sử dụng dự án, do vậy các giải pháp thiết kế phải thể hiện đủ chính xác về các yếu tố hình học, không gian bố trí công trình đủ chi tiết và phù hợp với môi trường và những yêu cầu liên quan. Việc thiết kế dựa trên mô hình sẽ hỗ trợ việc xem xét, đảm bảo công trình phù hợp chức năng, có thể dễ dàng đánh giá và so sánh các phương án .
+Mô hình hóa các bộ môn thiết kế trong giai đoạn thiết kế cơ sở (đường bộ, đường sắt, phố và quảng trường, công trình, cảnh quan,...) phải hỗ trợ chủ yếu cho những mục tiêu quan trọng trong giai đoạn thiết kế như mục đích tính toán chi phí đầu tư, đánh giá sử dụng dự án, do vậy các giải pháp thiết kế phải thể hiện đủ chính xác về các yếu tố hình học, không gian bố trí công trình đủ chi tiết và phù hợp với môi trường và những yêu cầu liên quan. Việc thiết kế dựa trên mô hình sẽ hỗ trợ việc xem xét, đảm bảo công trình phù hợp chức năng, có thể dễ dàng đánh giá và so sánh các phương án .
 
-Tuy nhiên trong giai đoạn thiết kế cơ sở, các mô hình thiết kế của các chuyên ngành khác nhau không cần thiết được hoàn thiện đầy đủ.
+Tuy nhiên trong giai đoạn thiết kế cơ sở, các mô hình thiết kế của các chuyên ngành khác nhau không cần thiết được hoàn thiện đầy đủ.
 
-Khái toán chi phí công trình dựa trên mô hình cho phép so sánh nhanh và chính xác hơn giữa các phương án. Các mô hình có tính liên tục cho phép xác định chính xác nhu cầu diện tích đất chiếm dụng. Mặt khác, thiết kế trên mô hình có thể đảm bảo công trình có thể khớp với công trình hiện trạng. Chi phí cho kết cấu, thiết bị và các chi phí có liên quan có thể được khái toán theo khối lượng tính toán dựa trên mô hình cho kết quả nhanh và đáng tin cậy.
+Khái toán chi phí công trình dựa trên mô hình cho phép so sánh nhanh và chính xác hơn giữa các phương án. Các mô hình có tính liên tục cho phép xác định chính xác nhu cầu diện tích đất chiếm dụng. Mặt khác, thiết kế trên mô hình có thể đảm bảo công trình có thể khớp với công trình hiện trạng. Chi phí cho kết cấu, thiết bị và các chi phí có liên quan có thể được khái toán theo khối lượng tính toán dựa trên mô hình cho kết quả nhanh và đáng tin cậy.
 
-Mô hình phương án được lựa chọn trong dự án phải được hoàn thiện để chuyển giao.
+Mô hình phương án được lựa chọn trong dự án phải được hoàn thiện để chuyển giao.
 
-Các mô hình phương án so sánh không cần thiết hoàn thiện đầy đủ, chỉ cần chuyển tất cả những thông tin liên quan để có thể đưa ra các quyết định. Độ chính xác của các mô hình phương án so sánh được đưa vào trong báo cáo mô hình thông tin.
+Các mô hình phương án so sánh không cần thiết hoàn thiện đầy đủ, chỉ cần chuyển tất cả những thông tin liên quan để có thể đưa ra các quyết định. Độ chính xác của các mô hình phương án so sánh được đưa vào trong báo cáo mô hình thông tin.
 
-Mô hình phối hợp phải được xem xét không có các xung đột trong các bộ môn thiết kế theo các đối tượng và kết cấu. Các đường biên khu vực có ảnh hưởng về pháp lý, phải được hoàn thiện trong giai đoạn thiết kế này.
+Mô hình phối hợp phải được xem xét không có các xung đột trong các bộ môn thiết kế theo các đối tượng và kết cấu. Các đường biên khu vực có ảnh hưởng về pháp lý, phải được hoàn thiện trong giai đoạn thiết kế này.
 
 ![](_hinh/QD-347-2021-BIM/QD-347-2021-BIM-tr047-027.jpg)
 
@@ -1425,13 +1425,13 @@ sở
 
 #### 5.4. Thiết kế kỹ thuật và thiết kế bản vẽ thi công
 
-Trong các giai đoạn thiết kế này, tất cả các phần được yêu cầu cho việc hoàn chỉnh dự án xây dựng đều được mô hình hóa. Tuy nhiên, yêu cầu sử dụng BIM của mỗi dự án khác nhau tùy thuộc vào quy mô dự án nên có thể thống nhất trước một số hạng mục không cần mô hình hóa (Ví dụ: các công tác tạm, công trình phụ trợ, …)
+Trong các giai đoạn thiết kế này, tất cả các phần được yêu cầu cho việc hoàn chỉnh dự án xây dựng đều được mô hình hóa. Tuy nhiên, yêu cầu sử dụng BIM của mỗi dự án khác nhau tùy thuộc vào quy mô dự án nên có thể thống nhất trước một số hạng mục không cần mô hình hóa (Ví dụ: các công tác tạm, công trình phụ trợ, …)
 
-Những chi tiết kỹ thuật được thiết kế cần mô hình đạt được độ chi tiết và độ chính xác phù hợp với giai đoạn thiết kế. Độ chính xác của mô hình bàn giao luôn phải tương ứng với hồ sơ thiết kế cuối cùng.
+Những chi tiết kỹ thuật được thiết kế cần mô hình đạt được độ chi tiết và độ chính xác phù hợp với giai đoạn thiết kế. Độ chính xác của mô hình bàn giao luôn phải tương ứng với hồ sơ thiết kế cuối cùng.
 
-Các mô hình thiết kế cuối cùng của dự án là những sản phẩm cuối cùng của giai đoạn thiết kế và chúng được dùng làm cơ sở cho xây dựng hồ sơ lựa chọn nhà thầu cũng như hồ sơ phục vụ quá trình thi công. Các mô hình thiết kế cuối cùng có thể được điều chỉnh, cập nhật thêm ví dụ các mô hình phục vụ thi công cho phép tổ chức xây dựng dựa trên mô hình.
+Các mô hình thiết kế cuối cùng của dự án là những sản phẩm cuối cùng của giai đoạn thiết kế và chúng được dùng làm cơ sở cho xây dựng hồ sơ lựa chọn nhà thầu cũng như hồ sơ phục vụ quá trình thi công. Các mô hình thiết kế cuối cùng có thể được điều chỉnh, cập nhật thêm ví dụ các mô hình phục vụ thi công cho phép tổ chức xây dựng dựa trên mô hình.
 
-Mô hình thiết kế phải chứa các thông tin hình học và thuộc tính của các cấu kiện công trình (các lớp mặt đường và kết cấu nền đường, kết cấu cầu và công trình phụ trợ, hệ thống tuyến đường ống....). Và những kết cấu khác có liên quan đã được thống nhất trong thiết kế.
+Mô hình thiết kế phải chứa các thông tin hình học và thuộc tính của các cấu kiện công trình (các lớp mặt đường và kết cấu nền đường, kết cấu cầu và công trình phụ trợ, hệ thống tuyến đường ống....). Và những kết cấu khác có liên quan đã được thống nhất trong thiết kế.
 
 ![](_hinh/QD-347-2021-BIM/QD-347-2021-BIM-tr048-028.jpg)
 
@@ -1439,7 +1439,7 @@ Mô hình thiết kế phải chứa các thông tin hình học và thuộc t
 
 *Hình 26 Mô hình dự án cầu Thủ Thiêm 2 trong giai đoạn thiết kế kỹ thuật*
 
-Tại giai đoạn thiết kế kỹ thuật, khối lượng thông tin được biểu diễn không quá phức tạp như ở giai đoạn thiết kế bản vẽ thi công/tổ chức thi công. Tuy nhiên, việc tham số hóa những thông tin hình học cho đối tượng BIM phải đại diện cho nhiều giải pháp trong một mô hình duy nhất. Yêu cầu thông tin cho đối tượng BIM như sau:
+Tại giai đoạn thiết kế kỹ thuật, khối lượng thông tin được biểu diễn không quá phức tạp như ở giai đoạn thiết kế bản vẽ thi công/tổ chức thi công. Tuy nhiên, việc tham số hóa những thông tin hình học cho đối tượng BIM phải đại diện cho nhiều giải pháp trong một mô hình duy nhất. Yêu cầu thông tin cho đối tượng BIM như sau:
 
 - Thông tin về các thành phần cấu thành: các thành phần chính;
 
@@ -1461,9 +1461,9 @@ Trong giai đoạn thiết kế bản vẽ thi công, các thông tin cần chi 
 
 #### 5.5. Mô hình hóa giai đoạn thi công xây dựng (nhà thầu thi công)
 
-Thiết kế tổ chức thi công sẽ do nhà thầu thi công trực tiếp lập. Thiết kế dựa trên mô hình cho phép mô hình hóa các giai đoạn công việc khác nhau trong thi công, tiến độ các công tác cũng có thể được đưa vào mô hình. Phải luôn xem xét đến mục đích của mô hình khi tiến hành mô hình hóa kế hoạch công việc trong thi công, ví dụ: mô hình hóa kế hoạch công việc thi công có tính đến yêu cầu về không gian của các đợt thi công khác nhau, mô hình hóa để quản lý, kiểm soát khối lượng, chi phí…
+Thiết kế tổ chức thi công sẽ do nhà thầu thi công trực tiếp lập. Thiết kế dựa trên mô hình cho phép mô hình hóa các giai đoạn công việc khác nhau trong thi công, tiến độ các công tác cũng có thể được đưa vào mô hình. Phải luôn xem xét đến mục đích của mô hình khi tiến hành mô hình hóa kế hoạch công việc trong thi công, ví dụ: mô hình hóa kế hoạch công việc thi công có tính đến yêu cầu về không gian của các đợt thi công khác nhau, mô hình hóa để quản lý, kiểm soát khối lượng, chi phí…
 
-Sự khác biệt về yêu cầu chi tiết của các thành phần mô hình giữa hai giai đoạn thiết kế bản vẽ thi công và thiết kế tổ chức thi công được thực hiện nhằm xác định phạm vi xây dựng trên công trường sẽ được quản lý bởi một hoặc một vài nhà thầu thi công xây lắp.
+Sự khác biệt về yêu cầu chi tiết của các thành phần mô hình giữa hai giai đoạn thiết kế bản vẽ thi công và thiết kế tổ chức thi công được thực hiện nhằm xác định phạm vi xây dựng trên công trường sẽ được quản lý bởi một hoặc một vài nhà thầu thi công xây lắp.
 
 Theo đó, đối tượng BIM cung cấp thông tin cần thiết của một loại vật liệu, thiết bị đã được chỉ định do một nhà sản xuất cung cấp.
 

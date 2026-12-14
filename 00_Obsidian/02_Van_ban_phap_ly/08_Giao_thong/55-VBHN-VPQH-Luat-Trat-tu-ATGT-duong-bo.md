@@ -29,6 +29,7 @@ tags:
   - nam/y2026
   - nguon/cong-bao-docx
 aliases:
+  - "36/2024/QH15"
   - "55/VBHN-VPQH"
   - "55-VBHN-VPQH-Luat-Trat-tu-ATGT-duong-bo"
 ---

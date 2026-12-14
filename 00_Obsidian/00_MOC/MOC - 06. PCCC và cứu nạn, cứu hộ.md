@@ -2,7 +2,7 @@
 title: "MOC - 06. PCCC và cứu nạn, cứu hộ"
 loai_ghi_chu: moc
 linh_vuc: "PCCC và cứu nạn, cứu hộ"
-so_luong_van_ban: 8
+so_luong_van_ban: 9
 tags:
   - phap-ly
   - moc
@@ -13,7 +13,7 @@ tags:
 
 > [!abstract] Điều hướng theo cây phân cấp
 > - **Trang chủ:** [[00_Home|Thư viện pháp lý]]
-> - **Tổng số văn bản PDF:** 8 văn bản (phân cấp 4 tầng: Luật → Nghị định → Thông tư/QCVN/QĐ → Phụ lục/Sửa đổi)
+> - **Tổng số văn bản PDF:** 9 văn bản (phân cấp 4 tầng: Luật → Nghị định → Thông tư/QCVN/QĐ → Phụ lục/Sửa đổi)
 
 ## Cẩm nang & Danh mục áp dụng
 

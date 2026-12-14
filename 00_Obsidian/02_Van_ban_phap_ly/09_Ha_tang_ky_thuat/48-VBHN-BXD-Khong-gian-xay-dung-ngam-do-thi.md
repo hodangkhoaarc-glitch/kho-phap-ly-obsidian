@@ -30,6 +30,7 @@ tags:
   - nam/y2026
   - nguon/cong-bao-docx
 aliases:
+  - "39/2010/NĐ-CP"
   - "48/VBHN-BXD"
   - "48-VBHN-BXD-Khong-gian-xay-dung-ngam-do-thi"
 ---

@@ -30,6 +30,7 @@ tags:
   - nam/y2026
   - nguon/pdf-chinh-phu
 aliases:
+  - "66/2021/NĐ-CP"
   - "29/VBHN-BNNMT"
   - "29-VBHN-BNNMT-Huong-dan-Luat-PCTT-va-De-dieu"
 ---

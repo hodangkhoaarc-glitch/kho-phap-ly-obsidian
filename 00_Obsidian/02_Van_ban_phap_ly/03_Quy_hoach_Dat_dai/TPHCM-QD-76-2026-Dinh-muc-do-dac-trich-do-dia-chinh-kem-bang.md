@@ -13,11 +13,12 @@ co_phu_luc: false
 loai_ghi_chu: van-ban-phap-ly
 van_ban_cap_tren: "[[51-VBHN-BNNMT-Hop-nhat-ND-Dang-ky-dat-dai-va-cap-GCN]]"
 nguon: "PDF lưu tại Thư viện pháp lý"
+nguon_url: "https://phapluat.gov.vn/legal-documents/70e52fb0-c3ae-11f1-9e08-3dada0aef5c1"
 do_tin_cay: "Văn bản gốc – PDF có lớp chữ (bản lưu máy)"
 so_dieu: 35
 ten_file_pdf: "TPHCM-QD-76-2026-Dinh-muc-do-dac-trich-do-dia-chinh-kem-bang.pdf"
 duong_dan_goc: "03. Quy hoạch – Đất đai\\TPHCM-QD-76-2026-Dinh-muc-do-dac-trich-do-dia-chinh-kem-bang.pdf"
-ngay_cap_nhat: 2026-12-08
+ngay_cap_nhat: 2026-12-14
 co_quan_ban_hanh: "Ủy ban nhân dân Thành phố Hồ Chí Minh"
 trich_yeu_nguyen_van: "Ban hành Quy định về định mức kinh tế - kỹ thuật đo đạc lập bản đồ địa chính, đăng ký đất đai, tài sản gắn liền với đất, cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất thuộc phạm vi quản lý nhà nước của Ủy ban nhân dân Thành phố Hồ Chí Minh"
 ma_linh_vuc: "03"
@@ -156,7 +157,9 @@ Ban hành kèm theo Quyết định này Quy định về định mức kinh t�
 
 3. Đối với các hợp đồng đã ký kết trước ngày Quyết định này có hiệu lực thi hành, việc áp dụng định mức kinh tế - kỹ thuật và điều chỉnh hợp đồng (nếu có) thực hiện theo nội dung hợp đồng đã ký kết và quy định pháp luật có liên quan. ^d2-k3
 
-#### Điều 3. Hiệu lực thi hành Quyết định này có hiệu lực thi hành kể từ ngày 12 tháng 10 năm 2026
+#### Điều 3. Hiệu lực thi hành
+
+Quyết định này có hiệu lực thi hành kể từ ngày 12 tháng 10 năm 2026
 
 #### Điều 4. Trách nhiệm thi hành
 
@@ -794,7 +797,7 @@ Ghi chú:
 
 được tính thêm 0,15 và nội nghiệp được tính thêm 0,10 mức quy định tại Bảng 2.
 
-#### Điều 9. Đi•nh mức lao độ• ngo số hóa,' chu« yển/ hệ• toa• độ• bản đồ đi•a chính
+#### Điều 9. Định mức lao động số hóa, chuyển hệ tọa độ bản đồ địa chính
 
 1. Phân loại khó khăn ^p1-d9-k1
 
@@ -856,7 +859,7 @@ TT Nội dung công việc
 
 1,70
 
-2 Chuy%> ển hệ• to• a độ• BĐĐC dạ• nCgT số từ hệ• to•a độ• CHTN-72 sang hệ• to•a độ• VN-2000
+2 Chuyển hệ tọa độ BĐĐC dạng số từ hệ tọa độ HN-72 sang hệ tọa độ VN-2000
 
 Xác định tọa độ phục vụ 2.1 nắn chuyển (công Nhóm 2 1-5 1,00 1,00 1,00 1,00
 
@@ -3351,19 +3354,19 @@ Các bước công việc được áp dụng của Bảng 12
 
 Hệ số áp dụng cho các mục 3, 17, 21, 26 của Bảng 12
 
-### Mục 1 – , 2, 3, 7, 21, 23, 25, 26, 27, 28, 29, 31
+Mục 1, 2, 3, 7, 21, 23, 25, 26, 27, 28, 29, 31
 
 0,478
 
-### Mục 1 – , 2, 3, 7, 21, 23, 25, 26, 27, 28, 29, 31
+Mục 1, 2, 3, 7, 21, 23, 25, 26, 27, 28, 29, 31
 
-### Mục 1 – , 2, 3, 7, 18, 21, 23, 25, 26, 27, 28, 29, 31
+Mục 1, 2, 3, 7, 18, 21, 23, 25, 26, 27, 28, 29, 31
 
-### Mục 21 – , 25, 31
+Mục 21, 25, 31
 
 0,435 0,130 0,391
 
-### Mục 21 – , 25, 31 Mục 1, 2, 3, 7, 21, 23, 25,
+Mục 21, 25, 31 Mục 1, 2, 3, 7, 21, 23, 25,
 
 0,152 0,391
 
@@ -3415,27 +3418,27 @@ Loại biên động
 
 Các bước công việc được áp dụng của Bảng 12
 
-### Mục 1 – , 2, 3, 7, 17, 19, 21, 23, 25, 26, 27, 28, 29, 31
+Mục 1, 2, 3, 7, 17, 19, 21, 23, 25, 26, 27, 28, 29, 31
 
 Hệ sô áp dụng cho các mục 3, 17, 21, 26 của Bảng 12 0,478
 
-### Mục 1 – , 2, 3, 7, 17, 19, 21, 23, 25, 26, 27, 28, 29, 31
+Mục 1, 2, 3, 7, 17, 19, 21, 23, 25, 26, 27, 28, 29, 31
 
 0,239
 
-### Mục 1 – , 2, 3, 7, 19, 21, 23, 25, 26, 27, 28, 29, 31
+Mục 1, 2, 3, 7, 19, 21, 23, 25, 26, 27, 28, 29, 31
 
 0,304
 
-### Mục 1 – , 2, 3, 7, 19, 21, 23, 25, 26, 27, 28, 29, 31
+Mục 1, 2, 3, 7, 19, 21, 23, 25, 26, 27, 28, 29, 31
 
-### Mục 1 – , 2, 3, 7, 21, 23, 25, 26, 27, 28, 29, 31
+Mục 1, 2, 3, 7, 21, 23, 25, 26, 27, 28, 29, 31
 
-### Mục 1 – , 2, 3, 7, 21, 23, 25, 26, 27, 28, 29, 31
+Mục 1, 2, 3, 7, 21, 23, 25, 26, 27, 28, 29, 31
 
-### Mục 18 – , 21, 23, 25, 26, 27, 28, 29, 31
+Mục 18, 21, 23, 25, 26, 27, 28, 29, 31
 
-### Mục 1 – , 2, 3, 7, 17, 19, 21, 23, 25, 26, 27, 28, 29, 31
+Mục 1, 2, 3, 7, 17, 19, 21, 23, 25, 26, 27, 28, 29, 31
 
 0,565 0,315 0,130 0,239 0,315
 
@@ -3714,21 +3717,21 @@ Trường hợp đo đạc lại thửa đất mà 4 có thay đổi diện tíc
 
 Các bước công việc được áp dụng của Bảng 13
 
-### Mục 1 – , 2, 3, 7, 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
+Mục 1, 2, 3, 7, 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
 
-### Mục 1 – , 2, 3, 7, 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
+Mục 1, 2, 3, 7, 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
 
-### Mục 1 – , 2, 3, 7, 13, 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
+Mục 1, 2, 3, 7, 13, 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
 
-### Mục 16 – , 20 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
+Mục 16, 20 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
 
-### Mục 16 – , 20 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
+Mục 16, 20 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
 
-### Mục 1 – , 2, 3, 7, 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
+Mục 1, 2, 3, 7, 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
 
-### Mục 1 – , 2, 3, 7, 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
+Mục 1, 2, 3, 7, 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
 
-### Mục 1 – , 2, 3, 7, 14, 16, 18, 20, 21, 22, 23, 24 các nội dung
+Mục 1, 2, 3, 7, 14, 16, 18, 20, 21, 22, 23, 24 các nội dung
 
 Hệ số áp dụng cho các mục 3, 12, 16, 21 của Bảng 13 0,478 0,435 0,130 0,391 0,152 0,391 0,152 0,326
 
@@ -3743,21 +3746,21 @@ Loại biến động
 
 Các bước công việc được áp dụng của Bảng 13 thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
 
-### Mục 1 – , 2, 3, 7, 14, 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
+Mục 1, 2, 3, 7, 14, 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
 
-### Mục 1 – , 2, 3, 7, 14, 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
+Mục 1, 2, 3, 7, 14, 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
 
-### Mục 1 – , 2, 3, 7, 14, 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
+Mục 1, 2, 3, 7, 14, 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
 
-### Mục 1 – , 2, 3, 7, 14, 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
+Mục 1, 2, 3, 7, 14, 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
 
-### Mục 1 – , 2, 3, 7, 14, 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
+Mục 1, 2, 3, 7, 14, 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
 
-### Mục 1 – , 2, 3, 7, 14, 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
+Mục 1, 2, 3, 7, 14, 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
 
-### Mục 1 – , 2, 3, 7, 14, 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
+Mục 1, 2, 3, 7, 14, 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
 
-### Mục 1 – , 2, 3, 7, 14, 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn
+Mục 1, 2, 3, 7, 14, 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn
 
 Hệ số áp dụng cho các mục 3, 12, 16, 21 của Bảng 13 0,370 0,348 0,370 0,326 0,326 0,326 0,326 0,326
 
@@ -3774,21 +3777,21 @@ Người sử dụng đất, chủ sở hữu tài 17 sản gắn liền với �
 
 Các bước công việc được áp dụng của Bảng 13 xã, phường, đặc khu
 
-### Mục 1 – , 2, 3, 7, 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
+Mục 1, 2, 3, 7, 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
 
-### Mục 1 – , 2, 3, 7, 14, 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
+Mục 1, 2, 3, 7, 14, 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
 
-### Mục 1 – , 2, 3, 7, 14, 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
+Mục 1, 2, 3, 7, 14, 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
 
-### Mục 1 – , 2, 3, 7, 12, 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
+Mục 1, 2, 3, 7, 12, 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
 
-### Mục 1 – , 2, 3, 7, 12, 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
+Mục 1, 2, 3, 7, 12, 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
 
-### Mục 1 – , 2, 3, 7, 14, 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
+Mục 1, 2, 3, 7, 14, 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
 
-### Mục 1 – , 2, 3, 7, 14, 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
+Mục 1, 2, 3, 7, 14, 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
 
-### Mục 1 – , 2, 3, 7, 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội
+Mục 1, 2, 3, 7, 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội
 
 Hệ số áp dụng cho các mục 3, 12, 16, 21 của Bảng 13 0,174 0,348 0,239 0,478 0,239 0,304 0,565 0,315
 
@@ -3803,9 +3806,9 @@ Phát hiện có sai sót, nhầm lẫn về nội 25 dung thông tin trong hồ
 
 Các bước công việc được áp dụng của Bảng 13 dung thực hiện tại địa bàn xã, phường, đặc khu
 
-### Mục 1 – , 2, 3, 7, 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
+Mục 1, 2, 3, 7, 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
 
-### Mục 13 – , 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
+Mục 13, 16, 18, 20, 21, 22, 23, 24 các nội dung thực hiện tại cấp tỉnh và Mục 1 nội dung thực hiện tại địa bàn xã, phường, đặc khu
 
 Hệ số áp dụng cho các mục 3, 12, 16, 21 của Bảng 13 0,130 0,239
 
@@ -3850,7 +3853,9 @@ Phần III ĐỊNH MỨC VẬT TƯ VÀ THIẾT BỊ
 
 ## Chương III – ĐO ĐẠC LẬP BẢN ĐỒ ĐỊA CHÍNH
 
-Điêu 23. Đị•nh mức dụ• ngo cụ• ,' thiết bị•,' vậ• t liệ•u lậ• 1p lưới đị•a chính 1. Dụng cụ a) Chọn vị trí điểm, chôn mốc; xây tường vây; tiếp điểm; đo ngắm
+#### Điều 23. Định mức dụng cụ, thiết bị, vật liệu lập lưới địa chính
+
+1. Dụng cụ a) Chọn vị trí điểm, chôn mốc; xây tường vây; tiếp điểm; đo ngắm
 
 TT
 
@@ -4406,7 +4411,7 @@ Quyển
 
 0,10
 
-Điêu 24. Đị•nh mức dụ• ngo cụ• ,' thiết bị•,' vậ• t liệ• u đo đạ• c thành lậ• 1p bản đô đị•a chính
+#### Điều 24. Định mức dụng cụ, thiết bị, vật liệu đo đạc thành lập bản đồ địa chính
 
 1\. Ngoại nghiệp
 
@@ -6146,7 +6151,7 @@ Danh mục
 
 Tờ 4,00 4,00 4,00 4,00 4,00 4,00
 
-Điêu 25. Đị•nh mức dụ• ngo cụ• ,' thiêt bị•,' vậ• t liệ•u sô hóa và chuy« / ên hệ•tọ•a đ•ộ bản đồ địa chính
+#### Điều 25. Định mức dụng cụ, thiết bị, vật liệu số hóa và chuyển hệ tọa độ bản đồ địa chính
 
 1\. Dụng cụ
 
@@ -6478,7 +6483,7 @@ Chuyên hệ tọa độ
 
 (3) Xác định tọa độ phục vụ nắn chuyển: Mức tính bằng 0,75 mức (KK3) đo ngắm của Lưới địa chính tại Bảng 19 (Điều 23, Chương III, Phần III).
 
-Điêu 26. Đị•nh mức dụ• nog cụ• ,' thiêt bị• ,' vậ• t liệ•u đo đạ• c chỉnh lý« / bản đồ đị•a chính
+#### Điều 26. Định mức dụng cụ, thiết bị, vật liệu đo đạc chỉnh lý bản đồ địa chính
 
 I. Ngoại nghiệp
 
@@ -8097,7 +8102,7 @@ Tờ Tờ Ram Hộp Quyển Hộp
 
 (2) Mức tại Bảng 59 tính cho mảnh bản đồ có mức độ biến động từ 15% số thửa đất trở xuống; trường hợp mảnh bản đồ có mức độ biến động trên 15% số thửa thì số lượng thửa đất biến động trên 15% đến 25% được tính bằng 0,9 lần mức trên; số lượng thửa đất biến động trên 25% đến 40% hoặc trên 40% nhưng các thửa đất biến động không tập trung được tính bằng 0,8 lần mức trên.
 
-Điêu 27. Đị•nh mức dụ• ngo cụ• ,' thiêt bị•,' vậ• t liệ•u trích đo đị•a chính thửa đất
+#### Điều 27. Định mức dụng cụ, thiết bị, vật liệu trích đo địa chính thửa đất
 
 Mức dụng cụ, vật tư và thiết bị cho trích đo thửa đất tính như sau:
 
@@ -8124,7 +8129,9 @@ Mức trích đo thửa đất từ trên 500ha đến 1000ha tính bằng 1,80 
 
 Mức trích đo thửa đất từ trên 1000ha: Cứ 1km đường ranh giới sử dụng đất được tính 0,40 công nhóm.
 
-4\. Trường hợp khi trích đo phải đo nối với lưới tọa độ Quốc gia thì tính thêm mức đo lưới khống chế đo vẽ trên nguyên tắc khoảng 5km đường ranh giới sử dụng đất bố trí một cặp điểm, mức tính bằng 50% mức dụng cụ, vật tư, thiết bị lưới địa chính quy định tại Điều 23, Chương III, Phần III. Điêu 28. Đị•nh mức dụ• ngo cụ• ,' thiêt bị•,' vậ• t liệ• u đo đạ• c chỉnh lý« / bản trích đo địa chính hoặc chỉnh lý riêng từng thửa đất của bản đồ địa chính
+4\. Trường hợp khi trích đo phải đo nối với lưới tọa độ Quốc gia thì tính thêm mức đo lưới khống chế đo vẽ trên nguyên tắc khoảng 5km đường ranh giới sử dụng đất bố trí một cặp điểm, mức tính bằng 50% mức dụng cụ, vật tư, thiết bị lưới địa chính quy định tại Điều 23, Chương III, Phần III.
+
+#### Điều 28. Định mức dụng cụ, thiết bị, vật liệu đo đạc chỉnh lý bản trích đo địa chính hoặc chỉnh lý riêng từng thửa đất của bản đồ địa chính
 
 1\. Trường hợp đo đạc chỉnh lý bản trích đo địa chính hoặc chỉnh lý riêng từng thửa đất của bản đồ địa chính được tính bằng 0,50 lần mức dụng cụ, vật tư, thiết bị trích đo địa chính thửa đất; trường hợp chỉnh lý do yếu tố quy hoạch dựa trên tài liệu được cung cấp thì tính bằng 0,30 lần mức dụng cụ, vật tư, thiết bị trích đo địa chính thửa đất (Điều 27, Chương III, Phần III).
 
@@ -8133,7 +8140,7 @@ Mức trích đo thửa đất từ trên 1000ha: Cứ 1km đường ranh giới
 %% trang 111 %%
 112
 
-#### Điều 29. Đi•nh mức dụ• ngo cụ• ', thiết b•i,' vâ• t liê• u đo đa• c tài sản ogắn liền với đất
+#### Điều 29. Định mức dụng cụ, thiết bị, vật liệu đo đạc tài sản gắn liền với đất
 
 1. Trường hợp đo đạc tài sản thực hiện đồng thời với trích đo địa chính thửa đất thì định mức dụng cụ, vật tư, thiết bị trích đo địa chính thửa đất thực hiện theo quy định tại Điều 27, Chương III, Phần III và định mức dụng cụ, vật tư, thiết bị đo đạc tài sản gắn liền với đất là nhà và các công trình xây dựng khác được tính bằng 0,50 mức trích đo địa chính thửa đất có diện tích tương ứng (quy định tại Điều 27, Chương III, Phần III). Định mức dụng cụ, vật tư, thiết bị đo đạc tài sản khác gắn liền với đất được tính bằng 0,30 lần định mức trích đo thửa đất có diện tích tương ứng. ^p1-d29-k1
 
@@ -10038,7 +10045,7 @@ Ram Quyển Cái Cái Cái Tờ
 
 (3) Trường hợp đăng ký biến động đất đai mà thực hiện cấp mới GCN thì áp dụng mức vật liệu của Bảng 85. Trường hợp đăng ký biến động đất đai mà không thực hiện cấp mới GCN thì được tính bằng 0,6 lần mức vật liệu của Bảng 85 trên và không được tính vật liệu là mẫu trích lục bản đồ và GCN, trừ trường hợp biến động có thay đổi diện tích mà cần phải trích lục bản đồ.
 
-#### Điều 38. Đí•nh mức du• ngo cu• ,' thiết bí•,' vâ• t liê•u trích lu• c hồ sơ đì•a chính
+#### Điều 38. Định mức dụng cụ, thiết bị, vật liệu trích lục hồ sơ địa chính
 
 1. Dụng cụ ^p1-d38-k1
 

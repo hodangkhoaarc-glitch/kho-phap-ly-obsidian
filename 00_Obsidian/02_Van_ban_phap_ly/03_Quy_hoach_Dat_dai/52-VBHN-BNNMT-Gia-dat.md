@@ -28,6 +28,7 @@ tags:
   - nam/y2024
   - nguon/pdf-ban-luu
 aliases:
+  - "71/2024/NĐ-CP"
   - "52/VBHN-BNNMT-Gia-dat"
   - "52/VBHN-BNNMT"
 ---

@@ -32,6 +32,7 @@ tags:
   - nam/y2026
   - nguon/soat-thu-cong
 aliases:
+  - "214/2025/NĐ-CP"
   - "36/2026/VBHN-BTC-Lua-chon-nha-thau"
   - "36/2026/VBHN-BTC"
 ---

@@ -604,7 +604,7 @@ Phê duyệt chủ trương và dự kiến kinh phí mua sắm tài sản, tran
 
 4. Thời gian thực hiện nhiệm vụ. ^p1-d1-k4
 
-5. Các nội dung khác (nếu có). ^p1-d1-k5
+5. Các nội dung khác (nếu có). ^p1-d1-k5
 
 (Trường hợp Quyết định phê duyệt chủ trương đối với nhiều đơn vị thực hiện cần thể hiện đầy đủ các nội dung nêu trên đối với từng đơn vị).
 
@@ -662,7 +662,7 @@ QUYẾT ĐỊNH:
 
 5. Thời gian thực hiện nhiệm vụ1. ^p2-d1-k5
 
-6. Các nội dung khác (nếu có). ^p2-d1-k6
+6. Các nội dung khác (nếu có). ^p2-d1-k6
 
 (Trường hợp Quyết định phê duyệt chủ trương đối với nhiều đơn vị thực hiện cần thể hiện đầy đủ các nội dung nêu trên đối với từng đơn vị).
 

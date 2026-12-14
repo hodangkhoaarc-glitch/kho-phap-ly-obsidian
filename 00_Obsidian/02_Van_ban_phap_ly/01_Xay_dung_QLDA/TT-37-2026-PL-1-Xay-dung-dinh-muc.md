@@ -40,7 +40,7 @@ aliases:
 ## Mục lục
 
 - [[#Phụ lục I – PHƯƠNG PHÁP XÁC ĐỊNH ĐỊNH MỨC DỰ TOÁN MỚI, ĐIỀU CHỈNH ĐỊNH MỨC DỰ TOÁN VÀ RÀ SOÁT, CẬP NHẬT HỆ THỐNG ĐỊNH MỨC|Phụ lục I – PHƯƠNG PHÁP XÁC ĐỊNH ĐỊNH MỨC DỰ TOÁN MỚI, ĐIỀU CHỈNH ĐỊNH MỨC DỰ TOÁN VÀ RÀ SOÁT, CẬP NHẬT HỆ THỐNG ĐỊNH MỨC]]
-- [[#14. PHIẾU KHẢO SÁT VẬT LIỆU TẠI CÔNG TRÌNH|14. PHIẾU KHẢO SÁT VẬT LIỆU TẠI CÔNG TRÌNH]]
+- [[#14. PHIẾU KHẢO SÁT VẬT LIỆU TẠI CÔNG TRÌNH|14. PHIẾU KHẢO SÁT VẬT LIỆU TẠI CÔNG TRÌNH]]
 
 
 <!-- AUTO-FORMS-START -->
@@ -398,7 +398,7 @@ b) Xử lý số liệu, tính toán xác định hao phí định mức và t�
 5\. Hồ sơ rà soát, cập nhật định mức a) Tổng hợp số liệu thu thập khảo sát, dữ liệu định mức của các công trình làm cơ sở rà soát định mức. b) Tổng hợp các tài liệu về tiêu chuẩn xây dựng; tiêu chuẩn nhà sản xuất; quy trình thi công;... được áp dụng làm căn cứ, cơ sở rà soát các thành phần nội dung của định mức. c) Tổng hợp các tài liệu phân tích, đánh giá số liệu làm căn cứ tính toán xác định định mức. d) Tổng hợp các bảng tính toán chi tiết xác định định mức. đ) Báo cáo thuyết minh công tác rà soát hiệu chỉnh hoặc cập nhật bổ sung định mức của từng công tác hoặc nhóm công tác xây dựng. e) Kết quả định mức được hoàn thiện, cập nhật sau khi rà soát.
 
 %% trang 12 %%
-IV. HƯỚNG DẪN KHẢO SÁT, BIỂU MẪU KHẢO SÁT THU THẬP DỮ LIỆU
+IV. HƯỚNG DẪN KHẢO SÁT, BIỂU MẪU KHẢO SÁT THU THẬP DỮ LIỆU
 
 1\. Khảo sát xác định định mức dự toán công trình 1.1. Việc tổ chức khảo sát thu thập dữ liệu trực tiếp tại công trình trong quá trình thi công thực hiện trên cơ sở đề cương khảo sát với một số nội dung chính như sau: Tên công tác/định mức cần khảo sát; yêu cầu kỹ thuật, biện pháp tổ chức thi công, điều kiện thi công tại công trình; thành phần công việc (công đoạn/bước công việc) được xác định định mức; dự kiến các phương án khảo sát (phạm vi, cách thức thu thập dữ liệu…) tương ứng với từng nội dung thành phần hao phí; thành phần tham gia thực hiện khảo sát… Việc theo dõi, thu thập số liệu từ thực tế thi công của công trình được thực hiện thông qua phương pháp khảo sát truyền thống (theo dõi, kiểm đếm, bấm giờ và ghi chép trực tiếp vào biểu mẫu) hoặc áp dụng các công nghệ số và công nghệ hiện trường, bao gồm mô hình thông tin công trình, bản sao số, cảm biến nhận dạng tự động, định vị, xử lý dữ liệu và mô phỏng; dữ liệu hình ảnh từ camera giám sát công trường, video ghi hình quá trình thi công và số liệu trích xuất từ hệ thống quản lý hoạt động của máy móc, thiết bị thi công tham gia vào dây chuyền công nghệ.
 
@@ -419,7 +419,7 @@ Mục 3 Phần IV Phụ lục này.
 
 %% trang 14 %%
 
-## 14. PHIẾU KHẢO SÁT VẬT LIỆU TẠI CÔNG TRÌNH
+## 14. PHIẾU KHẢO SÁT VẬT LIỆU TẠI CÔNG TRÌNH
 
 Công tác: …………………………………………………………………………… Tên định mức:………………………………………………………………………. Gói thầu/Công trình:…………………….. Khối lượng thi công:………............... Vị trí khảo sát:………………………….. Khí hậu/thời tiết:……………….…… Thời gian khảo sát:……………………... Điều kiện khác: …….……………..... Vật liệu:.………………….......................
 
@@ -464,7 +464,7 @@ Nhà thầu thi công xây dựng (ký, ghi rõ họ tên)
 Đơn vị thực hiện khảo sát (ký, ghi rõ họ tên)
 
 %% trang 15 %%
-PHIẾU KHẢO SÁT SỐ LIỆU NHÂN CÔNG TẠI CÔNG TRÌNH
+PHIẾU KHẢO SÁT SỐ LIỆU NHÂN CÔNG TẠI CÔNG TRÌNH
 
 Công tác: …………………………………………………………………………….
 
@@ -535,7 +535,7 @@ Nhà thầu thi công xây dựng (ký, ghi rõ họ tên)
 Đơn vị thực hiện khảo sát (ký, ghi rõ họ tên)
 
 %% trang 16 %%
-PHIẾU KHẢO SÁT SỐ LIỆU MÁY THI CÔNG TẠI CÔNG TRÌNH
+PHIẾU KHẢO SÁT SỐ LIỆU MÁY THI CÔNG TẠI CÔNG TRÌNH
 
 Công tác: …………………………………………………………………………… Tên định mức:……………………………………………………………………….. Gói thầu/Công trình:…………………………………………………………. Khối lượng thi công:………...………............... Vị trí khảo sát:………………………………………………………………. Khí hậu/thời tiết:….………………………….. Thời gian khảo sát:………………………………………………………….. Điều kiện khác: ……………….……………... Máy thi công (MTC): ………………………..……………………………...
 

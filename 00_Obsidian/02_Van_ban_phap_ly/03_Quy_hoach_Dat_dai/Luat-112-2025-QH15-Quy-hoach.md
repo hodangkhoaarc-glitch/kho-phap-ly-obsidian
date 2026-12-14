@@ -51,8 +51,8 @@ aliases:
 
 - [[#Chương I – QUY ĐỊNH CHUNG|Chương I – QUY ĐỊNH CHUNG]]
 - [[#Chương II – LẬP QUY HOẠCH|Chương II – LẬP QUY HOẠCH]]
-- [[#Chương III – THẨM ĐỊNH, QUYẾT ĐỊNH HOẶC PHÊ DUYỆT QUY HOẠCH|Chương III – THẨM ĐỊNH, QUYẾT ĐỊNH HOẶC PHÊ DUYỆT QUY HOẠCH]]
-- [[#Chương IV – CÔNG BỐ, CUNG CẤP THÔNG TIN VÀ THỰC HIỆN QUY HOẠCH|Chương IV – CÔNG BỐ, CUNG CẤP THÔNG TIN VÀ THỰC HIỆN QUY HOẠCH]]
+- [[#Chương III – THẨM ĐỊNH, QUYẾT ĐỊNH HOẶC PHÊ DUYỆT QUY HOẠCH|Chương III – THẨM ĐỊNH, QUYẾT ĐỊNH HOẶC PHÊ DUYỆT QUY HOẠCH]]
+- [[#Chương IV – CÔNG BỐ, CUNG CẤP THÔNG TIN VÀ THỰC HIỆN QUY HOẠCH|Chương IV – CÔNG BỐ, CUNG CẤP THÔNG TIN VÀ THỰC HIỆN QUY HOẠCH]]
 - [[#Chương V – ĐÁNH GIÁ, ĐIỀU CHỈNH QUY HOẠCH|Chương V – ĐÁNH GIÁ, ĐIỀU CHỈNH QUY HOẠCH]]
 - [[#Chương VI – ĐIỀU KHOẢN THI HÀNH|Chương VI – ĐIỀU KHOẢN THI HÀNH]]
 
@@ -83,37 +83,37 @@ Luật này áp dụng đối với cơ quan, tổ chức, cá nhân tham gia l�
 
 Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
 
-1. Quy hoạch là định hướng phát triển, sắp xếp, phân bố không gian các hoạt động kinh tế, xã hội, quốc phòng, an ninh gắn với phát triển kết cấu hạ tầng, sử dụng tài nguyên, bảo vệ môi trường trên một phạm vi lãnh thổ cho thời kỳ nhất định nhằm sử dụng hiệu quả các nguồn lực của đất nước để thực hiện mục tiêu phát triển bền vững và bảo đảm tầm nhìn phát triển quốc gia mang tính tổng thể, dài hạn. ^d3-k1
+1. Quy hoạch là định hướng phát triển, sắp xếp, phân bố không gian các hoạt động kinh tế, xã hội, quốc phòng, an ninh gắn với phát triển kết cấu hạ tầng, sử dụng tài nguyên, bảo vệ môi trường trên một phạm vi lãnh thổ cho thời kỳ nhất định nhằm sử dụng hiệu quả các nguồn lực của đất nước để thực hiện mục tiêu phát triển bền vững và bảo đảm tầm nhìn phát triển quốc gia mang tính tổng thể, dài hạn. ^d3-k1
 
-2. Quy hoạch tổng thể quốc gia là quy hoạch cấp quốc gia, định hướng phát triển, sắp xếp, phân bố không gian các hoạt động kinh tế, xã hội, quốc phòng, an ninh, hệ thống đô thị, kết cấu hạ tầng, sử dụng tài nguyên, bảo vệ môi trường, phòng, chống thiên tai, ứng phó với biến đổi khí hậu có tầm quan trọng cấp quốc gia, quốc tế và có tính liên vùng mang tính chiến lược trên lãnh thổ bao gồm đất liền, hải đảo, vùng biển. ^d3-k2
+2. Quy hoạch tổng thể quốc gia là quy hoạch cấp quốc gia, định hướng phát triển, sắp xếp, phân bố không gian các hoạt động kinh tế, xã hội, quốc phòng, an ninh, hệ thống đô thị, kết cấu hạ tầng, sử dụng tài nguyên, bảo vệ môi trường, phòng, chống thiên tai, ứng phó với biến đổi khí hậu có tầm quan trọng cấp quốc gia, quốc tế và có tính liên vùng mang tính chiến lược trên lãnh thổ bao gồm đất liền, hải đảo, vùng biển. ^d3-k2
 
-3. Quy hoạch không gian biển quốc gia là quy hoạch cấp quốc gia, cụ thể hóa quy hoạch tổng thể quốc gia về định hướng phát triển không gian biển quốc gia bao gồm sắp xếp, phân bố không gian cho các hoạt động kinh tế, xã hội, quốc phòng, an ninh trên vùng đất ven biển, hải đảo, vùng biển thuộc chủ quyền, quyền chủ quyền, quyền tài phán quốc gia của Việt Nam. ^d3-k3
+3. Quy hoạch không gian biển quốc gia là quy hoạch cấp quốc gia, cụ thể hóa quy hoạch tổng thể quốc gia về định hướng phát triển không gian biển quốc gia bao gồm sắp xếp, phân bố không gian cho các hoạt động kinh tế, xã hội, quốc phòng, an ninh trên vùng đất ven biển, hải đảo, vùng biển thuộc chủ quyền, quyền chủ quyền, quyền tài phán quốc gia của Việt Nam. ^d3-k3
 
-4. Quy hoạch sử dụng đất quốc gia là quy hoạch cấp quốc gia, cụ thể hóa quy hoạch tổng thể quốc gia về định hướng sử dụng đất quốc gia cho các mục tiêu phát triển kinh tế, xã hội, quốc phòng, an ninh, bảo vệ môi trường, phòng, chống thiên tai, ứng phó với biến đổi khí hậu trên cơ sở tiềm năng đất đai và nhu cầu sử dụng đất của các ngành, lĩnh vực đối với từng vùng. ^d3-k4
+4. Quy hoạch sử dụng đất quốc gia là quy hoạch cấp quốc gia, cụ thể hóa quy hoạch tổng thể quốc gia về định hướng sử dụng đất quốc gia cho các mục tiêu phát triển kinh tế, xã hội, quốc phòng, an ninh, bảo vệ môi trường, phòng, chống thiên tai, ứng phó với biến đổi khí hậu trên cơ sở tiềm năng đất đai và nhu cầu sử dụng đất của các ngành, lĩnh vực đối với từng vùng. ^d3-k4
 
-5. Quy hoạch ngành là quy hoạch cấp quốc gia, cụ thể hóa quy hoạch tổng thể quốc gia về định hướng phát triển, sắp xếp, phân bố không gian, nguồn lực cho các ngành kết cấu hạ tầng, sử dụng tài nguyên, bảo vệ môi trường, bảo tồn đa dạng sinh học có tầm quan trọng của quốc gia, mang tính liên vùng, liên tỉnh. ^d3-k5
+5. Quy hoạch ngành là quy hoạch cấp quốc gia, cụ thể hóa quy hoạch tổng thể quốc gia về định hướng phát triển, sắp xếp, phân bố không gian, nguồn lực cho các ngành kết cấu hạ tầng, sử dụng tài nguyên, bảo vệ môi trường, bảo tồn đa dạng sinh học có tầm quan trọng của quốc gia, mang tính liên vùng, liên tỉnh. ^d3-k5
 
 6. Vùng là một bộ phận của lãnh thổ quốc gia bao gồm một số tỉnh, thành phố liền kề được hình thành trên cơ sở liên kết về địa lý, kinh tế, xã hội, môi trường, văn hóa và kết cấu hạ tầng được xác định để lập quy hoạch vùng. ^d3-k6
 
-7. Quy hoạch vùng là quy hoạch cụ thể hóa quy hoạch tổng thể quốc gia đối với vùng về định hướng phát triển, sắp xếp, phân bố không gian các hoạt động kinh tế, xã hội, quốc phòng, an ninh, hệ thống đô thị, kết cấu hạ tầng kết nối liên tỉnh, sử dụng tài nguyên, bảo vệ môi trường, phòng, chống thiên tai, ứng phó với biến đổi khí hậu, đáp ứng yêu cầu phát triển bền vững và liên kết giữa các ngành, các địa phương trên phạm vi lãnh thổ vùng. ^d3-k7
+7. Quy hoạch vùng là quy hoạch cụ thể hóa quy hoạch tổng thể quốc gia đối với vùng về định hướng phát triển, sắp xếp, phân bố không gian các hoạt động kinh tế, xã hội, quốc phòng, an ninh, hệ thống đô thị, kết cấu hạ tầng kết nối liên tỉnh, sử dụng tài nguyên, bảo vệ môi trường, phòng, chống thiên tai, ứng phó với biến đổi khí hậu, đáp ứng yêu cầu phát triển bền vững và liên kết giữa các ngành, các địa phương trên phạm vi lãnh thổ vùng. ^d3-k7
 
 8. Quy hoạch tỉnh là quy hoạch cụ thể hóa quy hoạch tổng thể quốc gia, quy hoạch vùng ở địa bàn tỉnh về phương hướng phát triển, sắp xếp, phân bố không gian các hoạt động kinh tế, xã hội, quốc phòng, an ninh, phát triển đô thị và nông thôn, kết cấu hạ tầng, sử dụng tài nguyên, bảo vệ môi trường, phòng, chống thiên tai, ứng phó với biến đổi khí hậu. ^d3-k8
 
 9. Quy hoạch chi tiết ngành là quy hoạch cụ thể hóa quy hoạch được quy định tại mục 2 Phụ lục ban hành kèm theo Luật này về phương án phát triển, sắp xếp, phân bố không gian phát triển cho các ngành kết cấu hạ tầng, sử dụng tài nguyên. ^d3-k9
 
-10. Tích hợp quy hoạch là phương pháp tiếp cận tổng hợp và phối hợp đồng bộ khi xử lý các vấn đề liên ngành, liên vùng, liên tỉnh có liên quan đến kết cấu hạ tầng, sử dụng tài nguyên, bảo vệ môi trường, bảo tồn đa dạng sinh học, bảo đảm sự liên kết, tính đồng bộ, hệ thống nhằm đạt được mục tiêu phát triển cân đối, hài hòa, hiệu quả và bền vững. ^d3-k10
+10. Tích hợp quy hoạch là phương pháp tiếp cận tổng hợp và phối hợp đồng bộ khi xử lý các vấn đề liên ngành, liên vùng, liên tỉnh có liên quan đến kết cấu hạ tầng, sử dụng tài nguyên, bảo vệ môi trường, bảo tồn đa dạng sinh học, bảo đảm sự liên kết, tính đồng bộ, hệ thống nhằm đạt được mục tiêu phát triển cân đối, hài hòa, hiệu quả và bền vững. ^d3-k10
 
-11. Hoạt động quy hoạch bao gồm việc tổ chức lập, thẩm định, quyết định hoặc phê duyệt, công bố, cung cấp thông tin, thực hiện, đánh giá, điều chỉnh quy hoạch. ^d3-k11
+11. Hoạt động quy hoạch bao gồm việc tổ chức lập, thẩm định, quyết định hoặc phê duyệt, công bố, cung cấp thông tin, thực hiện, đánh giá, điều chỉnh quy hoạch. ^d3-k11
 
 12. Cơ quan lập quy hoạch là cơ quan, đơn vị được Chính phủ, Bộ, Ủy ban nhân dân cấp tỉnh giao trách nhiệm lập quy hoạch cấp quốc gia, quy hoạch vùng, quy hoạch tỉnh theo quy định của Luật này. Cơ quan lập quy hoạch chi tiết ngành, quy hoạch đô thị và nông thôn được xác định theo quy định của pháp luật có liên quan. ^d3-k12
 
 13. Cơ quan tổ chức lập quy hoạch là Chính phủ, Bộ, Ủy ban nhân dân cấp tỉnh có trách nhiệm tổ chức lập quy hoạch cấp quốc gia, quy hoạch vùng, quy hoạch tỉnh theo quy định của Luật này. Cơ quan tổ chức lập quy hoạch chi tiết ngành, quy hoạch đô thị và nông thôn được xác định theo quy định của pháp luật có liên quan. ^d3-k13
 
-14. Cơ sở dữ liệu về quy hoạch là tập hợp các dữ liệu của hồ sơ quy hoạch đã được quyết định hoặc phê duyệt, được sắp xếp, tổ chức để đáp ứng yêu cầu truy cập, khai thác, chia sẻ, quản lý và cập nhật. ^d3-k14
+14. Cơ sở dữ liệu về quy hoạch là tập hợp các dữ liệu của hồ sơ quy hoạch đã được quyết định hoặc phê duyệt, được sắp xếp, tổ chức để đáp ứng yêu cầu truy cập, khai thác, chia sẻ, quản lý và cập nhật. ^d3-k14
 
-15. Cơ sở dữ liệu quốc gia về quy hoạch là tập hợp các cơ sở dữ liệu về quy hoạch và thông tin, dữ liệu có liên quan đến quy hoạch được sắp xếp, tổ chức để đáp ứng yêu cầu truy cập, khai thác, chia sẻ, quản lý và cập nhật. ^d3-k15
+15. Cơ sở dữ liệu quốc gia về quy hoạch là tập hợp các cơ sở dữ liệu về quy hoạch và thông tin, dữ liệu có liên quan đến quy hoạch được sắp xếp, tổ chức để đáp ứng yêu cầu truy cập, khai thác, chia sẻ, quản lý và cập nhật. ^d3-k15
 
-16. Hệ thống thông tin quốc gia về quy hoạch là hệ thống bao gồm phần cứng, phần mềm và cơ sở dữ liệu quốc gia về quy hoạch được thiết lập phục vụ mục đích truy cập, khai thác, chia sẻ, quản lý, cập nhật và kết nối thông tin, dữ liệu về quy hoạch trên phạm vi toàn quốc. ^d3-k16
+16. Hệ thống thông tin quốc gia về quy hoạch là hệ thống bao gồm phần cứng, phần mềm và cơ sở dữ liệu quốc gia về quy hoạch được thiết lập phục vụ mục đích truy cập, khai thác, chia sẻ, quản lý, cập nhật và kết nối thông tin, dữ liệu về quy hoạch trên phạm vi toàn quốc. ^d3-k16
 
 17. Bản đồ quy hoạch là bản đồ thể hiện nội dung chủ yếu của quy hoạch ở tỷ lệ nhất định, đối tượng địa lý quy hoạch thể hiện trên bản đồ có tính chính xác theo tỷ lệ bản đồ. ^d3-k17
 
@@ -131,21 +131,21 @@ Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
 
 1. Tuân thủ chủ trương, đường lối của Đảng, quy định của Luật này, quy định của pháp luật khác có liên quan và điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên. ^d4-k1
 
-2. Bảo đảm tính thống nhất, đồng bộ giữa quy hoạch với chiến lược, kế hoạch phát triển kinh tế - xã hội; bảo đảm kết hợp quản lý ngành với quản lý lãnh thổ. ^d4-k2
+2. Bảo đảm tính thống nhất, đồng bộ giữa quy hoạch với chiến lược, kế hoạch phát triển kinh tế - xã hội; bảo đảm kết hợp quản lý ngành với quản lý lãnh thổ. ^d4-k2
 
-3. Bảo đảm sự tuân thủ, tính liên tục, kế thừa, ổn định, thứ bậc trong hệ thống quy hoạch. ^d4-k3
+3. Bảo đảm sự tuân thủ, tính liên tục, kế thừa, ổn định, thứ bậc trong hệ thống quy hoạch. ^d4-k3
 
 4. Bảo đảm sự phát triển dài hạn, ổn định của quốc gia; bảo đảm lợi ích quốc gia, năng lực cạnh tranh quốc gia; dựa trên cơ sở dữ liệu thực tiễn, khoa học, khách quan, đáp ứng yêu cầu phát triển của quốc gia, vùng, địa phương. ^d4-k4
 
-5. Bảo đảm sự tham gia của cơ quan, tổ chức, cộng đồng, cá nhân; bảo đảm nguyên tắc bình đẳng giới. ^d4-k5
+5. Bảo đảm sự tham gia của cơ quan, tổ chức, cộng đồng, cá nhân; bảo đảm nguyên tắc bình đẳng giới. ^d4-k5
 
-6. Bảo đảm tính khoa học, ứng dụng công nghệ hiện đại, đồng bộ, kết nối liên thông, dự báo, khả thi, tiết kiệm và sử dụng hiệu quả nguồn lực của đất nước; bảo đảm tính khách quan, công khai, minh bạch. ^d4-k6
+6. Bảo đảm tính khoa học, ứng dụng công nghệ hiện đại, đồng bộ, kết nối liên thông, dự báo, khả thi, tiết kiệm và sử dụng hiệu quả nguồn lực của đất nước; bảo đảm tính khách quan, công khai, minh bạch. ^d4-k6
 
-7. Bảo đảm tính độc lập giữa cơ quan lập quy hoạch với Hội đồng thẩm định quy hoạch. ^d4-k7
+7. Bảo đảm tính độc lập giữa cơ quan lập quy hoạch với Hội đồng thẩm định quy hoạch. ^d4-k7
 
-8. Bảo đảm nguồn lực để thực hiện quy hoạch. ^d4-k8
+8. Bảo đảm nguồn lực để thực hiện quy hoạch. ^d4-k8
 
-9. Bảo đảm thống nhất quản lý nhà nước về quy hoạch, phân cấp, phân quyền hợp lý giữa các cơ quan nhà nước. ^d4-k9
+9. Bảo đảm thống nhất quản lý nhà nước về quy hoạch, phân cấp, phân quyền hợp lý giữa các cơ quan nhà nước. ^d4-k9
 
 10. Bảo đảm cạnh tranh bình đẳng giữa các thành phần kinh tế trong tiếp cận cơ hội kinh doanh và các nguồn lực của nền kinh tế; xoá bỏ các rào cản tiếp cận thị trường, bảo đảm môi trường kinh doanh thông thoáng, minh bạch. ^d4-k10
 
@@ -173,11 +173,11 @@ a) Quy hoạch không gian biển quốc gia phải phù hợp, cụ thể hóa 
 
 b) Quy hoạch sử dụng đất quốc gia phải phù hợp, cụ thể hóa quy hoạch tổng thể quốc gia về định hướng sử dụng đất quốc gia; ^d5-k3-b
 
-c) Quy hoạch ngành phải phù hợp, cụ thể hóa quy hoạch tổng thể quốc gia về định hướng phát triển và tổ chức không gian phát triển của ngành; phù hợp với quy hoạch không gian biển quốc gia về định hướng phát triển không gian biển quốc gia; phù hợp quy hoạch sử dụng đất quốc gia về định hướng sử dụng đất quốc gia có liên quan đến ngành. ^d5-k3-c
+c) Quy hoạch ngành phải phù hợp, cụ thể hóa quy hoạch tổng thể quốc gia về định hướng phát triển và tổ chức không gian phát triển của ngành; phù hợp với quy hoạch không gian biển quốc gia về định hướng phát triển không gian biển quốc gia; phù hợp quy hoạch sử dụng đất quốc gia về định hướng sử dụng đất quốc gia có liên quan đến ngành. ^d5-k3-c
 
 Quy hoạch tổng thể khai thác, sử dụng bền vững tài nguyên vùng bờ phải phù hợp, cụ thể hóa quy hoạch không gian biển quốc gia về định hướng phát triển, sắp xếp không gian cho việc khai thác, sử dụng các loại tài nguyên và bảo vệ môi trường trong phạm vi vùng bờ;
 
-d) Quy hoạch vùng phải phù hợp, cụ thể hóa quy hoạch tổng thể quốc gia về định hướng phát triển, sắp xếp, phân bố không gian các hoạt động kinh tế, xã hội, quốc phòng, an ninh, kết cấu hạ tầng, sử dụng tài nguyên, bảo vệ môi trường, bảo tồn đa dạng sinh học, phòng, chống thiên tai, ứng phó với biến đổi khí hậu trên địa bàn vùng; phù hợp với quy hoạch không gian biển quốc gia về định hướng phát triển không gian biển quốc gia đối với vùng đất ven biển, hải đảo, vùng biển ven bờ của các địa phương có biển trong vùng; phù hợp với quy hoạch sử dụng đất quốc gia về định hướng sử dụng đất quốc gia đối với vùng; phù hợp với quy hoạch ngành về định hướng phát triển và tổ chức không gian phát triển của ngành trên địa bàn vùng; ^d5-k3-d
+d) Quy hoạch vùng phải phù hợp, cụ thể hóa quy hoạch tổng thể quốc gia về định hướng phát triển, sắp xếp, phân bố không gian các hoạt động kinh tế, xã hội, quốc phòng, an ninh, kết cấu hạ tầng, sử dụng tài nguyên, bảo vệ môi trường, bảo tồn đa dạng sinh học, phòng, chống thiên tai, ứng phó với biến đổi khí hậu trên địa bàn vùng; phù hợp với quy hoạch không gian biển quốc gia về định hướng phát triển không gian biển quốc gia đối với vùng đất ven biển, hải đảo, vùng biển ven bờ của các địa phương có biển trong vùng; phù hợp với quy hoạch sử dụng đất quốc gia về định hướng sử dụng đất quốc gia đối với vùng; phù hợp với quy hoạch ngành về định hướng phát triển và tổ chức không gian phát triển của ngành trên địa bàn vùng; ^d5-k3-d
 
 đ) Quy hoạch chi tiết ngành phải phù hợp, cụ thể hóa quy hoạch quy định tại Phụ lục ban hành kèm theo Luật này; bảo đảm tính kết nối về định hướng sắp xếp, phân bố không gian của quy hoạch vùng; ^d5-k3-dd
 
@@ -267,13 +267,13 @@ d) Cơ quan lập quy hoạch chủ trì, phối hợp với các Bộ, cơ quan
 
 e) Cơ quan lập quy hoạch tiếp thu, giải trình ý kiến góp ý và hoàn thiện nội dung quy hoạch trình Hội đồng thẩm định quy hoạch; ^d9-k1-e
 
-g) Cơ quan lập quy hoạch hoàn thiện nội dung quy hoạch theo ý kiến thẩm định của Hội đồng thẩm định quy hoạch, báo cáo Chính phủ xem xét, trình Quốc hội quyết định; ^d9-k1-g
+g) Cơ quan lập quy hoạch hoàn thiện nội dung quy hoạch theo ý kiến thẩm định của Hội đồng thẩm định quy hoạch, báo cáo Chính phủ xem xét, trình Quốc hội quyết định; ^d9-k1-g
 
 h) Cơ quan lập quy hoạch tổ chức công bố, công khai quy hoạch theo quy định tại các điều 41, 42 và 43 của Luật này. ^d9-k1-h
 
-2. Trình tự lập, thẩm định, phê duyệt và công bố quy hoạch vùng thực hiện theo các bước sau đây: ^d9-k2
+2. Trình tự lập, thẩm định, phê duyệt và công bố quy hoạch vùng thực hiện theo các bước sau đây: ^d9-k2
 
-a) Cơ quan tổ chức lập quy hoạch chủ trì, phối hợp với các Bộ, cơ quan ngang Bộ liên quan và địa phương trong vùng xây dựng đề cương lập quy hoạch trình Thủ tướng Chính phủ phê duyệt; ^d9-k2-a
+a) Cơ quan tổ chức lập quy hoạch chủ trì, phối hợp với các Bộ, cơ quan ngang Bộ liên quan và địa phương trong vùng xây dựng đề cương lập quy hoạch trình Thủ tướng Chính phủ phê duyệt; ^d9-k2-a
 
 b) Cơ quan lập quy hoạch xây dựng nội dung quy hoạch, báo cáo cơ quan tổ chức lập quy hoạch gửi lấy ý kiến các Bộ, cơ quan ngang Bộ liên quan và địa phương trong vùng; ^d9-k2-b
 
@@ -285,27 +285,27 @@ d) Cơ quan tổ chức lập quy hoạch chủ trì, phối hợp với các B�
 
 e) Cơ quan tổ chức lập quy hoạch tiếp thu, giải trình ý kiến góp ý và hoàn thiện nội dung quy hoạch, trình Hội đồng thẩm định quy hoạch; ^d9-k2-e
 
-g) Cơ quan tổ chức lập quy hoạch hoàn thiện nội dung quy hoạch theo ý kiến thẩm định của Hội đồng thẩm định quy hoạch, trình Thủ tướng Chính phủ xem xét, phê duyệt; ^d9-k2-g
+g) Cơ quan tổ chức lập quy hoạch hoàn thiện nội dung quy hoạch theo ý kiến thẩm định của Hội đồng thẩm định quy hoạch, trình Thủ tướng Chính phủ xem xét, phê duyệt; ^d9-k2-g
 
 h) Cơ quan tổ chức lập quy hoạch tổ chức công bố quy hoạch theo quy định tại các điều 41, 42 và 43 của Luật này. ^d9-k2-h
 
 3. Trình tự lập, thẩm định, phê duyệt và công bố, công khai quy hoạch tỉnh thực hiện theo các bước sau đây: ^d9-k3
 
-a) Cơ quan lập quy hoạch chủ trì, phối hợp với các cơ quan, tổ chức liên quan xây dựng đề cương lập quy hoạch, trình Ủy ban nhân dân cấp tỉnh phê duyệt; ^d9-k3-a
+a) Cơ quan lập quy hoạch chủ trì, phối hợp với các cơ quan, tổ chức liên quan xây dựng đề cương lập quy hoạch, trình Ủy ban nhân dân cấp tỉnh phê duyệt; ^d9-k3-a
 
-b) Cơ quan lập quy hoạch chủ trì, phối hợp với các cơ quan, tổ chức liên quan xây dựng khung định hướng phát triển tỉnh bao gồm phân tích, đánh giá, dự báo về các yếu tố, điều kiện, nguồn lực, bối cảnh phát triển, đánh giá thực trạng phát triển kinh tế - xã hội của địa phương, đề xuất các quan điểm chỉ đạo và mục tiêu, các định hướng ưu tiên phát triển làm cơ sở lập quy hoạch; gửi cơ quan chuyên môn thuộc Ủy ban nhân dân cấp tỉnh tham gia ý kiến, đề xuất nội dung thuộc phạm vi quản lý; gửi Ủy ban nhân dân cấp xã, cơ quan, tổ chức liên quan trên địa bàn tỉnh tham gia ý kiến; ^d9-k3-b
+b) Cơ quan lập quy hoạch chủ trì, phối hợp với các cơ quan, tổ chức liên quan xây dựng khung định hướng phát triển tỉnh bao gồm phân tích, đánh giá, dự báo về các yếu tố, điều kiện, nguồn lực, bối cảnh phát triển, đánh giá thực trạng phát triển kinh tế - xã hội của địa phương, đề xuất các quan điểm chỉ đạo và mục tiêu, các định hướng ưu tiên phát triển làm cơ sở lập quy hoạch; gửi cơ quan chuyên môn thuộc Ủy ban nhân dân cấp tỉnh tham gia ý kiến, đề xuất nội dung thuộc phạm vi quản lý; gửi Ủy ban nhân dân cấp xã, cơ quan, tổ chức liên quan trên địa bàn tỉnh tham gia ý kiến; ^d9-k3-b
 
 c) Các cơ quan chuyên môn thuộc Ủy ban nhân dân cấp tỉnh đề xuất nội dung thuộc phạm vi quản lý và gửi cơ quan lập quy hoạch. Ủy ban nhân dân cấp xã, cơ quan, tổ chức liên quan trên địa bàn tỉnh tham gia ý kiến đối với nội dung quy hoạch tỉnh và gửi cơ quan lập quy hoạch; ^d9-k3-c
 
-d) Cơ quan lập quy hoạch chủ trì, phối hợp với các cơ quan, tổ chức liên quan, Ủy ban nhân dân cấp xã xem xét, xử lý các vấn đề liên ngành, liên xã nhằm bảo đảm tính thống nhất, đồng bộ và hiệu quả của quy hoạch; ^d9-k3-d
+d) Cơ quan lập quy hoạch chủ trì, phối hợp với các cơ quan, tổ chức liên quan, Ủy ban nhân dân cấp xã xem xét, xử lý các vấn đề liên ngành, liên xã nhằm bảo đảm tính thống nhất, đồng bộ và hiệu quả của quy hoạch; ^d9-k3-d
 
 đ) Cơ quan lập quy hoạch hoàn thiện nội dung quy hoạch, báo cáo cơ quan tổ chức lập quy hoạch gửi lấy ý kiến theo quy định tại [[#Điều 23. Lấy ý kiến về quy hoạch|Điều 23]] của Luật này; ^d9-k3-dd
 
-e) Cơ quan lập quy hoạch chủ trì, phối hợp với các cơ quan, tổ chức liên quan, Ủy ban nhân dân cấp xã tiếp thu, giải trình ý kiến góp ý và hoàn thiện nội dung quy hoạch, trình Hội đồng thẩm định quy hoạch; ^d9-k3-e
+e) Cơ quan lập quy hoạch chủ trì, phối hợp với các cơ quan, tổ chức liên quan, Ủy ban nhân dân cấp xã tiếp thu, giải trình ý kiến góp ý và hoàn thiện nội dung quy hoạch, trình Hội đồng thẩm định quy hoạch; ^d9-k3-e
 
 g) Cơ quan lập quy hoạch hoàn thiện nội dung quy hoạch theo ý kiến thẩm định của Hội đồng thẩm định quy hoạch, trình Ủy ban nhân dân cấp tỉnh; ^d9-k3-g
 
-h) Ủy ban nhân dân cấp tỉnh trình Hội đồng nhân dân cấp tỉnh xem xét, thông qua quy hoạch trước khi Chủ tịch Ủy ban nhân dân cấp tỉnh phê duyệt; tổ chức công bố, công khai quy hoạch theo quy định tại các điều 41, 42 và 43 của Luật này. ^d9-k3-h
+h) Ủy ban nhân dân cấp tỉnh trình Hội đồng nhân dân cấp tỉnh xem xét, thông qua quy hoạch trước khi Chủ tịch Ủy ban nhân dân cấp tỉnh phê duyệt; tổ chức công bố, công khai quy hoạch theo quy định tại các điều 41, 42 và 43 của Luật này. ^d9-k3-h
 
 4. Trình tự lập, thẩm định và phê duyệt quy hoạch chi tiết ngành, quy hoạch đô thị và nông thôn thực hiện theo quy định của pháp luật có liên quan. ^d9-k4
 
@@ -325,11 +325,11 @@ h) Ủy ban nhân dân cấp tỉnh trình Hội đồng nhân dân cấp tỉnh
 
 #### Điều 11. Chính sách của nhà nước về hoạt động quy hoạch
 
-1. Nhà nước quản lý phát triển kinh tế - xã hội và bảo đảm quốc phòng, an ninh, bảo vệ môi trường theo quy hoạch đã được quyết định hoặc phê duyệt. ^d11-k1
+1. Nhà nước quản lý phát triển kinh tế - xã hội và bảo đảm quốc phòng, an ninh, bảo vệ môi trường theo quy hoạch đã được quyết định hoặc phê duyệt. ^d11-k1
 
 2. Nhà nước ban hành cơ chế, chính sách khuyến khích và huy động nguồn lực để thúc đẩy ứng dụng thành tựu khoa học, công nghệ tiên tiến của thế giới, đẩy mạnh chuyển đổi số; phát triển bền vững gắn với bảo vệ môi trường và ứng phó với biến đổi khí hậu trong hoạt động quy hoạch. ^d11-k2
 
-3. Nhà nước ban hành cơ chế, chính sách khuyến khích tổ chức, cá nhân trong nước và tổ chức, cá nhân nước ngoài hỗ trợ nguồn lực cho hoạt động quy hoạch bảo đảm khách quan, công khai, minh bạch. ^d11-k3
+3. Nhà nước ban hành cơ chế, chính sách khuyến khích tổ chức, cá nhân trong nước và tổ chức, cá nhân nước ngoài hỗ trợ nguồn lực cho hoạt động quy hoạch bảo đảm khách quan, công khai, minh bạch. ^d11-k3
 
 4. Nhà nước ban hành cơ chế, chính sách hỗ trợ việc xây dựng, cập nhật, chia sẻ, khai thác thông tin và dữ liệu qua hệ thống thông tin quốc gia về quy hoạch. ^d11-k4
 
@@ -473,19 +473,19 @@ b) Đối với quy hoạch chi tiết ngành, quy hoạch đô thị và nông 
 
 3. Cơ quan tổ chức lập quy hoạch hoặc cơ quan lập quy hoạch có trách nhiệm công khai ý kiến góp ý và việc tiếp thu, giải trình ý kiến góp ý trên trang thông tin điện tử của cơ quan tổ chức lập quy hoạch hoặc cơ quan lập quy hoạch và hệ thống thông tin quốc gia về quy hoạch, trừ các nội dung bí mật nhà nước theo quy định của pháp luật về bảo vệ bí mật nhà nước. ^d23-k3
 
-4. Chính phủ quy định chi tiết việc lấy ý kiến về từng loại quy hoạch quy định tại [[#^d23-k2-a|điểm a khoản 2 Điều này]]. ^d23-k4
+4. Chính phủ quy định chi tiết việc lấy ý kiến về từng loại quy hoạch quy định tại [[#^d23-k2-a|điểm a khoản 2 Điều này]]. ^d23-k4
 
-### Mục 2 – NỘI DUNG QUY HOẠCH
+### Mục 2 – NỘI DUNG QUY HOẠCH
 
 #### Điều 24. Yêu cầu về nội dung quy hoạch
 
-1. Bảo đảm mục tiêu phát triển nhanh và bền vững, gắn với bảo vệ môi trường, phòng, chống thiên tai, thích ứng với biến đổi khí hậu và bảo đảm quốc phòng, an ninh; bảo đảm phát triển kết cấu hạ tầng, phát triển đô thị và nông thôn gắn với bảo tồn bản sắc, cảnh quan và không gian văn hóa cộng đồng; phân bổ, khai thác và sử dụng hợp lý, hiệu quả nguồn tài nguyên thiên nhiên và bảo tồn các di tích lịch sử - văn hóa, di sản văn hóa, di sản thiên nhiên. ^d24-k1
+1. Bảo đảm mục tiêu phát triển nhanh và bền vững, gắn với bảo vệ môi trường, phòng, chống thiên tai, thích ứng với biến đổi khí hậu và bảo đảm quốc phòng, an ninh; bảo đảm phát triển kết cấu hạ tầng, phát triển đô thị và nông thôn gắn với bảo tồn bản sắc, cảnh quan và không gian văn hóa cộng đồng; phân bổ, khai thác và sử dụng hợp lý, hiệu quả nguồn tài nguyên thiên nhiên và bảo tồn các di tích lịch sử - văn hóa, di sản văn hóa, di sản thiên nhiên. ^d24-k1
 
-2. Bảo đảm hài hòa lợi ích của quốc gia, các vùng, các địa phương và lợi ích của người dân, doanh nghiệp, trong đó lợi ích quốc gia là cao nhất. ^d24-k2
+2. Bảo đảm hài hòa lợi ích của quốc gia, các vùng, các địa phương và lợi ích của người dân, doanh nghiệp, trong đó lợi ích quốc gia là cao nhất. ^d24-k2
 
-3. Bảo đảm sự liên kết, tính đồng bộ và hệ thống giữa các ngành, các vùng, các địa phương và khai thác, sử dụng tối đa kết cấu hạ tầng hiện có; phát huy tối đa tiềm năng, lợi thế của từng vùng, từng địa phương gắn với tiến bộ công bằng xã hội, bảo đảm an sinh xã hội và bảo đảm quốc phòng, an ninh. ^d24-k3
+3. Bảo đảm sự liên kết, tính đồng bộ và hệ thống giữa các ngành, các vùng, các địa phương và khai thác, sử dụng tối đa kết cấu hạ tầng hiện có; phát huy tối đa tiềm năng, lợi thế của từng vùng, từng địa phương gắn với tiến bộ công bằng xã hội, bảo đảm an sinh xã hội và bảo đảm quốc phòng, an ninh. ^d24-k3
 
-4. Bảo đảm sự cân bằng giữa các yếu tố kinh tế, xã hội, quốc phòng, an ninh, bảo vệ môi trường trong quá trình lập quy hoạch. ^d24-k4
+4. Bảo đảm sự cân bằng giữa các yếu tố kinh tế, xã hội, quốc phòng, an ninh, bảo vệ môi trường trong quá trình lập quy hoạch. ^d24-k4
 
 5. Bảo đảm giảm thiểu các tác động tiêu cực đối với sinh kế của người dân, người cao tuổi, người khuyết tật, người dân tộc thiểu số, phụ nữ và trẻ em; kết hợp với các chính sách thúc đẩy phát triển và bảo đảm sinh kế bền vững của người dân tại miền núi, hải đảo, vùng đồng bào dân tộc thiểu số, các địa bàn có điều kiện kinh tế - xã hội khó khăn, địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn. ^d24-k5
 
@@ -511,7 +511,7 @@ g) Định hướng phát triển không gian biển; ^d25-k1-g
 
 h) Định hướng sử dụng đất quốc gia đến từng vùng; ^d25-k1-h
 
-i) Định hướng phát triển vùng và liên kết vùng; ^d25-k1-i
+i) Định hướng phát triển vùng và liên kết vùng; ^d25-k1-i
 
 k) Định hướng phát triển hệ thống đô thị; ^d25-k1-k
 
@@ -557,7 +557,7 @@ d) Định hướng sử dụng đất quốc gia, định hướng sử dụng 
 
 e) Giải pháp, dự kiến nguồn lực thực hiện quy hoạch. ^d27-k1-e
 
-2. Chính phủ quy định chi tiết Điều này. ^d27-k2
+2. Chính phủ quy định chi tiết Điều này. ^d27-k2
 
 #### Điều 28. Nội dung quy hoạch ngành
 
@@ -573,7 +573,7 @@ d) Định hướng phát triển hệ thống kết cấu hạ tầng quan tr�
 
 đ) Định hướng bố trí sử dụng đất cho phát triển kết cấu hạ tầng; ^d28-k1-dd
 
-e) Giải pháp, dự kiến nguồn lực thực hiện quy hoạch. ^d28-k1-e
+e) Giải pháp, dự kiến nguồn lực thực hiện quy hoạch. ^d28-k1-e
 
 2. Quy hoạch sử dụng đất quốc phòng, quy hoạch sử dụng đất an ninh bao gồm những nội dung chủ yếu sau đây: ^d28-k2
 
@@ -603,9 +603,9 @@ g) Định hướng phát triển kết cấu hạ tầng thủy lợi và phòn
 
 h) Định hướng bố trí sử dụng đất cho phát triển kết cấu hạ tầng thủy lợi và phòng, chống thiên tai quốc gia; ^d28-k3-h
 
-i) Định hướng bảo vệ môi trường và ứng phó với biến đổi khí hậu; ^d28-k3-i
+i) Định hướng bảo vệ môi trường và ứng phó với biến đổi khí hậu; ^d28-k3-i
 
-k) Giải pháp, dự kiến nguồn lực thực hiện quy hoạch. ^d28-k3-k
+k) Giải pháp, dự kiến nguồn lực thực hiện quy hoạch. ^d28-k3-k
 
 4. Quy hoạch sử dụng tài nguyên khác bao gồm những nội dung chủ yếu sau đây: ^d28-k4
 
@@ -619,17 +619,17 @@ d) Quan điểm, tầm nhìn, mục tiêu bảo vệ, khai thác, sử dụng t�
 
 đ) Xác định khu vực dự kiến khai thác, sử dụng tài nguyên; khu vực cần bảo vệ, quản lý nghiêm ngặt (nếu có); ^d28-k4-dd
 
-e) Định hướng bảo vệ môi trường, phòng, chống thiên tai và ứng phó với biến đổi khí hậu; ^d28-k4-e
+e) Định hướng bảo vệ môi trường, phòng, chống thiên tai và ứng phó với biến đổi khí hậu; ^d28-k4-e
 
-g) Giải pháp, dự kiến nguồn lực thực hiện quy hoạch. ^d28-k4-g
+g) Giải pháp, dự kiến nguồn lực thực hiện quy hoạch. ^d28-k4-g
 
 5. Quy hoạch bảo vệ môi trường bao gồm những nội dung chủ yếu sau đây: ^d28-k5
 
-a) Đánh giá hiện trạng, diễn biến chất lượng môi trường, cảnh quan thiên nhiên và đa dạng sinh học; tình hình và dự báo phát sinh chất thải; tác động của biến đổi khí hậu; tình hình quản lý và bảo vệ môi trường; ^d28-k5-a
+a) Đánh giá hiện trạng, diễn biến chất lượng môi trường, cảnh quan thiên nhiên và đa dạng sinh học; tình hình và dự báo phát sinh chất thải; tác động của biến đổi khí hậu; tình hình quản lý và bảo vệ môi trường; ^d28-k5-a
 
 b) Quan điểm, tầm nhìn, mục tiêu, nhiệm vụ, giải pháp bảo vệ môi trường; ^d28-k5-b
 
-c) Phân vùng môi trường; bảo tồn thiên nhiên và đa dạng sinh học; quản lý chất thải; quan trắc và cảnh báo môi trường; ^d28-k5-c
+c) Phân vùng môi trường; bảo tồn thiên nhiên và đa dạng sinh học; quản lý chất thải; quan trắc và cảnh báo môi trường; ^d28-k5-c
 
 d) Giải pháp, dự kiến nguồn lực thực hiện quy hoạch. ^d28-k5-d
 
@@ -661,7 +661,7 @@ e) Giải pháp, dự kiến nguồn lực thực hiện quy hoạch. ^d28-k7-e
 
 #### Điều 29. Nội dung quy hoạch vùng
 
-1. Nội dung quy hoạch vùng thể hiện các định hướng phát triển đã được xác định ở quy hoạch cấp quốc gia; phương hướng phát triển, sắp xếp không gian và phân bổ nguồn lực cho các hoạt động kinh tế, xã hội, quốc phòng, an ninh, hệ thống đô thị và nông thôn, kết cấu hạ tầng, sử dụng tài nguyên, bảo vệ môi trường mang tính liên ngành, liên tỉnh. ^d29-k1
+1. Nội dung quy hoạch vùng thể hiện các định hướng phát triển đã được xác định ở quy hoạch cấp quốc gia; phương hướng phát triển, sắp xếp không gian và phân bổ nguồn lực cho các hoạt động kinh tế, xã hội, quốc phòng, an ninh, hệ thống đô thị và nông thôn, kết cấu hạ tầng, sử dụng tài nguyên, bảo vệ môi trường mang tính liên ngành, liên tỉnh. ^d29-k1
 
 2. Quy hoạch vùng bao gồm những nội dung chủ yếu sau đây: ^d29-k2
 
@@ -681,19 +681,19 @@ g) Phương hướng phát triển các khu chức năng và các khu vực khá
 
 h) Phương hướng phát triển hạ tầng kỹ thuật kết nối liên tỉnh bao gồm mạng lưới giao thông, hạ tầng viễn thông, công trình thủy lợi, hệ thống cấp nước và kết cấu hạ tầng kỹ thuật khác; ^d29-k2-h
 
-i) Phương hướng bảo vệ môi trường và bảo tồn đa dạng sinh học; khai thác, sử dụng và bảo vệ tài nguyên; phòng, chống thiên tai và ứng phó với biến đổi khí hậu trên lãnh thổ vùng; ^d29-k2-i
+i) Phương hướng bảo vệ môi trường và bảo tồn đa dạng sinh học; khai thác, sử dụng và bảo vệ tài nguyên; phòng, chống thiên tai và ứng phó với biến đổi khí hậu trên lãnh thổ vùng; ^d29-k2-i
 
-k) Giải pháp, dự kiến nguồn lực thực hiện quy hoạch. ^d29-k2-k
+k) Giải pháp, dự kiến nguồn lực thực hiện quy hoạch. ^d29-k2-k
 
 3. Chính phủ quy định chi tiết [[#^d29-k2|khoản 2 Điều này]]. ^d29-k3
 
 #### Điều 30. Nội dung quy hoạch tỉnh
 
-1. Nội dung quy hoạch tỉnh thể hiện các định hướng phát triển đã được xác định ở quy hoạch cấp quốc gia; phương hướng phát triển đã được xác định ở quy hoạch vùng; phương hướng phát triển, sắp xếp không gian và phân bổ nguồn lực cho phát triển kinh tế - xã hội, quốc phòng, an ninh, đô thị và nông thôn, kết cấu hạ tầng, sử dụng tài nguyên, bảo vệ môi trường ở cấp tỉnh, liên xã. ^d30-k1
+1. Nội dung quy hoạch tỉnh thể hiện các định hướng phát triển đã được xác định ở quy hoạch cấp quốc gia; phương hướng phát triển đã được xác định ở quy hoạch vùng; phương hướng phát triển, sắp xếp không gian và phân bổ nguồn lực cho phát triển kinh tế - xã hội, quốc phòng, an ninh, đô thị và nông thôn, kết cấu hạ tầng, sử dụng tài nguyên, bảo vệ môi trường ở cấp tỉnh, liên xã. ^d30-k1
 
 2. Quy hoạch tỉnh bao gồm những nội dung chủ yếu sau đây: ^d30-k2
 
-a) Phân tích, đánh giá điều kiện tự nhiên, điều kiện phát triển đặc thù của tỉnh; phân tích, đánh giá thực trạng phát triển kinh tế - xã hội, hiện trạng sử dụng đất, hiện trạng hệ thống đô thị và nông thôn; hiện trạng hạ tầng kỹ thuật, hạ tầng xã hội, không gian ngầm; hiện trạng môi trường, khai thác, sử dụng, bảo vệ tài nguyên và đa dạng sinh học; ^d30-k2-a
+a) Phân tích, đánh giá điều kiện tự nhiên, điều kiện phát triển đặc thù của tỉnh; phân tích, đánh giá thực trạng phát triển kinh tế - xã hội, hiện trạng sử dụng đất, hiện trạng hệ thống đô thị và nông thôn; hiện trạng hạ tầng kỹ thuật, hạ tầng xã hội, không gian ngầm; hiện trạng môi trường, khai thác, sử dụng, bảo vệ tài nguyên và đa dạng sinh học; ^d30-k2-a
 
 b) Xây dựng các kịch bản phát triển và lựa chọn kịch bản phát triển; ^d30-k2-b
 
@@ -715,9 +715,9 @@ k) Phương hướng phát triển không gian ngầm (nếu có); ^d30-k2-k
 
 l) Định hướng sử dụng đất trên địa bàn tỉnh; ^d30-k2-l
 
-m) Phương hướng bảo vệ môi trường và bảo tồn đa dạng sinh học; khai thác, sử dụng và bảo vệ tài nguyên; phòng, chống thiên tai và ứng phó với biến đổi khí hậu trên địa bàn tỉnh; ^d30-k2-m
+m) Phương hướng bảo vệ môi trường và bảo tồn đa dạng sinh học; khai thác, sử dụng và bảo vệ tài nguyên; phòng, chống thiên tai và ứng phó với biến đổi khí hậu trên địa bàn tỉnh; ^d30-k2-m
 
-n) Giải pháp, dự kiến nguồn lực thực hiện quy hoạch. ^d30-k2-n
+n) Giải pháp, dự kiến nguồn lực thực hiện quy hoạch. ^d30-k2-n
 
 3. Nội dung quy hoạch tỉnh được lập cho thành phố bao gồm những nội dung chủ yếu sau đây: ^d30-k3
 
@@ -731,7 +731,7 @@ b) Phương hướng phát triển hệ thống đô thị và nông thôn. ^d30
 
 Nội dung quy hoạch chi tiết ngành, quy hoạch đô thị và nông thôn tuân thủ quy định tại các điểm đ, e, i, k và l [[#^d5-k3|khoản 3 Điều 5]] và [[#Điều 24. Yêu cầu về nội dung quy hoạch|Điều 24]] của Luật này và thực hiện theo quy định khác của pháp luật có liên quan. ^d31
 
-## Chương III – THẨM ĐỊNH, QUYẾT ĐỊNH HOẶC PHÊ DUYỆT QUY HOẠCH
+## Chương III – THẨM ĐỊNH, QUYẾT ĐỊNH HOẶC PHÊ DUYỆT QUY HOẠCH
 
 ### Mục 1 – THẨM ĐỊNH QUY HOẠCH
 
@@ -753,7 +753,7 @@ Nội dung quy hoạch chi tiết ngành, quy hoạch đô thị và nông thôn
 
 3. Hội đồng thẩm định quy hoạch làm việc theo chế độ tập thể và chịu trách nhiệm thẩm định quy hoạch theo nhiệm vụ được giao. ^d33-k3
 
-Trường hợp cần thiết, Hội đồng thẩm định quy hoạch có thể lựa chọn tư vấn phản biện độc lập. Tư vấn phản biện độc lập phải đáp ứng điều kiện về năng lực chuyên môn phù hợp với công việc đảm nhận theo quy định của pháp luật có liên quan và quy định của Chính phủ.
+Trường hợp cần thiết, Hội đồng thẩm định quy hoạch có thể lựa chọn tư vấn phản biện độc lập. Tư vấn phản biện độc lập phải đáp ứng điều kiện về năng lực chuyên môn phù hợp với công việc đảm nhận theo quy định của pháp luật có liên quan và quy định của Chính phủ.
 
 4. Chính phủ quy định chi tiết về thành phần và hoạt động của Hội đồng thẩm định quy hoạch cấp quốc gia, quy hoạch vùng, quy hoạch tỉnh. ^d33-k4
 
@@ -765,9 +765,9 @@ a) Tờ trình; ^d34-k1-a
 
 b) Báo cáo thuyết minh quy hoạch; ^d34-k1-b
 
-c) Dự thảo văn bản quyết định hoặc phê duyệt quy hoạch; ^d34-k1-c
+c) Dự thảo văn bản quyết định hoặc phê duyệt quy hoạch; ^d34-k1-c
 
-d) Hệ thống sơ đồ quy hoạch, cơ sở dữ liệu về quy hoạch; ^d34-k1-d
+d) Hệ thống sơ đồ quy hoạch, cơ sở dữ liệu về quy hoạch; ^d34-k1-d
 
 đ) Báo cáo đánh giá môi trường chiến lược (nếu có); ^d34-k1-dd
 
@@ -787,15 +787,15 @@ a) Việc tuân thủ trình tự lập quy hoạch quy định tại [[#Điều
 
 b) Sự thống nhất, đồng bộ với quy hoạch có liên quan; ^d35-k1-b
 
-c) Sự phù hợp của quy hoạch với quy định tại Mục 2 Chương II của Luật này; ^d35-k1-c
+c) Sự phù hợp của quy hoạch với quy định tại Mục 2 Chương II của Luật này; ^d35-k1-c
 
 d) Tính thống nhất, đồng bộ trong xử lý các vấn đề liên ngành, liên vùng, liên tỉnh theo phương pháp tích hợp quy hoạch. ^d35-k1-d
 
 2. Đối với quy hoạch chi tiết ngành, quy hoạch đô thị và nông thôn, nội dung thẩm định bao gồm nội dung được quy định tại [[#^d35-k1-b|điểm b khoản 1 Điều này]] và quy định khác của pháp luật có liên quan. ^d35-k2
 
-### Mục 2 – QUYẾT ĐỊNH HOẶC PHÊ DUYỆT QUY HOẠCH
+### Mục 2 – QUYẾT ĐỊNH HOẶC PHÊ DUYỆT QUY HOẠCH
 
-#### Điều 36. Thẩm quyền quyết định hoặc phê duyệt quy hoạch
+#### Điều 36. Thẩm quyền quyết định hoặc phê duyệt quy hoạch
 
 1. Quốc hội quyết định quy hoạch tổng thể quốc gia, quy hoạch không gian biển quốc gia và quy hoạch sử dụng đất quốc gia. ^d36-k1
 
@@ -827,17 +827,17 @@ b) Thứ tự phê duyệt quy hoạch đô thị và nông thôn thực hiện 
 
 5. Trường hợp thực hiện dự án đầu tư công đặc biệt, dự án đầu tư công khẩn cấp theo quy định của pháp luật về đầu tư công; dự án khác theo chỉ đạo của Bộ Chính trị, Ban Bí thư Trung ương Đảng, Đảng ủy Chính phủ thì quy hoạch có liên quan đến dự án được phép phê duyệt trước quy hoạch có liên quan. ^d37-k5
 
-#### Điều 38. Hồ sơ trình quyết định hoặc phê duyệt quy hoạch
+#### Điều 38. Hồ sơ trình quyết định hoặc phê duyệt quy hoạch
 
-1. Hồ sơ trình quyết định hoặc phê duyệt quy hoạch cấp quốc gia, quy hoạch vùng và quy hoạch tỉnh bao gồm: ^d38-k1
+1. Hồ sơ trình quyết định hoặc phê duyệt quy hoạch cấp quốc gia, quy hoạch vùng và quy hoạch tỉnh bao gồm: ^d38-k1
 
 a) Tờ trình; ^d38-k1-a
 
 b) Báo cáo thuyết minh quy hoạch; ^d38-k1-b
 
-c) Dự thảo văn bản quyết định hoặc phê duyệt quy hoạch; ^d38-k1-c
+c) Dự thảo văn bản quyết định hoặc phê duyệt quy hoạch; ^d38-k1-c
 
-d) Hệ thống sơ đồ, cơ sở dữ liệu về quy hoạch; ^d38-k1-d
+d) Hệ thống sơ đồ, cơ sở dữ liệu về quy hoạch; ^d38-k1-d
 
 đ) Báo cáo tổng hợp và giải trình, tiếp thu ý kiến góp ý của các cơ quan, tổ chức, cộng đồng, cá nhân về quy hoạch; ^d38-k1-dd
 
@@ -853,7 +853,7 @@ h) Báo cáo giải trình, tiếp thu ý kiến thẩm định. ^d38-k1-h
 
 #### Điều 39. Trình tự, thủ tục quyết định quy hoạch tổng thể quốc gia, quy hoạch không gian biển quốc gia, quy hoạch sử dụng đất quốc gia
 
-1. Chậm nhất là 60 ngày trước ngày khai mạc kỳ họp Quốc hội, Chính phủ gửi hồ sơ trình quyết định quy hoạch đến cơ quan của Quốc hội để thẩm tra. ^d39-k1
+1. Chậm nhất là 60 ngày trước ngày khai mạc kỳ họp Quốc hội, Chính phủ gửi hồ sơ trình quyết định quy hoạch đến cơ quan của Quốc hội để thẩm tra. ^d39-k1
 
 2. Cơ quan thẩm tra có quyền yêu cầu Chính phủ và cơ quan, tổ chức, cá nhân có liên quan báo cáo về những vấn đề thuộc nội dung quy hoạch. Cơ quan, tổ chức, cá nhân được yêu cầu có trách nhiệm cung cấp đầy đủ thông tin, tài liệu phục vụ cho việc thẩm tra. ^d39-k2
 
@@ -867,19 +867,19 @@ c) Tính khả thi của quy hoạch và điều kiện bảo đảm về nguồ
 
 4. Quốc hội xem xét, thông qua nghị quyết về quy hoạch tổng thể quốc gia, quy hoạch không gian biển quốc gia, quy hoạch sử dụng đất quốc gia. ^d39-k4
 
-#### Điều 40. Nội dung quyết định hoặc phê duyệt quy hoạch
+#### Điều 40. Nội dung quyết định hoặc phê duyệt quy hoạch
 
-1. Nội dung quyết định hoặc phê duyệt quy hoạch cấp quốc gia, quy hoạch vùng, quy hoạch tỉnh bao gồm các nội dung chủ yếu quy định tại các điểm c, d, đ, e, g, h, i, k, l, m và n [[#^d25-k1|khoản 1 Điều 25]]; các điểm d, đ và e [[#^d26-k1|khoản 1 Điều 26]]; các điểm c, d, đ và e [[#^d27-k1|khoản 1 Điều 27]]; các điểm c, d, đ và e khoản 1, khoản 2, các điểm đ, e, g, h, i và k khoản 3, các điểm d, đ, e và g khoản 4, các điểm b, c và d khoản 5, các điểm b, c và d khoản 6, các điểm d, đ và e [[#^d28-k7|khoản 7 Điều 28]]; các điểm c, d, đ, e, g, h, i và k [[#^d29-k2|khoản 2 Điều 29]]; các điểm c, d, đ, e, g, h, i, k, l, m và n [[#^d30-k2|khoản 2 Điều 30]]. ^d40-k1
+1. Nội dung quyết định hoặc phê duyệt quy hoạch cấp quốc gia, quy hoạch vùng, quy hoạch tỉnh bao gồm các nội dung chủ yếu quy định tại các điểm c, d, đ, e, g, h, i, k, l, m và n [[#^d25-k1|khoản 1 Điều 25]]; các điểm d, đ và e [[#^d26-k1|khoản 1 Điều 26]]; các điểm c, d, đ và e [[#^d27-k1|khoản 1 Điều 27]]; các điểm c, d, đ và e khoản 1, khoản 2, các điểm đ, e, g, h, i và k khoản 3, các điểm d, đ, e và g khoản 4, các điểm b, c và d khoản 5, các điểm b, c và d khoản 6, các điểm d, đ và e [[#^d28-k7|khoản 7 Điều 28]]; các điểm c, d, đ, e, g, h, i và k [[#^d29-k2|khoản 2 Điều 29]]; các điểm c, d, đ, e, g, h, i, k, l, m và n [[#^d30-k2|khoản 2 Điều 30]]. ^d40-k1
 
 2. Nội dung phê duyệt quy hoạch chi tiết ngành, quy hoạch đô thị và nông thôn thực hiện theo quy định của pháp luật có liên quan. ^d40-k2
 
-## Chương IV – CÔNG BỐ, CUNG CẤP THÔNG TIN VÀ THỰC HIỆN QUY HOẠCH
+## Chương IV – CÔNG BỐ, CUNG CẤP THÔNG TIN VÀ THỰC HIỆN QUY HOẠCH
 
-### Mục 1 – CÔNG BỐ, CUNG CẤP THÔNG TIN QUY HOẠCH
+### Mục 1 – CÔNG BỐ, CUNG CẤP THÔNG TIN QUY HOẠCH
 
 #### Điều 41. Yêu cầu đối với công bố, công khai quy hoạch
 
-1. Quy hoạch phải được công bố, công khai sau khi được cơ quan, người có thẩm quyền quyết định hoặc phê duyệt, trừ những nội dung bí mật nhà nước theo quy định của pháp luật về bảo vệ bí mật nhà nước. ^d41-k1
+1. Quy hoạch phải được công bố, công khai sau khi được cơ quan, người có thẩm quyền quyết định hoặc phê duyệt, trừ những nội dung bí mật nhà nước theo quy định của pháp luật về bảo vệ bí mật nhà nước. ^d41-k1
 
 2. Việc công bố, công khai quy hoạch phải tuân thủ các nguyên tắc sau đây: ^d41-k2
 
@@ -903,7 +903,7 @@ Thời hạn công bố, công khai quy hoạch chi tiết ngành, quy hoạch �
 
 #### Điều 43. Hình thức công bố, công khai quy hoạch
 
-1. Công bố, công khai văn bản quyết định hoặc phê duyệt quy hoạch, hệ thống bản đồ, sơ đồ về quy hoạch trên hệ thống thông tin quốc gia về quy hoạch, trang thông tin điện tử của cơ quan tổ chức lập quy hoạch hoặc cơ quan lập quy hoạch trừ những nội dung bí mật nhà nước theo quy định của pháp luật về bảo vệ bí mật nhà nước. ^d43-k1
+1. Công bố, công khai văn bản quyết định hoặc phê duyệt quy hoạch, hệ thống bản đồ, sơ đồ về quy hoạch trên hệ thống thông tin quốc gia về quy hoạch, trang thông tin điện tử của cơ quan tổ chức lập quy hoạch hoặc cơ quan lập quy hoạch trừ những nội dung bí mật nhà nước theo quy định của pháp luật về bảo vệ bí mật nhà nước. ^d43-k1
 
 2. Trưng bày hệ thống bản đồ quy hoạch, sơ đồ quy hoạch tại cơ quan tổ chức lập quy hoạch hoặc cơ quan lập quy hoạch hoặc nơi công cộng tại khu vực có quy hoạch. ^d43-k2
 
@@ -957,7 +957,7 @@ b) Cơ sở dữ liệu khác có liên quan đến quy hoạch. ^d45-k1-b
 
 #### Điều 46. Cung cấp thông tin quy hoạch cho cơ quan, tổ chức, cá nhân
 
-1. Thông tin về quy hoạch đã được quyết định hoặc phê duyệt phải được công khai, cung cấp đầy đủ, kịp thời, chính xác cho cơ quan, tổ chức, cá nhân khi có yêu cầu theo quy định của Luật này, pháp luật về tiếp cận thông tin và pháp luật về thực hiện dân chủ ở cơ sở, trừ những nội dung bí mật nhà nước theo quy định của pháp luật về bảo vệ bí mật nhà nước. ^d46-k1
+1. Thông tin về quy hoạch đã được quyết định hoặc phê duyệt phải được công khai, cung cấp đầy đủ, kịp thời, chính xác cho cơ quan, tổ chức, cá nhân khi có yêu cầu theo quy định của Luật này, pháp luật về tiếp cận thông tin và pháp luật về thực hiện dân chủ ở cơ sở, trừ những nội dung bí mật nhà nước theo quy định của pháp luật về bảo vệ bí mật nhà nước. ^d46-k1
 
 2. Trách nhiệm cung cấp thông tin, dữ liệu về quy hoạch được quy định như sau: ^d46-k2
 
@@ -1071,7 +1071,7 @@ d) Do biến động bất thường của tình hình kinh tế - xã hội là
 
 đ) Do sự phát triển của khoa học, công nghệ làm thay đổi cơ bản việc thực hiện quy hoạch; ^d52-k1-dd
 
-e) Do yêu cầu bảo đảm quốc phòng, an ninh, đối ngoại. ^d52-k1-e
+e) Do yêu cầu bảo đảm quốc phòng, an ninh, đối ngoại. ^d52-k1-e
 
 2. Căn cứ điều chỉnh quy hoạch chi tiết ngành, quy hoạch đô thị và nông thôn thực hiện theo quy định của Luật này và pháp luật khác có liên quan. ^d52-k2
 
@@ -1099,7 +1099,7 @@ d) Nội dung thẩm định điều chỉnh quy hoạch cấp quốc gia, quy h
 
 đ) Hồ sơ trình thẩm định điều chỉnh quy hoạch cấp quốc gia, quy hoạch vùng và quy hoạch tỉnh thực hiện theo quy định tại [[#Điều 34. Hồ sơ trình thẩm định quy hoạch|Điều 34]] của Luật này; ^d53-k2-dd
 
-e) Hồ sơ trình quyết định hoặc phê duyệt điều chỉnh quy hoạch thực hiện theo quy định tại [[#Điều 38. Hồ sơ trình quyết định hoặc phê duyệt quy hoạch|Điều 38]] của Luật này. ^d53-k2-e
+e) Hồ sơ trình quyết định hoặc phê duyệt điều chỉnh quy hoạch thực hiện theo quy định tại [[#Điều 38. Hồ sơ trình quyết định hoặc phê duyệt quy hoạch|Điều 38]] của Luật này. ^d53-k2-e
 
 3. Trình tự, thủ tục lập, thẩm định, phê duyệt, công bố điều chỉnh quy hoạch chi tiết ngành, quy hoạch đô thị và nông thôn thực hiện theo quy định của pháp luật có liên quan. ^d53-k3
 
@@ -1171,7 +1171,7 @@ e) Bổ sung Điều 10a vào sau [[#Điều 10. Chi phí cho hoạt động quy
 
 “Điều 10a. Quy hoạch chi tiết kết cấu hạ tầng đường thủy nội địa
 
-1. Quy hoạch chi tiết kết cấu hạ tầng đường thủy nội địa là quy hoạch chi tiết ngành, cụ thể hoá quy hoạch tổng thể kết cấu hạ tầng đường thủy nội địa. ^d55-k1-r2
+1. Quy hoạch chi tiết kết cấu hạ tầng đường thủy nội địa là quy hoạch chi tiết ngành, cụ thể hoá quy hoạch tổng thể kết cấu hạ tầng đường thủy nội địa. ^d55-k1-r2
 
 2. Bộ Xây dựng tổ chức lập và phê duyệt quy hoạch chi tiết kết cấu hạ tầng đường thủy nội địa. ^d55-k2-r2
 
@@ -1229,7 +1229,7 @@ c) Sửa đổi, bổ sung khoản 5 [[#Điều 23. Lấy ý kiến về quy ho�
 
 “5. Chính phủ quy định chi tiết các khoản 1, 2 và 3 Điều này; việc lập, thẩm định, phê duyệt, công bố, thực hiện, điều chỉnh và nội dung quy hoạch mạng lưới quan trắc và cảnh báo phóng xạ môi trường quốc gia.”;
 
-d) Bãi bỏ [[#^d10-k2|khoản 2 Điều 10]]; cụm từ “quy hoạch phát triển, ứng dụng năng lượng nguyên tử” tại khoản 4 và 5 [[#Điều 36. Thẩm quyền quyết định hoặc phê duyệt quy hoạch|Điều 36]]; ^d55-k8-d
+d) Bãi bỏ [[#^d10-k2|khoản 2 Điều 10]]; cụm từ “quy hoạch phát triển, ứng dụng năng lượng nguyên tử” tại khoản 4 và 5 [[#Điều 36. Thẩm quyền quyết định hoặc phê duyệt quy hoạch|Điều 36]]; ^d55-k8-d
 
 đ) Thay thế cụm từ “quy hoạch có tính chất kỹ thuật, chuyên ngành” bằng “quy hoạch chi tiết ngành” tại điểm a khoản 3 Điều 43. ^d55-k8-dd
 
@@ -1341,7 +1341,7 @@ g) Cơ quan tổ chức lập điều chỉnh quy hoạch tổ chức công bố
 
 a) Cơ quan tổ chức lập điều chỉnh quy hoạch quyết định nội dung quy hoạch cần điều chỉnh; chỉ đạo cơ quan được giao lập điều chỉnh quy hoạch xây dựng dự toán chi phí điều chỉnh quy hoạch trên cơ sở nội dung quy hoạch cần điều chỉnh; tổ chức thẩm định và phê duyệt dự toán điều chỉnh quy hoạch theo quy định của pháp luật; ^d56-k4-a
 
-b) Cơ quan được giao lập điều chỉnh quy hoạch xây dựng nội dung điều chỉnh quy hoạch, báo cáo cơ quan tổ chức lập điều chỉnh quy hoạch gửi xin ý kiến các Bộ, Ủy ban nhân dân cấp tỉnh liền kề, Ủy ban Mặt trận Tổ quốc tỉnh, Ủy ban nhân dân cấp xã, cơ quan, tổ chức liên quan; ^d56-k4-b
+b) Cơ quan được giao lập điều chỉnh quy hoạch xây dựng nội dung điều chỉnh quy hoạch, báo cáo cơ quan tổ chức lập điều chỉnh quy hoạch gửi xin ý kiến các Bộ, Ủy ban nhân dân cấp tỉnh liền kề, Ủy ban Mặt trận Tổ quốc tỉnh, Ủy ban nhân dân cấp xã, cơ quan, tổ chức liên quan; ^d56-k4-b
 
 c) Các cơ quan, tổ chức được xin ý kiến có trách nhiệm trả lời bằng văn bản trong thời hạn 15 ngày làm việc kể từ ngày nhận được hồ sơ xin ý kiến; ^d56-k4-c
 
@@ -1349,7 +1349,7 @@ d) Cơ quan được giao lập điều chỉnh quy hoạch tiếp thu, giải t
 
 đ) Cơ quan được giao lập điều chỉnh quy hoạch hoàn thiện nội dung quy hoạch theo ý kiến thẩm định của Hội đồng thẩm định điều chỉnh quy hoạch, trình Ủy ban nhân dân cấp tỉnh; ^d56-k4-dd
 
-e) Ủy ban nhân dân cấp tỉnh trình Hội đồng nhân dân cấp tỉnh xem xét, thông qua điều chỉnh quy hoạch tỉnh trước khi Chủ tịch Ủy ban nhân dân cấp tỉnh phê duyệt; tổ chức công bố quy hoạch theo quy định của pháp luật về quy hoạch trước ngày Luật này có hiệu lực. ^d56-k4-e
+e) Ủy ban nhân dân cấp tỉnh trình Hội đồng nhân dân cấp tỉnh xem xét, thông qua điều chỉnh quy hoạch tỉnh trước khi Chủ tịch Ủy ban nhân dân cấp tỉnh phê duyệt; tổ chức công bố quy hoạch theo quy định của pháp luật về quy hoạch trước ngày Luật này có hiệu lực. ^d56-k4-e
 
 5. Thẩm quyền tổ chức lập điều chỉnh quy hoạch được quy định như sau: ^d56-k5
 
@@ -1447,7 +1447,7 @@ d) Ủy viên phản biện trong Hội đồng thẩm định có trách nhiệ
 
 a) Việc tuân thủ trình tự lập điều chỉnh quy hoạch theo quy định tại các khoản 1, 2, 3 và 4 Điều này; ^d56-k16-a
 
-b) Việc tích hợp các nội dung quy hoạch do Bộ và địa phương liên quan được phân công thực hiện (nếu có); sự thống nhất, đồng bộ với quy hoạch có liên quan; ^d56-k16-b
+b) Việc tích hợp các nội dung quy hoạch do Bộ và địa phương liên quan được phân công thực hiện (nếu có); sự thống nhất, đồng bộ với quy hoạch có liên quan; ^d56-k16-b
 
 c) Sự phù hợp của nội dung điều chỉnh quy hoạch với quy định tại [[#^d56-k6|khoản 6 Điều này]]. ^d56-k16-c
 
@@ -1503,9 +1503,9 @@ c) Chủ tịch Ủy ban nhân dân cấp tỉnh phê duyệt điều chỉnh qu
 
 1. Quy hoạch, điều chỉnh quy hoạch đã được quyết định hoặc phê duyệt theo quy định của pháp luật trước ngày 10 tháng 12 năm 2025 được thực hiện như sau: ^d58-k1
 
-a) Quy hoạch cấp quốc gia, quy hoạch vùng, quy hoạch tỉnh thời kỳ 2021-2030 và điều chỉnh quy hoạch cấp quốc gia, quy hoạch vùng, quy hoạch tỉnh thời kỳ 2021-2030 đã được quyết định hoặc phê duyệt trước ngày Luật này có hiệu lực thi hành được tiếp tục thực hiện đến hết thời kỳ quy hoạch hoặc đến khi được thay thế theo quy định của pháp luật; ^d58-k1-a
+a) Quy hoạch cấp quốc gia, quy hoạch vùng, quy hoạch tỉnh thời kỳ 2021-2030 và điều chỉnh quy hoạch cấp quốc gia, quy hoạch vùng, quy hoạch tỉnh thời kỳ 2021-2030 đã được quyết định hoặc phê duyệt trước ngày Luật này có hiệu lực thi hành được tiếp tục thực hiện đến hết thời kỳ quy hoạch hoặc đến khi được thay thế theo quy định của pháp luật; ^d58-k1-a
 
-b) Quy hoạch đô thị và nông thôn, quy hoạch có tính chất kỹ thuật, chuyên ngành, điều chỉnh quy hoạch đô thị và nông thôn, điều chỉnh quy hoạch có tính chất kỹ thuật, chuyên ngành đã được phê duyệt trước ngày Luật này có hiệu lực thi hành được tiếp tục thực hiện đến hết thời kỳ quy hoạch hoặc thời hạn quy hoạch hoặc đến khi được thay thế theo quy định của pháp luật. ^d58-k1-b
+b) Quy hoạch đô thị và nông thôn, quy hoạch có tính chất kỹ thuật, chuyên ngành, điều chỉnh quy hoạch đô thị và nông thôn, điều chỉnh quy hoạch có tính chất kỹ thuật, chuyên ngành đã được phê duyệt trước ngày Luật này có hiệu lực thi hành được tiếp tục thực hiện đến hết thời kỳ quy hoạch hoặc thời hạn quy hoạch hoặc đến khi được thay thế theo quy định của pháp luật. ^d58-k1-b
 
 2. Quy hoạch cấp quốc gia, quy hoạch vùng, quy hoạch tỉnh thời kỳ 2021-2030, điều chỉnh quy hoạch cấp quốc gia, quy hoạch vùng, quy hoạch tỉnh thời kỳ 2021-2030 đã được lập trước ngày 10 tháng 12 năm 2025 mà chưa được phê duyệt thì thực hiện như sau: ^d58-k2
 
@@ -1548,8 +1548,8 @@ VÀ QUY HOẠCH CHI TIẾT NGÀNH
 |  | Quy hoạch tổng thể kết cấu hạ tầng hàng hải |
 |  | Quy hoạch hệ thống cảng hàng không toàn quốc (không bao gồm cảng hàng không chuyên dùng) |
 |  | Quy hoạch tổng thể kết cấu hạ tầng đường thủy nội địa |
-|  | Quy hoạch tổng thể về năng lượng |
-|  | Quy hoạch phát triển điện lực |
+|  | Quy hoạch tổng thể về năng lượng |
+|  | Quy hoạch phát triển điện lực |
 |  | Quy hoạch hạ tầng dự trữ, cung ứng xăng dầu, khí đốt |
 |  | Quy hoạch hạ tầng thông tin và truyền thông |
 |  | Quy hoạch hệ thống du lịch |
@@ -1558,7 +1558,7 @@ VÀ QUY HOẠCH CHI TIẾT NGÀNH
 |  | Quy hoạch mạng lưới cơ sở trợ giúp xã hội công lập |
 |  | Quy hoạch hệ thống cảng cá, khu neo đậu tránh trú bão cho tàu cá |
 |  | Quy hoạch mạng lưới cơ sở y tế công lập |
-|  | Quy hoạch tổng thể hệ thống kho dự trữ quốc gia |
+|  | Quy hoạch tổng thể hệ thống kho dự trữ quốc gia |
 |  | Quy hoạch hệ thống các công trình quốc phòng, khu quân sự, kho đạn dược |
 |  | Quy hoạch công nghiệp quốc phòng |
 |  | Quy hoạch công nghiệp an ninh |
@@ -1600,6 +1600,6 @@ VÀ QUY HOẠCH CHI TIẾT NGÀNH
 | II | SỬ DỤNG TÀI NGUYÊN |  |  |
 |  | Quy hoạch sử dụng đất cấp tỉnh | Luật Đất đai | Quy hoạch sử dụng đất quốc gia <br> Quy hoạch sử dụng đất quốc phòng <br> Quy hoạch sử dụng đất an ninh <br> Quy hoạch tỉnh |
 |  | Quy hoạch kho số viễn thông và tài nguyên Internet | Luật Viễn thông | Quy hoạch hạ tầng thông tin và truyền thông |
-|  | Quy hoạch tần số vô tuyến điện | Luật Tần số vô tuyến điện | Quy hoạch hạ tầng thông tin và truyền thông |
+|  | Quy hoạch tần số vô tuyến điện | Luật Tần số vô tuyến điện | Quy hoạch hạ tầng thông tin và truyền thông |
 | III | TỔNG HỢP |  |  |
 |  | Quy hoạch tổng hợp tài nguyên nước và hạ tầng thủy lợi lưu vực sông liên tỉnh | Luật Tài nguyên nước; Luật Thủy lợi | Quy hoạch tài nguyên nước, thủy lợi và phòng, chống thiên tai |

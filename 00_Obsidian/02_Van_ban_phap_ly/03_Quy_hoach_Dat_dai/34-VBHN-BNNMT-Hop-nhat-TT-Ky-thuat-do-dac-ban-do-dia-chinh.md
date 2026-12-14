@@ -28,6 +28,7 @@ tags:
   - nam/y2024
   - nguon/pdf-ban-luu
 aliases:
+  - "26/2024/TT-BTNMT"
   - "34/VBHN-BNNMT-Hop-nhat-TT-Ky-thuat-do-dac-ban-do-dia-chinh"
   - "34/VBHN-BNNMT"
 ---

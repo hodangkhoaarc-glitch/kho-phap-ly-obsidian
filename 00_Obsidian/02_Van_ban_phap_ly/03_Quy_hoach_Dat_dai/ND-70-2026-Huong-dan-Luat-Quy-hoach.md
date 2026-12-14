@@ -51,7 +51,7 @@ aliases:
 
 - [[#Chương I – QUY ĐỊNH CHUNG|Chương I – QUY ĐỊNH CHUNG]]
 - [[#Chương II – LẬP QUY HOẠCH CẤP QUỐC GIA, QUY HOẠCH VÙNG, QUY HOẠCH TỈNH|Chương II – LẬP QUY HOẠCH CẤP QUỐC GIA, QUY HOẠCH VÙNG, QUY HOẠCH TỈNH]]
-- [[#Chương III – THẨM ĐỊNH, QUYẾT ĐỊNH HOẶC PHÊ DUYỆT QUY HOẠCH|Chương III – THẨM ĐỊNH, QUYẾT ĐỊNH HOẶC PHÊ DUYỆT QUY HOẠCH]]
+- [[#Chương III – THẨM ĐỊNH, QUYẾT ĐỊNH HOẶC PHÊ DUYỆT QUY HOẠCH|Chương III – THẨM ĐỊNH, QUYẾT ĐỊNH HOẶC PHÊ DUYỆT QUY HOẠCH]]
 - [[#Chương IV – HỆ THỐNG THÔNG TIN QUỐC GIA VỀ QUY HOACH VÀ CƠ SỞ DỮ LIỆU QUỐC GIA VỀ QUY HOẠCH|Chương IV – HỆ THỐNG THÔNG TIN QUỐC GIA VỀ QUY HOACH VÀ CƠ SỞ DỮ LIỆU QUỐC GIA VỀ QUY HOẠCH]]
 - [[#Chương V – KIỂM TRA HOẠT ĐỘNG QUY HOẠCH, ĐÁNH GIÁ, ĐIỀU CHỈNH QUY HOẠCH CẤP QUỐC GIA, QUY HOẠCH VÙNG, QUY HOẠCH TỈNH|Chương V – KIỂM TRA HOẠT ĐỘNG QUY HOẠCH, ĐÁNH GIÁ, ĐIỀU CHỈNH QUY HOẠCH CẤP QUỐC GIA, QUY HOẠCH VÙNG, QUY HOẠCH TỈNH]]
 - [[#Chương VI – ĐIỀU KHOẢN THI HÀNH|Chương VI – ĐIỀU KHOẢN THI HÀNH]]
@@ -253,7 +253,7 @@ b) Tỷ lệ in sơ đồ phải có mẫu số là số chẵn nghìn đơn v�
 
 #### Điều 9. Trình tự lập, thẩm định, phê duyệt và công bố quy hoạch ngành
 
-1. Cơ quan tổ chức lập quy hoạch chủ trì, phối hợp với các bộ, cơ quan ngang bộ và địa phương liên quan xây dựng đề cương lập quy hoạch, gửi xin ý kiến và trình phê duyệt theo trình tự, thủ tục quy định tại [[#^d19-k3|khoản 3 Điều 19]] Nghị định này. ^d9-k1
+1. Cơ quan tổ chức lập quy hoạch chủ trì, phối hợp với các bộ, cơ quan ngang bộ và địa phương liên quan xây dựng đề cương lập quy hoạch, gửi xin ý kiến và trình phê duyệt theo trình tự, thủ tục quy định tại [[#^d19-k3|khoản 3 Điều 19]] Nghị định này. ^d9-k1
 
 2. Cơ quan lập quy hoạch xây dựng nội dung quy hoạch, báo cáo cơ quan tổ chức lập quy hoạch gửi lấy ý kiến theo quy định tại [[#Điều 30. Lấy ý kiến về quy hoạch ngành|Điều 30]] Nghị định này. ^d9-k2
 
@@ -357,11 +357,11 @@ Bộ Nông nghiệp và Môi trường là cơ quan lập quy hoạch không gia
 
 3. Chịu trách nhiệm về nội dung tham gia ý kiến đối với quy hoạch theo chức năng, nhiệm vụ quản lý. ^d17-k3
 
-#### Điều 18. Trách nhiệm của cơ quan chuyên môn thuộc Ủy ban nhân dân cấp tỉnh, Ủy ban nhân dân cấp xã, cơ quan, tổ chức liên quan trên địa bàn tỉnh trong quá trình lập quy hoạch tỉnh
+#### Điều 18. Trách nhiệm của cơ quan chuyên môn thuộc Ủy ban nhân dân cấp tỉnh, Ủy ban nhân dân cấp xã, cơ quan, tổ chức liên quan trên địa bàn tỉnh trong quá trình lập quy hoạch tỉnh
 
 1. Thực hiện trách nhiệm theo quy định tại khoản 3 Điều 9 Luật Quy hoạch. ^d18-k1
 
-2. Phối hợp xem xét, xử lý các vấn đề liên ngành, liên xã nhằm bảo đảm tính thống nhất, đồng bộ và hiệu quả của quy hoạch. ^d18-k2
+2. Phối hợp xem xét, xử lý các vấn đề liên ngành, liên xã nhằm bảo đảm tính thống nhất, đồng bộ và hiệu quả của quy hoạch. ^d18-k2
 
 3. Phối hợp trong quá trình tiếp thu, giải trình ý kiến góp ý và hoàn thiện nội dung quy hoạch theo các ý kiến góp ý trước khi trình Hội đồng thẩm định quy hoạch tỉnh. ^d18-k3
 
@@ -465,7 +465,7 @@ c) Xây dựng mục tiêu tổng quát trong thời kỳ quy hoạch 10 năm v�
 
 4. Xác định các nhiệm vụ trọng tâm và đột phá phát triển trong kỳ quy hoạch. ^d21-k4
 
-5. Định hướng tổ chức không gian phát triển bao gồm các vùng động lực, cực tăng trưởng quốc gia; các hành lang kinh tế; khu vực lãnh thổ cần bảo tồn, hạn chế phát triển. ^d21-k5
+5. Định hướng tổ chức không gian phát triển bao gồm các vùng động lực, cực tăng trưởng quốc gia; các hành lang kinh tế; khu vực lãnh thổ cần bảo tồn, hạn chế phát triển. ^d21-k5
 
 6. Định hướng phát triển các ngành, lĩnh vực quan trọng quốc gia và định hướng phát triển hệ thống cửa khẩu. ^d21-k6
 
@@ -499,11 +499,11 @@ b) Định hướng phát triển đô thị theo định hướng giao thông c
 
 12. Định hướng phát triển hạ tầng xã hội có tầm quan trọng cấp quốc gia, quốc tế và có tính liên vùng, bao gồm mạng lưới cơ sở giáo dục đại học và giáo dục nghề nghiệp công lập; mạng lưới cơ sở y tế công lập; mạng lưới cơ sở trợ giúp xã hội công lập; mạng lưới cơ sở văn hóa và thể thao công lập; hệ thống du lịch quốc gia; hệ thống trung tâm giáo dục quốc phòng và an ninh; hệ thống kho dự trữ quốc gia. ^d21-k12
 
-13. Định hướng bảo vệ môi trường và bảo tồn đa dạng sinh học; khai thác, sử dụng và bảo vệ tài nguyên; phòng, chống thiên tai và ứng phó với biến đổi khí hậu: ^d21-k13
+13. Định hướng bảo vệ môi trường và bảo tồn đa dạng sinh học; khai thác, sử dụng và bảo vệ tài nguyên; phòng, chống thiên tai và ứng phó với biến đổi khí hậu: ^d21-k13
 
 a) Định hướng bảo vệ môi trường; định hướng cải thiện, phục hồi chất lượng môi trường; ^d21-k13-a
 
-b) Định hướng khai thác, sử dụng và bảo vệ tài nguyên nước, tài nguyên rừng, tài nguyên địa chất, khoáng sản, tài nguyên thủy sản; ^d21-k13-b
+b) Định hướng khai thác, sử dụng và bảo vệ tài nguyên nước, tài nguyên rừng, tài nguyên địa chất, khoáng sản, tài nguyên thủy sản; ^d21-k13-b
 
 c) Định hướng phát triển các khu xử lý chất thải tập trung, phát triển hạ tầng thu, gom xử lý chất thải; ^d21-k13-c
 
@@ -539,13 +539,13 @@ Quy hoạch không gian biển quốc gia bao gồm các nội dung chủ yếu 
 
 1. Quy định tại điểm a và điểm b khoản 1 Điều 26 Luật Quy hoạch. ^d22-k1
 
-2. Dự báo bối cảnh và các kịch bản phát triển; đánh giá các cơ hội và thách thức đối với các hoạt động sử dụng tài nguyên biển và hải đảo: ^d22-k2
+2. Dự báo bối cảnh và các kịch bản phát triển; đánh giá các cơ hội và thách thức đối với các hoạt động sử dụng tài nguyên biển và hải đảo: ^d22-k2
 
-a) Dự báo xu thế phát triển kinh tế - xã hội, khoa học, công nghệ, quan hệ quốc tế trên thế giới và khu vực tác động tới các hoạt động sử dụng tài nguyên biển và hải đảo; ^d22-k2-a
+a) Dự báo xu thế phát triển kinh tế - xã hội, khoa học, công nghệ, quan hệ quốc tế trên thế giới và khu vực tác động tới các hoạt động sử dụng tài nguyên biển và hải đảo; ^d22-k2-a
 
 b) Phân tích, đánh giá các yếu tố về bảo đảm quốc phòng, an ninh; ^d22-k2-b
 
-c) Phân tích, đánh giá điểm mạnh, điểm yếu, cơ hội và thách thức đối với các hoạt động sử dụng tài nguyên biển và hải đảo; ^d22-k2-c
+c) Phân tích, đánh giá điểm mạnh, điểm yếu, cơ hội và thách thức đối với các hoạt động sử dụng tài nguyên biển và hải đảo; ^d22-k2-c
 
 d) Xây dựng các kịch bản phát triển và lựa chọn kịch bản phát triển. ^d22-k2-d
 
@@ -559,7 +559,7 @@ c) Xác định mục tiêu cụ thể về sử dụng không gian biển; mụ
 
 d) Xác định những vấn đề trọng tâm cần giải quyết và các khâu đột phá trong việc khai thác, sử dụng không gian biển trong thời kỳ quy hoạch. ^d22-k3-d
 
-4. Phân vùng sử dụng vùng đất ven biển, hải đảo, vùng biển thuộc chủ quyền, quyền chủ quyền, quyền tài phán quốc gia của Việt Nam: ^d22-k4
+4. Phân vùng sử dụng vùng đất ven biển, hải đảo, vùng biển thuộc chủ quyền, quyền chủ quyền, quyền tài phán quốc gia của Việt Nam: ^d22-k4
 
 a) Xác định vùng cấm khai thác, vùng khai thác có điều kiện, vùng cần bảo vệ đặc biệt cho mục đích quốc phòng, an ninh, bảo vệ môi trường và bảo tồn hệ sinh thái trong vùng đất ven biển, đặc khu, vùng biển thuộc chủ quyền, quyền chủ quyền, quyền tài phán quốc gia của Việt Nam; ^d22-k4-a
 
@@ -669,7 +669,7 @@ b) Phương hướng phát triển và phân bố không gian phát triển ngà
 
 6. Định hướng tổ chức không gian phát triển kinh tế - xã hội của vùng; phương hướng phát triển vùng, liên tỉnh: ^d25-k6
 
-a) Định hướng tổ chức không gian phát triển kinh tế - xã hội của vùng, bao gồm: xác định khu vực động lực, cực tăng trưởng, hành lang kinh tế của vùng; khu vực lãnh thổ cần bảo tồn; khu vực hạn chế phát triển; ^d25-k6-a
+a) Định hướng tổ chức không gian phát triển kinh tế - xã hội của vùng, bao gồm: xác định khu vực động lực, cực tăng trưởng, hành lang kinh tế của vùng; khu vực lãnh thổ cần bảo tồn; khu vực hạn chế phát triển; ^d25-k6-a
 
 b) Phương hướng tổ chức liên kết không gian phát triển của vùng, cơ chế phối hợp tổ chức phát triển không gian liên tỉnh. ^d25-k6-b
 
@@ -687,7 +687,7 @@ d) Phương hướng phát triển khu vực nông thôn. ^d25-k7-d
 
 9. Phương hướng phát triển kết cấu hạ tầng kỹ thuật trên lãnh thổ vùng đã được xác định trong quy hoạch cấp quốc gia. ^d25-k9
 
-10. Phương hướng phát triển hạ tầng kỹ thuật kết nối liên tỉnh, bao gồm: đường nối liền các trung tâm hành chính cấp tỉnh, đường có vị trí quan trọng đối với sự phát triển kinh tế - xã hội, bảo đảm quốc phòng, an ninh của vùng; cảng biển phục vụ cho việc phát triển kinh tế - xã hội của vùng; đường sắt liên tỉnh; tuyến đường thủy nội địa liên tỉnh; hạ tầng viễn thông có phạm vi liên tỉnh; công trình thủy lợi, hệ thống cấp nước có phạm vi liên tỉnh và kết cấu hạ tầng kỹ thuật kết nối liên tỉnh khác. ^d25-k10
+10. Phương hướng phát triển hạ tầng kỹ thuật kết nối liên tỉnh, bao gồm: đường nối liền các trung tâm hành chính cấp tỉnh, đường có vị trí quan trọng đối với sự phát triển kinh tế - xã hội, bảo đảm quốc phòng, an ninh của vùng; cảng biển phục vụ cho việc phát triển kinh tế - xã hội của vùng; đường sắt liên tỉnh; tuyến đường thủy nội địa liên tỉnh; hạ tầng viễn thông có phạm vi liên tỉnh; công trình thủy lợi, hệ thống cấp nước có phạm vi liên tỉnh và kết cấu hạ tầng kỹ thuật kết nối liên tỉnh khác. ^d25-k10
 
 11. Phương hướng bảo vệ môi trường và bảo tồn đa dạng sinh học; khai thác, sử dụng và bảo vệ tài nguyên; phòng, chống thiên tai và ứng phó với biến đổi khí hậu trên lãnh thổ vùng: ^d25-k11
 
@@ -725,7 +725,7 @@ h) Dự kiến nguồn lực thực hiện quy hoạch. ^d25-k12-h
 
 Quy hoạch tỉnh bao gồm các nội dung chủ yếu sau đây:
 
-1. Phân tích, đánh giá điều kiện tự nhiên, điều kiện phát triển đặc thù của tỉnh; phân tích, đánh giá thực trạng phát triển kinh tế - xã hội, hiện trạng sử dụng đất, hiện trạng hệ thống đô thị và nông thôn; hiện trạng hạ tầng kỹ thuật, hạ tầng xã hội, không gian ngầm; hiện trạng môi trường, khai thác, sử dụng, bảo vệ tài nguyên và đa dạng sinh học: ^d26-k1
+1. Phân tích, đánh giá điều kiện tự nhiên, điều kiện phát triển đặc thù của tỉnh; phân tích, đánh giá thực trạng phát triển kinh tế - xã hội, hiện trạng sử dụng đất, hiện trạng hệ thống đô thị và nông thôn; hiện trạng hạ tầng kỹ thuật, hạ tầng xã hội, không gian ngầm; hiện trạng môi trường, khai thác, sử dụng, bảo vệ tài nguyên và đa dạng sinh học: ^d26-k1
 
 a) Phân tích, đánh giá vị trí địa lý, điều kiện tự nhiên, xã hội; ^d26-k1-a
 
@@ -793,7 +793,7 @@ a) Dự kiến quy mô, địa điểm và phương hướng phát triển các 
 
 b) Dự kiến quy mô, địa điểm và phương hướng phát triển cụm công nghiệp, vùng sản xuất nông nghiệp tập trung trên địa bàn tỉnh. ^d26-k7-b
 
-8. Phương hướng phát triển khu vực miền núi, hải đảo, vùng đồng bào dân tộc thiểu số, địa bàn có điều kiện kinh tế - xã hội khó khăn, địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn (nếu có). ^d26-k8
+8. Phương hướng phát triển khu vực miền núi, hải đảo, vùng đồng bào dân tộc thiểu số, địa bàn có điều kiện kinh tế - xã hội khó khăn, địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn (nếu có). ^d26-k8
 
 9. Phương hướng phát triển mạng lưới giao thông: ^d26-k9
 
@@ -807,7 +807,7 @@ d) Phương án phát triển kết cấu hạ tầng đường thủy nội đ�
 
 10. Phương hướng phát triển mạng lưới cấp điện, hạ tầng năng lượng bao gồm: định hướng phát triển nguồn điện, lưới điện, hạ tầng năng lượng trên địa bàn tỉnh đã được xác định trong quy hoạch cấp quốc gia; phương hướng phát triển mạng lưới cấp điện, hạ tầng năng lượng của tỉnh. ^d26-k10
 
-11. Phương hướng phát triển hạ tầng viễn thông, bao gồm: các tuyến viễn thông quốc tế, quốc gia, liên tỉnh trên địa bàn tỉnh đã được xác định trong quy hoạch cấp quốc gia, quy hoạch vùng; phương án phát triển công trình viễn thông quan trọng liên quan đến an ninh quốc gia; phương án phát triển hạ tầng kỹ thuật viễn thông thụ động; phương án phát triển công trình viễn thông của tỉnh. ^d26-k11
+11. Phương hướng phát triển hạ tầng viễn thông, bao gồm: các tuyến viễn thông quốc tế, quốc gia, liên tỉnh trên địa bàn tỉnh đã được xác định trong quy hoạch cấp quốc gia, quy hoạch vùng; phương án phát triển công trình viễn thông quan trọng liên quan đến an ninh quốc gia; phương án phát triển hạ tầng kỹ thuật viễn thông thụ động; phương án phát triển công trình viễn thông của tỉnh. ^d26-k11
 
 12. Phương hướng phát triển hệ thống thủy lợi, hệ thống cấp nước, thoát nước bao gồm công trình thủy lợi, hệ thống cấp nước, thoát nước trên địa bàn tỉnh đã được xác định trong quy hoạch cấp quốc gia, quy hoạch vùng; hệ thống thủy lợi và hệ thống cấp nước, thoát nước cấp tỉnh, liên xã; các đập, hồ chứa, công trình điều tiết, tích trữ nước, phát triển nguồn nước có quy mô vừa và nhỏ. ^d26-k12
 
@@ -847,7 +847,7 @@ c) Phương hướng đầu tư xây dựng mạng lưới quan trắc tài nguy
 
 a) Phân vùng rủi ro đối với từng loại hình thiên tai trên địa bàn, bao gồm: xác định các loại hình thiên tai thường xuyên xảy ra trên địa bàn, tác động đến từng khu vực trên địa bàn; phân vùng rủi ro đối với từng loại hình thiên tai; lựa chọn kịch bản phòng, chống thiên tai bảo đảm phù hợp với kịch bản phát triển của tỉnh; ^d26-k22-a
 
-b) Xây dựng phương hướng phòng chống lũ của các tuyến sông có đê, bao gồm: xác định lũ thiết kế của tuyến sông có đê trên địa bàn; xác định các giải pháp kỹ thuật của phương án phòng chống lũ; dự kiến tác động môi trường và đề xuất biện pháp giảm thiểu; các giải pháp tổ chức thực hiện, sắp xếp theo thứ tự ưu tiên cho từng giai đoạn; phương hướng quản lý, sử dụng bãi sông; ^d26-k22-b
+b) Xây dựng phương hướng phòng chống lũ của các tuyến sông có đê, bao gồm: xác định lũ thiết kế của tuyến sông có đê trên địa bàn; xác định các giải pháp kỹ thuật của phương án phòng chống lũ; dự kiến tác động môi trường và đề xuất biện pháp giảm thiểu; các giải pháp tổ chức thực hiện, sắp xếp theo thứ tự ưu tiên cho từng giai đoạn; phương hướng quản lý, sử dụng bãi sông; ^d26-k22-b
 
 c) Xây dựng phương hướng phát triển hệ thống đê điều, bao gồm: xác định tuyến đê; dự kiến vị trí, quy mô các công trình đầu mối hạ tầng trên tuyến đê; ^d26-k22-c
 
@@ -969,7 +969,7 @@ b) Các cơ quan được lấy ý kiến có trách nhiệm trả lời bằng 
 
 5. Ủy ban nhân dân cấp tỉnh chỉ đạo cơ quan lập quy hoạch tổng hợp, tiếp thu và giải trình ý kiến của các bộ, Ủy ban nhân dân cấp tỉnh của các địa phương liền kề, Ủy ban Mặt trận Tổ quốc tỉnh, các cơ quan chuyên môn thuộc Ủy ban nhân dân cấp tỉnh, Ủy ban nhân dân cấp xã và cộng đồng, cá nhân; công bố, công khai trên trang thông tin điện tử của Ủy ban nhân dân cấp tỉnh và hệ thống thông tin quốc gia về quy hoạch, trừ những nội dung liên quan đến bí mật nhà nước theo quy định của pháp luật về bảo vệ bí mật nhà nước. ^d32-k5
 
-## Chương III – THẨM ĐỊNH, QUYẾT ĐỊNH HOẶC PHÊ DUYỆT QUY HOẠCH
+## Chương III – THẨM ĐỊNH, QUYẾT ĐỊNH HOẶC PHÊ DUYỆT QUY HOẠCH
 
 #### Điều 33. Thành phần Hội đồng thẩm định quy hoạch
 
@@ -1367,9 +1367,9 @@ Việc đánh giá đột xuất thực hiện quy hoạch bao gồm các nội 
 
 7. Đề xuất giải pháp nâng cao hiệu quả triển khai quy hoạch. ^d54-k7
 
-#### Điều 55. Nội dung đánh giá quy hoạch khi xuất hiện nhu cầu điều chỉnh quy hoạch, nội dung đánh giá thực hiện quy hoạch định kỳ 05 năm
+#### Điều 55. Nội dung đánh giá quy hoạch khi xuất hiện nhu cầu điều chỉnh quy hoạch, nội dung đánh giá thực hiện quy hoạch định kỳ 05 năm
 
-Việc đánh giá quy hoạch khi xuất hiện nhu cầu điều chỉnh quy hoạch theo quy định tại điểm a khoản 1 Điều 53 và khoản 2 Điều 54 Luật Quy hoạch, đánh giá thực hiện quy hoạch định kỳ 05 năm bao gồm các nội dung chủ yếu sau đây:
+Việc đánh giá quy hoạch khi xuất hiện nhu cầu điều chỉnh quy hoạch theo quy định tại điểm a khoản 1 Điều 53 và khoản 2 Điều 54 Luật Quy hoạch, đánh giá thực hiện quy hoạch định kỳ 05 năm bao gồm các nội dung chủ yếu sau đây:
 
 1. Phân tích, đánh giá khái quát tình hình thực hiện định hướng phát triển các ngành, lĩnh vực và tổ chức không gian phát triển kinh tế - xã hội trong quy hoạch cấp quốc gia; phương hướng phát triển các ngành, lĩnh vực và tổ chức không gian phát triển kinh tế - xã hội trong quy hoạch vùng, quy hoạch tỉnh. ^d55-k1
 
@@ -1399,7 +1399,7 @@ Việc đánh giá quy hoạch khi xuất hiện nhu cầu điều chỉnh quy 
 
 #### Điều 56. Quy hoạch được sử dụng làm căn cứ đánh giá sự phù hợp của dự án trong chấp thuận hoặc phê duyệt chủ trương đầu tư theo quy định của pháp luật về đầu tư công, pháp luật về đầu tư, pháp luật về đầu tư theo phương thức đối tác công tư
 
-1. Dự án liên quan đến phát triển kết cấu hạ tầng, dự án liên quan đến sử dụng tài nguyên, dự án liên quan đến bảo vệ môi trường, bảo tồn thiên nhiên và đa dạng sinh học cấp quốc gia, phạm vi liên vùng, liên tỉnh thì căn cứ vào quy hoạch cấp quốc gia hoặc quy hoạch vùng hoặc quy hoạch chi tiết ngành có liên quan để đánh giá sự phù hợp của dự án. ^d56-k1
+1. Dự án liên quan đến phát triển kết cấu hạ tầng, dự án liên quan đến sử dụng tài nguyên, dự án liên quan đến bảo vệ môi trường, bảo tồn thiên nhiên và đa dạng sinh học cấp quốc gia, phạm vi liên vùng, liên tỉnh thì căn cứ vào quy hoạch cấp quốc gia hoặc quy hoạch vùng hoặc quy hoạch chi tiết ngành có liên quan để đánh giá sự phù hợp của dự án. ^d56-k1
 
 2. Dự án liên quan đến phát triển khu chức năng thì căn cứ vào quy hoạch ngành hoặc quy hoạch vùng hoặc quy hoạch tỉnh có liên quan để đánh giá sự phù hợp của dự án. ^d56-k2
 
@@ -1407,7 +1407,7 @@ Việc đánh giá quy hoạch khi xuất hiện nhu cầu điều chỉnh quy 
 
 4. Dự án liên quan đến phát triển hạ tầng kỹ thuật của của khu chức năng thì căn cứ vào quy hoạch khu chức năng để đánh giá. Trường hợp quy hoạch khu chức năng chưa được phê duyệt thì căn cứ vào quy hoạch tỉnh hoặc quy hoạch đô thị và nông thôn khác có liên quan để đánh giá sự phù hợp. ^d56-k4
 
-5. Dự án liên quan đến sử dụng tài nguyên, dự án liên quan đến bảo vệ môi trường, bảo tồn thiên nhiên và đa dạng sinh học cấp tỉnh, phạm vi liên xã thì căn cứ vào quy hoạch tỉnh hoặc quy hoạch đô thị và nông thôn hoặc quy hoạch chi tiết ngành có liên quan để đánh giá sự phù hợp của dự án. ^d56-k5
+5. Dự án liên quan đến sử dụng tài nguyên, dự án liên quan đến bảo vệ môi trường, bảo tồn thiên nhiên và đa dạng sinh học cấp tỉnh, phạm vi liên xã thì căn cứ vào quy hoạch tỉnh hoặc quy hoạch đô thị và nông thôn hoặc quy hoạch chi tiết ngành có liên quan để đánh giá sự phù hợp của dự án. ^d56-k5
 
 6. Dự án liên quan đến phát triển kết cấu hạ tầng cấp xã thì căn cứ vào quy hoạch tỉnh hoặc quy hoạch đô thị và nông thôn có liên quan để đánh giá sự phù hợp của dự án. ^d56-k6
 
@@ -1441,7 +1441,7 @@ b) Dự án không thuộc trường hợp quy định tại điểm a khoản n
 
 1. Trình tự, thủ tục điều chỉnh quy hoạch tổng thể quốc gia được thực hiện như sau: ^d59-k1
 
-a) Bộ Tài chính đánh giá thực hiện quy hoạch theo quy định tại Điều 49 Luật Quy hoạch và [[#Điều 55. Nội dung đánh giá quy hoạch khi xuất hiện nhu cầu điều chỉnh quy hoạch, nội dung đánh giá thực hiện quy hoạch định kỳ 05 năm|Điều 55]] Nghị định này, xây dựng hồ sơ điều chỉnh quy hoạch, gửi xin ý kiến của các cơ quan có liên quan theo quy định tại [[#^d59-k6-a|điểm a khoản 6 Điều này]]; ^d59-k1-a
+a) Bộ Tài chính đánh giá thực hiện quy hoạch theo quy định tại Điều 49 Luật Quy hoạch và [[#Điều 55. Nội dung đánh giá quy hoạch khi xuất hiện nhu cầu điều chỉnh quy hoạch, nội dung đánh giá thực hiện quy hoạch định kỳ 05 năm|Điều 55]] Nghị định này, xây dựng hồ sơ điều chỉnh quy hoạch, gửi xin ý kiến của các cơ quan có liên quan theo quy định tại [[#^d59-k6-a|điểm a khoản 6 Điều này]]; ^d59-k1-a
 
 b) Các cơ quan có liên quan có trách nhiệm trả lời bằng văn bản trong thời hạn 15 ngày làm việc kể từ ngày nhận được hồ sơ gửi xin ý kiến. Nếu quá thời hạn gửi ý kiến bằng văn bản, cơ quan được lấy ý kiến không có văn bản thì được xem là đồng ý với hồ sơ điều chỉnh quy hoạch tổng thể quốc gia và phải chịu trách nhiệm về các nội dung liên quan đến chức năng, nhiệm vụ quản lý của cơ quan được lấy ý kiến; ^d59-k1-b
 
@@ -1449,7 +1449,7 @@ c) Bộ Tài chính tiếp thu, giải trình ý kiến của các cơ quan có 
 
 2. Trình tự, thủ tục điều chỉnh quy hoạch không gian biển quốc gia, quy hoạch sử dụng đất quốc gia được thực hiện như sau: ^d59-k2
 
-a) Bộ Nông nghiệp và Môi trường đánh giá thực hiện quy hoạch theo quy định tại Điều 49 Luật Quy hoạch và [[#Điều 55. Nội dung đánh giá quy hoạch khi xuất hiện nhu cầu điều chỉnh quy hoạch, nội dung đánh giá thực hiện quy hoạch định kỳ 05 năm|Điều 55]] Nghị định này, xây dựng hồ sơ điều chỉnh quy hoạch, gửi xin ý kiến của các cơ quan có liên quan theo quy định tại [[#^d59-k6-a|điểm a khoản 6 Điều này]]; ^d59-k2-a
+a) Bộ Nông nghiệp và Môi trường đánh giá thực hiện quy hoạch theo quy định tại Điều 49 Luật Quy hoạch và [[#Điều 55. Nội dung đánh giá quy hoạch khi xuất hiện nhu cầu điều chỉnh quy hoạch, nội dung đánh giá thực hiện quy hoạch định kỳ 05 năm|Điều 55]] Nghị định này, xây dựng hồ sơ điều chỉnh quy hoạch, gửi xin ý kiến của các cơ quan có liên quan theo quy định tại [[#^d59-k6-a|điểm a khoản 6 Điều này]]; ^d59-k2-a
 
 b) Các cơ quan có liên quan có trách nhiệm trả lời bằng văn bản trong thời hạn 15 ngày làm việc kể từ ngày nhận được hồ sơ gửi xin ý kiến. Nếu quá thời hạn gửi ý kiến bằng văn bản, cơ quan được lấy ý kiến không có văn bản thì được xem là đồng ý với hồ sơ điều chỉnh quy hoạch không gian biển quốc gia, quy hoạch sử dụng đất quốc gia và phải chịu trách nhiệm về các nội dung liên quan đến chức năng, nhiệm vụ quản lý của cơ quan được lấy ý kiến; ^d59-k2-b
 
@@ -1457,7 +1457,7 @@ c) Bộ Nông nghiệp và Môi trường tiếp thu, giải trình ý kiến c�
 
 3. Trình tự, thủ tục điều chỉnh quy hoạch ngành được thực hiện như sau: ^d59-k3
 
-a) Bộ được giao tổ chức lập quy hoạch ngành chỉ đạo cơ quan lập quy hoạch ngành đánh giá thực hiện quy hoạch theo quy định tại Điều 49 Luật Quy hoạch và [[#Điều 55. Nội dung đánh giá quy hoạch khi xuất hiện nhu cầu điều chỉnh quy hoạch, nội dung đánh giá thực hiện quy hoạch định kỳ 05 năm|Điều 55]] Nghị định này, xây dựng hồ sơ điều chỉnh quy hoạch, báo cáo bộ gửi xin ý kiến của các cơ quan có liên quan theo quy định tại [[#^d59-k6-b|điểm b khoản 6 Điều này]]; ^d59-k3-a
+a) Bộ được giao tổ chức lập quy hoạch ngành chỉ đạo cơ quan lập quy hoạch ngành đánh giá thực hiện quy hoạch theo quy định tại Điều 49 Luật Quy hoạch và [[#Điều 55. Nội dung đánh giá quy hoạch khi xuất hiện nhu cầu điều chỉnh quy hoạch, nội dung đánh giá thực hiện quy hoạch định kỳ 05 năm|Điều 55]] Nghị định này, xây dựng hồ sơ điều chỉnh quy hoạch, báo cáo bộ gửi xin ý kiến của các cơ quan có liên quan theo quy định tại [[#^d59-k6-b|điểm b khoản 6 Điều này]]; ^d59-k3-a
 
 b) Các cơ quan có liên quan có trách nhiệm trả lời bằng văn bản trong thời hạn 15 ngày làm việc kể từ ngày nhận được hồ sơ gửi xin ý kiến. Nếu quá thời hạn gửi ý kiến bằng văn bản, cơ quan được lấy ý kiến không có văn bản thì được xem là đồng ý với hồ sơ điều chỉnh quy hoạch ngành và phải chịu trách nhiệm về các nội dung liên quan đến chức năng, nhiệm vụ quản lý của cơ quan được lấy ý kiến; ^d59-k3-b
 
@@ -1469,7 +1469,7 @@ d) Cơ quan lập quy hoạch ngành trình Bộ trưởng xem xét, phê duyệ
 
 4. Trình tự, thủ tục điều chỉnh quy hoạch vùng được thực hiện như sau: ^d59-k4
 
-a) Bộ Tài chính đánh giá thực hiện quy hoạch theo quy định tại Điều 49 Luật Quy hoạch và [[#Điều 55. Nội dung đánh giá quy hoạch khi xuất hiện nhu cầu điều chỉnh quy hoạch, nội dung đánh giá thực hiện quy hoạch định kỳ 05 năm|Điều 55]] Nghị định này, xây dựng hồ sơ điều chỉnh quy hoạch, gửi xin ý kiến của các cơ quan có liên quan theo quy định tại [[#^d59-k6-c|điểm c khoản 6 Điều này]]; ^d59-k4-a
+a) Bộ Tài chính đánh giá thực hiện quy hoạch theo quy định tại Điều 49 Luật Quy hoạch và [[#Điều 55. Nội dung đánh giá quy hoạch khi xuất hiện nhu cầu điều chỉnh quy hoạch, nội dung đánh giá thực hiện quy hoạch định kỳ 05 năm|Điều 55]] Nghị định này, xây dựng hồ sơ điều chỉnh quy hoạch, gửi xin ý kiến của các cơ quan có liên quan theo quy định tại [[#^d59-k6-c|điểm c khoản 6 Điều này]]; ^d59-k4-a
 
 b) Các cơ quan có liên quan có trách nhiệm trả lời bằng văn bản trong thời hạn 15 ngày làm việc kể từ ngày nhận được hồ sơ gửi xin ý kiến. Nếu quá thời hạn gửi ý kiến bằng văn bản, cơ quan được lấy ý kiến không có văn bản thì được xem là đồng ý với hồ sơ điều chỉnh quy hoạch vùng và phải chịu trách nhiệm về các nội dung liên quan đến chức năng, nhiệm vụ quản lý của cơ quan được lấy ý kiến; ^d59-k4-b
 
@@ -1477,7 +1477,7 @@ c) Bộ Tài chính tiếp thu, giải trình ý kiến của các cơ quan có 
 
 5. Trình tự, thủ tục điều chỉnh quy hoạch tỉnh được thực hiện như sau: ^d59-k5
 
-a) Ủy ban nhân dân cấp tỉnh chỉ đạo cơ quan lập quy hoạch tỉnh đánh giá thực hiện quy hoạch theo quy định tại Điều 49 Luật Quy hoạch và [[#Điều 55. Nội dung đánh giá quy hoạch khi xuất hiện nhu cầu điều chỉnh quy hoạch, nội dung đánh giá thực hiện quy hoạch định kỳ 05 năm|Điều 55]] Nghị định này, xây dựng hồ sơ điều chỉnh quy hoạch, báo cáo Ủy ban nhân dân cấp tỉnh gửi xin ý kiến của các cơ quan có liên quan theo quy định tại [[#^d59-k6-d|điểm d khoản 6 Điều này]]; ^d59-k5-a
+a) Ủy ban nhân dân cấp tỉnh chỉ đạo cơ quan lập quy hoạch tỉnh đánh giá thực hiện quy hoạch theo quy định tại Điều 49 Luật Quy hoạch và [[#Điều 55. Nội dung đánh giá quy hoạch khi xuất hiện nhu cầu điều chỉnh quy hoạch, nội dung đánh giá thực hiện quy hoạch định kỳ 05 năm|Điều 55]] Nghị định này, xây dựng hồ sơ điều chỉnh quy hoạch, báo cáo Ủy ban nhân dân cấp tỉnh gửi xin ý kiến của các cơ quan có liên quan theo quy định tại [[#^d59-k6-d|điểm d khoản 6 Điều này]]; ^d59-k5-a
 
 b) Các cơ quan có liên quan có trách nhiệm trả lời bằng văn bản trong thời hạn 15 ngày làm việc kể từ ngày nhận được hồ sơ gửi xin ý kiến. Nếu quá thời hạn gửi ý kiến bằng văn bản, cơ quan được lấy ý kiến không có văn bản thì được xem là đồng ý với hồ sơ điều chỉnh quy hoạch tỉnh và phải chịu trách nhiệm về các nội dung liên quan đến chức năng, nhiệm vụ quản lý của cơ quan được lấy ý kiến; ^d59-k5-b
 
@@ -1584,8 +1584,8 @@ ngày 09 tháng 3 năm 2026 của Chính phủ)
 |  | Quy hoạch hệ thống cảng hàng không toàn quốc (không bao gồm cảng hàng không chuyên dùng) | Bộ Xây dựng |
 |  | Quy hoạch tổng thể kết cấu hạ tầng đường thủy nội địa | Bộ Xây dựng |
 |  | Quy hoạch tổng thể hệ thống đô thị và nông thôn | Bộ Xây dựng |
-|  | Quy hoạch tổng thể về năng lượng | Bộ Công Thương |
-|  | Quy hoạch phát triển điện lực | Bộ Công Thương |
+|  | Quy hoạch tổng thể về năng lượng | Bộ Công Thương |
+|  | Quy hoạch phát triển điện lực | Bộ Công Thương |
 |  | Quy hoạch hạ tầng dự trữ, cung ứng xăng dầu, khí đốt | Bộ Công Thương |
 |  | Quy hoạch hạ tầng thông tin và truyền thông | Bộ Khoa học và Công nghệ |
 |  | Quy hoạch hệ thống du lịch | Bộ Văn hoá, Thể thao và Du lịch |
@@ -1593,7 +1593,7 @@ ngày 09 tháng 3 năm 2026 của Chính phủ)
 |  | Quy hoạch mạng lưới cơ sở giáo dục đại học và giáo dục nghề nghiệp công lập | Bộ Giáo dục và Đào tạo |
 |  | Quy hoạch mạng lưới cơ sở trợ giúp xã hội công lập | Bộ Y tế |
 |  | Quy hoạch mạng lưới cơ sở y tế công lập | Bộ Y tế |
-|  | Quy hoạch tổng thể hệ thống kho dự trữ quốc gia | Bộ Tài chính |
+|  | Quy hoạch tổng thể hệ thống kho dự trữ quốc gia | Bộ Tài chính |
 |  | Quy hoạch hệ thống các công trình quốc phòng, khu quân sự, kho đạn dược | Bộ Quốc phòng |
 |  | Quy hoạch công nghiệp quốc phòng | Bộ Quốc phòng |
 |  | Quy hoạch hệ thống trung tâm giáo dục quốc phòng và an ninh | Bộ Quốc phòng |
@@ -1637,7 +1637,7 @@ a) Phân tích, dự báo xu thế phát triển trong nước và quốc tế t
 
 b) Phân tích, dự báo các nguồn lực phát triển trong thời kỳ quy hoạch.
 
-5\. Xác định yêu cầu của phát triển kinh tế - xã hội đối với việc phát triển mạng lưới đường bộ; những cơ hội và thách thức trong phát triển mạng lưới đường bộ.
+5\. Xác định yêu cầu của phát triển kinh tế - xã hội đối với việc phát triển mạng lưới đường bộ; những cơ hội và thách thức trong phát triển mạng lưới đường bộ.
 
 6\. Xác định quan điểm, tầm nhìn, mục tiêu phát triển:
 
@@ -1685,7 +1685,7 @@ II. NỘI DUNG QUY HOẠCH MẠNG LƯỚI ĐƯỜNG SẮT
 
 2\. Phân tích, đánh giá hiện trạng phát triển mạng lưới đường sắt quốc gia và việc ứng dụng khoa học, công nghệ trong phát triển mạng lưới đường sắt.
 
-3\. Đánh giá hiện trạng phân bố, sử dụng mạng lưới đường sắt:
+3\. Đánh giá hiện trạng phân bố, sử dụng mạng lưới đường sắt:
 
 a) Phân tích, đánh giá sự liên kết, đồng bộ của mạng lưới đường sắt với các phương thức vận tải khác trong phạm vi cả nước và của từng vùng;
 
@@ -1699,7 +1699,7 @@ a) Phân tích, dự báo xu thế phát triển trong nước và quốc tế t
 
 b) Phân tích, dự báo các nguồn lực phát triển trong thời kỳ quy hoạch.
 
-5\. Xác định yêu cầu của phát triển kinh tế - xã hội đối với việc phát triển mạng lưới đường sắt; những cơ hội và thách thức trong phát triển mạng lưới đường sắt.
+5\. Xác định yêu cầu của phát triển kinh tế - xã hội đối với việc phát triển mạng lưới đường sắt; những cơ hội và thách thức trong phát triển mạng lưới đường sắt.
 
 6\. Xác định quan điểm, tầm nhìn, mục tiêu phát triển:
 
@@ -1763,7 +1763,7 @@ a) Phân tích, dự báo xu thế phát triển trong nước và quốc tế t
 
 b) Phân tích, dự báo các nguồn lực phát triển trong thời kỳ quy hoạch.
 
-5\. Xác định yêu cầu của phát triển kinh tế - xã hội đối với việc phát triển hệ thống cảng biển; những cơ hội và thách thức trong phát triển hệ thống cảng biển.
+5\. Xác định yêu cầu của phát triển kinh tế - xã hội đối với việc phát triển hệ thống cảng biển; những cơ hội và thách thức trong phát triển hệ thống cảng biển.
 
 6\. Xác định quan điểm, tầm nhìn, mục tiêu phát triển:
 
@@ -1817,7 +1817,7 @@ IV. NỘI DUNG QUY HOẠCH HỆ THỐNG CẢNG HÀNG KHÔNG TOÀN QUỐC (KHÔNG
 
 2\. Phân tích, đánh giá hiện trạng phát triển hệ thống cảng hàng không toàn quốc.
 
-3\. Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian hệ thống cảng hàng không toàn quốc:
+3\. Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian hệ thống cảng hàng không toàn quốc:
 
 a) Hiện trạng phân bố và sử dụng không gian hệ thống cảng hàng không và từng cảng hàng không;
 
@@ -1831,7 +1831,7 @@ a) Dự báo xu thế phát triển của ngành hàng không trên thế giới
 
 b) Dự báo xu thế phát triển của ngành hàng không Việt Nam.
 
-5\. Xác định yêu cầu của phát triển kinh tế - xã hội đối với việc phát triển hệ thống cảng hàng không toàn quốc; dự báo nhu cầu vận chuyển bằng hàng không; xác định những cơ hội và thách thức trong phát triển hệ thống cảng hàng không toàn quốc.
+5\. Xác định yêu cầu của phát triển kinh tế - xã hội đối với việc phát triển hệ thống cảng hàng không toàn quốc; dự báo nhu cầu vận chuyển bằng hàng không; xác định những cơ hội và thách thức trong phát triển hệ thống cảng hàng không toàn quốc.
 
 6\. Xác định quan điểm, tầm nhìn, mục tiêu phát triển:
 
@@ -1847,7 +1847,7 @@ a) Xác định tính chất, vai trò của các cảng hàng không; xác đ�
 
 b) Định hướng kết nối giữa các phương thức vận tải.
 
-8\. Định hướng bố trí sử dụng đất cho phát triển hệ thống cảng hàng không toàn quốc.
+8\. Định hướng bố trí sử dụng đất cho phát triển hệ thống cảng hàng không toàn quốc.
 
 9\. Giải pháp, dự kiến nguồn lực thực hiện quy hoạch, bao gồm:
 
@@ -1871,45 +1871,45 @@ V. NỘI DUNG QUY HOẠCH TỔNG THỂ KẾT CẤU HẠ TẦNG ĐƯỜNG THỦY 
 
 1\. Phân tích, đánh giá điều kiện tự nhiên.
 
-2\. Phân tích, đánh giá hiện trạng kết cấu hạ tầng đường thủy nội địa.
+2\. Phân tích, đánh giá hiện trạng kết cấu hạ tầng đường thủy nội địa.
 
-3\. Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian kết cấu hạ tầng đường thủy nội địa:
+3\. Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian kết cấu hạ tầng đường thủy nội địa:
 
-a) Phân tích, đánh giá sự liên kết, đồng bộ của hệ thống kết cấu hạ tầng đường thủy nội địa trong phạm vi cả nước; sự liên kết giữa kết cấu hạ tầng đường thủy nội địa trong nước với quốc tế;
+a) Phân tích, đánh giá sự liên kết, đồng bộ của hệ thống kết cấu hạ tầng đường thủy nội địa trong phạm vi cả nước; sự liên kết giữa kết cấu hạ tầng đường thủy nội địa trong nước với quốc tế;
 
-b) Phân tích, đánh giá sự liên kết giữa kết cấu hạ tầng đường thủy nội địa với kết cấu hạ tầng của các ngành, lĩnh vực khác trong phạm vi vùng lãnh thổ.
+b) Phân tích, đánh giá sự liên kết giữa kết cấu hạ tầng đường thủy nội địa với kết cấu hạ tầng của các ngành, lĩnh vực khác trong phạm vi vùng lãnh thổ.
 
 4\. Phân tích, dự báo xu thế phát triển trong nước và quốc tế; phân tích, dự báo các nguồn lực phát triển:
 
-a) Phân tích, dự báo xu thế phát triển trong nước và quốc tế tác động đến việc phát triển kết cấu hạ tầng đường thủy nội địa;
+a) Phân tích, dự báo xu thế phát triển trong nước và quốc tế tác động đến việc phát triển kết cấu hạ tầng đường thủy nội địa;
 
 b) Phân tích, dự báo các nguồn lực phát triển trong thời kỳ quy hoạch.
 
-5\. Xác định yêu cầu của phát triển kinh tế - xã hội, những cơ hội và thách thức đối với phát triển kết cấu hạ tầng đường thủy nội địa:
+5\. Xác định yêu cầu của phát triển kinh tế - xã hội, những cơ hội và thách thức đối với phát triển kết cấu hạ tầng đường thủy nội địa:
 
-a) Xác định yêu cầu của phát triển kinh tế - xã hội đối với ngành, gồm nhu cầu vận tải, phương thức vận tải, ứng dụng công nghệ và phương tiện mới trong kết cấu hạ tầng đường thủy nội địa;
+a) Xác định yêu cầu của phát triển kinh tế - xã hội đối với ngành, gồm nhu cầu vận tải, phương thức vận tải, ứng dụng công nghệ và phương tiện mới trong kết cấu hạ tầng đường thủy nội địa;
 
-b) Phân tích, đánh giá những cơ hội, thách thức trong phát triển kết cấu hạ tầng đường thủy nội địa trong thời kỳ quy hoạch.
+b) Phân tích, đánh giá những cơ hội, thách thức trong phát triển kết cấu hạ tầng đường thủy nội địa trong thời kỳ quy hoạch.
 
 6\. Xác định quan điểm, tầm nhìn, mục tiêu phát triển:
 
-a) Xác định quan điểm phát triển kết cấu hạ tầng đường thủy nội địa;
+a) Xác định quan điểm phát triển kết cấu hạ tầng đường thủy nội địa;
 
 b) Xây dựng mục tiêu tổng quát trong thời kỳ quy hoạch 10 năm, mục tiêu cho tầm nhìn 30 năm;
 
 c) Xác định mục tiêu cụ thể trong thời kỳ quy hoạch theo giai đoạn 05 năm.
 
-7\. Định hướng phát triển kết cấu hạ tầng đường thủy nội địa:
+7\. Định hướng phát triển kết cấu hạ tầng đường thủy nội địa:
 
-a) Định hướng phân bố không gian phát triển kết cấu hạ tầng đường thủy nội địa; dự kiến quy mô, mạng lưới luồng, tuyến của hệ thống kết cấu hạ tầng đường thủy nội địa;
+a) Định hướng phân bố không gian phát triển kết cấu hạ tầng đường thủy nội địa; dự kiến quy mô, mạng lưới luồng, tuyến của hệ thống kết cấu hạ tầng đường thủy nội địa;
 
-b) Xác định loại hình, vai trò, dự kiến vị trí, quy mô, định hướng khai thác, sử dụng kết cấu hạ tầng đường thủy nội địa;
+b) Xác định loại hình, vai trò, dự kiến vị trí, quy mô, định hướng khai thác, sử dụng kết cấu hạ tầng đường thủy nội địa;
 
-c) Định hướng kết nối giữa các phương thức vận tải, giữa kết cấu hạ tầng đường thủy nội địa trong nước và quốc tế;
+c) Định hướng kết nối giữa các phương thức vận tải, giữa kết cấu hạ tầng đường thủy nội địa trong nước và quốc tế;
 
-d) Định hướng kết nối kết cấu hạ tầng đường thủy nội địa với các hệ thống kết cấu hạ tầng khác.
+d) Định hướng kết nối kết cấu hạ tầng đường thủy nội địa với các hệ thống kết cấu hạ tầng khác.
 
-8\. Định hướng bố trí sử dụng đất cho phát triển kết cấu hạ tầng đường thủy nội địa.
+8\. Định hướng bố trí sử dụng đất cho phát triển kết cấu hạ tầng đường thủy nội địa.
 
 9\. Giải pháp, dự kiến nguồn lực thực hiện quy hoạch:
 
@@ -1997,7 +1997,7 @@ VII. NỘI DUNG QUY HOẠCH PHÁT TRIỂN ĐIỆN LỰC
 
 1\. Phân tích, đánh giá về các yếu tố, điều kiện tự nhiên, nguồn lực, bối cảnh và thực trạng phát triển điện lực.
 
-2\. Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian kết cấu hạ tầng điện lực:
+2\. Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian kết cấu hạ tầng điện lực:
 
 a) Đánh giá sự liên kết, đồng bộ của hệ thống kết cấu hạ tầng điện lực trong phạm vi cả nước; sự liên kết giữa hệ thống kết cấu hạ tầng điện lực trong nước với các nước trong khu vực;
 
@@ -2067,7 +2067,7 @@ VIII. NỘI DUNG QUY HOẠCH HẠ TẦNG DỰ TRỮ, CUNG ỨNG XĂNG DẦU, KH�
 
 2\. Phân tích, đánh giá hiện trạng phát triển hạ tầng dự trữ, cung ứng xăng dầu, khí đốt.
 
-3\. Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian hạ tầng dự trữ, cung ứng xăng dầu, khí đốt:
+3\. Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian hạ tầng dự trữ, cung ứng xăng dầu, khí đốt:
 
 a) Đánh giá sự liên kết, đồng bộ của hạ tầng dự trữ, cung ứng xăng dầu, khí đốt quốc gia trong phạm vi cả nước; sự liên kết giữa hạ tầng cung ứng xăng dầu, khí đốt trong nước với quốc tế;
 
@@ -2125,7 +2125,7 @@ IX. NỘI DUNG QUY HOẠCH HẠ TẦNG THÔNG TIN VÀ TRUYỀN THÔNG
 
 2\. Phân tích, đánh giá hiện trạng phát triển hạ tầng thông tin và truyền thông.
 
-3\. Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian hạ tầng thông tin và truyền thông:
+3\. Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian hạ tầng thông tin và truyền thông:
 
 a) Đánh giá sự liên kết, đồng bộ của hạ tầng thông tin và truyền thông trong phạm vi cả nước; sự liên kết, đồng bộ giữa hạ tầng thông tin và truyền thông trong nước với quốc tế;
 
@@ -2177,7 +2177,7 @@ X. NỘI DUNG QUY HOẠCH HỆ THỐNG DU LỊCH
 
 2\. Phân tích, đánh giá hiện trạng phát triển hạ tầng du lịch.
 
-3\. Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian hạ tầng du lịch:
+3\. Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian hạ tầng du lịch:
 
 a) Đánh giá sự liên kết, đồng bộ của hệ thống du lịch trong phạm vi cả nước; sự liên kết, đồng bộ giữa kết cấu hạ tầng du lịch trong nước và quốc tế;
 
@@ -2241,7 +2241,7 @@ XI. NỘI DUNG QUY HOẠCH MẠNG LƯỚI CƠ SỞ VĂN HÓA VÀ THỂ THAO CÔN
 
 2\. Phân tích, đánh giá hiện trạng phát triển mạng lưới cơ sở văn hóa và thể thao công lập.
 
-3\. Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian mạng lưới cơ sở văn hóa và thể thao công lập:
+3\. Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian mạng lưới cơ sở văn hóa và thể thao công lập:
 
 a) Đánh giá sự liên kết, đồng bộ của mạng lưới cơ sở văn hóa và thể thao công lập trong phạm vi cả nước;
 
@@ -2309,7 +2309,7 @@ XII. NỘI DUNG QUY HOẠCH MẠNG LƯỚI CƠ SỞ GIÁO DỤC ĐẠI HỌC VÀ
 
 2\. Phân tích, đánh giá hiện trạng phát triển mạng lưới cơ sở giáo dục đại học và giáo dục nghề nghiệp công lập.
 
-3\. Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian mạng lưới cơ sở giáo dục đại học và giáo dục nghề nghiệp công lập:
+3\. Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian mạng lưới cơ sở giáo dục đại học và giáo dục nghề nghiệp công lập:
 
 a) Đánh giá sự liên kết, đồng bộ của mạng lưới cơ sở giáo dục đại học và giáo dục nghề nghiệp công lập trong phạm vi cả nước;
 
@@ -2377,7 +2377,7 @@ XIII. NỘI DUNG QUY HOẠCH MẠNG LƯỚI CƠ SỞ TRỢ GIÚP XÃ HỘI CÔNG
 
 2\. Phân tích, đánh giá hiện trạng phát triển mạng lưới cơ sở trợ giúp xã hội công lập.
 
-3\. Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian mạng lưới cơ sở trợ giúp xã hội công lập:
+3\. Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian mạng lưới cơ sở trợ giúp xã hội công lập:
 
 a) Đánh giá sự liên kết, đồng bộ của mạng lưới cơ sở trợ giúp xã hội công lập trong phạm vi cả nước;
 
@@ -2445,7 +2445,7 @@ XIV. NỘI DUNG QUY HOẠCH HỆ THỐNG CẢNG CÁ, KHU NEO ĐẬU TRÁNH TRÚ 
 
 2\. Phân tích, đánh giá hiện trạng phát triển hệ thống cảng cá, khu neo đậu tránh trú bão cho tàu cá.
 
-3\. Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian hệ thống cảng cá, khu neo đậu tránh trú bão cho tàu cá:
+3\. Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian hệ thống cảng cá, khu neo đậu tránh trú bão cho tàu cá:
 
 a) Đánh giá sự liên kết, đồng bộ của hệ thống cảng cá, khu neo đậu tránh trú bão cho tàu cá trên phạm vi cả nước;
 
@@ -2505,7 +2505,7 @@ XV. NỘI DUNG QUY HOẠCH MẠNG LƯỚI CƠ SỞ Y TẾ CÔNG LẬP
 
 2\. Phân tích, đánh giá hiện trạng phát triển mạng lưới cơ sở y tế công lập.
 
-3\. Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian mạng lưới cơ sở y tế công lập:
+3\. Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian mạng lưới cơ sở y tế công lập:
 
 a) Đánh giá sự liên kết, đồng bộ của mạng lưới cơ sở y tế công lập trên phạm vi cả nước;
 
@@ -2539,7 +2539,7 @@ b) Định hướng phân bố không gian các cơ sở y tế công lập theo
 
 8\. Định hướng bố trí sử dụng đất cho phát triển mạng lưới cơ sở y tế công lập.
 
-9\. Giải pháp, dự kiến nguồn lực thực hiện quy hoạch:
+9\. Giải pháp, dự kiến nguồn lực thực hiện quy hoạch:
 
 a) Giải pháp về cơ chế, chính sách;
 
@@ -2571,7 +2571,7 @@ XVI. NỘI DUNG QUY HOẠCH TỔNG THỂ HỆ THỐNG KHO DỰ TRỮ QUỐC GIA
 
 2\. Phân tích, đánh giá hiện trạng phát triển hệ thống kho dự trữ quốc gia.
 
-3\. Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian hệ thống kho dự trữ quốc gia:
+3\. Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian hệ thống kho dự trữ quốc gia:
 
 a) Đánh giá sự liên kết, đồng bộ của hệ thống kho dự trữ quốc gia trên phạm vi cả nước;
 
@@ -2629,7 +2629,7 @@ XVII. NỘI DUNG QUY HOẠCH HỆ THỐNG CÁC CÔNG TRÌNH QUỐC PHÒNG, KHU Q
 
 2\. Phân tích, đánh giá hiện trạng phát triển hệ thống các công trình quốc phòng, khu quân sự, kho đạn dược.
 
-3\. Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian hệ thống các công trình quốc phòng, khu quân sự, kho đạn dược:
+3\. Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian hệ thống các công trình quốc phòng, khu quân sự, kho đạn dược:
 
 a) Đánh giá sự liên kết, đồng bộ của hệ thống các công trình quốc phòng, khu quân sự, kho đạn dược trên phạm vi cả nước;
 
@@ -2693,7 +2693,7 @@ XVIII. NỘI DUNG QUY HOẠCH CÔNG NGHIỆP QUỐC PHÒNG
 
 2\. Phân tích, đánh giá hiện trạng phát triển hệ thống cơ sở công nghiệp quốc phòng.
 
-3\. Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian hệ thống cơ sở công nghiệp quốc phòng:
+3\. Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian hệ thống cơ sở công nghiệp quốc phòng:
 
 a) Đánh giá sự liên kết, đồng bộ của hệ thống cơ sở công nghiệp quốc phòng trên phạm vi cả nước;
 
@@ -2757,7 +2757,7 @@ XIX. NỘI DUNG QUY HOẠCH CÔNG NGHIỆP AN NINH
 
 2\. Phân tích, đánh giá hiện trạng phát triển hệ thống cơ sở công nghiệp an ninh.
 
-3\. Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian hệ thống cơ sở công nghiệp an ninh:
+3\. Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian hệ thống cơ sở công nghiệp an ninh:
 
 a) Đánh giá sự liên kết, đồng bộ của hệ thống cơ sở công nghiệp an ninh trên phạm vi cả nước;
 
@@ -2821,7 +2821,7 @@ XX. NỘI DUNG QUY HOẠCH HẠ TẦNG PHÒNG CHÁY VÀ CHỮA CHÁY
 
 2\. Phân tích, đánh giá hiện trạng phát triển hạ tầng phòng cháy và chữa cháy.
 
-3\. Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian hạ tầng phòng cháy và chữa cháy:
+3\. Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian hạ tầng phòng cháy và chữa cháy:
 
 a) Đánh giá sự liên kết, đồng bộ của hạ tầng phòng cháy và chữa cháy trên phạm vi cả nước;
 
@@ -2893,7 +2893,7 @@ XXI. NỘI DUNG QUY HOẠCH TỔNG THỂ HỆ THỐNG ĐÔ THỊ VÀ NÔNG THÔN
 
 2\. Phân tích, đánh giá hiện trạng phát triển hệ thống đô thị và nông thôn.
 
-3\. Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian hệ thống đô thị và nông thôn:
+3\. Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian hệ thống đô thị và nông thôn:
 
 a) Sự phối hợp, kết hợp giữa các địa phương trong phát triển đô thị trên phạm vi vùng lãnh thổ; sự liên kết giữa phát triển đô thị và phát triển nông thôn;
 
@@ -2971,7 +2971,7 @@ XXII. NỘI DUNG QUY HOẠCH HỆ THỐNG TRUNG TÂM GIÁO DỤC QUỐC PHÒNG V
 
 2\. Phân tích, đánh giá hiện trạng phát triển hệ thống trung tâm giáo dục quốc phòng và an ninh.
 
-3\. Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian hệ thống trung tâm giáo dục quốc phòng và an ninh:
+3\. Phân tích, đánh giá hiện trạng phân bố, sử dụng không gian hệ thống trung tâm giáo dục quốc phòng và an ninh:
 
 a) Đánh giá sự liên kết, đồng bộ của hệ thống trung tâm giáo dục quốc phòng và an ninh trong phạm vi cả nước;
 
@@ -3039,15 +3039,15 @@ l) Dự kiến nguồn lực thực hiện quy hoạch.
 
 XXIII. NỘI DUNG QUY HOẠCH TỔNG THỂ KHAI THÁC, SỬ DỤNG BỀN VỮNG TÀI NGUYÊN VÙNG BỜ
 
-1\. Phân tích, đánh giá điều kiện tự nhiên, nguồn lực tác động đến việc khai thác, sử dụng bền vững tài nguyên vùng bờ.
+1\. Phân tích, đánh giá điều kiện tự nhiên, nguồn lực tác động đến việc khai thác, sử dụng bền vững tài nguyên vùng bờ.
 
-2\. Đánh giá tác động của việc khai thác, sử dụng tài nguyên vùng bờ.
+2\. Đánh giá tác động của việc khai thác, sử dụng tài nguyên vùng bờ.
 
-3\. Phân tích, đánh giá chủ trương, định hướng phát triển kinh tế - xã hội và các quy hoạch có liên quan liên quan đến việc bảo vệ, khai thác, sử dụng bền vững tài nguyên vùng bờ.
+3\. Phân tích, đánh giá chủ trương, định hướng phát triển kinh tế - xã hội và các quy hoạch có liên quan liên quan đến việc bảo vệ, khai thác, sử dụng bền vững tài nguyên vùng bờ.
 
-4\. Dự báo tiến bộ khoa học, công nghệ và phát triển kinh tế - xã hội tác động tới việc khai thác, sử dụng bền vững tài nguyên vùng bờ trong thời kỳ quy hoạch.
+4\. Dự báo tiến bộ khoa học, công nghệ và phát triển kinh tế - xã hội tác động tới việc khai thác, sử dụng bền vững tài nguyên vùng bờ trong thời kỳ quy hoạch.
 
-5\. Quan điểm, tầm nhìn, mục tiêu bảo vệ, khai thác, sử dụng tài nguyên phục vụ phát triển kinh tế - xã hội;
+5\. Quan điểm, tầm nhìn, mục tiêu bảo vệ, khai thác, sử dụng tài nguyên phục vụ phát triển kinh tế - xã hội;
 
 a) Xác định quan điểm phát triển;
 
@@ -3087,7 +3087,7 @@ i) Giải pháp về tổ chức thực hiện quy hoạch;
 
 k) Dự kiến nguồn lực thực hiện quy hoạch.
 
-9\. Xây dựng báo cáo thuyết minh quy hoạch gồm báo cáo tổng hợp và báo cáo tóm tắt, sơ đồ và cơ sở dữ liệu về quy hoạch tổng thể khai thác, sử dụng bền vững tài nguyên vùng bờ. Danh mục và tỷ lệ sơ đồ quy hoạch tổng thể khai thác, sử dụng bền vững tài nguyên vùng bờ quy định tại phần B mục IV Phụ lục IV của Nghị định này.
+9\. Xây dựng báo cáo thuyết minh quy hoạch gồm báo cáo tổng hợp và báo cáo tóm tắt, sơ đồ và cơ sở dữ liệu về quy hoạch tổng thể khai thác, sử dụng bền vững tài nguyên vùng bờ. Danh mục và tỷ lệ sơ đồ quy hoạch tổng thể khai thác, sử dụng bền vững tài nguyên vùng bờ quy định tại phần B mục IV Phụ lục IV của Nghị định này.
 
 XXIV. NỘI DUNG QUY HOẠCH ĐIỀU TRA CƠ BẢN ĐỊA CHẤT VỀ KHOÁNG SẢN
 
@@ -3095,11 +3095,11 @@ XXIV. NỘI DUNG QUY HOẠCH ĐIỀU TRA CƠ BẢN ĐỊA CHẤT VỀ KHOÁNG S�
 
 2\. Đánh giá tác động của việc điều tra cơ bản địa chất, khoáng sản.
 
-3\. Phân tích, đánh giá chủ trương, định hướng phát triển kinh tế - xã hội và các quy hoạch có liên quan liên quan đến việc điều tra cơ bản địa chất, khoáng sản.
+3\. Phân tích, đánh giá chủ trương, định hướng phát triển kinh tế - xã hội và các quy hoạch có liên quan liên quan đến việc điều tra cơ bản địa chất, khoáng sản.
 
-4\. Dự báo tiến bộ khoa học, công nghệ và phát triển kinh tế - xã hội tác động tới việc điều tra cơ bản địa chất, khoáng sản trong thời kỳ quy hoạch.
+4\. Dự báo tiến bộ khoa học, công nghệ và phát triển kinh tế - xã hội tác động tới việc điều tra cơ bản địa chất, khoáng sản trong thời kỳ quy hoạch.
 
-5\. Quan điểm, tầm nhìn, mục tiêu bảo vệ, khai thác, sử dụng tài nguyên phục vụ phát triển kinh tế - xã hội;
+5\. Quan điểm, tầm nhìn, mục tiêu bảo vệ, khai thác, sử dụng tài nguyên phục vụ phát triển kinh tế - xã hội;
 
 a) Xác định quan điểm phát triển;
 
@@ -3135,13 +3135,13 @@ i) Dự kiến nguồn lực thực hiện quy hoạch.
 
 XXV. NỘI DUNG QUY HOẠCH KHOÁNG SẢN NHÓM I, QUY HOẠCH KHOÁNG SẢN NHÓM II
 
-1\. Phân tích, đánh giá điều kiện tự nhiên, nguồn lực tác động đến việc bảo vệ, khai thác, sử dụng khoáng sản nhóm I, nhóm II.
+1\. Phân tích, đánh giá điều kiện tự nhiên, nguồn lực tác động đến việc bảo vệ, khai thác, sử dụng khoáng sản nhóm I, nhóm II.
 
 2\. Đánh giá tác động của việc thăm dò, khai thác, chế biến, sử dụng các loại khoáng sản nhóm I, nhóm II đến phát triển kinh tế - xã hội, quốc phòng, an ninh, môi trường, đa dạng sinh học, bảo tồn di sản thiên nhiên, di sản văn hóa và kết cấu hạ tầng trong thời kỳ quy hoạch.
 
-3\. Phân tích, đánh giá chủ trương, định hướng phát triển kinh tế - xã hội và các quy hoạch có liên quan đến việc bảo vệ, khai thác, sử dụng khoáng sản nhóm I, nhóm II bảo đảm tiết kiệm và hiệu quả, hướng tới mục tiêu phát triển bền vững.
+3\. Phân tích, đánh giá chủ trương, định hướng phát triển kinh tế - xã hội và các quy hoạch có liên quan đến việc bảo vệ, khai thác, sử dụng khoáng sản nhóm I, nhóm II bảo đảm tiết kiệm và hiệu quả, hướng tới mục tiêu phát triển bền vững.
 
-4\. Dự báo tiến bộ khoa học, công nghệ và phát triển kinh tế - xã hội tác động tới việc bảo vệ, khai thác, sử dụng khoáng sản nhóm I, nhóm II trong thời kỳ quy hoạch.
+4\. Dự báo tiến bộ khoa học, công nghệ và phát triển kinh tế - xã hội tác động tới việc bảo vệ, khai thác, sử dụng khoáng sản nhóm I, nhóm II trong thời kỳ quy hoạch.
 
 5\. Quan điểm, tầm nhìn, mục tiêu bảo vệ, khai thác, sử dụng khoáng sản nhóm I, nhóm II trong kỳ quy hoạch:
 
@@ -3319,7 +3319,7 @@ XXVIII. NỘI DUNG QUY HOẠCH SỬ DỤNG ĐẤT QUỐC PHÒNG
 
 1\. Định hướng sử dụng đất quốc phòng trong thời kỳ quy hoạch gắn với xây dựng nền quốc phòng toàn dân, thế trận quốc phòng toàn dân và khu vực phòng thủ các cấp.
 
-2\. Xác định nhu cầu sử dụng đất quốc phòng trong kỳ quy hoạch sử dụng đất phù hợp với quy hoạch tổng thể quốc gia; nhiệm vụ quốc phòng, an ninh và kế hoạch phát triển kinh tế - xã hội của quốc gia:
+2\. Xác định nhu cầu sử dụng đất quốc phòng trong kỳ quy hoạch sử dụng đất phù hợp với quy hoạch tổng thể quốc gia; nhiệm vụ quốc phòng, an ninh và kế hoạch phát triển kinh tế - xã hội của quốc gia:
 
 a) Xác định nhu cầu sử dụng đất quốc phòng theo chức năng phục vụ huấn luyện, sẵn sàng chiến đấu, bố trí lực lượng và bảo đảm quốc phòng, an ninh trong các tình huống;
 
@@ -3327,9 +3327,9 @@ b) Xác định chỉ tiêu sử dụng đất quốc phòng trong kỳ quy ho�
 
 c) Xác định vị trí, diện tích đất quốc phòng giao lại cho địa phương quản lý, sử dụng vào mục đích phát triển kinh tế - xã hội.
 
-3\. Phân kỳ quy hoạch sử dụng đất quốc phòng cho từng kỳ kế hoạch 05 năm.
+3\. Phân kỳ quy hoạch sử dụng đất quốc phòng cho từng kỳ kế hoạch 05 năm.
 
-4\. Giải pháp, dự kiến nguồn lực thực hiện quy hoạch sử dụng đất quốc phòng.
+4\. Giải pháp, dự kiến nguồn lực thực hiện quy hoạch sử dụng đất quốc phòng.
 
 a) Giải pháp về cơ chế, chính sách;
 
@@ -3355,7 +3355,7 @@ XXIX. NỘI DUNG QUY HOẠCH SỬ DỤNG ĐẤT AN NINH
 
 1\. Định hướng sử dụng đất an ninh trong thời kỳ quy hoạch.
 
-2\. Xác định nhu cầu sử dụng đất an ninh trong kỳ quy hoạch sử dụng đất phù hợp với quy hoạch tổng thể quốc gia; nhiệm vụ quốc phòng, an ninh và kế hoạch phát triển kinh tế - xã hội của quốc gia:
+2\. Xác định nhu cầu sử dụng đất an ninh trong kỳ quy hoạch sử dụng đất phù hợp với quy hoạch tổng thể quốc gia; nhiệm vụ quốc phòng, an ninh và kế hoạch phát triển kinh tế - xã hội của quốc gia:
 
 a) Xác định chỉ tiêu sử dụng đất an ninh trong kỳ quy hoạch và phân bổ đến từng đơn vị hành chính cấp tỉnh;
 
@@ -3363,9 +3363,9 @@ b) Xác định vị trí, diện tích đất an ninh giao lại cho địa ph�
 
 c) Xác định nhu cầu sử dụng đất an ninh theo chức năng, nhiệm vụ và bảo đảm quốc phòng, an ninh trong mọi tình huống.
 
-3\. Phân kỳ quy hoạch sử dụng đất an ninh cho từng kỳ kế hoạch 05 năm.
+3\. Phân kỳ quy hoạch sử dụng đất an ninh cho từng kỳ kế hoạch 05 năm.
 
-4\. Giải pháp, dự kiến nguồn lực thực hiện quy hoạch sử dụng đất an ninh:
+4\. Giải pháp, dự kiến nguồn lực thực hiện quy hoạch sử dụng đất an ninh:
 
 a) Giải pháp về cơ chế, chính sách;
 
@@ -3553,7 +3553,7 @@ g) Dự kiến nguồn lực thực hiện quy hoạch.
 
 XXXIII. NỘI DUNG Quy hoẠch tài nguyên NƯỚC, THỦY LỢI VÀ phòng, CHỐNG THIÊN tai
 
-1\. Phân tích, đánh giá điều kiện tự nhiên, nguồn lực; điều tra, khảo sát hiện trạng, đánh giá tác động của việc khai thác, sử dụng tài nguyên nước; hiện trạng thuỷ lợi và phòng, chống thiên tai trên địa bàn cả nước:
+1\. Phân tích, đánh giá điều kiện tự nhiên, nguồn lực; điều tra, khảo sát hiện trạng, đánh giá tác động của việc khai thác, sử dụng tài nguyên nước; hiện trạng thuỷ lợi và phòng, chống thiên tai trên địa bàn cả nước:
 
 a) Đánh giá tổng quát về điều kiện tự nhiên, kinh tế - xã hội, môi trường;
 
@@ -3561,19 +3561,19 @@ b) Đánh giá hiện trạng tài nguyên nước; hiện trạng khai thác, s
 
 c) Đánh giá tác động của việc khai thác, sử dụng, bảo vệ tài nguyên nước đến kinh tế - xã hội, quốc phòng, an ninh, môi trường, đa dạng sinh học và dịch vụ hệ sinh thái.
 
-2\. Phân tích, đánh giá chủ trương, định hướng phát triển kinh tế - xã hội liên quan đến việc khai thác, sử dụng tài nguyên nước, thủy lợi và phòng, chống thiên tai:
+2\. Phân tích, đánh giá chủ trương, định hướng phát triển kinh tế - xã hội liên quan đến việc khai thác, sử dụng tài nguyên nước, thủy lợi và phòng, chống thiên tai:
 
-a) Phân tích, đánh giá tổng quan tác động của các chủ trương, định hướng phát triển kinh tế - xã hội đến hoạt động khai thác, sử dụng tài nguyên nước, thuỷ lợi và phòng, chống thiên tai;
+a) Phân tích, đánh giá tổng quan tác động của các chủ trương, định hướng phát triển kinh tế - xã hội đến hoạt động khai thác, sử dụng tài nguyên nước, thuỷ lợi và phòng, chống thiên tai;
 
 b) Phân tích, đánh giá tổng quan xu thế biến động tài nguyên nước và nhu cầu khai thác, sử dụng nước phục vụ đời sống nhân dân và phát triển kinh tế - xã hội.
 
-3\. Dự báo xu thế phát triển, các kịch bản phát triển, các tiến bộ khoa học, công nghệ và phát triển kinh tế - xã hội tác động tới việc bảo vệ, khai thác, sử dụng tài nguyên nước, thủy lợi và phòng, chống thiên tai trong thời kỳ quy hoạch:
+3\. Dự báo xu thế phát triển, các kịch bản phát triển, các tiến bộ khoa học, công nghệ và phát triển kinh tế - xã hội tác động tới việc bảo vệ, khai thác, sử dụng tài nguyên nước, thủy lợi và phòng, chống thiên tai trong thời kỳ quy hoạch:
 
-a) Dự báo xu thế phát triển, các tiến bộ khoa học, công nghệ và phát triển kinh tế - xã hội;
+a) Dự báo xu thế phát triển, các tiến bộ khoa học, công nghệ và phát triển kinh tế - xã hội;
 
 b) Xây dựng các kịch bản phát triển và lựa chọn kịch bản phát triển tối ưu.
 
-4\. Đánh giá về liên kết ngành, liên kết vùng; xác định yêu cầu của phát triển kinh tế - xã hội, những cơ hội và thách thức đối với việc phát triển kết cấu hạ tầng thủy lợi và phòng, chống thiên tai:
+4\. Đánh giá về liên kết ngành, liên kết vùng; xác định yêu cầu của phát triển kinh tế - xã hội, những cơ hội và thách thức đối với việc phát triển kết cấu hạ tầng thủy lợi và phòng, chống thiên tai:
 
 a) Đánh giá sự liên kết, đồng bộ của hệ thống kết cấu hạ tầng thủy lợi và phòng, chống thiên tai trong phạm vi cả nước;
 
@@ -3581,7 +3581,7 @@ b) Đánh giá sự liên kết giữa hệ thống kết cấu hạ tầng th�
 
 c) Phân tích, đánh giá những cơ hội và thách thức phát triển đối với lĩnh vực thủy lợi và phòng, chống thiên tai trong thời kỳ quy hoạch.
 
-5\. Quan điểm, tầm nhìn, mục tiêu điều hòa, phân phối, khai thác, sử dụng tài nguyên nước, phát triển kết cấu hạ tầng thủy lợi và phòng, chống thiên tai phục vụ phát triển kinh tế - xã hội:
+5\. Quan điểm, tầm nhìn, mục tiêu điều hòa, phân phối, khai thác, sử dụng tài nguyên nước, phát triển kết cấu hạ tầng thủy lợi và phòng, chống thiên tai phục vụ phát triển kinh tế - xã hội:
 
 a) Xác định quan điểm quy hoạch;
 
@@ -3638,9 +3638,9 @@ ngày 09 tháng 3 năm 2026 của Chính phủ)
 | 2 | Quy hoạch hệ thống các công trình quốc phòng, khu quân sự, kho đạn dược |
 | 3 | Quy hoạch tổng thể kết cấu hạ tầng hàng hải |
 | 4 | Quy hoạch hệ thống cảng hàng không toàn quốc (không bao gồm cảng hàng không chuyên dùng) |
-| 5 | Quy hoạch phát triển điện lực |
-| 6 | Quy hoạch tổng thể về năng lượng |
-| 7 | Quy hoạch tổng thể hệ thống kho dự trữ quốc gia |
+| 5 | Quy hoạch phát triển điện lực |
+| 6 | Quy hoạch tổng thể về năng lượng |
+| 7 | Quy hoạch tổng thể hệ thống kho dự trữ quốc gia |
 | 8 | Quy hoạch khoáng sản nhóm I |
 | 9 | Quy hoạch điều tra cơ bản địa chất về khoáng sản |
 | 10 | Quy hoạch khoáng sản nhóm II |
@@ -3659,7 +3659,7 @@ ngày 09 tháng 3 năm 2026 của Chính phủ)
 | II | Thẩm quyền phê duyệt của Bộ trưởng thuộc phạm vi quản lý |
 | 1 | Quy hoạch mạng lưới đường bộ |
 | 2 | Quy hoạch mạng lưới đường sắt |
-| 3 | Quy hoạch tổng thể kết cấu hạ tầng đường thủy nội địa |
+| 3 | Quy hoạch tổng thể kết cấu hạ tầng đường thủy nội địa |
 | 4 | Quy hoạch hạ tầng dự trữ, cung ứng xăng dầu, khí đốt |
 | 5 | Quy hoạch hạ tầng thông tin và truyền thông |
 | 6 | Quy hoạch hệ thống du lịch |
@@ -3720,7 +3720,7 @@ B. Sơ đồ thành lập ở tỷ lệ 1:100.000 - 1:1.000.000
 
 1\. Các sơ đồ về điều kiện tự nhiên, hiện trạng sử dụng không gian, tài nguyên biển và hải đảo trong phạm vi không gian biển.
 
-2\. Sơ đồ định hướng phân vùng sử dụng vùng đất ven biển, hải đảo, vùng biển trong phạm vi không gian biển.
+2\. Sơ đồ định hướng phân vùng sử dụng vùng đất ven biển, hải đảo, vùng biển trong phạm vi không gian biển.
 
 III. QUY HOẠCH SỬ DỤNG ĐẤT QUỐC GIA
 
@@ -3864,7 +3864,7 @@ K. Quy hoạch tài nguyên nước, thuỷ lợi và phòng, chống thiên tai
 
 1\. Sơ đồ hiện trạng tài nguyên nước, thuỷ lợi và phòng, chống thiên tai.
 
-2\. Sơ đồ định hướng điều hòa, phân phối, khai thác, sử dụng, bảo vệ tài nguyên nước và phòng chống khắc phục hậu quả tác hại do nước gây ra.
+2\. Sơ đồ định hướng điều hòa, phân phối, khai thác, sử dụng, bảo vệ tài nguyên nước và phòng chống khắc phục hậu quả tác hại do nước gây ra.
 
 3\. Sơ đồ định hướng phát triển kết cấu hạ tầng thủy lợi và phòng, chống thiên tai trên phạm vi cả nước và các vùng.
 
@@ -3888,7 +3888,7 @@ B. Sơ đồ thành lập ở tỷ lệ 1:250.000 - 1:500.000 (tùy theo hình d
 
 4\. Sơ đồ phương hướng phát triển kết cấu hạ tầng kỹ thuật*.
 
-5\. Sơ đồ phương hướng khai thác, sử dụng và bảo vệ tài nguyên*.
+5\. Sơ đồ phương hướng khai thác, sử dụng và bảo vệ tài nguyên*.
 
 6\. Sơ đồ phương hướng bảo vệ môi trường và bảo tồn đa dạng sinh học*.
 

@@ -1079,7 +1079,7 @@ F.2 Không trang bị được hệ thống chữa cháy tự động; trang b�
 F.2.1 Trang bị hệ thống chữa cháy tự động nhưng khi kích hoạt không bảo đảm an toàn cho lực lượng chữa cháy (đối với các phòng kỹ thuật điện) Áp dụng một trong các giải pháp sau (F.2.1.1 hoặc F.2.1.2):
 
 %% trang 52 %%
-Giải pháp kỹ thuật nâng cao an toàn PCCC điển hình F.2.1.1 Đối với phòng kỹ thuật điện (phòng máy phát điện, máy biến áp, phòng kỹ thuật điện tầng), khu vực chứa hóa chất kỵ nước có diện tích không quá 100 m2 thì được phép lắp đặt bình bột chữa cháy tự kích hoạt loại treo ở mặt tường hoặc treo trên trần nhà với chiều cao thích hợp đảm bảo diện tích bảo vệ hữu hiệu theo công bố của đơn vị sản xuất.
+Giải pháp kỹ thuật nâng cao an toàn PCCC điển hình F.2.1.1 Đối với phòng kỹ thuật điện (phòng máy phát điện, máy biến áp, phòng kỹ thuật điện tầng), khu vực chứa hóa chất kỵ nước có diện tích không quá 100 m2 thì được phép lắp đặt bình bột chữa cháy tự kích hoạt loại treo ở mặt tường hoặc treo trên trần nhà với chiều cao thích hợp đảm bảo diện tích bảo vệ hữu hiệu theo công bố của đơn vị sản xuất.
 
 F.2.1.2 Đối với phòng kỹ thuật điện (phòng máy phát điện, máy biến áp, phòng kỹ thuật điện tầng) có sử dụng hệ thống chữa cháy tự động bằng nước thì phải có cơ chế ngắt điện tự động hoặc bằng tay tại khu vực bảo vệ và bổ sung biển cảnh báo an toàn điện trước cửa vào các phòng điện.
 

@@ -32,6 +32,7 @@ tags:
   - nam/y2020
   - nguon/cong-bao-docx
 aliases:
+  - "72/2020/QH14"
   - "98/VBHN-VPQH"
 ---
 # Luật Bảo vệ môi trường số 98/VBHN-VPQH
@@ -140,7 +141,7 @@ Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
 
 15. Chất ô nhiễm là chất hóa học hoặc tác nhân vật lý, sinh học mà khi xuất hiện trong môi trường vượt mức cho phép sẽ gây ô nhiễm môi trường. ^d3-k15
 
-16. Chất ô nhiễm khó phân hủy là chất ô nhiễm có độc tính cao, khó phân hủy, có khả năng tích lũy sinh học và lan truyền trong môi trường, tác động xấu đến môi trường và sức khỏe con người. ^d3-k16
+16. Chất ô nhiễm khó phân hủy là chất ô nhiễm có độc tính cao, khó phân hủy, có khả năng tích lũy sinh học và lan truyền trong môi trường, tác động xấu đến môi trường và sức khỏe con người. ^d3-k16
 
 17. Chất ô nhiễm hữu cơ khó phân hủy là chất ô nhiễm khó phân hủy được quy định trong Công ước Stockholm về các chất ô nhiễm hữu cơ khó phân hủy (sau đây gọi là Công ước Stockholm). ^d3-k17
 
@@ -1070,7 +1071,7 @@ g) Nghĩa vụ khác theo quy định của pháp luật. ^d47-k2-g
 
 #### Điều 48. Trách nhiệm của cơ quan cấp giấy phép môi trường
 
-1. Tiếp nhận, kiểm tra, thẩm định, cấp giấy phép môi trường; điều chỉnh, cấp lại giấy phép môi trường theo đề nghị của chủ dự án đầu tư, cơ sở; chịu trách nhiệm về nội dung của giấy phép môi trường; quản lý, lưu giữ hồ sơ, dữ liệu về giấy phép môi trường; đình chỉ một phần hoạt động gây hậu quả nghiêm trọng hoặc có khả năng thực tế gây hậu quả nghiêm trọng đối với môi trường của dự án đầu tư, cơ sở, khu sản xuất, kinh doanh, dịch vụ tập trung, cụm công nghiệp, thu hồi giấy phép môi trường. ^d48-k1
+1. Tiếp nhận, kiểm tra, thẩm định, cấp giấy phép môi trường; điều chỉnh, cấp lại giấy phép môi trường theo đề nghị của chủ dự án đầu tư, cơ sở; chịu trách nhiệm về nội dung của giấy phép môi trường; quản lý, lưu giữ hồ sơ, dữ liệu về giấy phép môi trường; đình chỉ một phần hoạt động gây hậu quả nghiêm trọng hoặc có khả năng thực tế gây hậu quả nghiêm trọng đối với môi trường của dự án đầu tư, cơ sở, khu sản xuất, kinh doanh, dịch vụ tập trung, cụm công nghiệp, thu hồi giấy phép môi trường. ^d48-k1
 
 2. Công khai trên cổng thông tin điện tử giấy phép môi trường, trừ các thông tin thuộc bí mật nhà nước, bí mật của doanh nghiệp theo quy định của pháp luật. ^d48-k2
 
@@ -1128,7 +1129,7 @@ c) Cơ sở sản xuất, kinh doanh, dịch vụ quy định tại [[#^d49-k1-b
 
 7. Ủy ban nhân dân cấp xã có trách nhiệm sau đây: ^d49-k7
 
-a) Tiếp nhận đăng ký môi trường; ^d49-k7-a
+a) Tiếp nhận đăng ký môi trường; ^d49-k7-a
 
 b) Kiểm tra và xử lý vi phạm pháp luật về bảo vệ môi trường của tổ chức, cá nhân đăng ký môi trường theo quy định của pháp luật; ^d49-k7-b
 
@@ -1510,7 +1511,7 @@ e) Có công trình vệ sinh theo quy định. Trường hợp chưa có công 
 
 2. Hóa chất, thuốc bảo vệ thực vật, thuốc thú y có độc tính cao, bền vững, lan truyền, tích tụ trong môi trường, tác động xấu đến môi trường và sức khỏe con người phải được đăng ký, kiểm kê, kiểm soát, quản lý thông tin, đánh giá, quản lý rủi ro và xử lý theo quy định của pháp luật. ^d61-k2
 
-3. Phân bón, sản phẩm xử lý môi trường chăn nuôi, thuốc bảo vệ thực vật, thuốc thú y, thức ăn thủy sản, sản phẩm xử lý môi trường nuôi trồng thủy sản đã hết hạn sử dụng phải được quản lý theo quy định của pháp luật có liên quan. Bao bì đựng phân bón, thức ăn chăn nuôi, thức ăn thủy sản, thuốc bảo vệ thực vật, thuốc thú y, sản phẩm xử lý môi trường trong nuôi trồng thủy sản, sản phẩm xử lý chất thải chăn nuôi sau khi sử dụng, bùn đất và thức ăn lắng đọng khi làm vệ sinh trong ao nuôi thủy sản phải được quản lý theo quy định về quản lý chất thải. Bùn nạo vét từ kênh, mương, công trình thủy lợi phải được thu gom, tái sử dụng, tái chế và quản lý theo quy định của pháp luật. Xác vật nuôi bị chết do dịch bệnh phải được thu gom, xử lý theo quy định của pháp luật về quản lý chất thải nguy hại và vệ sinh phòng bệnh. ^d61-k3
+3. Phân bón, sản phẩm xử lý môi trường chăn nuôi, thuốc bảo vệ thực vật, thuốc thú y, thức ăn thủy sản, sản phẩm xử lý môi trường nuôi trồng thủy sản đã hết hạn sử dụng phải được quản lý theo quy định của pháp luật có liên quan. Bao bì đựng phân bón, thức ăn chăn nuôi, thức ăn thủy sản, thuốc bảo vệ thực vật, thuốc thú y, sản phẩm xử lý môi trường trong nuôi trồng thủy sản, sản phẩm xử lý chất thải chăn nuôi sau khi sử dụng, bùn đất và thức ăn lắng đọng khi làm vệ sinh trong ao nuôi thủy sản phải được quản lý theo quy định về quản lý chất thải. Bùn nạo vét từ kênh, mương, công trình thủy lợi phải được thu gom, tái sử dụng, tái chế và quản lý theo quy định của pháp luật. Xác vật nuôi bị chết do dịch bệnh phải được thu gom, xử lý theo quy định của pháp luật về quản lý chất thải nguy hại và vệ sinh phòng bệnh. ^d61-k3
 
 4. Phụ phẩm nông nghiệp phải được thu gom để sản xuất ra sản phẩm hàng hóa, sử dụng làm nguyên liệu, nhiên liệu, sản xuất phân bón, sản xuất năng lượng hoặc phải được xử lý theo quy định; không đốt ngoài trời phụ phẩm từ cây trồng gây ô nhiễm môi trường. ^d61-k4
 
@@ -1622,17 +1623,17 @@ g) Chất thải rắn và các loại chất thải khác phải được thu g
 
 #### Điều 66. Bảo vệ môi trường trong hoạt động văn hóa, thể thao và du lịch
 
-1. Tổ chức, cá nhân quản lý, khai thác khu di tích, điểm di tích, khu du lịch, điểm du lịch, cơ sở lưu trú du lịch, địa điểm tập luyện, biểu diễn, thi đấu thể dục, thể thao, đơn vị tổ chức lễ hội phải thực hiện quy định tại [[#^d59-k2|khoản 2 Điều 59]] của Luật này. ^d66-k1
+1. Tổ chức, cá nhân quản lý, khai thác khu di tích, điểm di tích, khu du lịch, điểm du lịch, cơ sở lưu trú du lịch, địa điểm tập luyện, biểu diễn, thi đấu thể dục, thể thao, đơn vị tổ chức lễ hội phải thực hiện quy định tại [[#^d59-k2|khoản 2 Điều 59]] của Luật này. ^d66-k1
 
-2. Cá nhân đến khu di tích, điểm di tích, khu du lịch, điểm du lịch, cơ sở lưu trú du lịch, địa điểm tập luyện, biểu diễn, thi đấu thể dục, thể thao, địa điểm diễn ra lễ hội phải thực hiện các nghĩa vụ sau đây: ^d66-k2
+2. Cá nhân đến khu di tích, điểm di tích, khu du lịch, điểm du lịch, cơ sở lưu trú du lịch, địa điểm tập luyện, biểu diễn, thi đấu thể dục, thể thao, địa điểm diễn ra lễ hội phải thực hiện các nghĩa vụ sau đây: ^d66-k2
 
-a) Tuân thủ quy định, quy chế giữ gìn vệ sinh, bảo vệ môi trường; ^d66-k2-a
+a) Tuân thủ quy định, quy chế giữ gìn vệ sinh, bảo vệ môi trường; ^d66-k2-a
 
-b) Thải bỏ chất thải đúng nơi quy định; hạn chế phát sinh chất thải nhựa; ^d66-k2-b
+b) Thải bỏ chất thải đúng nơi quy định; hạn chế phát sinh chất thải nhựa; ^d66-k2-b
 
-c) Giữ gìn vệ sinh công cộng; ^d66-k2-c
+c) Giữ gìn vệ sinh công cộng; ^d66-k2-c
 
-d) Không xâm hại cảnh quan môi trường và các loài sinh vật. ^d66-k2-d
+d) Không xâm hại cảnh quan môi trường và các loài sinh vật. ^d66-k2-d
 
 3. Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch có trách nhiệm sau đây: ^d66-k3
 
@@ -2178,7 +2179,7 @@ a) Thực hiện nội dung quy định tại [[#^d90-k2-b|điểm b khoản 2 �
 
 b) Xây dựng và tổ chức thực hiện việc giám sát và đánh giá hoạt động thích ứng với biến đổi khí hậu cấp ngành, cấp địa phương trong phạm vi quản lý của ngành, lĩnh vực. ^d90-k4-b
 
-5. Bộ trưởng Bộ Nông nghiệp và Môi trường ban hành tiêu chí đánh giá rủi ro khí hậu. ^d90-k5
+5. Bộ trưởng Bộ Nông nghiệp và Môi trường ban hành tiêu chí đánh giá rủi ro khí hậu. ^d90-k5
 
 #### Điều 91. Giảm nhẹ phát thải khí nhà kính
 
@@ -3242,7 +3243,7 @@ c) Sản xuất, kinh doanh có phát thải khí nhà kính phải sử dụng 
 
 #### Điều 139. Tổ chức và phát triển thị trường các-bon
 
-1. Thị trường các-bon trong nước gồm các hoạt động trao đổi hạn ngạch phát thải khí nhà kính và tín chỉ các-bon thu được từ cơ chế trao đổi, bù trừ tín chỉ các-bon trong nước và quốc tế phù hợp với quy định của pháp luật và điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên. ^d139-k1
+1. Thị trường các-bon trong nước gồm các hoạt động trao đổi hạn ngạch phát thải khí nhà kính và tín chỉ các-bon thu được từ cơ chế trao đổi, bù trừ tín chỉ các-bon trong nước và quốc tế phù hợp với quy định của pháp luật và điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên. ^d139-k1
 
 2. Các cơ sở phát thải khí nhà kính phải thực hiện kiểm kê khí nhà kính thuộc danh mục quy định tại [[#^d91-k3|khoản 3 Điều 91]] của Luật này được phân bổ hạn ngạch phát thải khí nhà kính và có quyền trao đổi, mua bán trên thị trường các-bon trong nước. ^d139-k2
 
@@ -3254,21 +3255,21 @@ b) Kết quả kiểm kê khí nhà kính cấp quốc gia, lĩnh vực và cơ 
 
 c) Lộ trình, phương thức giảm nhẹ phát thải khí nhà kính phù hợp với điều kiện của đất nước và cam kết quốc tế. ^d139-k3-c
 
-4. Cơ sở phát thải khí nhà kính chỉ được phát thải khí nhà kính trong hạn ngạch đã được phân bổ; trường hợp có nhu cầu phát thải vượt hạn ngạch được phân bổ thì mua hạn ngạch của đối tượng khác thông qua thị trường các-bon trong nước. ^d139-k4
+4. Cơ sở phát thải khí nhà kính chỉ được phát thải khí nhà kính trong hạn ngạch đã được phân bổ; trường hợp có nhu cầu phát thải vượt hạn ngạch được phân bổ thì mua hạn ngạch của đối tượng khác thông qua thị trường các-bon trong nước. ^d139-k4
 
-5. Cơ sở phát thải khí nhà kính thực hiện giảm phát thải khí nhà kính hoặc không sử dụng hết hạn ngạch phát thải được phân bổ thì được bán lại cho đối tượng khác có nhu cầu thông qua thị trường các-bon trong nước. ^d139-k5
+5. Cơ sở phát thải khí nhà kính thực hiện giảm phát thải khí nhà kính hoặc không sử dụng hết hạn ngạch phát thải được phân bổ thì được bán lại cho đối tượng khác có nhu cầu thông qua thị trường các-bon trong nước. ^d139-k5
 
 6. Cơ sở phát thải khí nhà kính tham gia các cơ chế trao đổi, bù trừ tín chỉ các-bon trong nước và quốc tế phù hợp với quy định của pháp luật và điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên được phép trao đổi tín chỉ các-bon trên thị trường các-bon trong nước. ^d139-k6
 
-7. Cơ sở phát thải khí nhà kính tham gia thị trường các-bon trong nước thực hiện trao đổi, đấu giá, vay mượn, nộp trả, chuyển giao hạn ngạch, tín chỉ các-bon; thực hiện các cơ chế trao đổi, bù trừ tín chỉ các-bon trong nước, quốc tế phù hợp với quy định của pháp luật và điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên. ^d139-k7
+7. Cơ sở phát thải khí nhà kính tham gia thị trường các-bon trong nước thực hiện trao đổi, đấu giá, vay mượn, nộp trả, chuyển giao hạn ngạch, tín chỉ các-bon; thực hiện các cơ chế trao đổi, bù trừ tín chỉ các-bon trong nước, quốc tế phù hợp với quy định của pháp luật và điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên. ^d139-k7
 
 8. Bộ Nông nghiệp và Môi trường trình Thủ tướng Chính phủ phê duyệt tổng hạn ngạch phát thải khí nhà kính theo giai đoạn và hằng năm. ^d139-k8
 
 9. Bộ Tài chính chủ trì, phối hợp với Bộ Nông nghiệp và Môi trường và các Bộ, cơ quan ngang Bộ có liên quan thành lập thị trường các-bon trong nước. ^d139-k9
 
-10. Bộ Nông nghiệp và Môi trường tổ chức phân bổ hạn ngạch phát thải khí nhà kính cho các đối tượng theo quy định tại [[#^d139-k2|khoản 2 Điều này]]; tổ chức vận hành thị trường các-bon trong nước và tham gia thị trường các-bon thế giới. ^d139-k10
+10. Bộ Nông nghiệp và Môi trường tổ chức phân bổ hạn ngạch phát thải khí nhà kính cho các đối tượng theo quy định tại [[#^d139-k2|khoản 2 Điều này]]; tổ chức vận hành thị trường các-bon trong nước và tham gia thị trường các-bon thế giới. ^d139-k10
 
-11. Chính phủ quy định chi tiết Điều này, chi phí phân bổ hạn ngạch phát thải khí nhà kính, lộ trình, thời điểm triển khai thị trường các-bon trong nước phù hợp với điều kiện kinh tế - xã hội của đất nước và điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên. ^d139-k11
+11. Chính phủ quy định chi tiết Điều này, chi phí phân bổ hạn ngạch phát thải khí nhà kính, lộ trình, thời điểm triển khai thị trường các-bon trong nước phù hợp với điều kiện kinh tế - xã hội của đất nước và điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên. ^d139-k11
 
 #### Điều 140. Bảo hiểm trách nhiệm bồi thường thiệt hại do sự cố môi trường
 
@@ -3812,7 +3813,7 @@ a) Bãi bỏ [[#Điều 37. Trách nhiệm của chủ dự án đầu tư sau k
 
 b) Sửa đổi, bổ sung [[#^d73-k1|khoản 1 Điều 73]] như sau: ^d169-k1-b
 
-“1. Bộ Tài nguyên và Môi trường, Ủy ban nhân dân cấp tỉnh thực hiện việc cấp, gia hạn, điều chỉnh, đình chỉ, thu hồi giấy phép về tài nguyên nước.
+“1. Bộ Tài nguyên và Môi trường, Ủy ban nhân dân cấp tỉnh thực hiện việc cấp, gia hạn, điều chỉnh, đình chỉ, thu hồi giấy phép về tài nguyên nước.
 
 Việc cấp giấy phép môi trường trong đó có nội dung xả nước thải vào nguồn nước được thực hiện theo quy định của pháp luật về bảo vệ môi trường.”.
 

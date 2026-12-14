@@ -160,9 +160,9 @@ nỘi dung bÁo cáo tài chính nhà nưỚC
 
 2. Nội dung của Báo cáo tình hình tài chính nhà nước ^d8-k2
 
-a) Tài sản của Nhà nước bao gồm tài sản giao cho các đối tượng quy định tại khoản 3, 4, 5, 6, 7, 8 [[#Điều 2. Đối tượng áp dụng|Điều 2]] Nghị định này quản lý, sử dụng và khai thác và theo quy định (đã bao gồm các khoản dự phòng tổn thất tài sản, nếu có) trình bày theo ngắn hạn và dài hạn, gồm: Tiền và các khoản tương đương tiền; đầu tư tài chính; các khoản phải thu; hàng tồn kho; cho vay; tài sản kết cấu hạ tầng; tài sản cố định tại đơn vị; mua sắm, xây dựng dở dang; tài sản khác. ^d8-k2-a
+a) Tài sản của Nhà nước bao gồm tài sản giao cho các đối tượng quy định tại khoản 3, 4, 5, 6, 7, 8 [[#Điều 2. Đối tượng áp dụng|Điều 2]] Nghị định này quản lý, sử dụng và khai thác và theo quy định (đã bao gồm các khoản dự phòng tổn thất tài sản, nếu có) trình bày theo ngắn hạn và dài hạn, gồm: Tiền và các khoản tương đương tiền; đầu tư tài chính; các khoản phải thu; hàng tồn kho; cho vay; tài sản kết cấu hạ tầng; tài sản cố định tại đơn vị; mua sắm, xây dựng dở dang; tài sản khác. ^d8-k2-a
 
-Tài sản của Nhà nước không bao gồm các tài sản cố định đặc thù (như: Cổ vật, hiện vật trưng bày trong bảo tàng, lăng tẩm, di tích lịch sử được xếp hạng, tài liệu cổ, tài liệu quý hiếm, thương hiệu của đơn vị sự nghiệp công lập,...); đất chưa giao quyền sử dụng; tài nguyên và các tài sản khác đang được theo dõi theo giá trị quy ước hoặc chưa xác định được giá trị.
+Tài sản của Nhà nước không bao gồm các tài sản cố định đặc thù (như: Cổ vật, hiện vật trưng bày trong bảo tàng, lăng tẩm, di tích lịch sử được xếp hạng, tài liệu cổ, tài liệu quý hiếm, thương hiệu của đơn vị sự nghiệp công lập,...); đất chưa giao quyền sử dụng; tài nguyên và các tài sản khác đang được theo dõi theo giá trị quy ước hoặc chưa xác định được giá trị.
 
 b) Nguồn vốn của Nhà nước, gồm: Nợ phải trả và tài sản thuần của Nhà nước ^d8-k2-b
 
@@ -180,11 +180,11 @@ Tài sản thuần của Nhà nước phản ánh nguồn vốn thực có của
 
 a) Doanh thu của Nhà nước ^d9-k2-a
 
-Doanh thu của Nhà nước là tổng các nguồn lực Nhà nước đã thu được hoặc sẽ thu được trong kỳ báo cáo làm tăng tài sản thuần của Nhà nước. Doanh thu của Nhà nước bao gồm: Doanh thu thuế; doanh thu phí, lệ phí; doanh thu từ dầu thô và khí thiên nhiên; doanh thu từ vốn góp và các khoản đầu tư của Nhà nước; doanh thu từ viện trợ không hoàn lại; doanh thu từ hoạt động sản xuất kinh doanh, dịch vụ và doanh thu khác phát sinh trong kỳ báo cáo của các đối tượng được quy định tại khoản 3, 5, 6, 7, 8 [[#Điều 2. Đối tượng áp dụng|Điều 2]] Nghị định này.
+Doanh thu của Nhà nước là tổng các nguồn lực Nhà nước đã thu được hoặc sẽ thu được trong kỳ báo cáo làm tăng tài sản thuần của Nhà nước. Doanh thu của Nhà nước bao gồm: Doanh thu thuế; doanh thu phí, lệ phí; doanh thu từ dầu thô và khí thiên nhiên; doanh thu từ vốn góp và các khoản đầu tư của Nhà nước; doanh thu từ viện trợ không hoàn lại; doanh thu từ hoạt động sản xuất kinh doanh, dịch vụ và doanh thu khác phát sinh trong kỳ báo cáo của các đối tượng được quy định tại khoản 3, 5, 6, 7, 8 [[#Điều 2. Đối tượng áp dụng|Điều 2]] Nghị định này.
 
 b) Chi phí của Nhà nước ^d9-k2-b
 
-Chi phí của Nhà nước là những khoản làm giảm nguồn lực của Nhà nước trong kỳ báo cáo dưới hình thức luồng tiền chi ra, hoặc sử dụng các tài sản, hoặc phát sinh các khoản nợ phải trả dẫn đến giảm tài sản thuần của Nhà nước. Chi phí của Nhà nước bao gồm: Chi phí tiền lương và chi phí khác cho con người; chi phí vật tư và dịch vụ đã sử dụng; chi phí khấu hao/hao mòn; chi phí tài chính và chi phí khác phát sinh trong kỳ báo cáo của các đối tượng được quy định tại khoản 3, 5, 6, 7, 8 [[#Điều 2. Đối tượng áp dụng|Điều 2]] Nghị định này.
+Chi phí của Nhà nước là những khoản làm giảm nguồn lực của Nhà nước trong kỳ báo cáo dưới hình thức luồng tiền chi ra, hoặc sử dụng các tài sản, hoặc phát sinh các khoản nợ phải trả dẫn đến giảm tài sản thuần của Nhà nước. Chi phí của Nhà nước bao gồm: Chi phí tiền lương và chi phí khác cho con người; chi phí vật tư và dịch vụ đã sử dụng; chi phí khấu hao/hao mòn; chi phí tài chính và chi phí khác phát sinh trong kỳ báo cáo của các đối tượng được quy định tại khoản 3, 5, 6, 7, 8 [[#Điều 2. Đối tượng áp dụng|Điều 2]] Nghị định này.
 
 c) Thặng dư/thâm hụt của Nhà nước ^d9-k2-c
 
@@ -216,11 +216,11 @@ Lưu chuyển tiền thuần trong kỳ phản ánh chênh lệch giữa tổng 
 
 đ) Tiền và các khoản tương đương tiền đầu kỳ ^d10-k2-dd
 
-Tiền và các khoản tương đương tiền đầu kỳ phản ánh số dư “Tiền và các khoản đương đương tiền” của Nhà nước tại thời điểm đầu kỳ báo cáo.
+Tiền và các khoản tương đương tiền đầu kỳ phản ánh số dư “Tiền và các khoản đương đương tiền” của Nhà nước tại thời điểm đầu kỳ báo cáo.
 
 e) Ảnh hưởng chênh lệch tỷ giá ^d10-k2-e
 
-Ảnh hưởng chênh lệch tỷ giá phản ánh chênh lệch tỷ giá do đánh giá lại số dư của tiền và các khoản tương đương tiền bằng ngoại tệ của Nhà nước tại thời điểm kết thúc kỳ báo cáo.
+Ảnh hưởng chênh lệch tỷ giá phản ánh chênh lệch tỷ giá do đánh giá lại số dư của tiền và các khoản tương đương tiền bằng ngoại tệ của Nhà nước tại thời điểm kết thúc kỳ báo cáo.
 
 g) Tiền và các khoản tương đương tiền cuối kỳ ^d10-k2-g
 
@@ -236,7 +236,7 @@ Tiền và các khoản tương đương tiền cuối kỳ phản ánh số dư
 
 Nội dung Thuyết minh Báo cáo tài chính nhà nước bao gồm các thông tin khái quát về tình hình kinh tế, xã hội; thông tin tổng quan Báo cáo tài chính nhà nước trong kỳ báo cáo; thuyết minh các số liệu về tình hình tài chính nhà nước, kết quả hoạt động tài chính nhà nước, lưu chuyển tiền tệ nhà nước.
 
-3. Biểu mẫu Thuyết minh Báo cáo tài chính nhà nước toàn quốc và Thuyết minh Báo cáo tài chính nhà nước tỉnh được quy định tại Phụ lục IV ban hành kèm theo Nghị định này. ^d11-k3
+3. Biểu mẫu Thuyết minh Báo cáo tài chính nhà nước toàn quốc và Thuyết minh Báo cáo tài chính nhà nước tỉnh được quy định tại Phụ lục IV ban hành kèm theo Nghị định này. ^d11-k3
 
 ## Chương III
 
@@ -262,7 +262,7 @@ c) Báo cáo tài chính nhà nước toàn quốc năm trước. ^d12-k2-c
 
 1. Bộ Tài chính chỉ đạo, tổ chức thực hiện lập, gửi Báo cáo tài chính nhà nước tỉnh theo các bước sau: ^d13-k1
 
-a) Tiếp nhận, kiểm tra Báo cáo cung cấp thông tin tài chính được quy định tại khoản 1, 2 [[#Điều 17. Trách nhiệm cung cấp thông tin tài chính để lập Báo cáo tài chính nhà nước tỉnh|Điều 17]] Nghị định này; phối hợp với các đơn vị hoàn thiện báo cáo (nếu cần thiết). ^d13-k1-a
+a) Tiếp nhận, kiểm tra Báo cáo cung cấp thông tin tài chính được quy định tại khoản 1, 2 [[#Điều 17. Trách nhiệm cung cấp thông tin tài chính để lập Báo cáo tài chính nhà nước tỉnh|Điều 17]] Nghị định này; phối hợp với các đơn vị hoàn thiện báo cáo (nếu cần thiết). ^d13-k1-a
 
 b) Tổng hợp thông tin báo cáo và loại trừ giao dịch nội bộ. ^d13-k1-b
 
@@ -276,7 +276,7 @@ d) Gửi Ủy ban nhân dân cấp tỉnh theo thời hạn quy định của �
 
 1. Bộ Tài chính lập, gửi Báo cáo tài chính nhà nước toàn quốc theo các bước sau: ^d14-k1
 
-a) Tiếp nhận, kiểm tra Báo cáo tài chính nhà nước tỉnh và các Báo cáo cung cấp thông tin tài chính được quy định tại khoản 1, 2, 3 [[#Điều 18. Trách nhiệm cung cấp thông tin tài chính để lập Báo cáo tài chính nhà nước toàn quốc|Điều 18]] Nghị định này; phối hợp với các đơn vị hoàn thiện báo cáo (nếu cần thiết). ^d14-k1-a
+a) Tiếp nhận, kiểm tra Báo cáo tài chính nhà nước tỉnh và các Báo cáo cung cấp thông tin tài chính được quy định tại khoản 1, 2, 3 [[#Điều 18. Trách nhiệm cung cấp thông tin tài chính để lập Báo cáo tài chính nhà nước toàn quốc|Điều 18]] Nghị định này; phối hợp với các đơn vị hoàn thiện báo cáo (nếu cần thiết). ^d14-k1-a
 
 b) Tổng hợp thông tin báo cáo và loại trừ các giao dịch nội bộ. ^d14-k1-b
 
@@ -328,7 +328,7 @@ b) Đơn vị kế toán cấp trên cao nhất thuộc cấp tỉnh, cấp xã 
 
 c) Đơn vị kế toán độc lập thuộc cấp tỉnh, cấp xã (Báo cáo tài chính năm và các Báo cáo cung cấp thông tin tài chính bổ sung). ^d17-k2-c
 
-3. Báo cáo cung cấp thông tin tài chính được gửi cho cơ quan có trách nhiệm lập Báo cáo tài chính nhà nước tỉnh trước ngày 05 tháng 4 năm sau. Cơ quan, đơn vị, tổ chức chịu trách nhiệm về tính chính xác và thực hiện giải trình, hoàn thiện Báo cáo cung cấp thông tin tài chính trong vòng 05 ngày làm việc kể từ ngày nhận được yêu cầu của cơ quan có trách nhiệm lập Báo cáo tài chính nhà nước tỉnh. ^d17-k3
+3. Báo cáo cung cấp thông tin tài chính được gửi cho cơ quan có trách nhiệm lập Báo cáo tài chính nhà nước tỉnh trước ngày 05 tháng 4 năm sau. Cơ quan, đơn vị, tổ chức chịu trách nhiệm về tính chính xác và thực hiện giải trình, hoàn thiện Báo cáo cung cấp thông tin tài chính trong vòng 05 ngày làm việc kể từ ngày nhận được yêu cầu của cơ quan có trách nhiệm lập Báo cáo tài chính nhà nước tỉnh. ^d17-k3
 
 4. Trường hợp các cơ quan, đơn vị, tổ chức không chấp hành đầy đủ, kịp thời chế độ cung cấp thông tin theo quy định tại Điều này, cơ quan có trách nhiệm lập Báo cáo tài chính nhà nước tỉnh đề nghị cơ quan tài chính có thẩm quyền tạm đình chỉ chi ngân sách của các cơ quan, đơn vị, tổ chức này (trừ các khoản chi lương, phụ cấp, trợ cấp xã hội, học bổng và một số khoản chi cấp thiết khác). Trường hợp cơ quan, đơn vị, tổ chức có văn bản giải trình nguyên nhân không chấp hành đầy đủ, kịp thời chế độ cung cấp thông tin là do đơn vị kế toán cấp dưới, chỉ thực hiện dừng chi ngân sách nhà nước của đơn vị kế toán cấp dưới đó. Việc chi trả chỉ được thực hiện trở lại khi cơ quan, đơn vị, tổ chức đã chấp hành đầy đủ quy định. ^d17-k4
 
@@ -340,7 +340,7 @@ c) Đơn vị kế toán độc lập thuộc cấp tỉnh, cấp xã (Báo cáo
 
 3. Đơn vị kế toán độc lập thuộc Trung ương cung cấp Báo cáo cung cấp thông tin tài chính, gồm: Báo cáo tài chính năm và các Báo cáo cung cấp thông tin tài chính bổ sung để lập Báo cáo tài chính nhà nước toàn quốc. ^d18-k3
 
-4. Báo cáo cung cấp thông tin tài chính được gửi cho Bộ Tài chính trước ngày 05 tháng 7 năm sau. Cơ quan, đơn vị, tổ chức chịu trách nhiệm về tính chính xác và thực hiện giải trình, hoàn thiện Báo cáo cung cấp thông tin tài chính trong vòng 05 ngày làm việc kể từ ngày nhận được yêu cầu của Bộ Tài chính. ^d18-k4
+4. Báo cáo cung cấp thông tin tài chính được gửi cho Bộ Tài chính trước ngày 05 tháng 7 năm sau. Cơ quan, đơn vị, tổ chức chịu trách nhiệm về tính chính xác và thực hiện giải trình, hoàn thiện Báo cáo cung cấp thông tin tài chính trong vòng 05 ngày làm việc kể từ ngày nhận được yêu cầu của Bộ Tài chính. ^d18-k4
 
 5. Trường hợp các cơ quan, đơn vị, tổ chức không chấp hành đầy đủ, kịp thời chế độ cung cấp thông tin quy định tại Điều này, Bộ Tài chính tạm đình chỉ chi ngân sách của các cơ quan, đơn vị này (trừ các khoản chi lương, phụ cấp, trợ cấp xã hội, học bổng và một số khoản chi cấp thiết khác). Trường hợp cơ quan, đơn vị, tổ chức có văn bản giải trình nguyên nhân không chấp hành đầy đủ, kịp thời chế độ cung cấp thông tin là do đơn vị kế toán cấp dưới, chỉ thực hiện dừng chi ngân sách nhà nước của đơn vị kế toán cấp dưới đó. Việc chi trả chỉ được thực hiện trở lại khi cơ quan, đơn vị, tổ chức đã chấp hành đầy đủ quy định. ^d18-k5
 

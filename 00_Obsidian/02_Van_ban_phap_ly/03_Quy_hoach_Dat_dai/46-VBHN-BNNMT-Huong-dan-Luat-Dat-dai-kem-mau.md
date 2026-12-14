@@ -16,7 +16,7 @@ do_tin_cay: "Văn bản gốc – PDF có lớp chữ (bản lưu máy)"
 so_dieu: 124
 ten_file_pdf: "46-VBHN-BNNMT-Huong-dan-Luat-Dat-dai-kem-mau.pdf"
 duong_dan_goc: "03. Quy hoạch – Đất đai\\46-VBHN-BNNMT-Huong-dan-Luat-Dat-dai-kem-mau.pdf"
-ngay_cap_nhat: 2026-12-08
+ngay_cap_nhat: 2026-12-14
 co_quan_ban_hanh: "Chính phủ"
 ma_linh_vuc: "03"
 tags:
@@ -28,6 +28,7 @@ tags:
   - nam/y2024
   - nguon/pdf-ban-luu
 aliases:
+  - "102/2024/NĐ-CP"
   - "46/VBHN-BNNMT-Huong-dan-Luat-Dat-dai-kem-mau"
   - "46/VBHN-BNNMT"
 ---
@@ -265,7 +266,9 @@ k) Đất khu vui chơi, giải trí công cộng, sinh hoạt cộng đồng l�
 
 11. Đất phi nông nghiệp khác gồm đất có công trình phục vụ sản xuất, kinh doanh hoặc đất được giao, cho thuê, cho phép chuyển mục đích sử dụng đất nhưng không có công trình và không thuộc các trường hợp quy định tại [[#^d4-k7-c|điểm c khoản 7 Điều 4]] và các khoản 1, 2, 3, 4, 5, 6, 7, 8, 9 và 10 Điều này. ^d5-k11
 
-#### Điều 6. Quy định chi tiết loại đất trong nhóm đất chưa sử dụng Nhóm đất chưa sử dụng là đất chưa xác định mục đích sử dụng và chưa giao, chưa cho thuê, cụ thể như sau:
+#### Điều 6. Quy định chi tiết loại đất trong nhóm đất chưa sử dụng
+
+Nhóm đất chưa sử dụng là đất chưa xác định mục đích sử dụng và chưa giao, chưa cho thuê, cụ thể như sau:
 
 Quy định chi tiết loại đất trong nhóm đất chưa sử dụng Nhóm đất chưa sử dụng là đất chưa xác định mục đích sử dụng và chưa giao, chưa cho thuê, cụ thể như sau:
 
@@ -963,7 +966,7 @@ c) Đã trực tiếp tham gia lập ít nhất 01 quy hoạch cùng cấp hoặ
 
 ## Chương IV – THU HỒI ĐẤT, TRƯNG DỤNG ĐẤT
 
-### Mục 1 – THU HỒI ĐẤT VÌ MỤC ĐÍCH QUỐC PHÒNG, AN NINH; THU HỒI ĐẤT ĐỂ PHÁT TRIỂN KINH TẾ - XÃ HỘI VÌ LỢI ÍCH QUỐC GIA, CÔNG CỘNG
+### Mục 1 – THU HỒI ĐẤT VÌ MỤC ĐÍCH QUỐC PHÒNG, AN NINH; THU HỒI ĐẤT ĐỂ PHÁT TRIỂN KINH TẾ - XÃ HỘI VÌ LỢI ÍCH QUỐC GIA, CÔNG CỘNG
 
 #### Điều 25. Thu hồi đất quốc phòng, an ninh để thực hiện các dự án phát triển kinh tế - xã hội quy định tại khoản 1 Điều 84 Luật Đất đai
 

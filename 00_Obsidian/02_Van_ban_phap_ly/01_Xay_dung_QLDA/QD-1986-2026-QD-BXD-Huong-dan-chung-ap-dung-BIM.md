@@ -223,7 +223,7 @@ Các tài liệu viện dẫn sau đây là cần thiết để áp dụng Hư�
 
 Các thuật ngữ và định nghĩa sử dụng trong Hướng dẫn này được hiểu theo Bảng 1.
 
-Bảng 1 Thuật ngữ và định nghĩa
+Bảng 1 Thuật ngữ và định nghĩa
 
 **STT Thuật ngữ Định nghĩa Từ tiếng Anh Viết tắt**
 
@@ -457,9 +457,9 @@ A Chủ đầu tư (hoặc đơn vị được chủ đầu tư ủy quyền qu�
 
 Giai đoạn chuẩn bị dự án áp dụng thống nhất cho mọi hình thức triển khai dự án (mục 1.1.1). Ở giai đoạn này, tư vấn lập dự án trực tiếp tạo lập mô hình BIM; tư vấn thẩm tra và tư vấn BIM hỗ trợ chủ đầu tư/cơ quan chuẩn bị dự án kiểm tra, kiểm soát mô hình; cơ quan chuyên môn về xây dựng tiếp nhận dữ liệu BIM phục vụ thẩm định. Kết quả áp dụng BIM tại giai đoạn này là căn cứ để chủ đầu tư/cơ quan chuẩn bị dự án xây dựng yêu cầu BIM cho giai đoạn thực hiện dự án.
 
-Vai trò và nhiệm vụ chính của các chủ thể tham gia dự án áp dụng BIM tại giai đoạn chuẩn bị dự án được nêu tại Bảng 2; vai trò và nhiệm vụ chi tiết xem tại Phụ lục 01.
+Vai trò và nhiệm vụ chính của các chủ thể tham gia dự án áp dụng BIM tại giai đoạn chuẩn bị dự án được nêu tại Bảng 2; vai trò và nhiệm vụ chi tiết xem tại Phụ lục 01.
 
-Bảng 2 Vai trò và nhiệm vụ chính của các chủ thể tham gia dự án áp dụng BIM tại giai đoạn chuẩn bị dự án
+Bảng 2 Vai trò và nhiệm vụ chính của các chủ thể tham gia dự án áp dụng BIM tại giai đoạn chuẩn bị dự án
 
 | Ký hiệu | Bên tham gia | Vai trò tổng thể | Nhiệm vụ chính |
 | --- | --- | --- | --- |
@@ -492,7 +492,7 @@ a) Dự án thực hiện theo hình thức thiết kế - đấu thầu - thi c
 
 thiết kế - đấu thầu - thi công Hình thức DBB tách riêng gói thầu tư vấn thiết kế và gói thầu thi công xây dựng nên quá trình áp dụng BIM chia thành hai giai đoạn. Giai đoạn thiết kế: tư vấn thiết kế lập mô hình BIM; tư vấn thẩm tra kiểm tra mô hình; Chủ đầu tư nghiệm thu mô hình và cung cấp dữ liệu BIM cho cơ quan chuyên môn về xây dựng. Giai đoạn thi công: Chủ đầu tư bàn giao mô hình thiết kế đã duyệt cho nhà thầu thi công; nhà thầu thi công tiếp nhận, phát triển thành mô hình thi công và cập nhật mô hình hoàn công; tư vấn giám sát sử dụng mô hình để kiểm tra, nghiệm thu. Vai trò và nhiệm vụ chính của các chủ thể nêu tại Bảng 3; vai trò và nhiệm vụ chi tiết xem tại Phụ lục 01.
 
-Bảng 3 Vai trò và nhiệm vụ chính của các chủ thể tham gia dự án áp dụng BIM thực hiện theo hình thức DBB - giai đoạn thực hiện dự án
+Bảng 3 Vai trò và nhiệm vụ chính của các chủ thể tham gia dự án áp dụng BIM thực hiện theo hình thức DBB - giai đoạn thực hiện dự án
 
 |  | Ký |  |  | Bên tham |  | Vai trò tổng thể |  |  | Nhiệm vụ chính |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -572,7 +572,7 @@ tích hợp Ở hình thức tích hợp (EC, EP, PC, EPC, chìa khóa trao tay)
 
 Các hình thức tích hợp có chung cách tổ chức áp dụng BIM nhưng khác nhau ở phạm vi công việc của tổng thầu/nhà thầu chính. Phạm vi tham gia theo từng hình thức, đối chiếu với mục 1.1.2, được tổng hợp tại Bảng 4.
 
-Bảng 4 Phạm vi tham gia của tổng thầu/nhà thầu chính theo từng hình thức tích hợp
+Bảng 4 Phạm vi tham gia của tổng thầu/nhà thầu chính theo từng hình thức tích hợp
 
 | Giai đoạn |  |  |  | Hình thức |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -599,7 +599,7 @@ Bảng 4 Phạm vi tham gia của tổng thầu/nhà thầu chính theo từng h
 
 Vai trò và nhiệm vụ chính của các chủ thể tham gia dự án áp dụng BIM thực hiện theo hình thức tích hợp - giai đoạn thực hiện dự án nêu tại Bảng 5. Các nhiệm vụ chi tiết của các chủ thể trên tham khảo tại Phụ lục 01.
 
-Bảng 5 Vai trò và nhiệm vụ chính của các chủ thể tham gia dự án áp dụng BIM thực hiện theo hình thức tích hợp - giai đoạn thực hiện dự án
+Bảng 5 Vai trò và nhiệm vụ chính của các chủ thể tham gia dự án áp dụng BIM thực hiện theo hình thức tích hợp - giai đoạn thực hiện dự án
 
 | Ký hiệu | Bên tham gia | Vai trò tổng thể | Nhiệm vụ chính |
 | --- | --- | --- | --- |
@@ -690,9 +690,9 @@ b) Xác định mục tiêu cụ thể và dự kiến nội dung áp dụng BIM
 
 - Quản lý thông tin dữ liệu cần thiết cho quá trình vận hành và bảo trì công trình.
 
-Chủ đầu tư xác định mức độ ưu tiên của các mục tiêu để lựa chọn nội dung áp dụng. Bảng 6 minh họa liên kết giữa mục tiêu và nội dung áp dụng BIM tiềm năng.
+Chủ đầu tư xác định mức độ ưu tiên của các mục tiêu để lựa chọn nội dung áp dụng. Bảng 6 minh họa liên kết giữa mục tiêu và nội dung áp dụng BIM tiềm năng.
 
-Bảng 6 Mẫu xác định mục tiêu áp dụng BIM và nội dung áp dụng BIM tiềm năng
+Bảng 6 Mẫu xác định mục tiêu áp dụng BIM và nội dung áp dụng BIM tiềm năng
 
 **Mức độ**
 
@@ -715,9 +715,9 @@ Bảng 6 Mẫu xác định mục tiêu áp dụng BIM và nội dung áp dụng
 
 Mục tiêu của việc phân tích nội dung áp dụng BIM là để xem xét giữa giá trị có thể mang lại cho dự án và các yêu cầu cần thiết đối với các đơn vị tham gia để thực hiện được các nội dung áp dụng BIM này.
 
-Bảng 7 thể hiện ví dụ phân tích nội dung áp dụng BIM. Ví dụ này bao gồm danh sách nội dung áp dụng BIM tiềm năng (đã được xác định tại Bước 1), cùng với các yêu cầu kinh nghiệm và năng lực cần thiết của các bên dự kiến tham gia trong dự án. Việc so sánh giữa giá trị mang lại và yêu cầu kinh nghiệm, năng lực để quyết định có thực hiện nội dung áp dụng BIM đó không.
+Bảng 7 thể hiện ví dụ phân tích nội dung áp dụng BIM. Ví dụ này bao gồm danh sách nội dung áp dụng BIM tiềm năng (đã được xác định tại Bước 1), cùng với các yêu cầu kinh nghiệm và năng lực cần thiết của các bên dự kiến tham gia trong dự án. Việc so sánh giữa giá trị mang lại và yêu cầu kinh nghiệm, năng lực để quyết định có thực hiện nội dung áp dụng BIM đó không.
 
-Bảng 7 Mẫu bảng phân tích nội dung áp dụng BIM
+Bảng 7 Mẫu bảng phân tích nội dung áp dụng BIM
 
 **Nội dung áp**
 
@@ -860,11 +860,11 @@ Mã trạng thái trong CDE dùng để:
 
 - Làm rõ nơi chứa thông tin trong CDE.
 
-Bảng 8 là ví dụ về các mã trạng thái cho các công-te-nơ thông tin trong một CDE. Mỗi mã có một mô tả tương ứng về cách thức sử dụng để thống nhất giữa các bên.
+Bảng 8 là ví dụ về các mã trạng thái cho các công-te-nơ thông tin trong một CDE. Mỗi mã có một mô tả tương ứng về cách thức sử dụng để thống nhất giữa các bên.
 
-Các dự án có thể dựa vào Bảng 8 để điều chỉnh phù hợp với dự án.
+Các dự án có thể dựa vào Bảng 8 để điều chỉnh phù hợp với dự án.
 
-Bảng 8 Mã trạng thái cho các công-te-nơ thông tin trong một CDE3
+Bảng 8 Mã trạng thái cho các công-te-nơ thông tin trong một CDE3
 
 | Trạng thái | Mô tả | Mã phiên bản | Dữ liệu hình học | Dữ liệu thông tin, thuộc tính | Tài liệu |
 | --- | --- | --- | --- | --- | --- |
@@ -946,7 +946,7 @@ Tiêu chuẩn kinh nghiệm hợp đồng BIM cần áp dụng linh hoạt theo 
 
 Kế hoạch thực hiện BIM sơ bộ (Pre-BEP): Các nhà thầu thể hiện hiểu biết về quy trình BIM và khả năng đáp ứng các nội dung áp dụng BIM.
 
-Bảng 9 Mẫu bảng đánh giá năng lực nhà thầu (liên quan đến nội dung BIM)
+Bảng 9 Mẫu bảng đánh giá năng lực nhà thầu (liên quan đến nội dung BIM)
 
 | STT | Tiêu chuẩn | Điểm tối đa | Điểm tối thiểu4 | Điểm đánh giá |
 | --- | --- | --- | --- | --- |
@@ -1315,7 +1315,7 @@ LOD-G 100 LOD-G 200 LOD-G 300 LOD-G 350 LOD-G 400
 
 *Hình 15 Minh họa các mức độ chi tiết hình học*
 
-Bảng 11 Thang tham chiếu mức độ chi tiết hình học (LOD-G)
+Bảng 11 Thang tham chiếu mức độ chi tiết hình học (LOD-G)
 
 | LOD- G | Tên tham chiếu | Mô tả yêu cầu hình học | Giai đoạn tham khảo (không ràng buộc) | Ví dụ minh họa |
 | --- | --- | --- | --- | --- |
@@ -1370,7 +1370,7 @@ Thông thường, các bên xác định LOD-I bằng cách trả lời các “
 
 Mỗi bảng hỏi thông thường gồm 4 nội dung:
 
-Bảng 12 Nội dung để xác định Mức độ thông tin (LOD-I)
+Bảng 12 Nội dung để xác định Mức độ thông tin (LOD-I)
 
 | Nội dung | Câu hỏi | Ví dụ | Kết quả LOD-I xác định |
 | --- | --- | --- | --- |
@@ -1391,7 +1391,7 @@ Nội dung thông tin tối thiểu cho đối tượng, cấu kiện:
 
 d) Mức độ tài liệu (DOC) Mức độ tài liệu (DOC) đề cập đến loại tài liệu cần được liên kết với các mục đích sử dụng nhằm đáp ứng các yêu cầu đã xác định. Các Bộ phận thực hiện BIM cần hiểu rõ các yêu cầu về sản phẩm bàn giao của mình đối với từng mục đích sử dụng cụ thể trong LOIN để liệt kê cụ thể các loại tài liệu kèm theo các đối tượng/cấu kiện tại bảng Kế hoạch chuyển giao thông tin nhiệm vụ (TIDP).
 
-Bảng 13 Các loại tài liệu đính kèm (DOC) theo giai đoạn
+Bảng 13 Các loại tài liệu đính kèm (DOC) theo giai đoạn
 
 | Loại tài liệu | Mô tả | Giai đoạn tham khảo (không ràng buộc) |
 | --- | --- | --- |
@@ -1450,7 +1450,7 @@ Mô hình thông tin công trình được xem xét từ 4 góc độ khác nhau
 
 - Về quản lý thông tin: các hồ sơ thiết kế cần được cung cấp dựa theo các nguyên tắc quản lý thông tin trong Yêu cầu thông tin trao đổi của chủ đầu tư bao gồm: các báo cáo mô hình trong các giai đoạn, danh mục tài liệu và các tài liệu tự kiểm tra.
 
-Bộ phận thực hiện BIM kiểm tra chất lượng nội bộ đối với từng thành phần và cấu kiện trong các mô hình thuộc phạm vi công việc theo Kế hoạch chuyển giao thông tin nhiệm vụ (TIDP) trước khi chuyển cho đơn vị thực hiện kiểm tra đánh giá.
+Bộ phận thực hiện BIM kiểm tra chất lượng nội bộ đối với từng thành phần và cấu kiện trong các mô hình thuộc phạm vi công việc theo Kế hoạch chuyển giao thông tin nhiệm vụ (TIDP) trước khi chuyển cho đơn vị thực hiện kiểm tra đánh giá.
 
 b) Kiểm tra đánh giá chất lượng mô hình của đơn vị thực hiện: Đơn vị thực hiện kiểm tra sản phẩm theo tiến độ Kế hoạch chuyển giao thông tin nhiệm vụ (TIDP).
 
@@ -1466,7 +1466,7 @@ Một trong những phần quan trọng nhất của kiểm tra chất lượng 
 
 Bảng tiêu chí dưới đây được xây dựng nhằm làm rõ các yêu cầu cụ thể trong quá trình kiểm tra và đánh giá chất lượng mô hình BIM của đơn vị thực hiện trước khi mô hình được chia sẻ, phối hợp hoặc bàn giao chính thức cho chủ đầu tư. Các tiêu chí này đóng vai trò là cơ sở thống nhất để xác định mức độ hoàn thiện và độ tin cậy của mô hình, bảo đảm mô hình đã đáp ứng đủ các yêu cầu kỹ thuật, thông tin và trình bày theo Kế hoạch thực hiện BIM (BEP) của dự án. Việc đánh giá theo bảng này sẽ do người phụ trách điều phối BIM dự án thực hiện để bảo đảm tính thống nhất và khả năng truy vết của kết quả kiểm tra. Kết quả đánh giá là căn cứ để chấp thuận mô hình BIM trong giai đoạn phối hợp, nghiệm thu và bàn giao thông tin.
 
-Bảng 15 Tiêu chí đánh giá chất lượng mô hình BIM phục vụ chia sẻ, phối hợp và bàn giao
+Bảng 15 Tiêu chí đánh giá chất lượng mô hình BIM phục vụ chia sẻ, phối hợp và bàn giao
 
 | STT | Tiêu chí kiểm tra, đánh giá | Đạt | Chưa đạt |
 | --- | --- | --- | --- |
@@ -1831,11 +1831,11 @@ Việc kiểm tra và nghiệm thu mô hình của chủ đầu tư được th�
 
 Kiểm soát chất lượng mô hình cần bảo đảm: Nội dung kỹ thuật tuân thủ theo các hướng dẫn; Thông tin dữ liệu theo yêu cầu từng giai đoạn dự án và việc sử dụng cần phù hợp với mục đích đã đề ra.
 
-- Về kỹ thuật: Mô hình được tạo lập tuân thủ theo quy trình, hướng dẫn và hệ thống phân loại;
+- Về kỹ thuật: Mô hình được tạo lập tuân thủ theo quy trình, hướng dẫn và hệ thống phân loại;
 
 - Về thông tin: Mô hình cần chứa dữ liệu theo yêu cầu thông tin trong từng giai đoạn dự án (thiết kế, thi công và bảo trì...);
 
-- Đánh giá chất lượng: Các giải pháp xử lý xung đột giữa các đối tượng mô hình, độ chính xác và mức độ chi tiết theo yêu cầu.
+- Đánh giá chất lượng: Các giải pháp xử lý xung đột giữa các đối tượng mô hình, độ chính xác và mức độ chi tiết theo yêu cầu.
 
 Sau khi kiểm tra và nghiệm thu mô hình và các tài liệu có liên quan (báo cáo kiểm tra, xử lý xung đột,…) sẽ được chuyển sang khu vực “Phát hành”.
 
@@ -3923,9 +3923,9 @@ Các thông tin BIM trong dự án cần được trao đổi thông qua Môi tr
 
 ##### 6.1.1. Mô tả Giải pháp CDE cần đáp ứng và hỗ trợ các yêu cầu theo TCVN 14177-1:2024 và sử
 
-dụng quy trình xử lý công việc chứa đầy đủ các nội dung: CÔNG VIỆC ĐANG TIẾN HÀNH (WIP) - CHIA SẺ - ĐÃ PHÁT HÀNH – LƯU TRỮ.
+dụng quy trình xử lý công việc chứa đầy đủ các nội dung: CÔNG VIỆC ĐANG TIẾN HÀNH (WIP) - CHIA SẺ - ĐÃ PHÁT HÀNH – LƯU TRỮ.
 
-____ [Ghi tên chủ đầu tư] sẽ quản lý CDE và sẽ cung cấp quyền truy cập cho các Nhà thầu. Tất cả thông tin (báo cáo, bản vẽ, mô hình, chỉ dẫn kỹ thuật,…) được tạo lập và chia sẻ trên CDE theo quy trình quy định.
+____ [Ghi tên chủ đầu tư] sẽ quản lý CDE và sẽ cung cấp quyền truy cập cho các Nhà thầu. Tất cả thông tin (báo cáo, bản vẽ, mô hình, chỉ dẫn kỹ thuật,…) được tạo lập và chia sẻ trên CDE theo quy trình quy định.
 
 Nhà thầu sử dụng CDE để tạo, chia sẻ và phát hành thông tin dự án nhằm bảo đảm tính nhất quán và kịp thời theo quy trình quy định tại TCVN 14177-1:2024.
 
@@ -4138,7 +4138,7 @@ Quy ước đặt tên được thống nhất sử dụng trong suốt quá tr�
 
 ### 1. Quy ước chung
 
-Các ký tự được phép dùng đặt tên thư mục là a-z, A-Z, 0-9, dấu ngang (-) và dấu gạch dưới (_). Dấu cách, các chữ cái có dấu trong tiếng Việt (ă, â, đ, ê, ô, ơ, ư) và các ký tự đặc biệt không nên sử dụng.
+Các ký tự được phép dùng đặt tên thư mục là a-z, A-Z, 0-9, dấu ngang (-) và dấu gạch dưới (_). Dấu cách, các chữ cái có dấu trong tiếng Việt (ă, â, đ, ê, ô, ơ, ư) và các ký tự đặc biệt không nên sử dụng.
 
 Các thư mục và tệp tin nên được đặt tên ngắn nhất có thể vì các giới hạn số ký tự trong các đường dẫn tệp tin bị khống chế bởi các hệ điều hành và phần mềm.
 
@@ -5004,7 +5004,7 @@ Quy ước đặt tên được thống nhất sử dụng trong suốt quá tr�
 
 ### 1. Quy ước chung
 
-Các ký tự được phép dùng đặt tên thư mục là a-z, A-Z, 0-9, dấu ngang (-) và dấu gạch dưới (_). Dấu cách, các chữ cái có dấu trong tiếng Việt (ă, â, đ, ê, ô, ơ, ư) và các ký tự đặc biệt không nên sử dụng.
+Các ký tự được phép dùng đặt tên thư mục là a-z, A-Z, 0-9, dấu ngang (-) và dấu gạch dưới (_). Dấu cách, các chữ cái có dấu trong tiếng Việt (ă, â, đ, ê, ô, ơ, ư) và các ký tự đặc biệt không nên sử dụng.
 
 Các thư mục và tệp tin nên được đặt tên ngắn nhất có thể vì các giới hạn số ký tự trong các đường dẫn tệp tin bị khống chế bởi các hệ điều hành và phần mềm.
 

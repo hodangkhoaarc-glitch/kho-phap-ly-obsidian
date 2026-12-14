@@ -30,6 +30,7 @@ tags:
   - nam/y2026
   - nguon/cong-bao-docx
 aliases:
+  - "36/2018/QH14"
   - "65/VBHN-VPQH"
   - "65-VBHN-VPQH-Luat-Phong-chong-tham-nhung"
 ---

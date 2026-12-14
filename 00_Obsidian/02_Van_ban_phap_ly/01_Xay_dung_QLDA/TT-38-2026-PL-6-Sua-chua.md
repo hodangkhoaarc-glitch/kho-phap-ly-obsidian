@@ -60,19 +60,19 @@ HÀ NỘI - 2026
 %% trang 2 %%
 Phần 1 THUYẾT MINH ĐỊNH MỨC DỰ TOÁN SỬA CHỮA VÀ BẢO DƯỠNG CÔNG TRÌNH XÂY DỰNG
 
-1\. Nội dung định mức dự toán sửa chữa và bảo dưỡng công trình xây dựng a. Định mức dự toán sửa chữa và bảo dưỡng công trình xây dựng quy định mức hao phí về vật liệu, lao động và máy thi công để hoàn thành một đơn vị khối lượng công tác sửa chữa và bảo dưỡng từ khi chuẩn bị đến khi kết thúc công tác sửa chữa và bảo dưỡng theo đúng yêu cầu kỹ thuật. b. Định mức dự toán sửa chữa và bảo dưỡng công trình xây dựng được lập trên cơ sở các quy chuẩn, tiêu chuẩn xây dựng; quy định về quản lý kỹ thuật, thi công, nghiệm thu; biện pháp thi công phổ biến và tiến bộ khoa học kỹ thuật trong xây dựng. c. Định mức dự toán sửa chữa và bảo dưỡng công trình xây dựng bao gồm: mã hiệu, tên công tác, đơn vị tính, thành phần công việc, qui định áp dụng (nếu có) và bảng các hao phí định mức; trong đó:
+1\. Nội dung định mức dự toán sửa chữa và bảo dưỡng công trình xây dựng a. Định mức dự toán sửa chữa và bảo dưỡng công trình xây dựng quy định mức hao phí về vật liệu, lao động và máy thi công để hoàn thành một đơn vị khối lượng công tác sửa chữa và bảo dưỡng từ khi chuẩn bị đến khi kết thúc công tác sửa chữa và bảo dưỡng theo đúng yêu cầu kỹ thuật. b. Định mức dự toán sửa chữa và bảo dưỡng công trình xây dựng được lập trên cơ sở các quy chuẩn, tiêu chuẩn xây dựng; quy định về quản lý kỹ thuật, thi công, nghiệm thu; biện pháp thi công phổ biến và tiến bộ khoa học kỹ thuật trong xây dựng. c. Định mức dự toán sửa chữa và bảo dưỡng công trình xây dựng bao gồm: mã hiệu, tên công tác, đơn vị tính, thành phần công việc, qui định áp dụng (nếu có) và bảng các hao phí định mức; trong đó:
 
-- Thành phần công việc qui định nội dung các bước công việc từ khi chuẩn bị đến khi hoàn thành công tác sửa chữa và bảo dưỡng theo điều kiện kỹ thuật, điều kiện thi công và biện pháp thi công cụ thể.
+- Thành phần công việc qui định nội dung các bước công việc từ khi chuẩn bị đến khi hoàn thành công tác sửa chữa và bảo dưỡng theo điều kiện kỹ thuật, điều kiện thi công và biện pháp thi công cụ thể.
 
 - Bảng các hao phí định mức gồm:
 
-\+ Mức hao phí vật liệu: Là số lượng vật liệu chính, vật liệu phụ, các cấu kiện hoặc các bộ phận rời lẻ, vật liệu luân chuyển (không kể vật liệu cần dùng cho máy thi công và những vật liệu tính trong chi phí chung) cần thiết cho việc hoàn thành một đơn vị khối lượng công tác sửa chữa và bảo dưỡng.
+\+ Mức hao phí vật liệu: Là số lượng vật liệu chính, vật liệu phụ, các cấu kiện hoặc các bộ phận rời lẻ, vật liệu luân chuyển (không kể vật liệu cần dùng cho máy thi công và những vật liệu tính trong chi phí chung) cần thiết cho việc hoàn thành một đơn vị khối lượng công tác sửa chữa và bảo dưỡng.
 
-\+ Mức hao phí lao động: Là số ngày công lao động của công nhân cần thiết để hoàn thành một đơn vị khối lượng công tác sửa chữa và bảo dưỡng từ khi chuẩn bị đến khi kết thúc. Mức hao phí lao động được tính bằng số ngày công của công nhân.
+\+ Mức hao phí lao động: Là số ngày công lao động của công nhân cần thiết để hoàn thành một đơn vị khối lượng công tác sửa chữa và bảo dưỡng từ khi chuẩn bị đến khi kết thúc. Mức hao phí lao động được tính bằng số ngày công của công nhân.
 
-\+ Mức hao phí máy thi công: Là số ca sử dụng máy thi công trực tiếp thi công, máy phục vụ cần thiết (nếu có) để hoàn thành một đơn vị khối lượng công tác sửa chữa và bảo dưỡng. Mức hao phí máy thi công trực tiếp thi công được tính bằng số lượng ca máy sử dụng. Mức hao phí máy phục vụ được tính bằng tỷ lệ % trên chi phí máy thi công trực tiếp thi công.
+\+ Mức hao phí máy thi công: Là số ca sử dụng máy thi công trực tiếp thi công, máy phục vụ cần thiết (nếu có) để hoàn thành một đơn vị khối lượng công tác sửa chữa và bảo dưỡng. Mức hao phí máy thi công trực tiếp thi công được tính bằng số lượng ca máy sử dụng. Mức hao phí máy phục vụ được tính bằng tỷ lệ % trên chi phí máy thi công trực tiếp thi công.
 
-2\. Kết cấu tập định mức dự toán sửa chữa và bảo dưỡng công trình xây dựng Tập định mức dự toán sửa chữa và bảo dưỡng công trình xây dựng bao gồm 4 chương được mã hóa thống nhất theo nhóm, loại công tác hoặc kết cấu xây dựng, cụ thể như sau:
+2\. Kết cấu tập định mức dự toán sửa chữa và bảo dưỡng công trình xây dựng Tập định mức dự toán sửa chữa và bảo dưỡng công trình xây dựng bao gồm 4 chương được mã hóa thống nhất theo nhóm, loại công tác hoặc kết cấu xây dựng, cụ thể như sau:
 
 ## Chương I – : Công tác phá dỡ, tháo dỡ, làm sạch bộ phận, kết cấu công trình
 
@@ -85,9 +85,9 @@ Phần 1 THUYẾT MINH ĐỊNH MỨC DỰ TOÁN SỬA CHỮA VÀ BẢO DƯỠNG 
 %% trang 3 %%
 3\. Hướng dẫn áp dụng định mức dự toán sửa chữa và bảo dưỡng công trình xây dựng
 
-a. Định mức dự toán sửa chữa và bảo dưỡng công trình xây dựng áp dụng đối với công trình sửa chữa và bảo dưỡng theo quy định.
+a. Định mức dự toán sửa chữa và bảo dưỡng công trình xây dựng áp dụng đối với công trình sửa chữa và bảo dưỡng theo quy định.
 
-b. Đối với một số loại công tác sửa chữa công trình chưa được quy định trong tập định mức này như: đào, đắp đất, đá, cát; sản xuất, lắp dựng các cấu kiện bê tông đúc sẵn, cấu kiện gỗ, cấu kiện sắt thép; lắp đặt hệ thống điện, nước,... thì áp dụng định mức dự toán xây dựng công trình và điều chỉnh theo hệ số sau:
+b. Đối với một số loại công tác sửa chữa công trình chưa được quy định trong tập định mức này như: đào, đắp đất, đá, cát; sản xuất, lắp dựng các cấu kiện bê tông đúc sẵn, cấu kiện gỗ, cấu kiện sắt thép; lắp đặt hệ thống điện, nước,... thì áp dụng định mức dự toán xây dựng công trình và điều chỉnh theo hệ số sau:
 
 \+ Hệ số điều chỉnh vật liệu:
 
@@ -99,28 +99,28 @@ k = 1,02
 
 c. Định mức dự toán sửa chữa và bảo dưỡng công trình chưa quy định hao phí gia công, lắp dựng, tháo dỡ dàn giáo, khung dàn, sàn đạo, giằng chống đỡ, gia cố,... và vận chuyển vật liệu, phế thải ngoài phạm vi quy định.
 
-d. Định mức cấp phối 1m3 vữa xây, vữa bê tông các loại và cấp phối vật liệu 1 tấn bê tông nhựa... sử dụng cho công tác sửa chữa và bảo dưỡng công trình xây dựng áp dụng định mức cấp phối vật liệu qui định trong định mức dự toán xây dựng công trình.
+d. Định mức cấp phối 1m3 vữa xây, vữa bê tông các loại và cấp phối vật liệu 1 tấn bê tông nhựa... sử dụng cho công tác sửa chữa và bảo dưỡng công trình xây dựng áp dụng định mức cấp phối vật liệu qui định trong định mức dự toán xây dựng công trình.
 
-e. Ngoài thuyết minh áp dụng chung, trong từng chương của định mức dự toán sửa chữa và bảo dưỡng công trình xây dựng còn có thuyết minh và hướng dẫn áp dụng cụ thể đối với từng nhóm, loại công tác sửa chữa và bảo dưỡng phù hợp với yêu cầu kỹ thuật, điều kiện thi công và biện pháp thi công.
+e. Ngoài thuyết minh áp dụng chung, trong từng chương của định mức dự toán sửa chữa và bảo dưỡng công trình xây dựng còn có thuyết minh và hướng dẫn áp dụng cụ thể đối với từng nhóm, loại công tác sửa chữa và bảo dưỡng phù hợp với yêu cầu kỹ thuật, điều kiện thi công và biện pháp thi công.
 
 %% trang 4 %%
 Phần 2 ĐỊNH MỨC DỰ TOÁN SỬA CHỮA VÀ BẢO DƯỠNG CÔNG TRÌNH XÂY DỰNG
 
 CHƯƠNG I CÔNG TÁC PHÁ DỠ, THÁO DỠ, LÀM SẠCH BỘ PHẬN, KẾT CẤU CÔNG TRÌNH
 
-1\. Qui định chung - Khi phá, tháo dỡ cần thực hiện theo đúng trình tự biện pháp thi công, đảm bảo yêu cầu kỹ thuật, an toàn lao động và vệ sinh môi trường. Phá hoặc tháo dỡ phải cẩn thận để tận dụng thu hồi vật liệu và bảo vệ các bộ phận kết cấu khác của công trình.
+1\. Qui định chung - Khi phá, tháo dỡ cần thực hiện theo đúng trình tự biện pháp thi công, đảm bảo yêu cầu kỹ thuật, an toàn lao động và vệ sinh môi trường. Phá hoặc tháo dỡ phải cẩn thận để tận dụng thu hồi vật liệu và bảo vệ các bộ phận kết cấu khác của công trình.
 
 - Những vật liệu khi phá, tháo dỡ, làm sạch phải phân loại, sắp xếp gọn gàng vào nơi quy định trong phạm vi 30m.
 
-- Khối lượng công việc phá hoặc tháo dỡ được đo từ các bộ phận kết cấu cần phải phá hoặc tháo dỡ theo đơn vị tính của định mức.
+- Khối lượng công việc phá hoặc tháo dỡ được đo từ các bộ phận kết cấu cần phải phá hoặc tháo dỡ theo đơn vị tính của định mức.
 
-- Trường hợp phá dỡ có yêu cầu thu hồi vật liệu thì hao phí về nhân công, vật liệu, máy thi công (nếu có) được tính riêng trên cơ sở chỉ dẫn kỹ thuật và biện pháp thi công cụ thể.
+- Trường hợp phá dỡ có yêu cầu thu hồi vật liệu thì hao phí về nhân công, vật liệu, máy thi công (nếu có) được tính riêng trên cơ sở chỉ dẫn kỹ thuật và biện pháp thi công cụ thể.
 
-- Khi phá dỡ 1m3 các kết cấu bê tông cốt thép đã được định mức trong các bảng định mức, nếu sử dụng máy hàn điện để cắt cốt thép thay cho việc cắt thép bằng thủ công thì định mức hao phí cho công tác này được bổ sung và điều chỉnh như sau:
+- Khi phá dỡ 1m3 các kết cấu bê tông cốt thép đã được định mức trong các bảng định mức, nếu sử dụng máy hàn điện để cắt cốt thép thay cho việc cắt thép bằng thủ công thì định mức hao phí cho công tác này được bổ sung và điều chỉnh như sau:
 
 \+ Bổ sung hao phí vật liệu: Que hàn là 0,98 kg; + Bổ sung hao phí máy thi công: Máy hàn 23 kW là 0,24 ca; + Hao phí nhân công công tác phá dỡ ứng với từng loại kết cấu bê tông cốt thép được điều chỉnh với hệ số 0,85.
 
-2\. Nội dung công việc - Chuẩn bị dụng cụ, phương tiện thi công. - Phá, tháo dỡ các bộ phận, kết cấu của công trình theo đúng yêu cầu kỹ thuật quy định cho loại bộ phận, kết cấu cần phải sửa chữa lại hoặc thay thế, đảm bảo an toàn lao động, vệ sinh môi trường và an toàn cho các bộ phận kết cấu khác của công trình. - Phân loại vật liệu, vận chuyển và xếp đống theo quy định trong phạm vi 30m. - Thu dọn nơi làm việc sau khi tháo dỡ.
+2\. Nội dung công việc - Chuẩn bị dụng cụ, phương tiện thi công. - Phá, tháo dỡ các bộ phận, kết cấu của công trình theo đúng yêu cầu kỹ thuật quy định cho loại bộ phận, kết cấu cần phải sửa chữa lại hoặc thay thế, đảm bảo an toàn lao động, vệ sinh môi trường và an toàn cho các bộ phận kết cấu khác của công trình. - Phân loại vật liệu, vận chuyển và xếp đống theo quy định trong phạm vi 30m. - Thu dọn nơi làm việc sau khi tháo dỡ.
 
 %% trang 5 %%
 #### SA.111 — Phá dỡ móng các loại
@@ -338,7 +338,7 @@ Thành phần công việc:
 
 %% trang 18 %%
 
-Thành phần công việc: Đục lớp bê tông bảo vệ mặt ngoài các loại kết cấu bê tông; Hoàn thiện bề mặt đục theo đúng yêu cầu kỹ thuật, vận chuyển phế thải trong phạm vi 30m.
+Thành phần công việc: Đục lớp bê tông bảo vệ mặt ngoài các loại kết cấu bê tông; Hoàn thiện bề mặt đục theo đúng yêu cầu kỹ thuật, vận chuyển phế thải trong phạm vi 30m.
 
 #### SA.316 — Đục lớp mặt ngoài bê tông cốt thép bằng búa căn
 > **Nhóm:** SA.31600 ĐỤC LỚP MẶT NGOÀI BÊ TÔNG CỐT THÉP BẰNG BÚA CĂN · **ĐVT:** `1m2` · **Mã hiệu:** `SA.31611`, `SA.31612`, `SA.31613`
@@ -477,7 +477,7 @@ SA.33000 CẮT SẮT THÉP CÁC LOẠI Thành phần công việc:
 
 %% trang 25 %%
 
-Thành phần công việc: Chuẩn bị, lấy dấu, khoan, doa lỗ sắt thép đảm bảo yêu cầu kỹ thuật. Vận chuyển vật liệu phạm vi 30m. Nếu khoan, doa lỗ cần sử dụng dàn giáo, sàn công tác, thiết bị phục vụ biện pháp thi công thì hao phí vật liệu, nhân công, máy thi công của các công tác này được tính riêng.
+Thành phần công việc: Chuẩn bị, lấy dấu, khoan, doa lỗ sắt thép đảm bảo yêu cầu kỹ thuật. Vận chuyển vật liệu phạm vi 30m. Nếu khoan, doa lỗ cần sử dụng dàn giáo, sàn công tác, thiết bị phục vụ biện pháp thi công thì hao phí vật liệu, nhân công, máy thi công của các công tác này được tính riêng.
 
 #### SA.341 — Khoan lỗ sắt, thép dày 5- 22mm, lỗ khoan 14-27mm
 > **Nhóm:** SA.34100 KHOAN LỖ SẮT THÉP DÀY 5-22MM, LỖ KHOAN 14-27mm · **ĐVT:** `10 lỗ` · **Mã hiệu:** `SA.34111`, `SA.34112`
@@ -544,7 +544,7 @@ Quy định áp dụng và phạm vi định mức:
 
 - Định mức chưa bao gồm công tác sản xuất lắp dựng râu thép, thép giằng gia cố.
 
-- Trường hợp cần sử dụng dàn giáo trong công tác sửa chữa thì công tác gia công, lắp dựng, tháo dỡ dàn giáo được tính riêng
+- Trường hợp cần sử dụng dàn giáo trong công tác sửa chữa thì công tác gia công, lắp dựng, tháo dỡ dàn giáo được tính riêng
 
 #### SB.111 — Xây móng
 > **Nhóm:** SB.11100 XÂY MÓNG · **ĐVT:** `1m3` · **Mã hiệu:** `SB.11110`, `SB.11120`
@@ -661,7 +661,7 @@ Quy định áp dụng và phạm vi định mức:
 
 Thành phần công việc:
 
-Quy định áp dụng và phạm vi định mức: - Định mức chưa bao gồm công tác sản xuất lắp dựng râu thép, thép giằng gia cố. - Trường hợp cần sử dụng dàn giáo trong công tác sửa chữa thì công tác gia công, lắp dựng, tháo dỡ dàn giáo được tính riêng
+Quy định áp dụng và phạm vi định mức: - Định mức chưa bao gồm công tác sản xuất lắp dựng râu thép, thép giằng gia cố. - Trường hợp cần sử dụng dàn giáo trong công tác sửa chữa thì công tác gia công, lắp dựng, tháo dỡ dàn giáo được tính riêng
 
 #### SB.211 — Xây tường thẳng gạch ACC (7,5x10x60)cm
 > **Nhóm:** SB.21110 XÂY TƯỜNG THẲNG GẠCH AAC (7,5x10x60)cm · **ĐVT:** `1m3` · **Mã hiệu:** `SB.21111`, `SB.21112`, `SB.21121`
@@ -894,9 +894,9 @@ Quy định áp dụng và phạm vi định mức: - Định mức chưa bao g�
 
 %% trang 51 %%
 
-Thành phần công việc: Chuẩn bị, cạo rửa sạch lớp vữa cũ và phế thải bám trên mặt kết cấu xây (nếu có), làm ẩm kết cấu cũ, gạch xây trước khi xây, xác định tim cốt, căng dây, lấy mốc, trộn vữa, xây bảo đảm đúng yêu cầu kỹ thuật, thu dọn khi kết thúc công việc. Vận chuyển vật liệu, dụng cụ, phế thải trong phạm vi 30m.
+Thành phần công việc: Chuẩn bị, cạo rửa sạch lớp vữa cũ và phế thải bám trên mặt kết cấu xây (nếu có), làm ẩm kết cấu cũ, gạch xây trước khi xây, xác định tim cốt, căng dây, lấy mốc, trộn vữa, xây bảo đảm đúng yêu cầu kỹ thuật, thu dọn khi kết thúc công việc. Vận chuyển vật liệu, dụng cụ, phế thải trong phạm vi 30m.
 
-Quy định áp dụng và phạm vi định mức: - Chỉ dùng gạch cũ để xây khi gạch thu hồi còn đảm bảo quy định về kỹ thuật; - Định mức chưa bao gồm công tác sản xuất lắp dựng râu thép, thép giằng gia cố; - Trường hợp cần sử dụng dàn giáo trong công tác sửa chữa thì công tác gia công, lắp dựng, tháo dỡ dàn giáo được tính riêng.
+Quy định áp dụng và phạm vi định mức: - Chỉ dùng gạch cũ để xây khi gạch thu hồi còn đảm bảo quy định về kỹ thuật; - Định mức chưa bao gồm công tác sản xuất lắp dựng râu thép, thép giằng gia cố; - Trường hợp cần sử dụng dàn giáo trong công tác sửa chữa thì công tác gia công, lắp dựng, tháo dỡ dàn giáo được tính riêng.
 
 #### SB.311 — Xây móng
 > **Nhóm:** SB.31100 XÂY MÓNG · **ĐVT:** `1m3` · **Mã hiệu:** `SB.31110`, `SB.31120`
@@ -1187,15 +1187,15 @@ Quy định áp dụng và phạm vi định mức: - Chỉ dùng gạch cũ đ�
 
 Hướng dẫn áp dụng:
 
-Xây gạch chịu lửa các kết cấu được định mức ứng với chiều dày mạch vữa 1,5  3mm. Trường hợp do yêu cầu kỹ thuật xây gạch có chiều dày mạch vữa ≤ 1,5mm thì hao phí nhân công được nhân với hệ số 1,1. Xây gạch có chiều dày mạch vữa >3mm thì hao phí nhân công được nhân với hệ số 0,95 so với định mức xây gạch chịu lửa tương ứng.
+Xây gạch chịu lửa các kết cấu được định mức ứng với chiều dày mạch vữa 1,5  3mm. Trường hợp do yêu cầu kỹ thuật xây gạch có chiều dày mạch vữa ≤ 1,5mm thì hao phí nhân công được nhân với hệ số 1,1. Xây gạch có chiều dày mạch vữa >3mm thì hao phí nhân công được nhân với hệ số 0,95 so với định mức xây gạch chịu lửa tương ứng.
 
 %% trang 71 %%
 
 SB.40000 CÔNG TÁC SỬA CHỮA, GIA CỐ CÁC KẾT CẤU BÊ TÔNG SB.41000 CÔNG TÁC ĐỔ BÊ TÔNG GIA CỐ CÁC KẾT CẤU CÔNG TRÌNH Thành phần công việc:
 
-- Chuẩn bị sàng rửa, lựa chọn vật liệu, vận chuyển vật liệu trong phạm vi 30m. - Trộn vữa, đổ, đầm bê tông bằng thủ công và bảo dưỡng bê tông theo đúng yêu cầu kỹ thuật.
+- Chuẩn bị sàng rửa, lựa chọn vật liệu, vận chuyển vật liệu trong phạm vi 30m. - Trộn vữa, đổ, đầm bê tông bằng thủ công và bảo dưỡng bê tông theo đúng yêu cầu kỹ thuật.
 
-Hướng dẫn áp dụng: - Công tác gia công lắp dựng cốt thép, gia công, lắp dựng, tháo dỡ ván khuôn được tính riêng. - Đối với các kết cấu bê tông cần phải sử dụng dàn giáo để phục vụ thi công thì công tác gia công, lắp dựng và tháo dỡ dàn giáo được tính riêng.
+Hướng dẫn áp dụng: - Công tác gia công lắp dựng cốt thép, gia công, lắp dựng, tháo dỡ ván khuôn được tính riêng. - Đối với các kết cấu bê tông cần phải sử dụng dàn giáo để phục vụ thi công thì công tác gia công, lắp dựng và tháo dỡ dàn giáo được tính riêng.
 
 #### SB.411 — Bê tông lót móng, bê tông móng, bê tông nền, bê tông bệ máy
 > **Nhóm:** SB.41100 BÊ TÔNG LÓT MÓNG, BÊ TÔNG MÓNG, NỀN, BỆ MÁY · **ĐVT:** `1m3` · **Mã hiệu:** `SB.41110`, `SB.41120`, `SB.41130`, `SB.41140`, `SB.41150`
@@ -1276,11 +1276,11 @@ SB.41700 BÊ TÔNG GIA CỐ MÓNG, MỐ, TRỤ, MŨ MỐ, MŨ TRỤ CẦU BÊ T�
 
 %% trang 74 %%
 
-Thành phần công việc: Chuẩn bị, trộn bê tông bằng máy trộn, chuyển bê tông khô vào máy phun, phun ép bê tông áp lực cao vào bề mặt cấu kiện cần gia cố. Đơn vị tính: 1m2
+Thành phần công việc: Chuẩn bị, trộn bê tông bằng máy trộn, chuyển bê tông khô vào máy phun, phun ép bê tông áp lực cao vào bề mặt cấu kiện cần gia cố. Đơn vị tính: 1m2
 
 SB.42000 CÔNG TÁC GIA CÔNG, LẮP ĐẶT CỐT THÉP Thành phần công việc:
 
-- Chuẩn bị, kéo thẳng thép, nắn, uốn, hàn, buộc bằng thủ công theo đúng yêu cầu kỹ thuật. - Vận chuyển vật liệu trong phạm vi 30m.
+- Chuẩn bị, kéo thẳng thép, nắn, uốn, hàn, buộc bằng thủ công theo đúng yêu cầu kỹ thuật. - Vận chuyển vật liệu trong phạm vi 30m.
 
 #### SB.418 — Phun gia cố bê tông vào bề mặt cấu kiện bê tông bằng máy phun áp lực
 > **Nhóm:** SB.41800 PHUN GIA CỐ BÊ TÔNG VÀO BỀ MẶT CẤU KIỆN BÊ TÔNG BẰNG MÁY · **ĐVT:** `1m2` · **Mã hiệu:** `SB.41810`, `SB.41820`, `SB.41830`
@@ -1364,7 +1364,7 @@ SB.42000 CÔNG TÁC GIA CÔNG, LẮP ĐẶT CỐT THÉP Thành phần công vi�
 
 %% trang 79 %%
 
-Thành phần công việc: - Chuẩn bị dụng cụ, phương tiện thi công. - Gia công, lắp đặt ván khuôn theo yêu cầu kỹ thuật. - Tháo dỡ, xếp gọn ván khuôn. - Vận chuyển vật liệu trong phạm vi 30m
+Thành phần công việc: - Chuẩn bị dụng cụ, phương tiện thi công. - Gia công, lắp đặt ván khuôn theo yêu cầu kỹ thuật. - Tháo dỡ, xếp gọn ván khuôn. - Vận chuyển vật liệu trong phạm vi 30m
 
 #### SB.431 — Ván khuôn gia cố móng dài, bệ máy
 > **Nhóm:** SB.43110 VÁN KHUÔN GIA CỐ MÓNG DÀI, BỆ MÁY · **ĐVT:** `1m2` · **Mã hiệu:** `SB.43110`, `SB.43120`
@@ -1536,7 +1536,7 @@ Thành phần công việc:
 
 %% trang 87 %%
 
-Thành phần công việc: Chuẩn bị, lắp dựng tháo dỡ dàn giáo, chồng nề trong quá trình lắp dựng. Gia cố các vị trí đặt máy trên sàn thao tác, lắp đặt tháo dỡ máy thi công, hàn dính, hoàn thiện theo đúng yêu cầu kỹ thuật. Vận chuyển vật liệu đến vị trí cần gia cố.
+Thành phần công việc: Chuẩn bị, lắp dựng tháo dỡ dàn giáo, chồng nề trong quá trình lắp dựng. Gia cố các vị trí đặt máy trên sàn thao tác, lắp đặt tháo dỡ máy thi công, hàn dính, hoàn thiện theo đúng yêu cầu kỹ thuật. Vận chuyển vật liệu đến vị trí cần gia cố.
 
 #### SB.531 — Lắp đặt cột thép gia cố các loại
 > **Nhóm:** SB.53100 LẮP ĐẶT CỘT THÉP GIA CỐ CÁC LOẠI · **ĐVT:** `tấn` · **Mã hiệu:** `SB.53111`
@@ -1556,7 +1556,7 @@ Thành phần công việc: Chuẩn bị, lắp dựng tháo dỡ dàn giáo, ch
 
 %% trang 88 %%
 
-Thành phần công việc: Chuẩn bị, làm sạch, làm ẩm bề mặt kết cấu cũ, căng dây, dẫn cốt, đánh mốc, trộn vữa, trát, láng, ốp, lát theo đúng yêu cầu kỹ thuật, thu dọn khi kết thúc công việc. Vận chuyển vật liệu, dụng cụ, phế thải trong phạm vi 30m
+Thành phần công việc: Chuẩn bị, làm sạch, làm ẩm bề mặt kết cấu cũ, căng dây, dẫn cốt, đánh mốc, trộn vữa, trát, láng, ốp, lát theo đúng yêu cầu kỹ thuật, thu dọn khi kết thúc công việc. Vận chuyển vật liệu, dụng cụ, phế thải trong phạm vi 30m
 
 #### SB.611 — Trát tường ngoài
 > **Nhóm:** SB.61100 TRÁT TƯỜNG NGOÀI · **ĐVT:** `1m2` · **Mã hiệu:** `SB.61110`, `SB.61120`, `SB.61130`
@@ -1613,11 +1613,11 @@ Thành phần công việc: Chuẩn bị, làm sạch, làm ẩm bề mặt kế
 | Vật liệu | Vật liệu khác | % | 1,5 |
 | Nhân công | Nhân công nhóm 3 | công | 0,28 |
 
-Hướng dẫn áp dụng định mức: Nếu phải bả lớp bám dính bằng xi măng lên bề mặt trước khi trát xà dầm, trần bê tông thì định mức vật liệu, nhân công được nhân lần lượt với hệ số kvl=1,25 và knc= 1,10
+Hướng dẫn áp dụng định mức: Nếu phải bả lớp bám dính bằng xi măng lên bề mặt trước khi trát xà dầm, trần bê tông thì định mức vật liệu, nhân công được nhân lần lượt với hệ số kvl=1,25 và knc= 1,10
 
 SB.61500 TRÁT, ĐẮP PHÀO ĐƠN, PHÀO KÉP, GỜ CHỈ
 
-Mã hiệu Công tác xây dựng Thành phần hao phí Đơn vị
+Mã hiệu Công tác xây dựng Thành phần hao phí Đơn vị
 
 SB.615 Trát, đắp phào đơn, Vật liệu
 
@@ -1843,9 +1843,9 @@ Hướng dẫn áp dụng: Chiều dày bình quân lớp vữa trát, vữa phu
 
 Thành phần công việc
 
-- Chuẩn bị dụng cụ, vận chuyển vật liệu trong phạm vi 30m
+- Chuẩn bị dụng cụ, vận chuyển vật liệu trong phạm vi 30m
 
-- Trộn vữa, lát gạch, miết mạch đánh độ dốc theo yêu cầu kỹ thuật của thiết kế sữa chữa cụ thể. Đơn vị tính: 1m2
+- Trộn vữa, lát gạch, miết mạch đánh độ dốc theo yêu cầu kỹ thuật của thiết kế sữa chữa cụ thể. Đơn vị tính: 1m2
 
 #### SB.654 — Lát gạch xi măng, gạch lá dừa Lát gạch xi măng tự chèn
 > **Nhóm:** SB.65500 LÁT GẠCH SÂN, NỀN ĐƯỜNG, VỈA HÈ · **ĐVT:** `1m2` · **Mã hiệu:** `SB.65410`, `SB.65420`, `SB.65410`, `SB.65420`
@@ -1899,9 +1899,9 @@ Thành phần công việc
 
 SB.70000 CÔNG TÁC LÀM MÁI, TRẦN, LÀM MỘC TRANG TRÍ THÔNG DỤNG Thành phần công việc:
 
-- Chuẩn bị dụng cụ, vận chuyển vật liệu trong phạm vi 30m. - Đo kích thước lấy mẫu, cắt gia công theo yêu cầu kỹ thuật. - Lắp dựng hoàn chỉnh 1 đơn vị sản phẩm. - Kiểm tra và thu dọn nơi làm việc. Hướng dẫn áp dụng và phạm vi định mức: Công tác gia công, lắp dựng gỗ dầm trần, dầm sàn được tính theo định mức riêng.
+- Chuẩn bị dụng cụ, vận chuyển vật liệu trong phạm vi 30m. - Đo kích thước lấy mẫu, cắt gia công theo yêu cầu kỹ thuật. - Lắp dựng hoàn chỉnh 1 đơn vị sản phẩm. - Kiểm tra và thu dọn nơi làm việc. Hướng dẫn áp dụng và phạm vi định mức: Công tác gia công, lắp dựng gỗ dầm trần, dầm sàn được tính theo định mức riêng.
 
-- Tháo dỡ mái hoặc lợp lại không được xếp chồng vật liệu tập trung một chỗ cao quá 30cm làm hư hỏng sườn mái hoặc xô trượt dễ gây tai nạn lao động. Khi tháo dỡ mái ngói có dây buộc cần tháo dây để dỡ ngói tránh làm sứt lỗ buộc.
+- Tháo dỡ mái hoặc lợp lại không được xếp chồng vật liệu tập trung một chỗ cao quá 30cm làm hư hỏng sườn mái hoặc xô trượt dễ gây tai nạn lao động. Khi tháo dỡ mái ngói có dây buộc cần tháo dây để dỡ ngói tránh làm sứt lỗ buộc.
 
 #### SB.711 — Tháo dỡ, thay thế litô và lợp lại mái ngói
 > **Nhóm:** SB.71100 THÁO DỠ, THAY THẾ LITÔ VÀ LỢP LẠI MÁI NGÓI · **ĐVT:** `1m2` · **Mã hiệu:** `SB.71111`, `SB.71112`, `SB.71121`, `SB.71122`
@@ -2001,7 +2001,7 @@ SB.70000 CÔNG TÁC LÀM MÁI, TRẦN, LÀM MỘC TRANG TRÍ THÔNG DỤNG Thàn
 | Vật liệu | Đinh các loại | kg | 0,153 | 0,153 |
 | Nhân công | Nhân công nhóm 3 | công | 0,87 | 0,87 |
 
-Quy định áp dụng định mức: Nếu ván sàn đóng theo hình xương cá, tạo hình trang trí theo mẫu thiết kế thì hao phí nhân công được bổ sung 0,15 công/m2
+Quy định áp dụng định mức: Nếu ván sàn đóng theo hình xương cá, tạo hình trang trí theo mẫu thiết kế thì hao phí nhân công được bổ sung 0,15 công/m2
 
 %% trang 107 %%
 #### SB.741 — Gia công và đóng mắt cáo bằng nẹp gỗ. Gia công và đóng diềm mái bằng gỗ
@@ -2045,7 +2045,7 @@ Quy định áp dụng định mức: Nếu ván sàn đóng theo hình xương
 | Vật liệu | Vật liệu khác | % | 5 | 5 |
 | Nhân công | Nhân công nhóm 3 | công | 0,04 | 0,04 |
 
-Thành phần công việc: - Chuẩn bị dụng cụ, vận chuyển vật liệu trong phạm vi 30m. - Kiểm tra, trám, vá lại bề mặt kết cấu (nếu có). Lọc vôi, pha màu, quét vôi, nước xi măng, nhựa bitum, bả các kết cấu theo đúng yêu cầu kỹ thuật. - Thu dọn nơi làm việc. Quy định áp dụng và phạm vi định mức: - Công tác làm sạch bề mặt kết cấu trước khi thực hiện công việc nói trên được tính riêng. - Các chỗ sứt mẻ, lỗ trên bề mặt kết cấu phải được trám vá lại.
+Thành phần công việc: - Chuẩn bị dụng cụ, vận chuyển vật liệu trong phạm vi 30m. - Kiểm tra, trám, vá lại bề mặt kết cấu (nếu có). Lọc vôi, pha màu, quét vôi, nước xi măng, nhựa bitum, bả các kết cấu theo đúng yêu cầu kỹ thuật. - Thu dọn nơi làm việc. Quy định áp dụng và phạm vi định mức: - Công tác làm sạch bề mặt kết cấu trước khi thực hiện công việc nói trên được tính riêng. - Các chỗ sứt mẻ, lỗ trên bề mặt kết cấu phải được trám vá lại.
 
 SB.81100 QUÉT VÔI CÁC KẾT CẤU
 
@@ -2080,11 +2080,11 @@ SB.81100 QUÉT VÔI CÁC KẾT CẤU
 
 Thành phần công việc:
 
-Chuẩn bị dụng cụ, vận chuyển vật liệu trong phạm vi 30m; Quét 3 nước dung dịch chống thấm kết cấu bảo đảm đúng yêu cầu kỹ thuật. Đơn vị tính: 1m2
+Chuẩn bị dụng cụ, vận chuyển vật liệu trong phạm vi 30m; Quét 3 nước dung dịch chống thấm kết cấu bảo đảm đúng yêu cầu kỹ thuật. Đơn vị tính: 1m2
 
-Mã hiệu
+Mã hiệu
 
-Thành phần hao phí
+Thành phần hao phí
 
 Đơn vị Số lượng
 
@@ -2094,11 +2094,11 @@ Vật liệu Dung dịch chống thấm Vật liệu khác Nhân công nhóm 3
 
 SB.81400 CÔNG TÁC BẢ BẰNG BỘT BẢ VÀO CÁC KẾT CẤU
 
-Mã hiệu
+Mã hiệu
 
 Bả bằng bột bả vào các kết cấu
 
-Thành phần hao phí Vật liệu Bột bả Giấy ráp Vật liệu khác Nhân công nhóm 3
+Thành phần hao phí Vật liệu Bột bả Giấy ráp Vật liệu khác Nhân công nhóm 3
 
 Đơn vị kg m2 % công
 
@@ -2218,7 +2218,7 @@ Thành phần công việc:
 
 Thành phần công việc :
 
-- Chuẩn bị dụng cụ, vận chuyển vật liệu trong phạm vi 30m
+- Chuẩn bị dụng cụ, vận chuyển vật liệu trong phạm vi 30m
 
 - Lau sạch tấm kính.
 
@@ -2226,7 +2226,7 @@ Thành phần công việc :
 
 - Tính toán chiều cắt.
 
-- Cắt và lắp kính vào kết cấu bằng gắn matít hay bằng đóng nẹp gỗ theo đúng yêu cầu kỹ thuật, lau sạch matít.
+- Cắt và lắp kính vào kết cấu bằng gắn matít hay bằng đóng nẹp gỗ theo đúng yêu cầu kỹ thuật, lau sạch matít.
 
 - Thu dọn nơi làm việc
 
@@ -2246,7 +2246,7 @@ Thành phần công việc :
 
 SB.84200 LẮP CÁC LOẠI PHỤ KIỆN CỦA CỬA (KE, KHOÁ, CHỐT...) Thành phần công việc:
 
-- Chuẩn bị dụng cụ đồ nghề, vận chuyển vật liệu trong phạm vi 30m. - Đo lấy dấu, khoan mồi, bắt vít. - Đục lỗ, đặt khoá, đặt ke, chốt đảm bảo đúng yêu cầu kỹ thuật. - Thu dọn nơi làm việc
+- Chuẩn bị dụng cụ đồ nghề, vận chuyển vật liệu trong phạm vi 30m. - Đo lấy dấu, khoan mồi, bắt vít. - Đục lỗ, đặt khoá, đặt ke, chốt đảm bảo đúng yêu cầu kỹ thuật. - Thu dọn nơi làm việc
 
 #### SB.842 — Lắp các loại phụ kiện của cửa
 > **Nhóm:** SB.84200 LẮP CÁC LOẠI PHỤ KIỆN CỦA CỬA (KE, KHOÁ, CHỐT...) · **ĐVT:** `1bộ` · **Mã hiệu:** `SB.84211`, `SB.84221`, `SB.84222`, `SB.84231`, `SB.84232`, `SB.84241`, `SB.84251`, `SB.84261`
@@ -2385,17 +2385,17 @@ SB.85000 CÔNG TÁC SỬA CHỮA BẢO ÔN ĐƯỜNG ỐNG Thành phần công v
 
 Hướng dẫn áp dụng:
 
-- Trong định mức các công tác sửa chữa đã tính với cự ly vận chuyển vật liệu, phế thải trong phạm vi quy định. Nếu cự ly vận chuyển ngoài phạm vi quy định thì được bổ sung định mức vận chuyển tiếp theo quy định trong bảng định mức.
+- Trong định mức các công tác sửa chữa đã tính với cự ly vận chuyển vật liệu, phế thải trong phạm vi quy định. Nếu cự ly vận chuyển ngoài phạm vi quy định thì được bổ sung định mức vận chuyển tiếp theo quy định trong bảng định mức.
 
-- Các phế thải sau khi phá hoặc tháo dỡ trong định mức đã tính với cự ly vận chuyển trong phạm vi quy định và đã được xếp gọn. Nếu phải đưa các phế thải ra ngoài phạm vi quy định này thì căn cứ vào khối lượng phế thải cần vận chuyển và mức hao phí tính cho công tác bốc xếp, vận chuyển trong bảng định mức để tính toán bổ sung định mức hao phí.
+- Các phế thải sau khi phá hoặc tháo dỡ trong định mức đã tính với cự ly vận chuyển trong phạm vi quy định và đã được xếp gọn. Nếu phải đưa các phế thải ra ngoài phạm vi quy định này thì căn cứ vào khối lượng phế thải cần vận chuyển và mức hao phí tính cho công tác bốc xếp, vận chuyển trong bảng định mức để tính toán bổ sung định mức hao phí.
 
-- Trường hợp các phế thải sau khi phá dỡ được vận chuyển bằng máng hoặc ống vận chuyển thì các hao phí cho công tác gia công, lắp dựng và tháo dỡ máng, ống vận chuyển được tính riêng tuỳ theo yêu cầu và điều kiện cụ thể của công tác vận chuyển.
+- Trường hợp các phế thải sau khi phá dỡ được vận chuyển bằng máng hoặc ống vận chuyển thì các hao phí cho công tác gia công, lắp dựng và tháo dỡ máng, ống vận chuyển được tính riêng tuỳ theo yêu cầu và điều kiện cụ thể của công tác vận chuyển.
 
-- Định mức dự toán bốc xếp các loại vật liệu, cấu kiện xây dựng và phế thải bằng thủ công được sử dụng trong trường hợp bốc xếp phục vụ việc vận chuyển bằng thủ công trong phạm vi nội bộ công trình (≤300m) tùy theo đặc điểm của công trình.
+- Định mức dự toán bốc xếp các loại vật liệu, cấu kiện xây dựng và phế thải bằng thủ công được sử dụng trong trường hợp bốc xếp phục vụ việc vận chuyển bằng thủ công trong phạm vi nội bộ công trình (≤300m) tùy theo đặc điểm của công trình.
 
 Thành phần công việc:
 
-- Chuẩn bị, bốc xếp vật liệu vào phương tiện vận chuyển và vận chuyển, đổ vật liệu đúng nơi quy định đảm bảo yêu cầu kỹ thuật.
+- Chuẩn bị, bốc xếp vật liệu vào phương tiện vận chuyển và vận chuyển, đổ vật liệu đúng nơi quy định đảm bảo yêu cầu kỹ thuật.
 
 - Nhân công nhóm 1
 
@@ -2453,7 +2453,7 @@ Thành phần công việc:
 
 Thành phần công việc:
 
-- Chuẩn bị, bốc xếp vật liệu vào phương tiện vận chuyển và vận chuyển, xếp vật liệu đúng nơi quy định đảm bảo yêu cầu kỹ thuật.
+- Chuẩn bị, bốc xếp vật liệu vào phương tiện vận chuyển và vận chuyển, xếp vật liệu đúng nơi quy định đảm bảo yêu cầu kỹ thuật.
 
 - Nhân công nhóm 1
 
@@ -2569,11 +2569,11 @@ Thành phần công việc:
 
 Quy định áp dụng định mức:
 
-- Đối với vận chuyển thủ công trong các nhà cao tầng: định mức trên tính cho vận chuyển ở mặt bằng tầng 1, nếu vận chuyển ở độ cao từ tầng 2 trở lên thì mỗi tầng cao thêm định mức nhân công được nhân với hệ số 1,1 so với định mức của tầng liền kề.
+- Đối với vận chuyển thủ công trong các nhà cao tầng: định mức trên tính cho vận chuyển ở mặt bằng tầng 1, nếu vận chuyển ở độ cao từ tầng 2 trở lên thì mỗi tầng cao thêm định mức nhân công được nhân với hệ số 1,1 so với định mức của tầng liền kề.
 
 %% trang 131 %%
 
-- Định mức vận chuyển được xây dựng trong điều kiện độ dốc ≤ 70, đường không trơn, không lầy lún. Gặp đường dốc, đường gồ ghề, lởm chởm, đường trơn, lầy lún thì định mức điều chỉnh theo bảng hệ số sau:
+- Định mức vận chuyển được xây dựng trong điều kiện độ dốc ≤ 70, đường không trơn, không lầy lún. Gặp đường dốc, đường gồ ghề, lởm chởm, đường trơn, lầy lún thì định mức điều chỉnh theo bảng hệ số sau:
 
 #### SB.941 — Vận chuyển phế thải trong phạm vi 1000m bằng:
 > **Nhóm:** SB.94000 VẬN CHUYỂN PHẾ THẢI BẰNG Ô TÔ · **ĐVT:** `1m3` · **Mã hiệu:** `SB.941`, `SB.94111`
@@ -2836,7 +2836,7 @@ Thành phần công việc:
 
 Thành phần công việc:
 
-Chuẩn bị, đào bỏ lớp vật liệu cũ ra khỏi phạm vi mặt đường, lấp vật liệu xuống hố, chèn, rải vật liệu chèn, tưới nước bằng xe nước, đầm chặt đảm bảo yêu cầu kỹ thuật, vận chuyển vật liệu trong phạm vi 100m. Đảm bảo an toàn giao thông khu vực thi công. Đơn vị tính: 1m3
+Chuẩn bị, đào bỏ lớp vật liệu cũ ra khỏi phạm vi mặt đường, lấp vật liệu xuống hố, chèn, rải vật liệu chèn, tưới nước bằng xe nước, đầm chặt đảm bảo yêu cầu kỹ thuật, vận chuyển vật liệu trong phạm vi 100m. Đảm bảo an toàn giao thông khu vực thi công. Đơn vị tính: 1m3
 
 Mã
 
@@ -2844,13 +2844,13 @@ hiệu
 
 dựng
 
-Thành phần hao phí
+Thành phần hao phí
 
 Đơn Bằng Bằng đất Bằng đá vị cát cấp phối 04cm tự nhiên
 
-SE.116 Lấp hố sụp, hố sình lún cao su
+SE.116 Lấp hố sụp, hố sình lún cao su
 
-Vật liệu Cát Đất cấp phối tự nhiên Đá ≤4cm Nhân công nhóm 1 Máy thi công Ô tô tưới nước 5m3 Máy đầm cóc
+Vật liệu Cát Đất cấp phối tự nhiên Đá ≤4cm Nhân công nhóm 1 Máy thi công Ô tô tưới nước 5m3 Máy đầm cóc
 
 %% trang 142 %%
 
@@ -2942,7 +2942,7 @@ SE.21300 SƠN CẦU SẮT, SƠN 1 LỚP SƠN CHỐNG RỈ, 2 LỚP SƠN MẦU Th
 
 Thành phần công việc: Chuẩn bị, mài phẳng, bo tròn các cạnh, vệ sinh làm sạch bề mặt kết cấu bê tông; thu dọn, vệ sinh sạch sau thi công. Đảm bảo an toàn giao thông khu vực thi công. Đơn vị tính: 1m2
 
-Thành phần công việc: Chuẩn bị, cắt vải sợi, trộn keo, quét keo vải sợi vào bề mặt kết cấu, dán vải sợi đảm bảo yêu cầu kỹ thuật. Đảm bảo an toàn giao thông khu vực thi công. Đơn vị tính: 1m2
+Thành phần công việc: Chuẩn bị, cắt vải sợi, trộn keo, quét keo vải sợi vào bề mặt kết cấu, dán vải sợi đảm bảo yêu cầu kỹ thuật. Đảm bảo an toàn giao thông khu vực thi công. Đơn vị tính: 1m2
 
 #### SE.214 — Mài, vệ sinh bề mặt kết cấu bê tông chuẩn bị cho công tác dán vải sợi cacbon, vải sợi thủy tinh trên cạn
 > **Nhóm:** SE.21410 MÀI, VỆ SINH BỀ MẶT KẾT CẤU BÊ TÔNG CHUẨN BỊ CHO CÔNG TÁC DÁN · **ĐVT:** `1m2` · **Mã hiệu:** `SE.21411`, `SE.21421`, `SE.21422`, `SE.21423`, `SE.21424`
@@ -2978,7 +2978,7 @@ Thành phần công việc:
 
 %% trang 148 %%
 
-Thành phần công việc: Chuẩn bị, tẩy xóa vạch sơn theo đúng yêu cầu kĩ thuật, thu dọn phế thải xúc lên ôtô, vệ sinh quét dọn sạch sẽ mặt đường bằng thủ công, vận chuyển phế thải đổ đúng vị trí cho phép, vận chuyển vật liệu trong phạm vi 100m. Đảm bảo an toàn giao thông khu vực thi công. Đơn vị tính: 1m2
+Thành phần công việc: Chuẩn bị, tẩy xóa vạch sơn theo đúng yêu cầu kĩ thuật, thu dọn phế thải xúc lên ôtô, vệ sinh quét dọn sạch sẽ mặt đường bằng thủ công, vận chuyển phế thải đổ đúng vị trí cho phép, vận chuyển vật liệu trong phạm vi 100m. Đảm bảo an toàn giao thông khu vực thi công. Đơn vị tính: 1m2
 
 #### SE.311 — Tẩy xóa vạch sơn dẻo nhiệt bằng máy
 > **Nhóm:** SE.31110 TẨY XÓA VẠCH SƠN DẺO NHIỆT BẰNG MÁY · **ĐVT:** `1m2` · **Mã hiệu:** `SE.31110`
@@ -2994,7 +2994,7 @@ Thành phần công việc: Chuẩn bị, tẩy xóa vạch sơn theo đúng y�
 
 Thành phần công việc:
 
-Hướng dẫn áp dụng: Chiều dày lớp sơn khác với quy định được áp dụng bằng cách cộng các định mức hoặc nội suy từ định mức sơn dẻo nhiệt nói trên.
+Hướng dẫn áp dụng: Chiều dày lớp sơn khác với quy định được áp dụng bằng cách cộng các định mức hoặc nội suy từ định mức sơn dẻo nhiệt nói trên.
 
 #### SE.312 — Sơn kẻ đường bằng sơn dẻo nhiệt phản quang
 > **Nhóm:** SE.31200 SƠN KẺ ĐƯỜNG BẰNG SƠN DẺO NHIỆT PHẢN QUANG · **ĐVT:** `1m2` · **Mã hiệu:** `SE.31210`, `SE.31220`, `SE.31230`
@@ -3075,11 +3075,11 @@ Thành phần công việc:
 
 %% trang 152 %%
 
-SE.32110 NẮN SỬA CỌC TIÊU, CỌC MLG, CỘT THỦY CHÍ Thành phần công việc Chuẩn bị, dựng lại cột, trụ bị nghiêng, đổ, đảm bảo yêu cầu kỹ thuật. Đảm bảo an toàn giao thông khu vực thi công. Đơn vị tính: 1 cọc, cột
+SE.32110 NẮN SỬA CỌC TIÊU, CỌC MLG, CỘT THỦY CHÍ Thành phần công việc Chuẩn bị, dựng lại cột, trụ bị nghiêng, đổ, đảm bảo yêu cầu kỹ thuật. Đảm bảo an toàn giao thông khu vực thi công. Đơn vị tính: 1 cọc, cột
 
-SE.32120 NẮN SỬA CỘT KM Thành phần công việc Chuẩn bị, dựng lại cột bị nghiêng, đổ, đảm bảo yêu cầu kỹ thuật. Đảm bảo an toàn giao thông khu vực thi công. Đơn vị tính: 1 cột
+SE.32120 NẮN SỬA CỘT KM Thành phần công việc Chuẩn bị, dựng lại cột bị nghiêng, đổ, đảm bảo yêu cầu kỹ thuật. Đảm bảo an toàn giao thông khu vực thi công. Đơn vị tính: 1 cột
 
-SE.32130 NẮN CHỈNH, TU SỬA CỘT BIỂN BÁO Thành phần công việc Chuẩn bị, dựng nắn lại cột bị nghiêng, biển bị móp méo đảm bảo yêu cầu kỹ thuật, vệ sinh bề mặt biển báo sáng sủa, rõ ràng, phát cây, thu dọn các chướng ngại vật che lấp biển báo. Đảm bảo an toàn giao thông khu vực thi công. Đơn vị tính: 1 cột
+SE.32130 NẮN CHỈNH, TU SỬA CỘT BIỂN BÁO Thành phần công việc Chuẩn bị, dựng nắn lại cột bị nghiêng, biển bị móp méo đảm bảo yêu cầu kỹ thuật, vệ sinh bề mặt biển báo sáng sủa, rõ ràng, phát cây, thu dọn các chướng ngại vật che lấp biển báo. Đảm bảo an toàn giao thông khu vực thi công. Đơn vị tính: 1 cột
 
 #### SE.321 — Nắn sửa cọc tiêu, cọc MLG, cột thủy chí
 > **Nhóm:** SE.32110 NẮN SỬA CỌC TIÊU, CỌC MLG, CỘT THỦY CHÍ · **ĐVT:** `1 cọc, cột` · **Mã hiệu:** `SE.32111`, `SE.32131`
@@ -3122,7 +3122,7 @@ SE.33200 THAY THẾ BIỂN BÁO Thành phần công việc:
 
 SE.33300 THAY THẾ CỌC TIÊU, CỌC MLG, H, CỘT THỦY CHÍ Thành phần công việc:
 
-SE.33400 THAY THẾ TẤM CHỐNG CHÓI Thành phần công việc Chuẩn bị, tháo dỡ tấm chống chói hư hỏng; lắp đặt các tấm chống chói mới đảm bảo yêu cầu kỹ thuật, vệ sinh hoàn thiện. Vận chuyển trong phạm vi 100m. Đảm bảo an toàn giao thông khu vực thi công. Đơn vị tính: 1 tấm
+SE.33400 THAY THẾ TẤM CHỐNG CHÓI Thành phần công việc Chuẩn bị, tháo dỡ tấm chống chói hư hỏng; lắp đặt các tấm chống chói mới đảm bảo yêu cầu kỹ thuật, vệ sinh hoàn thiện. Vận chuyển trong phạm vi 100m. Đảm bảo an toàn giao thông khu vực thi công. Đơn vị tính: 1 tấm
 
 #### SE.333 — Thay thế cọc tiêu, cọc MLG, H, cột thủy chí
 > **Nhóm:** SE.33300 THAY THẾ CỌC TIÊU, CỌC MLG, H, CỘT THỦY CHÍ · **ĐVT:** `1 cái` · **Mã hiệu:** `SE.333`
@@ -3145,9 +3145,9 @@ SE.33400 THAY THẾ TẤM CHỐNG CHÓI Thành phần công việc Chuẩn bị,
 
 %% trang 155 %%
 
-SE.33500 THAY THẾ TRỤ DẺO Thành phần công việc Chuẩn bị, tháo dỡ trụ dẻo bị hư hỏng; lắp đặt các trụ dẻo mới đảm bảo yêu cầu kỹ thuật, vệ sinh hoàn thiện. Vận chuyển trong phạm vi 100m. Đảm bảo an toàn giao thông khu vực thi công. Đơn vị tính: 1 trụ
+SE.33500 THAY THẾ TRỤ DẺO Thành phần công việc Chuẩn bị, tháo dỡ trụ dẻo bị hư hỏng; lắp đặt các trụ dẻo mới đảm bảo yêu cầu kỹ thuật, vệ sinh hoàn thiện. Vận chuyển trong phạm vi 100m. Đảm bảo an toàn giao thông khu vực thi công. Đơn vị tính: 1 trụ
 
-SE.33600 THAY THẾ MẮT PHẢN QUANG Thành phần công việc Chuẩn bị dụng cụ, vật liệu, tháo dỡ mắt phản quang hư hỏng, lắp đặt mắt phản quang mới đảm bảo yêu cầu kỹ thuật. Vận chuyển trong phạm vi 100m. Đảm bảo an toàn giao thông khu vực thi công. Đơn vị tính: 1 cái
+SE.33600 THAY THẾ MẮT PHẢN QUANG Thành phần công việc Chuẩn bị dụng cụ, vật liệu, tháo dỡ mắt phản quang hư hỏng, lắp đặt mắt phản quang mới đảm bảo yêu cầu kỹ thuật. Vận chuyển trong phạm vi 100m. Đảm bảo an toàn giao thông khu vực thi công. Đơn vị tính: 1 cái
 
 #### SE.335 — Thay thế trụ dẻo
 > **Nhóm:** SE.33500 THAY THẾ TRỤ DẺO · **ĐVT:** `1 trụ` · **Mã hiệu:** `SE.33510`
@@ -3299,7 +3299,7 @@ SE.35600 THAY THẾ CÁP NGẦM ĐÈN TÍN HIỆU GIAO THÔNG Thành phần côn
 
 %% trang 162 %%
 
-Hướng dẫn áp dụng: Định mức áp dụng cho các đoạn tuyến thẳng. Trường hợp trong đường cong hoặc đoạn đường lên, xuống có độ dốc lớn hơn > 22‰ hoặc trên các đoạn đường lên, xuống dốc liên tục có độ dốc lớn (độ dốc và chiều dài dốc theo tiêu chuẩn thiết kế áp dụng) thì hao phí vật liệu được xác định theo thiết kế và tiêu chuẩn áp dụng.
+Hướng dẫn áp dụng: Định mức áp dụng cho các đoạn tuyến thẳng. Trường hợp trong đường cong hoặc đoạn đường lên, xuống có độ dốc lớn hơn > 22‰ hoặc trên các đoạn đường lên, xuống dốc liên tục có độ dốc lớn (độ dốc và chiều dài dốc theo tiêu chuẩn thiết kế áp dụng) thì hao phí vật liệu được xác định theo thiết kế và tiêu chuẩn áp dụng.
 
 Thành phần công việc:
 
@@ -3380,7 +3380,7 @@ Thành phần công việc:
 
 SE.44000 SỬA CHỮA CÁC PHỤ KIỆN ĐƯỜNG SẮT SE.44100 LẮP THANH GIẰNG CỰ LY CHO ĐƯỜNG 1,00M VÀ 1,435M Thành phần công việc:
 
-- Lắp thanh giằng cự ly đúng tiêu chuẩn kỹ thuật. - Vận chuyển thanh giằng và phụ kiện trong phạm vi 1500m.
+- Lắp thanh giằng cự ly đúng tiêu chuẩn kỹ thuật. - Vận chuyển thanh giằng và phụ kiện trong phạm vi 1500m.
 
 #### SE.441 — Lắp thanh giằng
 > **Nhóm:** SE.44100 LẮP THANH GIẰNG CỰ LY CHO ĐƯỜNG 1,00M VÀ 1,435M · **ĐVT:** `1km đường sắt có thanh giằng` · **Mã hiệu:** `SE.44110`, `SE.44120`
@@ -3411,7 +3411,7 @@ SE.44000 SỬA CHỮA CÁC PHỤ KIỆN ĐƯỜNG SẮT SE.44100 LẮP THANH GI�
 
 %% trang 166 %%
 
-Thành phần công việc : Đặt hoàn chỉnh 1 bộ ghi và phụ kiện đúng yêu cầu kỹ thuật.
+Thành phần công việc : Đặt hoàn chỉnh 1 bộ ghi và phụ kiện đúng yêu cầu kỹ thuật.
 
 #### SE.444 — Đặt ghi đường sắt khổ 1,00m
 > **Nhóm:** SE.44410 ĐẶT GHI ĐƯỜNG SẮT KHỔ RỘNG 1,00M. RAY P43, P38 · **ĐVT:** `1 bộ` · **Mã hiệu:** `SE.44411`, `SE.44412`, `SE.44413`, `SE.44421`, `SE.44431`, `SE.44432`
@@ -3464,7 +3464,7 @@ Thành phần công việc : Đặt hoàn chỉnh 1 bộ ghi và phụ kiện đ
 
 %% trang 168 %%
 
-Thành phần công việc: Xúc đá, xăm chèn đá, làm băng kết theo yêu cầu kỹ thuật.
+Thành phần công việc: Xúc đá, xăm chèn đá, làm băng kết theo yêu cầu kỹ thuật.
 
 #### SE.451 — Làm nền đá ba lát các loại đường
 > **Nhóm:** SE.45100 LÀM NỀN ĐÁ BA LÁT CÁC LOẠI ĐƯỜNG · **ĐVT:** `1m3` · **Mã hiệu:** `SE.45111`, `SE.45112`, `SE.45121`, `SE.45131`
@@ -3512,9 +3512,9 @@ Thành phần công việc:
 
 Thành phần công việc :
 
-- Chuẩn bị đưa cột vào vị trí dựng cột, điều chỉnh cột, kê chèn theo đúng yêu cầu kỹ thuật, vận chuyển cột trong phạm vi 1000m.
+- Chuẩn bị đưa cột vào vị trí dựng cột, điều chỉnh cột, kê chèn theo đúng yêu cầu kỹ thuật, vận chuyển cột trong phạm vi 1000m.
 
-Hướng dẫn áp dụng: - Nếu lắp dựng cột ở nơi lầy lội, đồi núi, ao hồ, thì định mức nhân công được nhân hệ số 1,2 so với định mức tương ứng. - Nếu vận chuyển cột >1000m thì cứ 500m vận chuyển tiếp theo định mức nhân công được cộng thêm 0,79 công/cột cho các định mức lắp đặt tương ứng. Đơn vị tính: 1cột
+Hướng dẫn áp dụng: - Nếu lắp dựng cột ở nơi lầy lội, đồi núi, ao hồ, thì định mức nhân công được nhân hệ số 1,2 so với định mức tương ứng. - Nếu vận chuyển cột >1000m thì cứ 500m vận chuyển tiếp theo định mức nhân công được cộng thêm 0,79 công/cột cho các định mức lắp đặt tương ứng. Đơn vị tính: 1cột
 
 Mã
 
@@ -3522,7 +3522,7 @@ hiệu
 
 xây dựng
 
-Thành phần hao phí
+Thành phần hao phí
 
 Đơn Cột thông tin, vị tín hiệu (6m-9,5m)
 
@@ -3552,7 +3552,7 @@ Nhân công nhóm 2 công
 
 CHƯƠNG IV
 
-Thành phần công việc: Chuẩn bị, đào, bốc xúc vận chuyển đất sụt ra khỏi phạm vi sụt lở trong phạm vi quy định, vệ sinh, thu dọn hiện trường. Đảm bảo an toàn giao thông khu vực thi công.
+Thành phần công việc: Chuẩn bị, đào, bốc xúc vận chuyển đất sụt ra khỏi phạm vi sụt lở trong phạm vi quy định, vệ sinh, thu dọn hiện trường. Đảm bảo an toàn giao thông khu vực thi công.
 
 #### SF.111 — Đào hót đất, đá sụt bằng thủ công
 > **Nhóm:** SF.11110 ĐÀO HÓT ĐẤT, ĐÁ SỤT BẰNG THỦ CÔNG · **ĐVT:** `1m3` · **Mã hiệu:** `SF.11111`, `SF.11112`, `SF.11121`, `SF.11122`
@@ -3639,11 +3639,11 @@ SF.21120 VỆ SINH TRỤ CẦU Thành phần công việc:
 
 %% trang 175 %%
 
-SF.21130 VỆ SINH KHE CO GIÃN CAO SU Thành phần công việc Chuẩn bị, dọn sạch vật cứng, vệ sinh sạch sẽ khe co giãn, bắt siết bu lông đảm bảo yêu cầu kỹ thuật. Đảm bảo an toàn giao thông khu vực thi công. Đơn vị tính: 1 m
+SF.21130 VỆ SINH KHE CO GIÃN CAO SU Thành phần công việc Chuẩn bị, dọn sạch vật cứng, vệ sinh sạch sẽ khe co giãn, bắt siết bu lông đảm bảo yêu cầu kỹ thuật. Đảm bảo an toàn giao thông khu vực thi công. Đơn vị tính: 1 m
 
-Thành phần công việc Chuẩn bị, lắp dựng dàn giáo, vệ sinh sạch sẽ 2 đầu dầm đảm bảo yêu cầu kỹ thuật, thu dọn hiện trường. Đảm bảo an toàn giao thông khu vực thi công. Đơn vị tính: 1m2
+Thành phần công việc Chuẩn bị, lắp dựng dàn giáo, vệ sinh sạch sẽ 2 đầu dầm đảm bảo yêu cầu kỹ thuật, thu dọn hiện trường. Đảm bảo an toàn giao thông khu vực thi công. Đơn vị tính: 1m2
 
-Thành phần công việc Chuẩn bị, vệ sinh sạch sẽ các nút liên kết dầm - giàn đảm bảo yêu cầu kỹ thuật, thu dọn hiện trường. Đảm bảo an toàn giao thông khu vực thi công. Đơn vị tính: 1m2
+Thành phần công việc Chuẩn bị, vệ sinh sạch sẽ các nút liên kết dầm - giàn đảm bảo yêu cầu kỹ thuật, thu dọn hiện trường. Đảm bảo an toàn giao thông khu vực thi công. Đơn vị tính: 1m2
 
 #### SF.211 — Vệ sinh khe co giãn cao su
 > **Nhóm:** SF.21130 VỆ SINH KHE CO GIÃN CAO SU · **ĐVT:** `1 m` · **Mã hiệu:** `SF.21131`, `SF.21141`, `SF.21151`
@@ -3654,7 +3654,7 @@ Thành phần công việc Chuẩn bị, vệ sinh sạch sẽ các nút liên k
 
 %% trang 176 %%
 
-Thành phần công việc: Chuẩn bị, vệ sinh lan can cầu đảm bảo yêu cầu kỹ thuật. Đảm bảo an toàn giao thông khu vực thi công. Đơn vị tính: 100m
+Thành phần công việc: Chuẩn bị, vệ sinh lan can cầu đảm bảo yêu cầu kỹ thuật. Đảm bảo an toàn giao thông khu vực thi công. Đơn vị tính: 100m
 
 SF.21210 BẢO DƯỠNG KHE CO DÃN THÉP Thành phần công việc:
 
@@ -3727,7 +3727,7 @@ SF.31300 VỆ SINH, BẮT XIẾT BU LÔNG TẤM CHỐNG CHÓI Thành phần côn
 
 SF.31400 VỆ SINH MẮT PHẢN QUANG Thành phần công việc:
 
-SF.31500 NẮN SỬA, VỆ SINH TRỤ DẺO Thành phần công việc Chuẩn bị, nắn chỉnh, vệ sinh sạch sẽ trụ dẻo, bắt xiết lại các bu lông đảm bảo yêu cầu kỹ thuật. Đảm bảo an toàn giao thông khu vực thi công. Đơn vị tính: 1 trụ
+SF.31500 NẮN SỬA, VỆ SINH TRỤ DẺO Thành phần công việc Chuẩn bị, nắn chỉnh, vệ sinh sạch sẽ trụ dẻo, bắt xiết lại các bu lông đảm bảo yêu cầu kỹ thuật. Đảm bảo an toàn giao thông khu vực thi công. Đơn vị tính: 1 trụ
 
 Thành phần công việc:
 
@@ -3778,7 +3778,7 @@ SF.31800 CĂN CHỈNH ĐÈN TÍN HIỆU GIAO THÔNG (DO BÃO, LỐC XOÁY LÀM X
 %% trang 181 %%
 MỤC LỤC
 
-Mã hiệu
+Mã hiệu
 
 Nội dung
 
@@ -3798,7 +3798,7 @@ SA.20000 Công tác tháo dỡ các bộ phận, kết cấu công trình
 
 9
 
-SA.30000 Công tác đục, khoan tạo lỗ, cắt để sửa chữa, gia cố các kết cấu công 15 trình xây dựng
+SA.30000 Công tác đục, khoan tạo lỗ, cắt để sửa chữa, gia cố các kết cấu công 15 trình xây dựng
 
 SA.40000 Công tác làm sạch các kết cấu công trình xây dựng
 
@@ -3832,7 +3832,7 @@ SB.60000 Công tác trát, láng, ốp, lát
 
 87
 
-SB.70000 Công tác làm mái, trần, làm mộc trang trí thông dụng
+SB.70000 Công tác làm mái, trần, làm mộc trang trí thông dụng
 
 101
 
@@ -3848,7 +3848,7 @@ SE.10000 Công tác sửa chữa công trình đường giao thông trong đô t
 
 131
 
-SE.20000 Công tác sửa chữa công trình cầu đường bộ trong đô thị
+SE.20000 Công tác sửa chữa công trình cầu đường bộ trong đô thị
 
 143
 
@@ -3861,9 +3861,9 @@ SE.40000 Công tác sửa chữa đường sắt
 CHƯƠNG IV: CÔNG TÁC BẢO DƯỠNG CÔNG TRÌNH 169 GIAO THÔNG TRONG ĐÔ THỊ
 
 %% trang 182 %%
-Mã hiệu SF.10000 SF.20000 SF.30000
+Mã hiệu SF.10000 SF.20000 SF.30000
 
-Nội dung Công tác bảo dưỡng công trình đường trong đô thị Công tác bảo dưỡng công trình cầu đường bộ trong đô thị Công tác bảo dưỡng hệ thống đảm bảo an toàn giao thông và đèn tín hiệu giao thông trong đô thị
+Nội dung Công tác bảo dưỡng công trình đường trong đô thị Công tác bảo dưỡng công trình cầu đường bộ trong đô thị Công tác bảo dưỡng hệ thống đảm bảo an toàn giao thông và đèn tín hiệu giao thông trong đô thị
 
 Trang 169 173 177
 

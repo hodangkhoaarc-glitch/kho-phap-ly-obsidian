@@ -297,21 +297,21 @@ a) Hệ thống thông tin quản lý thuế ngừng tiếp nhận hóa đơn đ
 
 b) Hệ thống thông tin quản lý thuế gửi thông báo điện tử về việc ngừng sử dụng hóa đơn điện tử, ngừng sử dụng hóa đơn điện tử khởi tạo từ máy tính tiền theo Mẫu số 01/TB-NSD Phụ lục IV kèm theo Thông tư này và ngừng tiếp nhận hóa đơn điện tử, ngừng tiếp nhận hóa đơn điện tử khởi tạo từ máy tính tiền đối với người nộp thuế thuộc trường hợp quy định tại [[#^d8-k1-h|điểm h khoản 1 Điều này]] khi nhận được thông báo của cơ quan nhà nước có thẩm quyền về việc tạm ngừng kinh doanh hoặc văn bản của người nộp thuế về việc tạm ngừng sử dụng hóa đơn; ^d8-k2-b
 
-c) Thủ trưởng cơ quan thuế quản lý trực tiếp ban hành thông báo điện tử về việc ngừng sử dụng hóa đơn điện tử theo Mẫu số 01/TB-NSD Phụ lục IV kèm theo Thông tư này đến người nộp thuế thuộc trường hợp quy định tại [[#^d8-k1-e|điểm e khoản 1 Điều này]] kể từ ngày cơ quan thuế nhận được thông báo của cơ quan có thẩm quyền; người nộp thuế thuộc trường hợp quy định tại [[#^d8-k1-k|điểm k khoản 1 Điều này]]. ^d8-k2-c
+c) Thủ trưởng cơ quan thuế quản lý trực tiếp ban hành thông báo điện tử về việc ngừng sử dụng hóa đơn điện tử theo Mẫu số 01/TB-NSD Phụ lục IV kèm theo Thông tư này đến người nộp thuế thuộc trường hợp quy định tại [[#^d8-k1-e|điểm e khoản 1 Điều này]] kể từ ngày cơ quan thuế nhận được thông báo của cơ quan có thẩm quyền; người nộp thuế thuộc trường hợp quy định tại [[#^d8-k1-k|điểm k khoản 1 Điều này]]. ^d8-k2-c
 
-d) Thủ trưởng cơ quan thuế quản lý trực tiếp gửi thông báo điện tử đến người nộp thuế thuộc trường hợp: quy định tại điểm đ, [[#^d8-k1-g|điểm g khoản 1 Điều này]] trong thời gian 01 ngày làm việc sau khi nhận được thông báo của cơ quan có thẩm quyền gửi cơ quan thuế hoặc ngay sau khi xác định người nộp thuế thuộc diện rủi ro cao theo quy định tại [[#^d8-k1-l|điểm l khoản 1 Điều này]] hoặc các trường hợp giải trình, bổ sung thông tin, tài liệu theo quy định tại [[#^d6-k2-c|điểm c khoản 2 Điều 6]] Thông tư này để yêu cầu người nộp thuế giải trình hoặc bổ sung thông tin, tài liệu liên quan đến việc sử dụng hóa đơn điện tử. Trong thời gian giải trình, bổ sung thông tin tài liệu, người nộp thuế thực hiện sử dụng hóa đơn theo từng lần phát sinh theo quy định tại [[#^d6-k2|khoản 2 Điều 6]] [[ND-254-2026-ND-CP-Hoa-don-chung-tu-dien-tu|Nghị định số 254/2026/NĐ-CP]]: ^d8-k2-d
+d) Thủ trưởng cơ quan thuế quản lý trực tiếp gửi thông báo điện tử đến người nộp thuế thuộc trường hợp: quy định tại điểm đ, [[#^d8-k1-g|điểm g khoản 1 Điều này]] trong thời gian 01 ngày làm việc sau khi nhận được thông báo của cơ quan có thẩm quyền gửi cơ quan thuế hoặc ngay sau khi xác định người nộp thuế thuộc diện rủi ro cao theo quy định tại [[#^d8-k1-l|điểm l khoản 1 Điều này]] hoặc các trường hợp giải trình, bổ sung thông tin, tài liệu theo quy định tại [[#^d6-k2-c|điểm c khoản 2 Điều 6]] Thông tư này để yêu cầu người nộp thuế giải trình hoặc bổ sung thông tin, tài liệu liên quan đến việc sử dụng hóa đơn điện tử. Trong thời gian giải trình, bổ sung thông tin tài liệu, người nộp thuế thực hiện sử dụng hóa đơn theo từng lần phát sinh theo quy định tại [[#^d6-k2|khoản 2 Điều 6]] [[ND-254-2026-ND-CP-Hoa-don-chung-tu-dien-tu|Nghị định số 254/2026/NĐ-CP]]: ^d8-k2-d
 
-d.1) Người nộp thuế giải trình hoặc bổ sung thông tin, tài liệu trong thời hạn 03 ngày làm việc kể từ ngày cơ quan thuế gửi thông báo điện tử. Người nộp thuế có thể đến cơ quan thuế giải trình trực tiếp hoặc giải trình, bổ sung thông tin, tài liệu bằng văn bản hoặc bằng phương thức điện tử.
+d.1) Người nộp thuế giải trình hoặc bổ sung thông tin, tài liệu trong thời hạn 03 ngày làm việc kể từ ngày cơ quan thuế gửi thông báo điện tử. Người nộp thuế có thể đến cơ quan thuế giải trình trực tiếp hoặc giải trình, bổ sung thông tin, tài liệu bằng văn bản hoặc bằng phương thức điện tử.
 
 d.2) Người nộp thuế tiếp tục sử dụng hóa đơn điện tử hoặc giải trình bổ sung, cụ thể:
 
-d.2.1) Trường hợp người nộp thuế đã giải trình hoặc bổ sung thông tin, tài liệu đầy đủ và chứng minh được việc sử dụng hóa đơn điện tử theo đúng quy định pháp luật thì người nộp thuế tiếp tục sử dụng hóa đơn điện tử;
+d.2.1) Trường hợp người nộp thuế đã giải trình hoặc bổ sung thông tin, tài liệu đầy đủ và chứng minh được việc sử dụng hóa đơn điện tử theo đúng quy định pháp luật thì người nộp thuế tiếp tục sử dụng hóa đơn điện tử;
 
-d.2.2) Trường hợp người nộp thuế đã giải trình hoặc bổ sung thông tin, tài liệu mà không chứng minh được việc sử dụng hóa đơn điện tử theo đúng quy định pháp luật thì ngay trong ngày làm việc, cơ quan thuế tiếp tục gửi thông báo lần 2 yêu cầu người nộp thuế giải trình, bổ sung thông tin, tài liệu. Người nộp thuế thực hiện giải trình hoặc giải trình, bổ sung thông tin, tài liệu trong thời hạn 03 ngày làm việc kể từ ngày cơ quan thuế gửi thông báo điện tử lần 2;
+d.2.2) Trường hợp người nộp thuế đã giải trình hoặc bổ sung thông tin, tài liệu mà không chứng minh được việc sử dụng hóa đơn điện tử theo đúng quy định pháp luật thì ngay trong ngày làm việc, cơ quan thuế tiếp tục gửi thông báo lần 2 yêu cầu người nộp thuế giải trình, bổ sung thông tin, tài liệu. Người nộp thuế thực hiện giải trình hoặc giải trình, bổ sung thông tin, tài liệu trong thời hạn 03 ngày làm việc kể từ ngày cơ quan thuế gửi thông báo điện tử lần 2;
 
 d.2.3) Trường hợp người nộp thuế đã giải trình hoặc bổ sung thông tin tài liệu theo thông báo lần 2 mà không chứng minh được việc sử dụng hóa đơn điện tử theo đúng quy định pháp luật thì cơ quan thuế ban hành Thông báo về việc ngừng sử dụng hóa đơn theo Mẫu số 01/TB-NSD Phụ lục IV kèm theo Thông tư này và xử lý theo quy định.
 
-d.3) Hết thời hạn theo thông báo mà người nộp thuế không giải trình, bổ sung thông tin, tài liệu thì cơ quan thuế ban hành thông báo ngừng sử dụng hóa đơn điện tử có mã của cơ quan thuế hoặc ngừng sử dụng hóa đơn điện tử không có mã của cơ quan thuế theo Mẫu số 01/TB-NSD Phụ lục IV kèm theo Thông tư này và xử lý theo quy định;
+d.3) Hết thời hạn theo thông báo mà người nộp thuế không giải trình, bổ sung thông tin, tài liệu thì cơ quan thuế ban hành thông báo ngừng sử dụng hóa đơn điện tử có mã của cơ quan thuế hoặc ngừng sử dụng hóa đơn điện tử không có mã của cơ quan thuế theo Mẫu số 01/TB-NSD Phụ lục IV kèm theo Thông tư này và xử lý theo quy định;
 
 đ) Trường hợp người nộp thuế thuộc trường hợp ngừng, tạm ngừng sử dụng hóa đơn điện tử theo quy định tại [[#^d8-k1|khoản 1 Điều này]] ủy nhiệm lập hóa đơn điện tử thì cơ quan thuế gửi thông báo ngừng, tạm ngừng sử dụng hóa đơn điện tử cho người nộp thuế và bên nhận ủy nhiệm lập hóa đơn điện tử. ^d8-k2-dd
 
@@ -367,7 +367,7 @@ b.1) Người bán lập hóa đơn điện tử điều chỉnh hóa đơn đã
 
 Hóa đơn điện tử điều chỉnh hóa đơn điện tử đã lập sai phải có dòng chữ “Điều chỉnh cho hóa đơn Mẫu số… ký hiệu… số... ngày... tháng... năm”;
 
-b.2) Người bán lập hóa đơn điện tử mới thay thế cho hóa đơn điện tử lập sai:
+b.2) Người bán lập hóa đơn điện tử mới thay thế cho hóa đơn điện tử lập sai:
 
 Hóa đơn điện tử mới thay thế hóa đơn điện tử đã lập sai phải có dòng chữ “Thay thế cho hóa đơn Mẫu số... ký hiệu... số... ngày... tháng... năm”.
 
@@ -389,7 +389,7 @@ e) Trường hợp dữ liệu hóa đơn điện tử tại Bảng tổng hợp
 
 2. Trường hợp cơ sở dữ liệu thông tin chi tiết giao dịch phát sinh gửi theo Bảng thông tin chi tiết giao dịch đã gửi cơ quan thuế bị thiếu hoặc sai thì người bán gửi Bảng thông tin chi tiết giao dịch bổ sung. ^d10-k2
 
-3. Trường hợp cơ quan thuế phát hiện hóa đơn điện tử có mã của cơ quan thuế hoặc hóa đơn điện tử không có mã của cơ quan thuế đã lập sai thì cơ quan thuế thông báo cho người bán theo Mẫu số 01/TB-RSĐT Phụ lục IV kèm theo Thông tư này để người bán kiểm tra nội dung sai. ^d10-k3
+3. Trường hợp cơ quan thuế phát hiện hóa đơn điện tử có mã của cơ quan thuế hoặc hóa đơn điện tử không có mã của cơ quan thuế đã lập sai thì cơ quan thuế thông báo cho người bán theo Mẫu số 01/TB-RSĐT Phụ lục IV kèm theo Thông tư này để người bán kiểm tra nội dung sai. ^d10-k3
 
 Người bán có trách nhiệm rà soát theo thông báo của cơ quan thuế và thực hiện điều chỉnh, thay thế hóa đơn theo quy định tại [[#^d10-k1|khoản 1 Điều này]].
 
@@ -437,13 +437,13 @@ c) Đối với nội dung về giá trị trên hóa đơn điều chỉnh thì
 
 d) Hóa đơn điều chỉnh đối với trường hợp quy định tại [[#^d10-k5|khoản 5 Điều này]] thì người bán kê khai vào kỳ phát sinh hóa đơn điều chỉnh, người mua kê khai vào kỳ nhận được hóa đơn điều chỉnh. ^d10-k6-d
 
-7. Trường hợp hóa đơn điện tử theo từng lần phát sinh cần phải lập hóa đơn điều chỉnh hoặc thay thế, tổ chức kinh tế, tổ chức khác, hộ kinh doanh, cá nhân kinh doanh gửi đơn đề nghị cấp hóa đơn điện tử có mã của cơ quan thuế theo Mẫu số 06/ĐN-PSĐT Phụ lục III kèm theo Thông tư này đến cơ quan thuế để được cấp hóa đơn điện tử điều chỉnh hoặc thay thế cho hóa đơn đã lập. Việc lập hóa đơn điều chỉnh hoặc thay thế thực hiện theo quy định tại [[#Điều 10. Xử lý hóa đơn điện tử đã lập|Điều 10]] Thông tư này và việc nộp thuế, các khoản thu khác thuộc ngân sách nhà nước tính trên doanh thu chênh lệch tăng trên hóa đơn thực hiện theo quy định của pháp luật quản lý thuế. ^d10-k7
+7. Trường hợp hóa đơn điện tử theo từng lần phát sinh cần phải lập hóa đơn điều chỉnh hoặc thay thế, tổ chức kinh tế, tổ chức khác, hộ kinh doanh, cá nhân kinh doanh gửi đơn đề nghị cấp hóa đơn điện tử có mã của cơ quan thuế theo Mẫu số 06/ĐN-PSĐT Phụ lục III kèm theo Thông tư này đến cơ quan thuế để được cấp hóa đơn điện tử điều chỉnh hoặc thay thế cho hóa đơn đã lập. Việc lập hóa đơn điều chỉnh hoặc thay thế thực hiện theo quy định tại [[#Điều 10. Xử lý hóa đơn điện tử đã lập|Điều 10]] Thông tư này và việc nộp thuế, các khoản thu khác thuộc ngân sách nhà nước tính trên doanh thu chênh lệch tăng trên hóa đơn thực hiện theo quy định của pháp luật quản lý thuế. ^d10-k7
 
 #### Điều 11. Chuyển đổi áp dụng hóa đơn điện tử
 
 1. Người nộp thuế đang sử dụng hóa đơn điện tử không có mã của cơ quan thuế nếu có nhu cầu chuyển đổi áp dụng hóa đơn điện tử có mã của cơ quan thuế thì thực hiện thay đổi thông tin sử dụng hóa đơn điện tử theo quy định tại [[#Điều 6. Đăng ký, thay đổi nội dung đăng ký sử dụng hóa đơn điện tử|Điều 6]] Thông tư này. ^d11-k1
 
-2. Người nộp thuế thuộc đối tượng sử dụng hóa đơn điện tử không có mã của cơ quan thuế theo quy định tại điểm b khoản 1 [[#Điều 6. Đăng ký, thay đổi nội dung đăng ký sử dụng hóa đơn điện tử|Điều 6]] [[ND-254-2026-ND-CP-Hoa-don-chung-tu-dien-tu|Nghị định số 254/2026/NĐ-CP]] nếu thuộc trường hợp được xác định rủi ro cao về thuế theo quy định tại Thông tư số 94/2026/TT-BTC và được cơ quan thuế thông báo theo Mẫu số 01/TB-KTT Phụ lục IV kèm theo Thông tư này về việc chuyển đổi áp dụng hóa đơn điện tử có mã của cơ quan thuế thì phải chuyển đổi sang áp dụng hóa đơn điện tử có mã của cơ quan thuế. Trong thời gian 10 ngày làm việc kể từ ngày cơ quan thuế thông báo, người nộp thuế phải thay đổi thông tin sử dụng hóa đơn điện tử (chuyển từ sử dụng hóa đơn điện tử không có mã của cơ quan thuế sang hóa đơn điện tử có mã của cơ quan thuế) theo quy định tại [[#Điều 6. Đăng ký, thay đổi nội dung đăng ký sử dụng hóa đơn điện tử|Điều 6]] Thông tư này. Sau 12 tháng kể từ thời điểm chuyển sang sử dụng hóa đơn điện tử có mã của cơ quan thuế, người nộp thuế có nhu cầu sử dụng hóa đơn điện tử không có mã thì người nộp thuế thay đổi thông tin sử dụng hóa đơn điện tử theo quy định tại [[#Điều 6. Đăng ký, thay đổi nội dung đăng ký sử dụng hóa đơn điện tử|Điều 6]] Thông tư này, cơ quan thuế căn cứ quy định tại [[#Điều 6. Đăng ký, thay đổi nội dung đăng ký sử dụng hóa đơn điện tử|Điều 6]] [[ND-254-2026-ND-CP-Hoa-don-chung-tu-dien-tu|Nghị định số 254/2026/NĐ-CP]] và quy định tại Thông tư số 94/2026/TT-BTC để xem xét, chấp nhận hoặc không chấp nhận. ^d11-k2
+2. Người nộp thuế thuộc đối tượng sử dụng hóa đơn điện tử không có mã của cơ quan thuế theo quy định tại điểm b khoản 1 [[#Điều 6. Đăng ký, thay đổi nội dung đăng ký sử dụng hóa đơn điện tử|Điều 6]] [[ND-254-2026-ND-CP-Hoa-don-chung-tu-dien-tu|Nghị định số 254/2026/NĐ-CP]] nếu thuộc trường hợp được xác định rủi ro cao về thuế theo quy định tại Thông tư số 94/2026/TT-BTC và được cơ quan thuế thông báo theo Mẫu số 01/TB-KTT Phụ lục IV kèm theo Thông tư này về việc chuyển đổi áp dụng hóa đơn điện tử có mã của cơ quan thuế thì phải chuyển đổi sang áp dụng hóa đơn điện tử có mã của cơ quan thuế. Trong thời gian 10 ngày làm việc kể từ ngày cơ quan thuế thông báo, người nộp thuế phải thay đổi thông tin sử dụng hóa đơn điện tử (chuyển từ sử dụng hóa đơn điện tử không có mã của cơ quan thuế sang hóa đơn điện tử có mã của cơ quan thuế) theo quy định tại [[#Điều 6. Đăng ký, thay đổi nội dung đăng ký sử dụng hóa đơn điện tử|Điều 6]] Thông tư này. Sau 12 tháng kể từ thời điểm chuyển sang sử dụng hóa đơn điện tử có mã của cơ quan thuế, người nộp thuế có nhu cầu sử dụng hóa đơn điện tử không có mã thì người nộp thuế thay đổi thông tin sử dụng hóa đơn điện tử theo quy định tại [[#Điều 6. Đăng ký, thay đổi nội dung đăng ký sử dụng hóa đơn điện tử|Điều 6]] Thông tư này, cơ quan thuế căn cứ quy định tại [[#Điều 6. Đăng ký, thay đổi nội dung đăng ký sử dụng hóa đơn điện tử|Điều 6]] [[ND-254-2026-ND-CP-Hoa-don-chung-tu-dien-tu|Nghị định số 254/2026/NĐ-CP]] và quy định tại Thông tư số 94/2026/TT-BTC để xem xét, chấp nhận hoặc không chấp nhận. ^d11-k2
 
 #### Điều 12. Điều kiện kỹ thuật, nhân sự, bảo đảm an toàn thông tin, bảo mật dữ liệu của tổ chức cung cấp dịch vụ hóa đơn điện tử, chứng từ điện tử
 
@@ -545,7 +545,7 @@ c) Trường hợp người nộp thuế thuộc trường hợp được cấp 
 
 d) Người nộp thuế thuộc trường hợp được cấp hóa đơn bán tài sản công có mã của cơ quan thuế theo quy định tại [[#^d6-k2-c|điểm c khoản 2 Điều 6]] [[ND-254-2026-ND-CP-Hoa-don-chung-tu-dien-tu|Nghị định số 254/2026/NĐ-CP]] thì không phải khai và nộp số thuế phát sinh trên hóa đơn đề nghị cấp; ^d15-k1-d
 
-đ) Sau khi tổ chức kinh tế, tổ chức khác, hộ kinh doanh, cá nhân kinh doanh đã nộp đủ thuế hoặc số phát sinh phải nộp (nếu có) thì chậm nhất là ngày làm việc tiếp theo, cơ quan thuế cấp mã của cơ quan thuế trên hóa đơn điện tử. ^d15-k1-dd
+đ) Sau khi tổ chức kinh tế, tổ chức khác, hộ kinh doanh, cá nhân kinh doanh đã nộp đủ thuế hoặc số phát sinh phải nộp (nếu có) thì chậm nhất là ngày làm việc tiếp theo, cơ quan thuế cấp mã của cơ quan thuế trên hóa đơn điện tử. ^d15-k1-dd
 
 Tổ chức kinh tế, tổ chức khác, hộ kinh doanh, cá nhân kinh doanh tự chịu trách nhiệm về tính chính xác của các thông tin trên hóa đơn điện tử theo từng lần phát sinh được cơ quan thuế cấp mã;
 
@@ -609,9 +609,9 @@ c) Cục Thuế, Cục Hải quan xây dựng và công bố thành phần chứ
 
 ## Chương IV – TRA CỨU, CUNG CẤP, SỬ DỤNG THÔNG TIN HÓA ĐƠN ĐIỆN TỬ
 
-#### Điều 21. Cung cấp, tra cứu thông tin hóa đơn điện tử
+#### Điều 21. Cung cấp, tra cứu thông tin hóa đơn điện tử
 
-1. Nội dung thông tin hóa đơn điện tử được cung cấp là các nội dung của hóa đơn điện tử theo quy định tại [[#Điều 10. Xử lý hóa đơn điện tử đã lập|Điều 10]] [[ND-254-2026-ND-CP-Hoa-don-chung-tu-dien-tu|Nghị định số 254/2026/NĐ-CP]] và tình trạng hóa đơn điện tử. ^d21-k1
+1. Nội dung thông tin hóa đơn điện tử được cung cấp là các nội dung của hóa đơn điện tử theo quy định tại [[#Điều 10. Xử lý hóa đơn điện tử đã lập|Điều 10]] [[ND-254-2026-ND-CP-Hoa-don-chung-tu-dien-tu|Nghị định số 254/2026/NĐ-CP]] và tình trạng hóa đơn điện tử. ^d21-k1
 
 2. Thông tin hóa đơn điện tử được cơ quan thuế cung cấp dưới dạng văn bản hoặc dữ liệu điện tử. ^d21-k2
 
@@ -633,7 +633,7 @@ a) Khi có đề nghị từ đầu mối đăng ký của bên sử dụng thô
 
 b) Thời hạn sử dụng đã hết; ^d23-k1-b
 
-c) Tài khoản truy cập Hệ thống thông tin quản lý thuế không thực hiện việc tra cứu thông tin trong thời gian 06 tháng liên tục; ^d23-k1-c
+c) Tài khoản truy cập Hệ thống thông tin quản lý thuế không thực hiện việc tra cứu thông tin trong thời gian 06 tháng liên tục; ^d23-k1-c
 
 d) Phát hiện trường hợp sử dụng thông tin hóa đơn điện tử không đúng mục đích, phục vụ cho hoạt động nghiệp vụ theo chức năng, nhiệm vụ của bên sử dụng thông tin, không đúng quy định của pháp luật về bảo vệ bí mật nhà nước. ^d23-k1-d
 
@@ -694,13 +694,13 @@ ngày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Tài chính)
 
 - Một ký tự tiếp theo là một chữ cái được quy định là: T, D, L, M, N, B, G, H, X, F thể hiện loại hóa đơn điện tử được sử dụng, cụ thể:
 
-\+ Chữ T: Áp dụng đối với hóa đơn điện tử do các doanh nghiệp, tổ chức, hộ kinh doanh, cá nhân kinh doanh đăng ký sử dụng với cơ quan thuế;
+\+ Chữ T: Áp dụng đối với hóa đơn điện tử do các doanh nghiệp, tổ chức, hộ kinh doanh, cá nhân kinh doanh đăng ký sử dụng với cơ quan thuế;
 
-\+ Chữ D: Áp dụng đối với hóa đơn điện tử bán tài sản công và hóa đơn điện tử bán hàng dự trữ quốc gia hoặc hóa đơn điện tử đặc thù không nhất thiết phải có một số tiêu thức do các doanh nghiệp, tổ chức đăng ký sử dụng;
+\+ Chữ D: Áp dụng đối với hóa đơn điện tử bán tài sản công và hóa đơn điện tử bán hàng dự trữ quốc gia hoặc hóa đơn điện tử đặc thù không nhất thiết phải có một số tiêu thức do các doanh nghiệp, tổ chức đăng ký sử dụng;
 
-\+ Chữ L: Áp dụng đối với hóa đơn điện tử của cơ quan thuế cấp theo từng lần phát sinh;
+\+ Chữ L: Áp dụng đối với hóa đơn điện tử của cơ quan thuế cấp theo từng lần phát sinh;
 
-\+ Chữ M: Áp dụng đối với hóa đơn điện tử được khởi tạo từ máy tính tiền;
+\+ Chữ M: Áp dụng đối với hóa đơn điện tử được khởi tạo từ máy tính tiền;
 
 \+ Chữ N: Áp dụng đối với phiếu xuất kho kiêm vận chuyển nội bộ điện tử;
 
@@ -714,7 +714,7 @@ ngày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Tài chính)
 
 \+ Chữ F: Áp dụng đối với hóa đơn giá trị gia tăng kiêm tờ khai hoàn thuế.
 
-- Hai ký tự cuối là chữ viết do người bán tự xác định căn cứ theo nhu cầu quản lý. Trường hợp người bán sử dụng nhiều mẫu hóa đơn điện tử trong cùng một loại hóa đơn thì sử dụng hai ký tự cuối nêu trên để phân biệt các mẫu hóa đơn khác nhau trong cùng một loại hóa đơn. Trường hợp không có nhu cầu quản lý thì sử dụng hai ký tự YY.
+- Hai ký tự cuối là chữ viết do người bán tự xác định căn cứ theo nhu cầu quản lý. Trường hợp người bán sử dụng nhiều mẫu hóa đơn điện tử trong cùng một loại hóa đơn thì sử dụng hai ký tự cuối nêu trên để phân biệt các mẫu hóa đơn khác nhau trong cùng một loại hóa đơn. Trường hợp không có nhu cầu quản lý thì sử dụng hai ký tự YY.
 
 - Tại bản thể hiện, ký hiệu hóa đơn điện tử và ký hiệu mẫu số hóa đơn điện tử được thể hiện ở phía trên bên phải của hóa đơn (hoặc ở vị trí dễ nhận biết);
 
@@ -1439,7 +1439,7 @@ của Bộ trưởng Bộ Tài chính)
 | 01/TB-SSĐT | Thông báo về việc tiếp nhận và kết quả xử lý về việc hóa đơn điện tử/chứng từ điện tử đã lập sai |
 | 01/TB-NSD | Thông báo về việc ngừng sử dụng hóa đơn |
 | 01/TB-SD | Thông báo về việc tiếp tục sử dụng hóa đơn điện tử |
-| 01/TB-SDPS | Thông báo về việc sử dụng hóa đơn điện tử có mã của cơ quan thuế theo từng lần phát sinh |
+| 01/TB-SDPS | Thông báo về việc sử dụng hóa đơn điện tử có mã của cơ quan thuế theo từng lần phát sinh |
 | 01/TB-RSĐT | Thông báo về hóa đơn điện tử cần rà soát |
 | 01/TB-KTT | Thông báo về việc hết thời gian sử dụng hóa đơn điện tử có mã của cơ quan thuế miễn phí dịch vụ thông qua Hệ thống thông tin quản lý thuế/hoặc tổ chức cung cấp dịch vụ về hóa đơn điện tử được Cục Thuế ủy thác; không thuộc trường hợp sử dụng hóa đơn điện tử không có mã của cơ quan thuế/ không đáp ứng điều kiện sử dụng hóa đơn điện tử có mã của cơ quan thuế khởi tạo từ máy tính tiền |
 | 01/TB-ĐKĐT | Thông báo về việc chấp nhận/không chấp nhận đăng ký/thay đổi thông tin sử dụng hóa đơn điện tử/chứng từ điện tử |
@@ -1634,7 +1634,7 @@ Sau khi rà soát, cơ quan thuế thông báo (tên người nộp thuế) …�
 
 THÔNG BÁO
 
-Về việc sử dụng hóa đơn điện tử có mã của cơ quan thuế theo từng lần phát sinh
+Về việc sử dụng hóa đơn điện tử có mã của cơ quan thuế theo từng lần phát sinh
 
 Kính gửi: (Tên người nộp thuế).........................................
 
@@ -1644,11 +1644,11 @@ Mã số thuế:................................................................
 
 Địa chỉ thư điện tử:.......................................................................................
 
-Căn cứ Luật Quản lý thuế số 108/2025/QH15.
+Căn cứ Luật Quản lý thuế số 108/2025/QH15.
 
 Căn cứ [[#^d6-k2|khoản 2 Điều 6]] [[ND-254-2026-ND-CP-Hoa-don-chung-tu-dien-tu|Nghị định số 254/2026/NĐ-CP]] của Chính phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Quản lý thuế số 108/2025/QH15 về hóa đơn điện tử, chứng từ điện tử.
 
-Trong thời gian giải trình hoặc bổ sung thông tin, tài liệu quy định tại điểm d khoản 2 Điều 8 Thông tư số 91/2026/TT-BTC của Bộ trưởng Bộ Tài chính quy định các trường hợp ngừng, tạm ngừng sử dụng hóa đơn điện tử, <Tên người nộp thuế> chuyển sang hình thức sử dụng hóa đơn điện tử có mã của cơ quan thuế theo từng lần phát sinh.
+Trong thời gian giải trình hoặc bổ sung thông tin, tài liệu quy định tại điểm d khoản 2 Điều 8 Thông tư số 91/2026/TT-BTC của Bộ trưởng Bộ Tài chính quy định các trường hợp ngừng, tạm ngừng sử dụng hóa đơn điện tử, <Tên người nộp thuế> chuyển sang hình thức sử dụng hóa đơn điện tử có mã của cơ quan thuế theo từng lần phát sinh.
 
 (Tên cơ quan thuế ra thông báo) ………… thông báo để (Tên người nộp thuế) ….... được biết và thực hiện./.
 

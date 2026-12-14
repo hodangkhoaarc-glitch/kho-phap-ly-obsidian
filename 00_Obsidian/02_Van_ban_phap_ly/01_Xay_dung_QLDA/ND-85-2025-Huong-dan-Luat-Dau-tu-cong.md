@@ -18,7 +18,7 @@ do_tin_cay: "Văn bản gốc – PDF Công báo (lớp chữ gốc)"
 so_dieu: 56
 ten_file_pdf: "ND-85-2025-Huong-dan-Luat-Dau-tu-cong.pdf"
 duong_dan_goc: "01. Xây dựng – Quản lý dự án đầu tư công\\01 · Luật, nghị định, thông tư\\ND-85-2025-Huong-dan-Luat-Dau-tu-cong.pdf"
-ngay_cap_nhat: 2026-12-08
+ngay_cap_nhat: 2026-12-14
 co_quan_ban_hanh: "Chính phủ"
 trich_yeu_nguyen_van: "Quy định chi tiết thi hành một số điều của Luật Đầu tư công"
 ma_linh_vuc: "01"
@@ -96,7 +96,9 @@ Căn cứ Luật Đầu tư công ngày 29 tháng 11 năm 2024; Theo đề ngh�
 
 ## Chương I – NHỮNG QUY ĐỊNH CHUNG
 
-#### Điều 1. Phạm vi điều chỉnh Nghị định này quy định chi tiết thi hành một số điều của Luật Đầu tư công, bao gồm:
+#### Điều 1. Phạm vi điều chỉnh
+
+Nghị định này quy định chi tiết thi hành một số điều của Luật Đầu tư công, bao gồm:
 
 1. Khoản 6 [[#Điều 5. Điều kiện, tiêu chí, nguyên tắc bố trí vốn ngân sách địa phương để ủy thác thực hiện chính sách tín dụng ưu đãi thông qua Ngân hàng Chính sách xã hội chi nhánh tỉnh, thành phố trực thuộc Trung ương|Điều 5]] về trình tự, thủ tục thực hiện đầu tư đối với đối tượng cấp bù lãi suất tín dụng ưu đãi, phí quản lý; cấp vốn điều lệ cho các ngân hàng chính sách, quỹ tài chính nhà nước ngoài ngân sách; hỗ trợ đầu tư cho các đối tượng khác theo quyết định của Chính phủ hoặc quyết định của Thủ tướng Chính phủ. ^d1-k1
 
@@ -177,7 +179,9 @@ b) Cơ sở dữ liệu quốc gia về đầu tư công là tập hợp thông 
 
 c) Hệ thống được xây dựng, triển khai thống nhất trên phạm vi cả nước phục vụ cho hoạt động quản lý nhà nước về đầu tư công, bao gồm việc tổng hợp, báo cáo, giao, điều chỉnh kế hoạch đầu tư công trung hạn và hằng năm; theo dõi, đánh giá chương trình, dự án đầu tư công; quản lý, lưu trữ, công khai dữ liệu theo quy định. ^d3-k8-c
 
-#### Điều 4. Ngành, lĩnh vực sử dụng vốn đầu tư công Vốn đầu tư công được bố trí cho các đối tượng đầu tư công theo quy định của
+#### Điều 4. Ngành, lĩnh vực sử dụng vốn đầu tư công
+
+Vốn đầu tư công được bố trí cho các đối tượng đầu tư công theo quy định của
 
 Luật Đầu tư công và được phân theo ngành, lĩnh vực:
 
@@ -501,7 +505,9 @@ b) Cơ quan quản lý chương trình, dự án sử dụng vốn ngân sách n
 %% trang 18 %%
 19
 
-#### Điều 13. Phân loại dự án đầu tư công Dự án đầu tư công nhóm A, B, C được phân loại theo Phụ lục I kèm theo
+#### Điều 13. Phân loại dự án đầu tư công
+
+Dự án đầu tư công nhóm A, B, C được phân loại theo Phụ lục I kèm theo
 
 Nghị định này.
 

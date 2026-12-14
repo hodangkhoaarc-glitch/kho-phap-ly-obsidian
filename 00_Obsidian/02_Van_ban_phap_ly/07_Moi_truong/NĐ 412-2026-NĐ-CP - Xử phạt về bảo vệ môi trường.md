@@ -3123,7 +3123,7 @@ Buộc khôi phục lại tình trạng môi trường ban đầu đối với t
 
 a) Chậm nộp báo cáo kiểm kê khí nhà kính cấp cơ sở, kế hoạch giảm nhẹ phát thải khí nhà kính cấp cơ sở, báo cáo giảm nhẹ phát thải khí nhà kính cấp cơ sở cho cơ quan quản lý nhà nước theo quy định với thời gian chậm nộp dưới 31 ngày; không kịp thời tuân thủ yêu cầu cung cấp thông tin, số liệu phục vụ kiểm kê khí nhà kính, đánh giá kết quả giảm phát thải khí nhà kính của các bộ quản lý lĩnh vực, địa phương; báo cáo sai lệch dưới 10% về tổng lượng phát thải khí nhà kính trong báo cáo kiểm kê khí nhà kính cấp cơ sở và tổng lượng giảm phát thải khí nhà kính trong báo cáo giảm nhẹ phát thải khí nhà kính cấp cơ sở; ^d46-k1-a
 
-b) Nộp báo cáo hoặc gửi thông tin đăng ký, thông tin thực hiện của chương trình, dự án theo cơ chế trao đổi, bù trừ tín chỉ các-bon cho cơ quan quản lý nhà nước quá thời hạn quy định dưới 15 ngày; ^d46-k1-b
+b) Nộp báo cáo hoặc gửi thông tin đăng ký, thông tin thực hiện của chương trình, dự án theo cơ chế trao đổi, bù trừ tín chỉ các-bon cho cơ quan quản lý nhà nước quá thời hạn quy định dưới 15 ngày; ^d46-k1-b
 
 c) Đăng ký thông tin về số lượng tín chỉ các-bon được cấp, đã nhận, đã phân chia cho cơ quan quản lý nhà nước quá thời hạn quy định dưới 15 ngày; ^d46-k1-c
 
@@ -3131,7 +3131,7 @@ d) Nộp báo cáo việc bán hoặc chuyển tín chỉ các-bon ra nước ng
 
 2. Phạt tiền từ 10.000.000 đồng đến 30.000.000 đồng đối với hành vi vi phạm sau đây: ^d46-k2
 
-a) Nộp báo cáo hoặc gửi thông tin đăng ký, thông tin thực hiện của chương trình, dự án theo cơ chế trao đổi, bù trừ tín chỉ các-bon cho cơ quan quản lý nhà nước quá thời hạn quy định từ 15 ngày đến dưới 31 ngày; ^d46-k2-a
+a) Nộp báo cáo hoặc gửi thông tin đăng ký, thông tin thực hiện của chương trình, dự án theo cơ chế trao đổi, bù trừ tín chỉ các-bon cho cơ quan quản lý nhà nước quá thời hạn quy định từ 15 ngày đến dưới 31 ngày; ^d46-k2-a
 
 b) Đăng ký thông tin về số lượng tín chỉ các-bon được cấp, đã nhận, đã phân chia cho cơ quan quản lý nhà nước quá thời hạn quy định từ 15 ngày đến dưới 31 ngày; ^d46-k2-b
 
@@ -3141,7 +3141,7 @@ c) Nộp báo cáo việc bán hoặc chuyển tín chỉ các-bon ra nước ng
 
 a) Báo cáo sai lệch từ 10% trở lên về tổng lượng phát thải khí nhà kính trong báo cáo kiểm kê khí nhà kính cấp cơ sở và tổng lượng giảm phát thải khí nhà kính trong báo cáo giảm nhẹ phát thải khí nhà kính cấp cơ sở; ^d46-k3-a
 
-b) Nộp báo cáo hoặc gửi thông tin đăng ký, thông tin thực hiện của chương trình, dự án theo cơ chế trao đổi, bù trừ tín chỉ các-bon cho cơ quan quản lý nhà nước quá thời hạn quy định từ 31 ngày trở lên; ^d46-k3-b
+b) Nộp báo cáo hoặc gửi thông tin đăng ký, thông tin thực hiện của chương trình, dự án theo cơ chế trao đổi, bù trừ tín chỉ các-bon cho cơ quan quản lý nhà nước quá thời hạn quy định từ 31 ngày trở lên; ^d46-k3-b
 
 c) Đăng ký thông tin về số lượng tín chỉ các-bon được cấp, đã nhận, đã phân chia cho cơ quan quản lý nhà nước quá thời hạn quy định từ 31 ngày trở lên; ^d46-k3-c
 
