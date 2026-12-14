@@ -126,11 +126,12 @@ def main():
     args = parser.parse_args()
 
     script_dir = Path(__file__).resolve().parent
-    if (script_dir / "00_Home.md").is_file():
-        here = script_dir
-    elif len(script_dir.parents) >= 2 and (script_dir.parents[1] / "00_Home.md").is_file():
-        here = script_dir.parents[1]
-    else:
+    here = None
+    for cand in [script_dir, *script_dir.parents[:3]]:
+        if (cand / "00_Home.md").is_file():
+            here = cand
+            break
+    if here is None:
         print(f"[LỖI] Không tìm thấy 00_Home.md từ {script_dir}. Hãy chạy setup_vault.py trong Kho Pháp lý.")
         sys.exit(1)
 
