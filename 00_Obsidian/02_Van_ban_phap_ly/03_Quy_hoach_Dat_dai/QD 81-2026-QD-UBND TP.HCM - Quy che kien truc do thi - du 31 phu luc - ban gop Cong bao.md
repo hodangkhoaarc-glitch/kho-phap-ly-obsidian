@@ -13,7 +13,7 @@ co_phu_luc: true
 loai_ghi_chu: van-ban-phap-ly
 van_ban_cap_tren: "[[18-VBHN-BXD-ND178-Quy-hoach-do-thi-nong-thon]]"
 nguon: "PDF lưu tại Thư viện pháp lý"
-do_tin_cay: "Văn bản gốc – PDF Công báo có lớp chữ OCR. Phần Quyết định và Quy chế (trang 1–70) đã đối chiếu ảnh trang ngày 15/12/2026: bổ sung tiêu đề Điều 23, sửa các dấu ≥, ≤ bị nhận thành >, <. 31 phụ lục chưa đối chiếu; lưu ý dấu ≥, ≤ trong phụ lục có thể bị nhận thành >, <"
+do_tin_cay: "Văn bản gốc – PDF Công báo có lớp chữ OCR. Phần Quyết định và Quy chế (trang 1–70) đã đối chiếu ảnh trang ngày 15/12/2026: bổ sung tiêu đề Điều 23, sửa các dấu ≥, ≤ bị nhận thành >, <. Phụ lục (trang 71–928) đã đối chiếu ảnh trang ngày 15/12/2026 đối với mọi dấu so sánh đứng cạnh số và số liệu trong các bảng có dấu so sánh: sửa 152 dấu ≥, ≤ bị nhận thành >, <, sửa dấu ÷ và số đo góc bị nhận sai, bổ sung ô bảng bị mất; các dấu >, < còn lại đúng bản gốc hoặc là nhãn trong hình vẽ. Các số liệu khác của phụ lục chưa đối chiếu toàn bộ"
 so_dieu: 27
 ten_file_pdf: "QD 81-2026-QD-UBND TP.HCM - Quy che kien truc do thi - du 31 phu luc - ban gop Cong bao.pdf"
 duong_dan_goc: "03. Quy hoạch – Đất đai\\QD 81-2026-QD-UBND TP.HCM - Quy che kien truc do thi - du 31 phu luc - ban gop Cong bao.pdf"
@@ -39,7 +39,7 @@ aliases:
 > [!info] Thông tin & nguồn
 > - **Văn bản cấp trên:** [[18-VBHN-BXD-ND178-Quy-hoach-do-thi-nong-thon]]
 > - **PDF gốc (máy):** [QD 81-2026-QD-UBND TP.HCM - Quy che kien truc do thi - du 31 phu luc - ban gop Cong bao.pdf](file:///H:/My%20Drive/Th%C6%B0%20vi%E1%BB%87n%20ph%C3%A1p%20l%C3%BD/03.%20Quy%20ho%E1%BA%A1ch%20%E2%80%93%20%C4%90%E1%BA%A5t%20%C4%91ai/QD%2081-2026-QD-UBND%20TP.HCM%20-%20Quy%20che%20kien%20truc%20do%20thi%20-%20du%2031%20phu%20luc%20-%20ban%20gop%20Cong%20bao.pdf)
-> - **Độ tin cậy:** Văn bản gốc – PDF Công báo có lớp chữ OCR. Phần Quyết định và Quy chế (trang 1–70) đã đối chiếu ảnh trang ngày 15/12/2026: bổ sung tiêu đề Điều 23, sửa các dấu ≥, ≤ bị nhận thành >, <. 31 phụ lục chưa đối chiếu; lưu ý dấu ≥, ≤ trong phụ lục có thể bị nhận thành >, <
+> - **Độ tin cậy:** Văn bản gốc – PDF Công báo có lớp chữ OCR. Phần Quyết định và Quy chế (trang 1–70) đã đối chiếu ảnh trang ngày 15/12/2026: bổ sung tiêu đề Điều 23, sửa các dấu ≥, ≤ bị nhận thành >, <. Phụ lục (trang 71–928) đã đối chiếu ảnh trang ngày 15/12/2026 đối với mọi dấu so sánh đứng cạnh số và số liệu trong các bảng có dấu so sánh: sửa 152 dấu ≥, ≤ bị nhận thành >, <, sửa dấu ÷ và số đo góc bị nhận sai, bổ sung ô bảng bị mất; các dấu >, < còn lại đúng bản gốc hoặc là nhãn trong hình vẽ. Các số liệu khác của phụ lục chưa đối chiếu toàn bộ
 > - **Tra nhanh:** `[[QD 81-2026-QD-UBND TP.HCM - Quy che kien truc do thi - du 31 phu luc - ban gop Cong bao#^d2-k1]]` = khoản 1 Điều 2 · nhúng nguyên khoản: `![[QD 81-2026-QD-UBND TP.HCM - Quy che kien truc do thi - du 31 phu luc - ban gop Cong bao#^d2-k1]]`
 
 ## Mục lục
@@ -5447,7 +5447,7 @@ g) Kích thước và hình dáng lô đất phù hợp:
 
 Nếu dự án thực hiện trên lô đất thỏa những điều kiện về hình dạng, kích thước dưới đây:
 
-Có hình dạng vuông vắn, (hình vuông, chữ nhật, có thể là hình thang hoặc hình đa giác nhưng có các cạnh vuông góc với nhau, không có hơn 1 góc nhọn ( > 60 độ) Có kích thước có thể bao phủ kích thước tối thiểu dưới đây hoặc đảm bảo kích thước một cạnh và có diện tích khuôn viên tối thiểu bằng diện tích bao phủ:
+Có hình dạng vuông vắn, (hình vuông, chữ nhật, có thể là hình thang hoặc hình đa giác nhưng có các cạnh vuông góc với nhau, không có hơn 1 góc nhọn ( ≥ 60 độ) Có kích thước có thể bao phủ kích thước tối thiểu dưới đây hoặc đảm bảo kích thước một cạnh và có diện tích khuôn viên tối thiểu bằng diện tích bao phủ:
 
 •Dự án thuộc Phân khu 1: 20 x 25m;
 
@@ -5474,11 +5474,11 @@ theo tiêu chí "lô đất có kích thước hình dáng phù hợp". Diện t
 
 h) Lô đất giáp đường có lộ giới lớn:
 
-Nêu một lô đất tiêp giáp đường có lộ giới > 16m (đảm bảo điều kiện kêt nối giao thông), có chiều cao xây dựng thấp hơn 4 lần so với chiều rộng công trình, không vượt quá chiều cao tối đa quy định theo Quy chê hoặc Bản đồ Quy hoạch sử dụng đất (trường hợp dự án bao gồm cả ô phố hoặc 1 phần ô phố), thì HSSDĐ (V) có thể được gia tăng thêm 0,5.
+Nêu một lô đất tiêp giáp đường có lộ giới ≥ 16m (đảm bảo điều kiện kêt nối giao thông), có chiều cao xây dựng thấp hơn 4 lần so với chiều rộng công trình, không vượt quá chiều cao tối đa quy định theo Quy chê hoặc Bản đồ Quy hoạch sử dụng đất (trường hợp dự án bao gồm cả ô phố hoặc 1 phần ô phố), thì HSSDĐ (V) có thể được gia tăng thêm 0,5.
 
-Nêu một lô đất tiêp giáp đường có lộ giới > 20m (đảm bảo điều kiện kêt nối giao thông), có chiều cao xây dựng thấp hơn 4 lần so với chiều rộng công trình, không vượt quá chiều cao tối đa quy định theo Quy chê hoặc Bản đồ Quy hoạch sử dụng đất (trường hợp dự án bao gồm cả ô phố hoặc 1 phần ô phố), thì HSSDĐ (V) có thể được gia tăng thêm 0,75.
+Nêu một lô đất tiêp giáp đường có lộ giới ≥ 20m (đảm bảo điều kiện kêt nối giao thông), có chiều cao xây dựng thấp hơn 4 lần so với chiều rộng công trình, không vượt quá chiều cao tối đa quy định theo Quy chê hoặc Bản đồ Quy hoạch sử dụng đất (trường hợp dự án bao gồm cả ô phố hoặc 1 phần ô phố), thì HSSDĐ (V) có thể được gia tăng thêm 0,75.
 
-Nêu một lô đất tiêp giáp đường có lộ giới > 30m (đảm bảo điều kiện kêt nối giao thông), có chiều cao xây dựng thấp hơn 4 lần so với chiều rộng công trình, thì HSSDĐ (V) có thể được gia tăng thêm 1,0.
+Nêu một lô đất tiêp giáp đường có lộ giới ≥ 30m (đảm bảo điều kiện kêt nối giao thông), có chiều cao xây dựng thấp hơn 4 lần so với chiều rộng công trình, thì HSSDĐ (V) có thể được gia tăng thêm 1,0.
 
 i) Hợp thửa các lô đất dạng nhà liên kê:
 
@@ -5509,24 +5509,24 @@ Trường hợp dự án này có diện tích khu đất 1200m2, ranh giới d�
 
 - Ngoài quy định trên, chiều cao công trình còn phải đảm bảo các điều kiện sau (diện tích, kích thước lô đất, lộ giới đường, hẻm):
 
-\+ Chiều cao tối đa > 100m: trường hợp chỉnh trang toàn ô phố hay một phần ô phố, diện tích khu đất tối thiểu > 1.000m2, chiều rộng lô đất > 25m, tiếp giáp trục đường chính lộ giới > 20m.
+\+ Chiều cao tối đa ≥ 100m: trường hợp chỉnh trang toàn ô phố hay một phần ô phố, diện tích khu đất tối thiểu ≥ 1.000m2, chiều rộng lô đất ≥ 25m, tiếp giáp trục đường chính lộ giới ≥ 20m.
 
-\+ Chiều cao tối đa 70m diện tích lô đất tối thiểu > 500m2 chiều rộng lô đất > 20m, tiếp giáp trục đường chính lộ giới > 20m.
+\+ Chiều cao tối đa 70m diện tích lô đất tối thiểu ≥ 500m2 chiều rộng lô đất ≥ 20m, tiếp giáp trục đường chính lộ giới ≥ 20m.
 
 %% trang 150 %%
 77
 
-\+ Chiều cao tối đa 50m diện tích lô đất tối thiểu > 300m2 và chiều rộng lô đất > 16m, tiếp giáp trục đường lộ giới > 16m.
+\+ Chiều cao tối đa 50m diện tích lô đất tối thiểu ≥ 300m2 và chiều rộng lô đất ≥ 16m, tiếp giáp trục đường lộ giới ≥ 16m.
 
 \+ Chiều cao tối đa tại chỉ giới xây dựng theo bản vẽ các ô phố đính kèm tại phần IV Quy định cụ thể cho từng ô phố:
 
-\+ Chiều cao tối đa tại chỉ giới xây dựng 25m áp dụng cho tất cả các lô đất có diện tích không nhỏ hơn 36m2, có chiều rộng mặt tiền và chiều sâu so với chỉ giới xây dựng không nhỏ hơn 3,0m, nằm trên các trục đường có lộ giới > 16m.
+\+ Chiều cao tối đa tại chỉ giới xây dựng 25m áp dụng cho tất cả các lô đất có diện tích không nhỏ hơn 36m2, có chiều rộng mặt tiền và chiều sâu so với chỉ giới xây dựng không nhỏ hơn 3,0m, nằm trên các trục đường có lộ giới ≥ 16m.
 
-\+ Chiều cao tối đa tại chỉ giới xây dựng 20m áp dụng cho tất cả các lô đất có diện tích không nhỏ hơn 36m2, có chiều rộng mặt tiền và chiều sâu so với chỉ giới xây dựng không nhỏ hơn 3,0m, nằm trên trục đường hoặc hẻm có lộ giới L>12m.
+\+ Chiều cao tối đa tại chỉ giới xây dựng 20m áp dụng cho tất cả các lô đất có diện tích không nhỏ hơn 36m2, có chiều rộng mặt tiền và chiều sâu so với chỉ giới xây dựng không nhỏ hơn 3,0m, nằm trên trục đường hoặc hẻm có lộ giới L≥12m.
 
-\+ Chiều cao tối đa tại chỉ giới xây dựng 17m áp dụng cho tất cả các lô đất thuộc hẻm > 7m, diện tích lô đất không nhỏ hơn 36m2, có chiều rộng mặt tiền và chiều sâu so với chỉ giới xây dựng không nhỏ hơn 3,0m.
+\+ Chiều cao tối đa tại chỉ giới xây dựng 17m áp dụng cho tất cả các lô đất thuộc hẻm ≥ 7m, diện tích lô đất không nhỏ hơn 36m2, có chiều rộng mặt tiền và chiều sâu so với chỉ giới xây dựng không nhỏ hơn 3,0m.
 
-\+ Chiều cao tối đa tại chỉ giới xây dựng 15m áp dụng cho tất cả các lô đất thuộc hẻm từ > 4,0m đến nhỏ hơn 7m, diện tích lô đất không nhỏ hơn 36m2, có chiều rộng mặt tiền và chiều sâu so với chỉ giới xây dựng không nhỏ hơn 3,0m.
+\+ Chiều cao tối đa tại chỉ giới xây dựng 15m áp dụng cho tất cả các lô đất thuộc hẻm từ ≥ 4,0m đến nhỏ hơn 7m, diện tích lô đất không nhỏ hơn 36m2, có chiều rộng mặt tiền và chiều sâu so với chỉ giới xây dựng không nhỏ hơn 3,0m.
 
 \+ Chiều cao tối đa tại chỉ giới xây dựng 13m áp dụng cho tất cả các lô đất thuộc hẻm < 4,0m, diện tích lô đất không nhỏ hơn 36m2, có chiều rộng mặt tiền và chiều sâu so với chỉ giới xây dựng không nhỏ hơn 3,0m.
 
@@ -5536,7 +5536,7 @@ Trường hợp dự án này có diện tích khu đất 1200m2, ranh giới d�
 
 - Trường hợp dự án không có nhu cầu xây dựng đến chiều cao cho phép thì sử dụng các mức thấp hơn kế tiếp.
 
-- Trường hợp dự án cải tạo toàn ô phố hoặc có diện tích > 3.000m2, chiều rộng lô đất > 30m thì dự án có thể đạt được chiều cao tối đa của ô phố quy định tại bản đồ quy hoạch sử dụng đất.
+- Trường hợp dự án cải tạo toàn ô phố hoặc có diện tích > 3.000m2, chiều rộng lô đất ≥ 30m thì dự án có thể đạt được chiều cao tối đa của ô phố quy định tại bản đồ quy hoạch sử dụng đất.
 
 - Các công trình thuộc khu vực quy hoạch xây dựng cao tầng, trường hợp chủ đầu tư muốn xây dựng thấp tầng thì cần có phương án kiến trúc phù hợp kiến trúc
 
@@ -5547,7 +5547,7 @@ cảnh quan khu vực và cần phải được sự chấp thuận của các c
 
 - Các ô phố ưu tiên chỉnh trang thực hiện dự án cao tầng, những công trình trong ô phố này nêu có nhu cầu xây dựng chỉ xem xét cải tạo xây dựng theo quy mô hiện trạng.
 
-- Đối với dạng công trình có khối đê và khối tháp, chiều cao khối đê được quy định tại phần IV Quy định cụ thể từng ô phố hoặc các khu vực đặc biệt. Tại các ô phố không có quy định cụ thể về chiều cao khối đê và khối tháp, nêu xây dựng dạng công trình này, chiều cao khối đê là 25m trên các trục đường có lộ giới > 16m, 20m trên các trục đường có lộ giới > 12m, trường hợp công trình nằm kê cận một nhóm công trình liên kê để có chiều cao đồng bộ chiều cao khối đê xác định tương đương chiều cao quy định cho nhóm công trình kê cận, đảm bảo tạo nên dãy phố có chiều cao đồng bộ, nhưng không vượt quá 25m. Chiều cao khối tháp tối đa không vượt quá chiều cao ô phố quy định tại đồ án.
+- Đối với dạng công trình có khối đê và khối tháp, chiều cao khối đê được quy định tại phần IV Quy định cụ thể từng ô phố hoặc các khu vực đặc biệt. Tại các ô phố không có quy định cụ thể về chiều cao khối đê và khối tháp, nêu xây dựng dạng công trình này, chiều cao khối đê là 25m trên các trục đường có lộ giới ≥ 16m, 20m trên các trục đường có lộ giới ≥ 12m, trường hợp công trình nằm kê cận một nhóm công trình liên kê để có chiều cao đồng bộ chiều cao khối đê xác định tương đương chiều cao quy định cho nhóm công trình kê cận, đảm bảo tạo nên dãy phố có chiều cao đồng bộ, nhưng không vượt quá 25m. Chiều cao khối tháp tối đa không vượt quá chiều cao ô phố quy định tại đồ án.
 
 3\. Quy định về khoảng lùi Khoảng lùi công trình so với lộ giới:
 
@@ -5563,9 +5563,9 @@ Khoảng lùi so với ranh đất trước sau và so với ranh đất bên:
 
 \+ Tại các trục đường thương mại dịch vụ, nhà liên kê xây dựng sát với lộ giới được thiêt kê có khoảng lùi tại tầng trệt, nhằm tăng diện tích công cộng và tiêp cận dịch vụ thương mại. Khoảng lùi tại trệt tối thiểu 3m so với ranh lộ giới (hoặc tùy thuộc đặc điểm thiêt kê đô thị khu vực), trong khoảng lùi này không được xây dựng các vật kiên trúc khác ngoại trừ cột đỡ kêt cấu sát lộ giới.
 
-\+ Lô đất có chiều dài L>16m, không có khoảng lùi phía trước: lùi phía sau tối thiểu 2m.
+\+ Lô đất có chiều dài L≥16m, không có khoảng lùi phía trước: lùi phía sau tối thiểu 2m.
 
-\+ Lô đất có chiều dài 9m < L < 16m, không có khoảng lùi phía trước: lùi phía sau tối thiểu 1m.
+\+ Lô đất có chiều dài 9m ≤ L < 16m, không có khoảng lùi phía trước: lùi phía sau tối thiểu 1m.
 
 \+ Lô đất có chiều dài L< 9m khuyên khích có khoảng lùi phía sau nhưng không bắt buộc.
 
@@ -5600,7 +5600,7 @@ c) Khu thấp tầng:
 
 4\. Quy định về mật độ xây dựng
 
-Diện tích lô đất < 50m2 < 80m2 < 200m2 < 300m2 <500m2-1000m2 >1000m2
+Diện tích lô đất ≤ 50m2 ≤ 80m2 ≤ 200m2 ≤ 300m2 ≤500m2-1000m2 >1000m2
 
 Mật độ 100% 90%
 
@@ -5629,7 +5629,7 @@ hình kiến trúc, chức năng công trình theo quy chuẩn xây dựng.
 %% trang 153 %%
 80
 
-Chiều dài mặt tiền tối đa của một dãy công trình không được vượt quá 80m. Ở những vị trí mà mặt tiền khối nhà dài hơn 80m, cần phải tổ chức một không gian đệm với quy mô lớn hơn 100m2, chẳng hạn như hẻm, lối đi, giêng trời hoặc quảng trường để làm giảm chiều dài dãy công trình. Diện tích không gian đệm này có thể nhỏ hơn 100m2 nêu bố trí các khoảng ngắt rộng > 4m để phá vỡ tính liên tục của dãy công trình. (Hình 12-2)
+Chiều dài mặt tiền tối đa của một dãy công trình không được vượt quá 80m. Ở những vị trí mà mặt tiền khối nhà dài hơn 80m, cần phải tổ chức một không gian đệm với quy mô lớn hơn 100m2, chẳng hạn như hẻm, lối đi, giêng trời hoặc quảng trường để làm giảm chiều dài dãy công trình. Diện tích không gian đệm này có thể nhỏ hơn 100m2 nêu bố trí các khoảng ngắt rộng ≥ 4m để phá vỡ tính liên tục của dãy công trình. (Hình 12-2)
 
 6\. Mái che, ban công, ô văng
 
@@ -15583,7 +15583,7 @@ Hình 2: Sơ đồ vị trí trục đường Võ Văn Kiệt
 
 Khoảng lùi xây dựng công trình tiếp giáp các trục đường Phạm Văn Đồng và Võ Văn Kiệt (không thuộc khu vực có dự án quy hoạch chi tiết tỷ lệ 1/500 đã duyệt) được quy định như sau:
 
-- Đối với công trình < 7 tầng: tại chỉ giới xây dựng cao độ chuẩn là H < 21,6m tương đương 6 tầng (đã bao gồm tầng lửng và mái che cầu thang). Các tầng cao hơn tầng 6 (nếu có) phải lùi vào tối thiểu 3m;
+- Đối với công trình < 7 tầng: tại chỉ giới xây dựng cao độ chuẩn là H ≤ 21,6m tương đương 6 tầng (đã bao gồm tầng lửng và mái che cầu thang). Các tầng cao hơn tầng 6 (nếu có) phải lùi vào tối thiểu 3m;
 
 - Đối với công trình cao tầng (từ 28m trở lên):
 
@@ -16215,7 +16215,7 @@ Bó vỉa
 
 Mặt bằng vỉa hè 3,5m
 
-Mặt bằng vỉa hè > 4m
+Mặt bằng vỉa hè ≥ 4m
 
 Hình 13 Chi tiết lát gạch vỉa hè II. QUY ĐỊNH CỤ THỂ
 
@@ -17768,28 +17768,28 @@ c) Trường hợp xây dựng với mật độ xây dựng tối đa 100%, ph�
 
 Các lô đất xây dựng công trình nhà liên kế phải đảm bảo các điều kiện sau:
 
-**2.1** Lô đất có quy mô diện tích phù hợp quy hoạch > 36m2, có chiều rộng tại vị trí chỉ giới đờng đỏ và chiều sâu so với chỉ giới xây dựng > 3,0m. ^qc-2-1
+**2.1** Lô đất có quy mô diện tích phù hợp quy hoạch ≥ 36m2, có chiều rộng tại vị trí chỉ giới đờng đỏ và chiều sâu so với chỉ giới xây dựng ≥ 3,0m. ^qc-2-1
 
 ### 2.2 Đối với lô
 
 đất không đảm bảo yêu cầu quy định trên:
 
-- Trường hợp lô đất có quy mô diện tích phù hợp quy hoạch có chiều rộng tại vị trí chỉ giới đường đỏ hoặc chiều sâu so với chỉ giới xây dựng <3,0m chỉ được cải tạo, sửa chữa hoặc xây dựng mới với chiều cao tại chỉ giới xây dựng < 7,0m. Chiều cao tại đỉnh mái < 9,0m.
+- Trường hợp lô đất có quy mô diện tích phù hợp quy hoạch có chiều rộng tại vị trí chỉ giới đường đỏ hoặc chiều sâu so với chỉ giới xây dựng <3,0m chỉ được cải tạo, sửa chữa hoặc xây dựng mới với chiều cao tại chỉ giới xây dựng ≤ 7,0m. Chiều cao tại đỉnh mái ≤ 9,0m.
 
-- Trường hợp lô đất có diện tích < 15m2, có chiều rộng tại vị trí chỉ giới đường đỏ, chiều sâu tính từ chỉ giới xây dựng > 3,0m chỉ được cải tạo, sửa chữa theo hiện trạng hoặc xây dựng mới với chiều cao tối đa tại đỉnh mái < 7,0m.
+- Trường hợp lô đất có diện tích < 15m2, có chiều rộng tại vị trí chỉ giới đường đỏ, chiều sâu tính từ chỉ giới xây dựng ≥ 3,0m chỉ được cải tạo, sửa chữa theo hiện trạng hoặc xây dựng mới với chiều cao tối đa tại đỉnh mái ≤ 7,0m.
 
-- Trường hợp lô đất có diện tích từ 15m2 đến dưới 36m2, có chiều rộng tại vị trí chỉ giới đường đỏ, chiều sâu so với chỉ giới xây dựng > 3,0m chỉ được cải tạo, sửa
+- Trường hợp lô đất có diện tích từ 15m2 đến dưới 36m2, có chiều rộng tại vị trí chỉ giới đường đỏ, chiều sâu so với chỉ giới xây dựng ≥ 3,0m chỉ được cải tạo, sửa
 
 %% trang 684 %%
 39
 
 chữa theo hiện trạng hoặc xây dựng mới với quy mô như sau:
 
-\+ Lô đất tiếp giáp đường, hẻm có lộ giới > 6m: chiều cao tối đa tại chỉ giới xây dựng < 11,6m và chiều cao tối đa tại đỉnh mái < 13,6m;
+\+ Lô đất tiếp giáp đường, hẻm có lộ giới ≥ 6m: chiều cao tối đa tại chỉ giới xây dựng ≤ 11,6m và chiều cao tối đa tại đỉnh mái ≤ 13,6m;
 
-\+ Lô đất tiếp giáp đường, hẻm có lộ giới < 6m: chiều cao tối đa tại đỉnh mái < 11,6m.
+\+ Lô đất tiếp giáp đường, hẻm có lộ giới < 6m: chiều cao tối đa tại đỉnh mái ≤ 11,6m.
 
-- Trường hợp lô đất có diện tích từ 15m2 đến dưới 36m2, khuyến khích hợp khối kiến trúc bên ngoài đối với các lô đất có khả năng hình thành công trình tác động xấu đến mỹ quan đô thị (dạng zic- zac, xiên méo...) hoặc lô đất có chiều ngang nhỏ và chiều dài lớn. Mặt bằng công trình hợp khối hình cần chứa được dạng hình học đa giác có các cạnh vuông góc (có không quá 1 góc a <60°), cải thiện và đảm bảo đồng thời được các điều kiện tại khoản 2.1 sẽ được cơ quan quản lý kiến trúc quy hoạch có thẩm quyền xem xét cụ thể với chiều cao tại chỉ giới xây dựng < 11,6m và chiều cao tại đỉnh mái < 13,6m. Phần diện tích đất tiếp giáp đường giao thông được xem là lối vào công trình (khoảng lùi không xây dựng) nếu chiều ngang <2,5m.
+- Trường hợp lô đất có diện tích từ 15m2 đến dưới 36m2, khuyến khích hợp khối kiến trúc bên ngoài đối với các lô đất có khả năng hình thành công trình tác động xấu đến mỹ quan đô thị (dạng zic- zac, xiên méo...) hoặc lô đất có chiều ngang nhỏ và chiều dài lớn. Mặt bằng công trình hợp khối hình cần chứa được dạng hình học đa giác có các cạnh vuông góc (có không quá 1 góc a <60°), cải thiện và đảm bảo đồng thời được các điều kiện tại khoản 2.1 sẽ được cơ quan quản lý kiến trúc quy hoạch có thẩm quyền xem xét cụ thể với chiều cao tại chỉ giới xây dựng ≤ 11,6m và chiều cao tại đỉnh mái ≤ 13,6m. Phần diện tích đất tiếp giáp đường giao thông được xem là lối vào công trình (khoảng lùi không xây dựng) nếu chiều ngang <2,5m.
 
 3\. Tầng cao và chiều cao nhà liên kế:
 
@@ -17817,11 +17817,11 @@ dựng trên lô đất có
 
 Trung
 
-chiều rộng mặt tiền >
+chiều rộng mặt tiền ≥
 
 tâm(*)
 
-ễ 8,0m
+8,0m
 
 Số tầng tối đa
 
@@ -17841,17 +17841,17 @@ g t (
 
 (3)
 
-L > 16
+L ≥ 16
 
 6
 
 -
 
-6 < L < 16 4
+6 ≤ L < 16 4
 
 +1
 
-3,5 < L < 6 3
+3,5 ≤ L < 6 3
 
 +1
 
@@ -17879,6 +17879,8 @@ L < 3,5
 
 0
 
+3
+
 %% trang 685 %%
 40
 
@@ -17886,7 +17888,7 @@ L < 3,5
 
 a) Số tầng cơ bản: là số tầng được xây dựng tại chỉ giới xây dựng; Tầng cộng thêm phải lùi vào so với chỉ giới xây dựng 3,5m.
 
-b) Trường hợp chiều rộng mặt tiền công trình nhỏ hơn 4,0m thì không áp dụng cộng thêm tầng tại Bảng 2; trường hợp khu đất có chiều rộng mặt tiền từ 3,0 đến dưới 4,0m, diện tích > 36m2 được cộng thêm tầng nếu hợp khối với công trình đủ điều kiện áp dụng yếu tố cộng thêm tầng tại Bảng 1 và cải thiện được chiều rộng mặt tiền > 4m.
+b) Trường hợp chiều rộng mặt tiền công trình nhỏ hơn 4,0m thì không áp dụng cộng thêm tầng tại Bảng 2; trường hợp khu đất có chiều rộng mặt tiền từ 3,0 đến dưới 4,0m, diện tích ≥ 36m2 được cộng thêm tầng nếu hợp khối với công trình đủ điều kiện áp dụng yếu tố cộng thêm tầng tại Bảng 1 và cải thiện được chiều rộng mặt tiền ≥ 4m.
 
 c) Số tầng cộng thêm chỉ được tính cho 01 (một) trong các trường hợp, đảm bảo không vượt số tầng tối đa và không được vượt quá số tầng quy định tại Quy hoạch phân khu đã được duyệt.
 
@@ -17937,7 +17939,7 @@ Chiều cao tôi đa tại đỉnh mái (nếu có cộng tầng) (m)
 
 (9)
 
-L > 16
+L ≥ 16
 
 7,0
 
@@ -17951,7 +17953,7 @@ L > 16
 
 27,0
 
-6 < L < 16 5,8
+6 ≤ L < 16 5,8
 
 -
 
@@ -17963,7 +17965,7 @@ L > 16
 
 22,4
 
-3,5 < L< 6
+3,5 ≤ L< 6
 
 -
 
@@ -18119,7 +18121,7 @@ VIH* I.Ô ĐAi CẲN xủ LỶ
 
 \> / 1 "2 Z 1 CD •9
 
-•8 0 s Hình 18-4- Minh họa vị trí lô đất trường hợp a) b)Nếu chiều rộng lô đất tiếp giáp ranh lộ giới đường lớn >3,0m thì các chỉ tiêu quy hoạch kiến trúc được xác định theo quy định đối với đường lớn.
+•8 0 s Hình 18-4- Minh họa vị trí lô đất trường hợp a) b)Nếu chiều rộng lô đất tiếp giáp ranh lộ giới đường lớn ≥3,0m thì các chỉ tiêu quy hoạch kiến trúc được xác định theo quy định đối với đường lớn.
 
 ### 6.2 Trường hợp lô
 
@@ -18154,7 +18156,7 @@ Hình 18-5- Minh họa vị trí lô đất tiếp giáp 2 mặt đường
 
 - Tầng hầm sử dụng cho mục đích để xe và phòng kỹ thuật thì không tính vào hệ số sử dụng đất;
 
-- Vị trí đường xuống tầng hầm để xe (ram dốc) có bề rộng > 2,2m, cách ranh lộ giới tối thiểu 3m.
+- Vị trí đường xuống tầng hầm để xe (ram dốc) có bề rộng ≥ 2,2m, cách ranh lộ giới tối thiểu 3m.
 
 - Diện tích tầng hầm không vượt quá ranh đất.
 
@@ -18176,15 +18178,15 @@ L < 7
 
 0
 
-7 < L < 12
+7 ≤ L < 12
 
 0,9
 
-12 < L < 20
+12 ≤ L < 20
 
 1,2
 
-L > 20
+L ≥ 20
 
 1,4
 
@@ -18209,23 +18211,23 @@ Góc cắt giao nhau với lộ giới
 
 Kích thước vạt góc hoặc bo tròn (m)
 
-- Nhỏ hơn 450
+- Nhỏ hơn 45°
 
 8,0 x 8,0
 
-- Lớn hơn hoặc bằng 450
+- Lớn hơn hoặc bằng 45°
 
 5,0 x 5,0
 
-- Vuông góc tương đương 900
+- Vuông góc tương đương 90°
 
 4,0 x 4,0
 
-- Nhỏ hơn hoặc bằng 1350
+- Nhỏ hơn hoặc bằng 135°
 
 3,0 x 3,0
 
-- Lớn hơn 1350
+- Lớn hơn 135°
 
 2,0 x 2,0
 
@@ -18233,17 +18235,17 @@ Ghi chú: Để giảm mức độ ảnh hưởng đến lưu thông khi giao c�
 
 Bảng 5 - Tỷ lệ áp dụng kích thước vạt góc theo lộ giới hẻm
 
-Giao cắt giữa L > 12m
+Giao cắt giữa L ≥ 12m
 
-4m < L <12m
+4m ≤ L <12m
 
 L< 4m
 
-L > 12m
+L ≥ 12m
 
 100% Bảng 4 50% Bảng 4 Vạt góc 1m x 1m; hoặc bo tròn góc giao lộ với R=1m
 
-4m < L <12m
+4m ≤ L <12m
 
 50% Bảng 4
 
@@ -18292,27 +18294,27 @@ Ghi chú
 
 Đường hẻm chính
 
-\> 8,0 m
+≥ 8,0 m
 
 (1)
 
 01
 
-Nhỏ hơn 25m > 3,5 m
+Nhỏ hơn 25m ≥ 3,5 m
 
-02 Đường hẻm 25m - 50m > 4,5 m (2) 03 nhánh và hẻm cut 50m - 100m > 5,0 m
+02 Đường hẻm 25m - 50m ≥ 4,5 m (2) 03 nhánh và hẻm cut 50m - 100m ≥ 5,0 m
 
 04 (3)
 
-100m - 200m > 6,0 m
+100m - 200m ≥ 6,0 m
 
 05
 
-Lớn hơn 200m > 8,0 m
+Lớn hơn 200m ≥ 8,0 m
 
 Lối đi chung
 
-\> 2,0 m Trên cơ sở ý kiến đồng
+≥ 2,0 m Trên cơ sở ý kiến đồng
 
 %% trang 692 %%
 47
@@ -18331,7 +18333,7 @@ I
 
 Ghi chú:
 
-(1) Được điều chỉnh giảm lộ giới tối thiểu, nhưng (không nhỏ hơn) > 4,5m,
+(1) Được điều chỉnh giảm lộ giới tối thiểu, nhưng (không nhỏ hơn) ≥ 4,5m,
 
 trong các trường hợp đặc biệt Ủy ban nhân dân cấp xã được xem xét điều
 
@@ -18359,7 +18361,7 @@ a) Trong trường hợp hẻm cụt dài quá 150m, không có điều kiện t
 
 b) Trong trường hợp khu dân cư ổn định và không có đủ điều kiện quỹ đất để thực hiện theo phương án a) như trên thì nghiên cứu bố trí thêm hẻm cụt phụ ở dọc hẻm hoặc ở cuối hẻm tạo thành ngã ba ở cuối hẻm có lộ giới lớn hơn 3,5m và có vạt góc theo bán kính 5m để quay đầu xe.
 
-c) Đối với các hẻm nhánh nối hai đầu với hẻm chính có chiều dài <50m, có lưu lượng giao thông không đáng kể và hiện trạng có các căn nhà ở đầu hẻm xây dựng kiên cố đã có giấy phép xây dựng nằm dọc theo đường hẻm thì cho phép xác định lộ giới như lối đi chung (rộng tối thiểu 2m) với ý kiến đồng thuận của các hộ dân trong khu vực hẻm trên.
+c) Đối với các hẻm nhánh nối hai đầu với hẻm chính có chiều dài ≤50m, có lưu lượng giao thông không đáng kể và hiện trạng có các căn nhà ở đầu hẻm xây dựng kiên cố đã có giấy phép xây dựng nằm dọc theo đường hẻm thì cho phép xác định lộ giới như lối đi chung (rộng tối thiểu 2m) với ý kiến đồng thuận của các hộ dân trong khu vực hẻm trên.
 
 ### 10.3 Các quy định về xây dựng
 
@@ -20531,7 +20533,7 @@ Kiến trúc công trình phải tạo được sức hấp dẫn để thu hút
 
 Tầng cao: phù hợp các đồ án quy hoạch đô thị và nông thôn hay thiết kế đô thị được duyệt.
 
-- Mật độ xây dựng gộp tối đa: < 40% trên đất hành lang có đường sắt đô thị; <45 trên đất hành lang đường chính đô thị; < 50% trên đất hành lang đường LKV và đường chính khu vực.
+- Mật độ xây dựng gộp tối đa: ≤ 40% trên đất hành lang có đường sắt đô thị; ≤45 trên đất hành lang đường chính đô thị; ≤ 50% trên đất hành lang đường LKV và đường chính khu vực.
 
 - Tầng cao tối đa: Trên hành lang chuyển đổi đất hỗn hợp: 60 tầng trên hành lang có đường sắt đô thị; 50 tầng trên hành lang đường ven sông Sài Gòn; 40 tầng hành lang đường chính đô thị; 30 tầng hành lang đường LKV và đường chính khu vực.
 
@@ -20813,7 +20815,7 @@ Phát triển đô thị truyền thống tại khu vực chợ Dĩ An và khu v
 
 **4.1** Công viên - cây xanh: ^qc-4-1-r2
 
-- Định hướng bố trí quỹ đất cây xanh sử dụng công cộng trên địa bàn thành phố bảo đảm chỉ tiêu theo QCVN01:2021/BXD (đối với cây xanh cấp đô thị là > 6m2/người).
+- Định hướng bố trí quỹ đất cây xanh sử dụng công cộng trên địa bàn thành phố bảo đảm chỉ tiêu theo QCVN01:2021/BXD (đối với cây xanh cấp đô thị là ≥ 6m2/người).
 
 - Tiếp tục đầu tư các công viên cây xanh đã có quy hoạch theo quy hoạch kỳ trước còn phù hợp quy hoạch, khuyến khích mở rộng quy mô khi nghiên cứu triển khai thực hiện quy hoạch phân khu;
 
@@ -21042,7 +21044,7 @@ Kiến trúc công trình phải tạo được sức hấp dẫn để thu hút
 
 Tâng cao: phù hợp các đồ án quy hoạch đô thị và nông thôn hay thiết kế đô thị được duyệt.
 
-Mật độ xây dựng gộp tối đa: < 40% trên đất hành lang có đường săt đô thị; <45 trên đất hành lang đường chính đô thị; < 50% trên đất hành lang đường LKV và đường chính khu vực Tâng cao tối đa: Trên hành lang chuyển đổi đất hỗn hợp: 60 tâng trên hành lang có đường săt đô thị; 50 tâng trên hành lang đường ven sông Sài Gòn; 40 tâng hành lang đường chính đô thị; 30 tâng hành lang đường LKV và đường chính khu vực
+Mật độ xây dựng gộp tối đa: ≤ 40% trên đất hành lang có đường săt đô thị; ≤45 trên đất hành lang đường chính đô thị; ≤ 50% trên đất hành lang đường LKV và đường chính khu vực Tâng cao tối đa: Trên hành lang chuyển đổi đất hỗn hợp: 60 tâng trên hành lang có đường săt đô thị; 50 tâng trên hành lang đường ven sông Sài Gòn; 40 tâng hành lang đường chính đô thị; 30 tâng hành lang đường LKV và đường chính khu vực
 
 %% trang 786 %%
 55
@@ -21114,7 +21116,7 @@ II. CÁC QUY ĐỊNH CỤ THỂ:
 
 1\. Quy định đối với khu đô thị hiện hữu cải tạo chỉnh trang:
 
-a) Vị trí: - Bao gồm toàn bộ các khu ở hiện hữu tại các phường, khu vực dọc các đường giao thông chính, toàn bộ các dự án khu nhà ở đã được phê duyệt quy hoạch chi tiết tỷ lệ 1/500 và đang triển khai đầu tư thực hiện dự án. - Tại các khu vực này sẽ áp dụng các quy chế quản lý đô thị chặt chẽ để quản lý về tầng cao, mật độ xây dựng nhà ở, đề xuất các giải pháp nâng cấp cải tạo hệ thống giao thông và hạ tầng kỹ thuật nhằm cải tạo không gian đô thị ngày một khang trang, hiện đại hơn. - Đối với nhà ở trong các dự án được áp dụng tầng cao, mật độ xây dựng phù hợp với quyết định phê duyệt quy hoạch chi tiết tỷ lệ 1/500 được duyệt hiện hành của dự án. b) Tầng cao: Quy định cụ thể được xác định trong đồ án quy hoạch phân khu, tuy nhiên phải đảm bảo yêu cầu như sau: - Đối với nhà ở dọc các tuyến đường từ cấp đường chính đô thị trở lên, tầng cao xây dựng tối đa 40 tầng. - Đối với nhà ở dọc các tuyến đường từ cấp đường chính khu vực trở lên, tầng cao xây dựng tối đa 20 tầng. - Đối với nhà ở dọc các tuyến đường từ cấp đường khu vực trở xuống, tầng cao xây dựng tối đa 10 tầng. c) Mật độ xây dựng: Mật độ xây dựng gộp được quy định cụ thể được xác định trong đồ án quy hoạch phân khu, tuy nhiên phải đảm bảo yêu cầu như sau: - Khu vực cải tạo chỉnh trang; mật độ cao < 80%, phân bố chủ yếu tại trung tâm các phường Uyên Hưng, Tân Phước Khánh, Thái Hòa, Khánh Bình, Tân Vĩnh Hiệp và giáp các trục đường chính. - Khu vực mật độ trung bình từ < 60%: Phân bố tại khu vực phường Vĩnh Tân, Tân Hiệp, Phú Chánh, Hội Nghĩa và Thạnh Phước.
+a) Vị trí: - Bao gồm toàn bộ các khu ở hiện hữu tại các phường, khu vực dọc các đường giao thông chính, toàn bộ các dự án khu nhà ở đã được phê duyệt quy hoạch chi tiết tỷ lệ 1/500 và đang triển khai đầu tư thực hiện dự án. - Tại các khu vực này sẽ áp dụng các quy chế quản lý đô thị chặt chẽ để quản lý về tầng cao, mật độ xây dựng nhà ở, đề xuất các giải pháp nâng cấp cải tạo hệ thống giao thông và hạ tầng kỹ thuật nhằm cải tạo không gian đô thị ngày một khang trang, hiện đại hơn. - Đối với nhà ở trong các dự án được áp dụng tầng cao, mật độ xây dựng phù hợp với quyết định phê duyệt quy hoạch chi tiết tỷ lệ 1/500 được duyệt hiện hành của dự án. b) Tầng cao: Quy định cụ thể được xác định trong đồ án quy hoạch phân khu, tuy nhiên phải đảm bảo yêu cầu như sau: - Đối với nhà ở dọc các tuyến đường từ cấp đường chính đô thị trở lên, tầng cao xây dựng tối đa 40 tầng. - Đối với nhà ở dọc các tuyến đường từ cấp đường chính khu vực trở lên, tầng cao xây dựng tối đa 20 tầng. - Đối với nhà ở dọc các tuyến đường từ cấp đường khu vực trở xuống, tầng cao xây dựng tối đa 10 tầng. c) Mật độ xây dựng: Mật độ xây dựng gộp được quy định cụ thể được xác định trong đồ án quy hoạch phân khu, tuy nhiên phải đảm bảo yêu cầu như sau: - Khu vực cải tạo chỉnh trang; mật độ cao ≤ 80%, phân bố chủ yếu tại trung tâm các phường Uyên Hưng, Tân Phước Khánh, Thái Hòa, Khánh Bình, Tân Vĩnh Hiệp và giáp các trục đường chính. - Khu vực mật độ trung bình từ ≤ 60%: Phân bố tại khu vực phường Vĩnh Tân, Tân Hiệp, Phú Chánh, Hội Nghĩa và Thạnh Phước.
 
 2\. Quy định đối với khu đô thị mới Khu ở hỗn hợp:
 
@@ -21808,7 +21810,7 @@ Khi điều chỉnh thiêt kê của các công trình trong các khu vực đã
 
 **2.2** Quy định về không gian kiên trúc đô thị đối với các khu đô thị mới: ^qc-2-2-r4
 
-Không gian kiên trúc mặt phố liên tục (dãy phố liên tục trên một đoạn đường với ít nhất 80% chiều dài có những đặc điêm nêu trên, được hình thành lâu đời hoặc được tổ chức trong quy hoạch hay thiết kế đô thị. Các tòa nhà hướng ra không gian công cộng. Có dạng tuyến, được hình thành từ các hoạt động thương mại có hoặc không có khoảng lùi so với ranh lộ giới. Không gian có tính sống động với hoạt động mua sắm phía trước dãy phố): Chỉ giới xây dựng công trình trên mặt phố liên tục phải trùng với chỉ giới xây dựng trên toàn tuyên (có thê trùng hoặc có khoảng lùi so với ranh lộ giới); Riêng đối với một số tuyên thương mại đặc thù gia tăng khoảng lùi tại tầng trệt để tổ chức hành lang đi bộ liên tục có mái che; chiều dài tối đa của dãy mặt phố liên tục không quá 60m; Ở những vị trí mà mặt tiền dãy nhà hoặc khối nhà dài hơn 60m, cần tổ chức một không gian đệm như hẻm, lối đi, khoảng hở, sân bên với quy mô lớn hơn 100m2 để làm giảm chiều dài dãy công trình. Diện tích không gian đệm nhỏ hơn 100m2 nêu bố trí các khoảng ngắt rộng > 4,0m hạn chê sự liên tục của dãy công trình (Xem Hình 27-5).
+Không gian kiên trúc mặt phố liên tục (dãy phố liên tục trên một đoạn đường với ít nhất 80% chiều dài có những đặc điêm nêu trên, được hình thành lâu đời hoặc được tổ chức trong quy hoạch hay thiết kế đô thị. Các tòa nhà hướng ra không gian công cộng. Có dạng tuyến, được hình thành từ các hoạt động thương mại có hoặc không có khoảng lùi so với ranh lộ giới. Không gian có tính sống động với hoạt động mua sắm phía trước dãy phố): Chỉ giới xây dựng công trình trên mặt phố liên tục phải trùng với chỉ giới xây dựng trên toàn tuyên (có thê trùng hoặc có khoảng lùi so với ranh lộ giới); Riêng đối với một số tuyên thương mại đặc thù gia tăng khoảng lùi tại tầng trệt để tổ chức hành lang đi bộ liên tục có mái che; chiều dài tối đa của dãy mặt phố liên tục không quá 60m; Ở những vị trí mà mặt tiền dãy nhà hoặc khối nhà dài hơn 60m, cần tổ chức một không gian đệm như hẻm, lối đi, khoảng hở, sân bên với quy mô lớn hơn 100m2 để làm giảm chiều dài dãy công trình. Diện tích không gian đệm nhỏ hơn 100m2 nêu bố trí các khoảng ngắt rộng ≥ 4,0m hạn chê sự liên tục của dãy công trình (Xem Hình 27-5).
 
 %% trang 816 %%
 85
@@ -21841,7 +21843,7 @@ d) Khoảng lùi biên: Tuân thủ theo các quy hoạch phân khu 1/2000 của
 
 e) Độ cao nền xây dựng: Tuân theo Quy hoạch và Quy định Quản lý xây dựng hiện hành.
 
-f) Tường rào phải bảo đảm các yêu cầu: Có hình thức đẹp, thoáng, cao tối đa 2,4m, trong đó chiều cao tường xây đặc < 1,2m. Các vị trí cổng công trình tiêp cận đường giao thông chính của thành phố phải được các cấp có thẩm quyền thẩm định và cho phép nhằm đảm bảo các yêu cầu về ổn định và an toàn giao thông.
+f) Tường rào phải bảo đảm các yêu cầu: Có hình thức đẹp, thoáng, cao tối đa 2,4m, trong đó chiều cao tường xây đặc ≤ 1,2m. Các vị trí cổng công trình tiêp cận đường giao thông chính của thành phố phải được các cấp có thẩm quyền thẩm định và cho phép nhằm đảm bảo các yêu cầu về ổn định và an toàn giao thông.
 
 g) Cây xanh khuôn viên xây dựng: Diện tích bê tông hóa phần đất không xây dựng công trình phải < 50%. Đối với các công trình cải tạo thì diện tích bê tông hóa phần đất không xây dựng công trình tối đa không quá 70%.
 
@@ -21849,7 +21851,7 @@ g) Cây xanh khuôn viên xây dựng: Diện tích bê tông hóa phần đất
 
 Tại các trục đường thương mại dịch vụ, nhà liền kề xây dựng sát với lộ giới được thiêt kê có khoảng lùi tại tầng trệt, nhằm tăng diện tích công cộng và tiêp cận dịch vụ thương mại. Khoảng lùi tại trệt tối thiểu 3m so với ranh lộ giới (hoặc tùy thuộc đặc điểm thiêt kê đô thị khu vực), trong khoảng lùi này không được xây dựng các vật kiên trúc khác ngoại trừ cột đỡ kêt cấu sát lộ giới.
 
-Lô đất có chiều dài L > 16m, không có khoảng lùi phía trước: lùi phía sau tối thiểu 2m; Lô đất có chiều dài 9m < L <16m, không có khoảng lùi phía trước: lùi phía sau tối thiểu 1m; Lô đất có chiều dài L < 9m khuyên khích có khoảng lùi phía sau nhưng không bắt buộc.
+Lô đất có chiều dài L ≥ 16m, không có khoảng lùi phía trước: lùi phía sau tối thiểu 2m; Lô đất có chiều dài 9m ≤ L <16m, không có khoảng lùi phía trước: lùi phía sau tối thiểu 1m; Lô đất có chiều dài L < 9m khuyên khích có khoảng lùi phía sau nhưng không bắt buộc.
 
 Các trục đường, khu vực tập trung phần lớn hình thức nhà liền kề thì áp dụng theo khoảng lùi quy định nêu trên.
 
@@ -21903,7 +21905,7 @@ Tuân thủ theo Quy hoạch, Quy định quản lý Quy hoạch phân khu tỷ 
 
 Diện tích lô đất (m2)
 
-< 90 100 200 300 500 > 1 000
+≤ 90 100 200 300 500 ≥ 1 000
 
 Mật độ xây dựng tối đa (%) 100 90 70 60 50
 
@@ -21918,7 +21920,7 @@ Tại các trục đường thương mại dịch vụ, nhà liền kề xây d�
 
 thuộc đặc điểm thiết kế đô thị khu vực), trong khoảng lùi này không được xây dựng các vật kiến trúc khác ngoại trừ cột đỡ kết cấu sát lộ giới.
 
-Lô đất có chiều dài L > 16m, không có khoảng lùi phía trước: lùi phía sau tối thiểu 2m; Lô đất có chiều dài 9m < L <16m, không có khoảng lùi phía trước: lùi phía sau tối thiểu 1m; Lô đất có chiều dài L < 9m khuyến khích có khoảng lùi phía sau nhưng không bắt buộc.
+Lô đất có chiều dài L ≥ 16m, không có khoảng lùi phía trước: lùi phía sau tối thiểu 2m; Lô đất có chiều dài 9m ≤ L <16m, không có khoảng lùi phía trước: lùi phía sau tối thiểu 1m; Lô đất có chiều dài L < 9m khuyến khích có khoảng lùi phía sau nhưng không bắt buộc.
 
 Các trục đường, khu vực tập trung phân lớn hình thức nhà liền kề thì áp dụng theo khoảng lùi quy định nêu trên.
 
@@ -21947,13 +21949,13 @@ Bộ phận được nhô ra
 
 Cách mép vỉa hè tối thiểu (m)
 
-\> 2,5
+≥ 2,5
 
 Gờ chì, trang trí
 
 0,2
 
-\> 2,5
+≥ 2,5
 
 Kết cấu di động;
 
@@ -21961,7 +21963,7 @@ Kết cấu di động;
 
 Mái dù, cánh cửa
 
-\> 3,5
+≥ 3,5
 
 Kết cấu cố định (nghiên
 
@@ -22042,13 +22044,13 @@ Thực hiện theo nguyên tắc chung quy định quản lý đối với công
 
 Không xây dựng hàng rào đối với công trình có các mặt bên lô đất tiêp giáp đường giao thông nội bộ khu vực.
 
-Trong trường hợp bắt buộc phải có, tường rào phải bảo đảm các yêu cầu: Có hình thức đẹp, thoáng, cao tối đa 2,4m, trong đó chiều cao tường xây đặc < 1,2m; Các vị trí cổng công trình tiêp cận đường giao thông chính của thành phố phải được các cấp có thẩm quyền thẩm định và cho phép.
+Trong trường hợp bắt buộc phải có, tường rào phải bảo đảm các yêu cầu: Có hình thức đẹp, thoáng, cao tối đa 2,4m, trong đó chiều cao tường xây đặc ≤ 1,2m; Các vị trí cổng công trình tiêp cận đường giao thông chính của thành phố phải được các cấp có thẩm quyền thẩm định và cho phép.
 
 **3.4** Quy định khác: ^qc-3-4
 
 a) Khuyên khích xây dựng các công trình bãi đậu xe ngầm, bãi đậu xe nhiều tầng trên nguyên tắc đảm bảo kiên trúc cảnh quan, khả năng thông hành của mạng lưới giao thông và an toàn giao thông.
 
-b) Nhà ở, công trình xây dựng trên khuôn viên đất có chiều ngang > 4m, diện tích sàn > 250 m2 phải bố trí đủ chỗ đậu xe trong khuôn viên.
+b) Nhà ở, công trình xây dựng trên khuôn viên đất có chiều ngang ≥ 4m, diện tích sàn ≥ 250 m2 phải bố trí đủ chỗ đậu xe trong khuôn viên.
 
 %% trang 824 %%
 93
@@ -22108,7 +22110,7 @@ Chiều cao các công trình được xây dựng sao cho trên mặt cắt d�
 %% trang 827 %%
 96
 
-là chiều cao từ mặt đường đến tầm mắt người điều khiển phương tiện hoặc người đi bộ và 1,2m < x < 1,8m. Loại mái dốc cần tuân thủ < 35 độ; Đối với các điểm cao: Bảo vệ góc nhìn khác nhau từ đô thị lên các điểm cao của các khu vực đồi núi trong đô thị. Bố trí công trình tính biểu tượng trên đỉnh đồi tại vị trí được xác định theo quy hoạch chung và phân khu;
+là chiều cao từ mặt đường đến tầm mắt người điều khiển phương tiện hoặc người đi bộ và 1,2m ≤ x ≤ 1,8m. Loại mái dốc cần tuân thủ ≤ 35 độ; Đối với các điểm cao: Bảo vệ góc nhìn khác nhau từ đô thị lên các điểm cao của các khu vực đồi núi trong đô thị. Bố trí công trình tính biểu tượng trên đỉnh đồi tại vị trí được xác định theo quy hoạch chung và phân khu;
 
 1
 
@@ -22120,7 +22122,7 @@ Hình 27-10: Đường bảo vệ tầm nhìn đối với công trình xây d�
 
 - Đối với các công trình xây dựng ven núi, các khu vực núi cao và các khu vực thuộc khu vực hạn chế theo bản đồ quy hoạch tổng mặt bằng sử dụng đất thì chỉ san gạt cục bộ tại vị trí xây dựng công trình, tầng cao tối đa 3 tầng, mật độ xây dựng tùy theo độ dốc tại khu vực xây dựng chỉ cho phép tối đa từ 10% đến 25%, cụ thể:
 
-- Độ dốc từ 15% ^ 20% thì mật độ xây dựng tối đa < 25%. - Độ dốc từ 20% ^ 30% thì mật độ xây dựng tối đa < 20%. - Độ dốc từ 30% ^ 40% thì mật độ xây dựng tối đa < 15%. - Độ dốc từ 40% ^ 45% thì mật độ xây dựng tối đa < 10%. - Độ dốc từ > 50% trở lên thì không cho phép xây dựng công trình.
+- Độ dốc từ 15% ÷ 20% thì mật độ xây dựng tối đa ≤ 25%. - Độ dốc từ 20% ÷ 30% thì mật độ xây dựng tối đa ≤ 20%. - Độ dốc từ 30% ÷ 40% thì mật độ xây dựng tối đa ≤ 15%. - Độ dốc từ 40% ÷ 45% thì mật độ xây dựng tối đa ≤ 10%. - Độ dốc từ ≥ 50% trở lên thì không cho phép xây dựng công trình.
 
 Việc xây dựng công trình phải tận dụng triệt để địa hình tự nhiên, hạn chế tối đa công tác đào đắp, phá vỡ sinh thái tự nhiên. Cơ quan có thẩm quyền cấp phép căn cứ vào bản đồ địa hình được cơ quan có thẩm quyền đo đạc xác nhận, xem xét sự phù hợp của phương án thiết kế công trình, giải pháp thi công,... để giải quyết các thủ tục về đầu tư, xây dựng theo quy định.
 
@@ -22421,7 +22423,7 @@ Quy định đối với kiến trúc loại hình công trình nhà liên kế 
 
 II. Mật độ xây dựng Mặt độ xây đụrny dùi vứi nhà liÉit bé áp đụng Ihco bâng đưứi đầy:
 
-Díộn dch lô đũi (m2/căfi nhi) <90 100 200 300 500 >1000
+Díộn dch lô đũi (m2/căfi nhi) ≤90 100 200 300 500 ≥1000
 
 Mật độ xây dựng tổi da
 
@@ -22476,11 +22478,11 @@ Chiều rặng lộ lịiTri L (m)
 
 Sĩỉ (ảng lui đa (tàng)
 
-6< L
+6≤ L
 
-ỡ
+6
 
-3,5 < L< 0
+3,5 ≤ L< 6
 
 4
 
@@ -22560,17 +22562,17 @@ L< 6
 
 0
 
-L< 12
+6 ≤ L< 12
 
 0,9
 
-í 2 < L < 20
+12 ≤ L < 20
 
 1,2
 
-L> Z0
+L ≥ 20
 
-1.4
+1,4
 
 ### 5.2 Trên phần ban công vươn ra trên không gian lộ giới, không
 
@@ -22819,7 +22821,7 @@ e) Hàng rào:
 
 - Khuyến khích không xây dựng hàng rào đôi với công trình có các mặt bên lô đất tiếp giáp đường giao thông nội bộ khu vực.
 
-- Trong trường hợp bắt buộc phải có, tường rào phải bảo đảm các yêu cầu: Có hình thức đẹp, thoáng, cao tôi đa 2,4m, trong đó chiều cao tường xây đặc < 1,2m; các vị trí cổng công trình tiếp cận đường giao thông chính của thành phô phải được các cấp có thẩm quyền thẩm định và cho phép nhằm đảm bảo các yêu cầu về ổn định và an toàn giao thông.
+- Trong trường hợp bắt buộc phải có, tường rào phải bảo đảm các yêu cầu: Có hình thức đẹp, thoáng, cao tôi đa 2,4m, trong đó chiều cao tường xây đặc ≤ 1,2m; các vị trí cổng công trình tiếp cận đường giao thông chính của thành phô phải được các cấp có thẩm quyền thẩm định và cho phép nhằm đảm bảo các yêu cầu về ổn định và an toàn giao thông.
 
 - Cây xanh khuôn viên xây dựng: khuyến khích trồng cây xanh tạo cảnh quan xung quanh công trình.
 
@@ -22939,7 +22941,7 @@ Quy định Quản lý xây dựng hiện hành.
 
 ### 5.4 Tường rào: Khuyến khích không xây dựng hàng rào
 
-đôi với công trình có các mặt bên lô đất tiếp giáp đường giao thông nội bộ khu vực. Trong trường hợp bắt buộc phải có, tường rào phải bảo đảm các yêu cầu: Có hình thức đẹp, thoáng, cao tôi đa 2,4m, trong đó chiều cao tường xây đặc < 1,2m Các vị trí cổng công trình tiếp cận đường giao thông chính của thành phô phải được các cấp có thẩm quyền thẩm định và cho phép nhằm đảm bảo các yêu cầu về ổn định và an toàn giao thông.
+đôi với công trình có các mặt bên lô đất tiếp giáp đường giao thông nội bộ khu vực. Trong trường hợp bắt buộc phải có, tường rào phải bảo đảm các yêu cầu: Có hình thức đẹp, thoáng, cao tôi đa 2,4m, trong đó chiều cao tường xây đặc ≤ 1,2m Các vị trí cổng công trình tiếp cận đường giao thông chính của thành phô phải được các cấp có thẩm quyền thẩm định và cho phép nhằm đảm bảo các yêu cầu về ổn định và an toàn giao thông.
 
 ### 5.5 Cây xanh khuôn viên xây dựng: Diện tích bê tông hóa phần
 
@@ -23358,7 +23360,7 @@ Hình 28-17: Sơ đồ vị trí các công trình tiện ích đô thị
 
 - Hệ số sử dụng đất: Hệ số sử dụng đất do cơ quan quản lý quy hoạch kiến trúc tính toán đảm bảo quy mô phục vụ theo ý kiến của Sở Dân tộc - Tôn giáo và không vượt quá 03 lần đối với khu đô thị hiện hữu, 02 lần đối với đô thị mới và 01 lần đối với nông thôn ngoại thành.
 
-- Mật độ xây dựng: Mật độ xây dựng tối đa < 40% (theo quy định đối với công trình công cộng trong khu vực xây dựng mới); trường hợp lô đất công trình hiện hữu có diện tích nhỏ (có dạng 1^3 lô phố; chiều rộng mặt tiền đường < 12m, diện tích < 300m2) đề nghị bỏ trống một phần diện tích tầng trệt theo tỷ lệ 1/2m2 diện tích tầng
+- Mật độ xây dựng: Mật độ xây dựng tối đa ≤ 40% (theo quy định đối với công trình công cộng trong khu vực xây dựng mới); trường hợp lô đất công trình hiện hữu có diện tích nhỏ (có dạng 1÷3 lô phố; chiều rộng mặt tiền đường ≤ 12m, diện tích ≤ 300m2) đề nghị bỏ trống một phần diện tích tầng trệt theo tỷ lệ 1/2m2 diện tích tầng
 
 %% trang 874 %%
 37
@@ -23377,7 +23379,7 @@ Chiều cao xây dựng công trình (m)
 
 < 28
 
-\> 28
+≥ 28
 
 <19
 
@@ -23399,7 +23401,7 @@ Chiều cao xây dựng công trình (m)
 
 6
 
-\>22
+≥22
 
 3
 
@@ -23577,7 +23579,7 @@ Tổ chức các không gian mở trong các khu hiện hữu, khi cấp phép x
 
 Quy định: Chỉ giới xây dựng công trình trên mặt phố liên tục phải trùng với chỉ giới xây dựng trên toàn tuyến (có thể trùng hoặc có khoảng lùi so với ranh lộ giới); Riêng đối với một số tuyến thương mại đặc thù gia tăng khoảng lùi tại tầng trệt để tổ chức hành lang đi bộ liên tục có mái che.
 
-- Chiều dài tối đa của dãy mặt phố liên tục không quá 60m; Ở những vị trí mà mặt tiền dãy nhà hoặc khối nhà dài hơn 60m, cần tổ chức một không gian đệm như hẻm, lối đi, khoảng hở, sân bên với quy mô lớn hơn 100m2 để làm giảm chiều dài dãy công trình. Diện tích không gian đệm nhỏ hơn 100m2 nếu bố trí các khoảng ngắt rộng > 4,0m hạn chế sự liên tục của dãy công trình (Xem Hình 29-1).
+- Chiều dài tối đa của dãy mặt phố liên tục không quá 60m; Ở những vị trí mà mặt tiền dãy nhà hoặc khối nhà dài hơn 60m, cần tổ chức một không gian đệm như hẻm, lối đi, khoảng hở, sân bên với quy mô lớn hơn 100m2 để làm giảm chiều dài dãy công trình. Diện tích không gian đệm nhỏ hơn 100m2 nếu bố trí các khoảng ngắt rộng ≥ 4,0m hạn chế sự liên tục của dãy công trình (Xem Hình 29-1).
 
 Hình 29-1: Chiều dài tối đa của dãy mặt phố liên tục
 
@@ -23682,7 +23684,7 @@ Tại các trục đường thương mại dịch vụ, thiết kế có khoản
 
 Khoảng lùi được căn cứ vào quy định tại đồ án quy hoạch chi tiết đô thị, thiết kế đô thị. Nếu chưa được quy định thì phải đảm bảo tối thiêu 3,0m so với ranh lộ giới (hoặc tùy thuộc đặc điêm thiết kế đô thị khu vực), trong khoảng lùi này không được xây dựng các vật kiến trúc khác ngoại trừ cột đỡ kết cấu sát lộ giới; trường hợp lô đất có chiều sâu D < 6m thì cân đảm bảo tối thiêu 50% khoảng lùi theo quy định.
 
-Lô đất có chiều dài L > 16m, không có khoảng lùi phía trước: lùi phía sau tối thiêu 2m; Lô đất có chiều dài 9m < L <16m, không có khoảng lùi phía trước: lùi phía sau tối thiêu 1m; Lô đất có chiều dài L < 9m khuyến khích có khoảng lùi phía sau nhưng không bắt buộc.
+Lô đất có chiều dài L ≥ 16m, không có khoảng lùi phía trước: lùi phía sau tối thiêu 2m; Lô đất có chiều dài 9m ≤ L <16m, không có khoảng lùi phía trước: lùi phía sau tối thiêu 1m; Lô đất có chiều dài L < 9m khuyến khích có khoảng lùi phía sau nhưng không bắt buộc.
 
 %% trang 884 %%
 47
@@ -23703,13 +23705,13 @@ b) Quy định đối với kích thước và diện tích xây dựng
 
 - Trường hợp sau khi giải phóng mặt bằng hay nâng cấp cải tạo công trình thì diện tích và kích thước còn lại đủ điêu kiện xây dựng như sau:
 
-\+ Đối với các phường: diện tích còn lại >36m2, chiêu rộng >4m, chiêu sâu >4m.
+\+ Đối với các phường: diện tích còn lại ≥36m2, chiêu rộng ≥4m, chiêu sâu ≥4m.
 
-\+ Đối với các xã: diện tích còn lại >40m2, chiêu rộng >4m, chiêu sâu >4m.
+\+ Đối với các xã: diện tích còn lại ≥40m2, chiêu rộng ≥4m, chiêu sâu ≥4m.
 
 - Trường hợp sau khi giải phóng mặt bằng hay nâng cấp cải tạo công trình mà diện tích và kích thước còn lại không đủ điêu kiện nêu trên thì không được phép xây dựng, khuyến khích thỏa thuận để chuyển nhượng lại cho chủ sử dụng đất liên kê để hợp thửa và xây dựng công trình theo quy hoạch.
 
-- Các thửa đất đã được cấp giấy chứng nhận quyên sử dụng đất mà phần diện tích còn lại (sau khi trừ phần diện tích hành lang, lộ giới đã quy hoạch mở rộng đường, hẻm theo quy hoạch) có diện tích > 36m2, chiêu rộng >3m, chiêu sâu >3m thì việc xây dựng nhà được xem xét đê xuất cụ thể với chiêu cao đồng bộ với dãy nhà hiện hữu (Chỉ áp dụng đối với các khu ở hiện hữu, không áp dụng đối với các trường hợp giải phóng mặt bằng).
+- Các thửa đất đã được cấp giấy chứng nhận quyên sử dụng đất mà phần diện tích còn lại (sau khi trừ phần diện tích hành lang, lộ giới đã quy hoạch mở rộng đường, hẻm theo quy hoạch) có diện tích ≥ 36m2, chiêu rộng ≥3m, chiêu sâu ≥3m thì việc xây dựng nhà được xem xét đê xuất cụ thể với chiêu cao đồng bộ với dãy nhà hiện hữu (Chỉ áp dụng đối với các khu ở hiện hữu, không áp dụng đối với các trường hợp giải phóng mặt bằng).
 
 - Trường hợp Quy định quản lý kèm theo đồ án quy hoạch phân khu, quy hoạch chi tiết có quy định khác thì áp dụng theo quy định quản lý các đồ án quy hoạch.
 
@@ -23734,11 +23736,11 @@ Bảng 1
 
 Bề rộng đường tiếp giáp với lô đât xây dựng công trình (m)
 
-Chiều cao xây dựng công trình (m) < 19 19 ^<22 >28
+Chiều cao xây dựng công trình (m) < 19 19 ÷<22 22 ÷<28 ≥28
 
 8 2 ĩ 2 2
 
-<19 19 ^<22 > 22
+<19 19 ÷<22 ≥ 22
 
 0
 
@@ -23808,7 +23810,7 @@ Chiều rộng Vỉa hè (m) L < 3
 %% trang 887 %%
 50
 
-3 < L< 4 L > 4
+3 ≤ L< 4 L ≥ 4
 
 0,9 1,2 Đơn vị tính bằng milimét
 
@@ -23875,7 +23877,7 @@ Bảng 5: Độ vươn tối đa của ban công
 
 Chiều rộng Vỉa hè (m) L < 3
 
-3 < L< 4 L > 4
+3 ≤ L< 4 L ≥ 4
 
 *Chú thích:
 
@@ -24185,7 +24187,7 @@ Các yêu cầu về quy mô lô đất xây dựng:
 
 •Lô đất tiếp giáp đường, hẻm có lộ giới nhỏ hơn 6,0m: chiều cao tối đa tại đỉnh mái không quá 11,6m.
 
-\+ Trường hợp lô đất có diện tích từ 15m2 đến dưới 36m2, nếu có điều kiện hợp khối kiến trúc bên ngoài hoặc khu đất có chiều dài lớn, mở rộng về phía sau và chứa được hình hình học (hình vuông, hình chữ nhật, hình thang hoặc đa giác nhưng có các cạnh vuông góc với nhau, không có hơn 1 góc nhọn >600 với chiều dài hai cạnh tối thiểu 3,0m) diện tích xây dựng trên 36m2 sẽ được cơ quan quản lý kiến trúc quy hoạch có thẩm quyền xem xét cụ thể với chiều cao tại chỉ giới xây dựng không quá 11,6m và chiều cao tại đỉnh mái không quá 13,6m.
+\+ Trường hợp lô đất có diện tích từ 15m2 đến dưới 36m2, nếu có điều kiện hợp khối kiến trúc bên ngoài hoặc khu đất có chiều dài lớn, mở rộng về phía sau và chứa được hình hình học (hình vuông, hình chữ nhật, hình thang hoặc đa giác nhưng có các cạnh vuông góc với nhau, không có hơn 1 góc nhọn >60° với chiều dài hai cạnh tối thiểu 3,0m) diện tích xây dựng trên 36m2 sẽ được cơ quan quản lý kiến trúc quy hoạch có thẩm quyền xem xét cụ thể với chiều cao tại chỉ giới xây dựng không quá 11,6m và chiều cao tại đỉnh mái không quá 13,6m.
 
 Bảng 1- Chiều cao công trình theo lộ giới:
 
@@ -24243,7 +24245,7 @@ Chiều cao tối đa tại đỉnh mái (m)
 
 30,4
 
-L > 25
+L ≥ 25
 
 7,0
 
@@ -24251,7 +24253,7 @@ L > 25
 
 27,0
 
-16 < L <25
+16 ≤ L <25
 
 7,0
 
@@ -24259,7 +24261,7 @@ L > 25
 
 23,6
 
-6 < L < 16
+6 ≤ L < 16
 
 5,8
 
@@ -24267,7 +24269,7 @@ L > 25
 
 19,0
 
-3,5 < L < 6
+3,5 ≤ L < 6
 
 -
 
@@ -24363,7 +24365,7 @@ Hình 30-2: Minh họa chiều cao công trình theo lộ giới đường
 
 - Chiều cao không được vượt quá chiều cao được quy định tại Quy hoạch phân khu, Quy hoạch chi tiết, Thiết kế đô thị đã được duyệt.
 
-- Đối với các trục đường có lộ giới > 6,0m, tầng cao tối thiểu là 02 tầng.
+- Đối với các trục đường có lộ giới ≥ 6,0m, tầng cao tối thiểu là 02 tầng.
 
 Khoảng lùi:
 
@@ -24377,7 +24379,11 @@ Chiều cao xây dựng công trình (m)
 
 < 19
 
-\>28
+19 ÷<22
+
+22 ÷<28
+
+≥28
 
 8 2 ĩ 2 2 2 2 ĩ 9 1
 
@@ -24391,7 +24397,7 @@ Chiều cao xây dựng công trình (m)
 
 6,0
 
-19 +<22
+19 ÷<22
 
 0
 
@@ -24401,7 +24407,7 @@ Chiều cao xây dựng công trình (m)
 
 6,0
 
-\> 22
+≥ 22
 
 0
 
@@ -24425,7 +24431,7 @@ Ghi chú
 
 Tính từ ranh sử dụng đất hợp pháp của chủ đầu tư.
 
-2 Hẻm hiện hữu có lộ giới từ 4m > L < 6,0m
+2 Hẻm hiện hữu có lộ giới từ 4m ≥ L ≤ 6,0m
 
 1,0m
 
@@ -24511,9 +24517,9 @@ Mật độ xây dựng:
 
 Bảng 4
 
-Diện tích lô đất (m2/căn nhà) < 90 100 200 300 500
+Diện tích lô đất (m2/căn nhà) ≤ 90 100 200 300 500
 
-\> 1.000
+≥ 1.000
 
 Mật độ xây dựng tối đa (%) 100 90 70 60
 
@@ -24556,11 +24562,11 @@ Trong đó:
 
 Chiều rộng (L) lộ giới (m) < 5
 
-5 < L < 7 7 < L < 12
+5 ≤ L < 7 7 ≤ L < 12
 
 Độ vươn ra tối đa (m) 0 0,5 0,9
 
-L > 12
+L ≥ 12
 
 1,2
 
@@ -24592,7 +24598,7 @@ TẦNG 3 1— TẦNG 2 1.2M TANG 1
 
 Hình 30-5: Minh họa độ vươn tôi đa của ban công theo lộ giới đường Chú thích:
 
-1) Trên phần nhô ra chỉ được làm ban công, không được che chắn tạo thành lô- gia hay buồng, tỷ lệ được xây dựng kín < 50% diện tích ban công.
+1) Trên phần nhô ra chỉ được làm ban công, không được che chắn tạo thành lô- gia hay buồng, tỷ lệ được xây dựng kín ≤ 50% diện tích ban công.
 
 2) Đôi với trường hợp đường có lộ giới theo quy hoạch từ 5m trở lên nhưng
 
@@ -25094,7 +25100,7 @@ Hình 30-7: Hàng rào dự án, công trình chưa triển khai
 
 c) Đối với dự án, công trình đang triển khai xây dựng:
 
-Tổ chức bảo vệ dự án, công trình bằng hàng rào tạm, che chắn kín, chiều cao hàng rào tạm tùy thuộc vào yêu cầu bảo vệ an toàn của công trường; làm bằng khung thép, vách tôn; xây dựng đúng ranh lộ giới. Phần hàng rào tiếp giáp vỉa hè có người đi bộ phải có mái che chắn phía trên cách cao độ vỉa hè >2,2m, rộng >1m.
+Tổ chức bảo vệ dự án, công trình bằng hàng rào tạm, che chắn kín, chiều cao hàng rào tạm tùy thuộc vào yêu cầu bảo vệ an toàn của công trường; làm bằng khung thép, vách tôn; xây dựng đúng ranh lộ giới. Phần hàng rào tiếp giáp vỉa hè có người đi bộ phải có mái che chắn phía trên cách cao độ vỉa hè ≥2,2m, rộng ≥1m.
 
 Trường hợp xây dựng hàng rào trong phạm vi lộ giới mở rộng đường, cần có khoảng lùi tối thiểu 1,5m so với lòng đường hiện hữu để bảo đảm giao thông cho người đi bộ và được cơ quan chức năng quản lý giao thông đường bộ cấp phép.
 
@@ -25128,7 +25134,7 @@ Chiếu sáng công trình:
 %% trang 925 %%
 88
 
-- Có phương án thiết kế chiếu sáng mỹ thuật công trình cho các tòa nhà có chiều cao > 50m nằm ở các vị trí quan trọng, lân cận các khu vực tập trung đông người, có thể nhìn thấy từ nhiều hướng. Phần chiếu sáng chiếm tối thiểu 1/4 chiều cao của tòa nhà, bắt đầu từ đỉnh mái của tòa nhà trở xuống.
+- Có phương án thiết kế chiếu sáng mỹ thuật công trình cho các tòa nhà có chiều cao ≥ 50m nằm ở các vị trí quan trọng, lân cận các khu vực tập trung đông người, có thể nhìn thấy từ nhiều hướng. Phần chiếu sáng chiếm tối thiểu 1/4 chiều cao của tòa nhà, bắt đầu từ đỉnh mái của tòa nhà trở xuống.
 
 - Giải pháp chiếu sáng phải phù hợp chức năng công trình, phản ánh được nét đặc trưng, làm nổi bật hình khối kiến trúc của công trình.
 

@@ -10,6 +10,17 @@ tags:
 
 # Nhật ký Ingest (`wiki-ingest`)
 
+## 2026-12-15 (bổ sung) – Đối chiếu dấu so sánh trong phụ lục QĐ 81/2026/QĐ-UBND
+
+- **Phạm vi:** [[QD 81-2026-QD-UBND TP.HCM - Quy che kien truc do thi - du 31 phu luc - ban gop Cong bao|QĐ 81/2026/QĐ-UBND]], phần phụ lục (trang 71–928). Liệt kê mọi dấu <, > đứng cạnh số hoặc cạnh "lộ giới" (288 vị trí trên 100 trang, kèm dấu đầu của các cặp dạng "9m < L < 16m"), dựng ảnh trang PDF Công báo bằng PyMuPDF và xem từng dấu; các dấu giữ nguyên là > hoặc < được xem lại ở độ phóng lớn.
+- **Sửa 152 dấu bị nhận thành >, <** (87 dấu ≥, 65 dấu ≤) tại trang 147–153 (chiều cao, diện tích, lộ giới, bảng mật độ xây dựng), 648, 668, 683–692 (Bảng 1, 2, 3, 5, 7: tầng cao, cao độ chuẩn, độ vươn ban công, vạt góc, lộ giới hẻm), 766, 776, 785, 789, 815–827, 844–847, 856, 860, 873–874, 880–888, 900–905, 923, 925.
+- **Số liệu trong các bảng có dấu so sánh:** đổi "^", "+" thành "÷" (trang 827, 873, 885, 902); sửa số đo góc 450, 900, 1350 thành 45°, 90°, 135° (Bảng 4 trang 690) và 600 thành 60° (trang 900); bổ sung ô "3" cuối cột Số tầng tối đa (Bảng 1 trang 684), ô tiêu đề "22 ÷<28" (trang 885), "19 ÷<22" và "22 ÷<28" (Bảng 2 trang 902); sửa "ỡ" thành 6 và "L< 0" thành "L< 6" (trang 845), "í 2", "Z0", "1.4" thành 12, 20, 1,4 (trang 847). "Góc vát 450" ở trang 845 giữ nguyên vì bản gốc in như vậy.
+- **Giữ nguyên:** các dấu >, < đúng bản gốc (như "hẻm < 4,0m", "diện tích > 3.000m2", "<90cm", ">80m", "> 10m … > 15m" trang 855, "L < 3,5", "lộ giới > 19m", "< 12m" trang 892) và nhãn trong hình vẽ (">= 1m", "16m > L >= 6m", "4M ≤ L ≤ 6M", ">1000").
+- **Chưa đối chiếu:** các số liệu khác của phụ lục ngoài các bảng nêu trên, nên giữ thẻ `can-doi-chieu`; cập nhật `do_tin_cay` và dòng Độ tin cậy ghi rõ phạm vi đã kiểm. Block ID giữ nguyên (611).
+- **Chỉ mục:** dựng lại `legal_fts_v2.sqlite`.
+
+---
+
 ## 2026-12-15 – Khám sức khỏe kho, bổ sung siêu dữ liệu, đối chiếu OCR
 
 - **Khám sức khỏe:** vault_doctor đạt (0 liên kết hỏng, 0 block ID trùng); trình lint wiki 0 liên kết chết, 0 trang mồ côi.
