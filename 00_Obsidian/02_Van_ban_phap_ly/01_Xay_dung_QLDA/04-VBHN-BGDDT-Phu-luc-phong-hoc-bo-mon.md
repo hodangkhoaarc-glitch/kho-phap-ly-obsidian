@@ -16,8 +16,10 @@ do_tin_cay: "Văn bản gốc – PDF có lớp chữ (bản lưu máy)"
 so_dieu: 21
 ten_file_pdf: "04-VBHN-BGDDT-Phu-luc-phong-hoc-bo-mon.pdf"
 duong_dan_goc: "01. Xây dựng – Quản lý dự án đầu tư công\\03 · Tiêu chuẩn thiết kế và tra cứu\\04-VBHN-BGDDT-Phu-luc-phong-hoc-bo-mon.pdf"
-ngay_cap_nhat: 2026-12-14
+ngay_cap_nhat: 2026-12-15
 ma_linh_vuc: "01"
+co_quan_ban_hanh: "Bộ Giáo dục và Đào tạo"
+trich_yeu_nguyen_van: "Ban hành Quy định phòng học bộ môn của cơ sở giáo dục phổ thông"
 tags:
   - phap-ly
   - van-ban-phap-ly

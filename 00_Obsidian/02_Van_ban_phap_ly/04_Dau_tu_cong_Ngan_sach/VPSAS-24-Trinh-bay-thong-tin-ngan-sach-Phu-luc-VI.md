@@ -16,9 +16,11 @@ do_tin_cay: "Văn bản gốc – PDF có lớp chữ (bản lưu máy)"
 so_dieu: 0
 ten_file_pdf: "VPSAS-24-Trinh-bay-thong-tin-ngan-sach-Phu-luc-VI.pdf"
 duong_dan_goc: "04. Đầu tư công – Ngân sách\\Kế toán BQLDA – Thanh toán và quyết toán vốn\\VPSAS-24-Trinh-bay-thong-tin-ngan-sach-Phu-luc-VI.pdf"
-ngay_cap_nhat: 2026-12-09
+ngay_cap_nhat: 2026-12-15
 co_quan_ban_hanh: "Bộ Tài chính"
 ma_linh_vuc: "04"
+ngay_hieu_luc: "2022-07-06"
+trich_yeu_nguyen_van: "Chuẩn mực kế toán công Việt Nam số 24 – Trình bày thông tin ngân sách trong báo cáo tài chính"
 tags:
   - phap-ly
   - van-ban-phap-ly

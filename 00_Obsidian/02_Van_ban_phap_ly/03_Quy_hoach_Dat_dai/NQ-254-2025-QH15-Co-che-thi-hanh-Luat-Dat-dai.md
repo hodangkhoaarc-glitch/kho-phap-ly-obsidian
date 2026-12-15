@@ -17,9 +17,10 @@ do_tin_cay: "Văn bản gốc – PDF có lớp chữ (bản lưu máy)"
 so_dieu: 13
 ten_file_pdf: "NQ-254-2025-QH15-Co-che-thi-hanh-Luat-Dat-dai.pdf"
 duong_dan_goc: "03. Quy hoạch – Đất đai\\NQ-254-2025-QH15-Co-che-thi-hanh-Luat-Dat-dai.pdf"
-ngay_cap_nhat: 2026-12-08
+ngay_cap_nhat: 2026-12-15
 co_quan_ban_hanh: "Quốc hội"
 ma_linh_vuc: "03"
+trich_yeu_nguyen_van: "Quy định một số cơ chế, chính sách tháo gỡ khó khăn, vướng mắc trong tổ chức thi hành Luật Đất đai"
 tags:
   - phap-ly
   - van-ban-phap-ly

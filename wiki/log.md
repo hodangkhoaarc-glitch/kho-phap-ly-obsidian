@@ -1,7 +1,7 @@
 ---
 title: "LLM Wiki – Nhật ký Ingest & Provenance"
 loai_ghi_chu: wiki-log
-ngay_cap_nhat: 2026-12-14
+ngay_cap_nhat: 2026-12-15
 tags:
   - phap-ly
   - wiki
@@ -9,6 +9,21 @@ tags:
 ---
 
 # Nhật ký Ingest (`wiki-ingest`)
+
+## 2026-12-15 – Khám sức khỏe kho, bổ sung siêu dữ liệu, đối chiếu OCR
+
+- **Khám sức khỏe:** vault_doctor đạt (0 liên kết hỏng, 0 block ID trùng); trình lint wiki 0 liên kết chết, 0 trang mồ côi.
+- **Siêu dữ liệu (54 thẻ):** bổ sung ngày hiệu lực, ngày ban hành, trích yếu nguyên văn. Bản tra cứu và phụ lục của TT 37/2026, TT 38/2026, NĐ 212/2026, NĐ 85/2025 kế thừa từ thẻ gốc; điền mới cho QCVN 07:2023 (Tập 1–2), QCVN 02:2022, QCVN 18:2021, NQ 54/2026/NQ-HĐND, QĐ 44/2026/QĐ-UBND, QĐ 1676, VPSAS 24, Luật 72/2025 và trích yếu cho các thẻ VBHN, nghị định, nghị quyết còn thiếu. Sửa cơ quan ban hành 04/VBHN-BGDĐT thành Bộ Giáo dục và Đào tạo.
+- **QĐ 109/2026/QĐ-UBND:** ghi rõ thẻ ở nhánh 08 là bản chính; bản làm sạch giữ để đối chiếu (nội dung điều khoản trùng khớp).
+- **Đối chiếu OCR** (nhận dạng lại độc lập bằng Tesseract, xem ảnh trang ở mọi chỗ lệch có chữ số):
+  - Đạt, bỏ thẻ `can-doi-chieu`: [[QD-258-2023-QD-TTg-Lo-trinh-ap-dung-BIM|QĐ 258/2023/QĐ-TTg]], [[NQ-46-2026-QH16-CTMTQG-van-hoa-xa-hoi-nong-thon-dan-toc-mien-nui-2026-2035|NQ 46/2026/QH16]], [[QD-2597-2025-QD-TTg-De-an-chuyen-doi-so-xay-dung-ket-cau-ha-tang|QĐ 2597/2025/QĐ-TTg]] (kể cả 6 trang bảng Phụ lục).
+  - [[QD 81-2026-QD-UBND TP.HCM - Quy che kien truc do thi - du 31 phu luc - ban gop Cong bao|QĐ 81/2026/QĐ-UBND]], phần Quyết định và Quy chế (trang 1–70): bổ sung tiêu đề Điều 23 (trước bị dính vào điểm b khoản 4 Điều 22; block ID đổi từ `p1-d22-…-r2` sang `p1-d23-…`); sửa 19 dấu ≥, ≤ bị nhận thành >, < tại khoản 18, 27 Điều 3, Bảng 15-1, 15-3, 15-4, 15-5, Điều 18, Điều 19. 31 phụ lục chưa đối chiếu, giữ thẻ `can-doi-chieu`.
+  - [[Luat-59-2026-QH16-Dieu-khoan-ap-dung-som-hieu-luc-chung-01-01-2027|Luật 59/2026/QH16]]: Điều 1–18 khớp; bổ sung ngày thông qua 21/11/2026 và trích yếu "Luật Ngân sách nhà nước". Thẻ còn thiếu Điều 19–103 (trang 18–99 của PDF), giữ thẻ `can-doi-chieu`.
+  - TCVN 14177-1:2024: nguồn là bản Word không chính thức, chưa có bản gốc để đối chiếu, giữ nguyên.
+- **Dọn dẹp:** chuyển chỉ mục FTS cũ (v1, khoảng 161 MB) và thư mục sao lưu `backup_tt38_md_20261210` vào Thùng rác; xóa 194 tệp `desktop.ini` do Google Drive tạo trong `.git`.
+- **Chỉ mục:** dựng lại toàn bộ `legal_fts_v2.sqlite`.
+
+---
 
 ## 2026-12-14 (bổ sung) – Gắn 17 thẻ làm sạch vào MOC
 

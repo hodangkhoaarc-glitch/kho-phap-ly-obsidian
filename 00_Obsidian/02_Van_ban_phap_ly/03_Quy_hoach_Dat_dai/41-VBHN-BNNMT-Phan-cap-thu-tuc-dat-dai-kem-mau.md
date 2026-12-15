@@ -16,8 +16,10 @@ do_tin_cay: "Văn bản gốc – PDF có lớp chữ (bản lưu máy)"
 so_dieu: 29
 ten_file_pdf: "41-VBHN-BNNMT-Phan-cap-thu-tuc-dat-dai-kem-mau.pdf"
 duong_dan_goc: "03. Quy hoạch – Đất đai\\41-VBHN-BNNMT-Phan-cap-thu-tuc-dat-dai-kem-mau.pdf"
-ngay_cap_nhat: 2026-12-14
+ngay_cap_nhat: 2026-12-15
 ma_linh_vuc: "03"
+trich_yeu_nguyen_van: "Quy định về phân định thẩm quyền của chính quyền địa phương 02 cấp, phân quyền, phân cấp trong lĩnh vực đất đai"
+co_quan_ban_hanh: "Chính phủ"
 tags:
   - phap-ly
   - van-ban-phap-ly

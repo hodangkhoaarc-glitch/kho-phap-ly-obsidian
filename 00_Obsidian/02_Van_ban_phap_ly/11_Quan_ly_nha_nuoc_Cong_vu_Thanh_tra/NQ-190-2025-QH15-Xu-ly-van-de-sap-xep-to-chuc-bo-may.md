@@ -18,10 +18,11 @@ do_tin_cay: "Văn bản gốc – DOC Công báo Chính phủ (Công báo số 3
 so_dieu: 15
 ten_file_pdf: "NQ-190-2025-QH15-Xu-ly-van-de-sap-xep-to-chuc-bo-may.pdf"
 duong_dan_goc: "11. Quản lý nhà nước – Công vụ – Thanh tra\\NQ-190-2025-QH15-Xu-ly-van-de-sap-xep-to-chuc-bo-may.pdf"
-ngay_cap_nhat: 2026-12-14
+ngay_cap_nhat: 2026-12-15
 ngay_hieu_luc: "2025-02-19"
 ma_linh_vuc: "11"
 ghi_chu_hieu_luc: "Hiệu lực 19/02/2025; thực hiện đến hết 28/02/2027 (trừ khoản 1 Điều 3, khoản 3 Điều 4, khoản 3 Điều 11 – áp dụng không thời hạn)."
+trich_yeu_nguyen_van: "Quy định về xử lý một số vấn đề liên quan đến sắp xếp tổ chức bộ máy nhà nước"
 tags:
   - phap-ly
   - van-ban-phap-ly

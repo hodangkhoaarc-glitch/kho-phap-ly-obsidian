@@ -16,9 +16,10 @@ do_tin_cay: "Văn bản gốc – PDF có lớp chữ (bản lưu máy)"
 so_dieu: 38
 ten_file_pdf: "02-VBHN-BTC-Huong-dan-Luat-Ke-toan-ND174-va-ND151.pdf"
 duong_dan_goc: "04. Đầu tư công – Ngân sách\\Kế toán BQLDA – Thanh toán và quyết toán vốn\\02-VBHN-BTC-Huong-dan-Luat-Ke-toan-ND174-va-ND151.pdf"
-ngay_cap_nhat: 2026-12-14
+ngay_cap_nhat: 2026-12-15
 co_quan_ban_hanh: "Bộ Tài chính"
 ma_linh_vuc: "04"
+trich_yeu_nguyen_van: "Quy định chi tiết một số điều của Luật kế toán"
 tags:
   - phap-ly
   - van-ban-phap-ly

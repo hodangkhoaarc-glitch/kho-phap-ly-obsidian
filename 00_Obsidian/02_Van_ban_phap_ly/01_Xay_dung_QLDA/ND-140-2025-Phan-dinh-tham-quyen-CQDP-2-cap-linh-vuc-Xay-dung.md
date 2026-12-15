@@ -18,11 +18,12 @@ do_tin_cay: "Văn bản gốc – DOC Công báo Chính phủ (Công báo số 7
 so_dieu: 31
 ten_file_pdf: "ND-140-2025-ND-CP-Phan-dinh-tham-quyen-CQDP-2-cap-linh-vuc-Xay-dung.pdf"
 duong_dan_goc: "01. Xây dựng – Quản lý dự án đầu tư công\\01 · Luật, nghị định, thông tư\\ND-140-2025-ND-CP-Phan-dinh-tham-quyen-CQDP-2-cap-linh-vuc-Xay-dung.pdf"
-ngay_cap_nhat: 2026-12-14
+ngay_cap_nhat: 2026-12-15
 ngay_hieu_luc: "2025-07-01"
 bi_sua_doi_boi: "Điều 20 bãi bỏ bởi NĐ 258/2025; Điều 8 bãi bỏ bởi NĐ 207/2026; Điều 4–7 và khoản 3 Điều 29 bãi bỏ bởi NĐ 217/2026"
 ma_linh_vuc: "01"
 ghi_chu_hieu_luc: "Hiệu lực 01/07/2025 – hết hiệu lực 01/03/2027. Đã bãi bỏ: Điều 20 (NĐ 258/2025, từ 09/10/2025); Điều 8 (NĐ 207/2026) và Điều 4, 5, 6, 7, khoản 3 Điều 29 (NĐ 217/2026) từ 01/07/2026."
+trich_yeu_nguyen_van: "Quy định về phân định thẩm quyền của chính quyền địa phương 02 cấp trong lĩnh vực quản lý nhà nước của Bộ Xây dựng"
 tags:
   - phap-ly
   - van-ban-phap-ly

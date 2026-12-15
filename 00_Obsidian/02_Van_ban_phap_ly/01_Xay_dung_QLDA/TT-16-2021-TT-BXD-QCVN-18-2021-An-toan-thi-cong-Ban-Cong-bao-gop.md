@@ -17,10 +17,12 @@ do_tin_cay: "Văn bản gốc – PDF Công báo (lớp chữ gốc)"
 so_dieu: 3
 ten_file_pdf: "TT-16-2021-TT-BXD-QCVN-18-2021-An-toan-thi-cong-Ban-Cong-bao-gop.pdf"
 duong_dan_goc: "01. Xây dựng – Quản lý dự án đầu tư công\\02 · Quy chuẩn kỹ thuật\\TT-16-2021-TT-BXD-QCVN-18-2021-An-toan-thi-cong-Ban-Cong-bao-gop.pdf"
-ngay_cap_nhat: 2026-12-08
+ngay_cap_nhat: 2026-12-15
 co_quan_ban_hanh: "Bộ Xây dựng"
 trich_yeu_nguyen_van: "Ban hành QCVN 18:2021/BXD Quy chuẩn kỹ thuật quốc gia về An toàn trong thi công xây dựng"
 ma_linh_vuc: "01"
+ngay_hieu_luc: "2022-06-20"
+ghi_chu_hieu_luc: "Hiệu lực sau 06 tháng kể từ ngày ban hành (20/12/2021)"
 tags:
   - phap-ly
   - van-ban-phap-ly

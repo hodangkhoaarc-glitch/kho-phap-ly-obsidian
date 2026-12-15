@@ -42,6 +42,7 @@ aliases:
 > - **Bản thô gốc (máy):** [TPHCM-QD-109-2026-QD-UBND-Sua-doi-QD-31-va-QD-36.docx](file:///H:/My%20Drive/Th%C6%B0%20vi%E1%BB%87n%20ph%C3%A1p%20l%C3%BD/08.%20Giao%20th%C3%B4ng/TPHCM-QD-109-2026-QD-UBND-Sua-doi-QD-31-va-QD-36.docx)
 > - **Nguồn văn bản:** [LuatVietnam (HTML chuẩn hóa sang DOCX)](https://luatvietnam.vn/xay-dung/quyet-dinh-109-2026-qd-ubnd-tp-hcm-sua-doi-bo-sung-quyet-dinh-31-2025-qd-ubnd-quan-ly-ha-tang-ky-thuat-458583-d2.html)
 > - **Độ tin cậy:** Toàn văn đối chiếu trực tuyến (chờ cập nhật bản PDF Công báo TP.HCM)
+> - **Bản làm sạch đối chiếu:** [[Quyet-dinh-109-2026-QD-UBND-Sua-doi-bo-sung-mot-so-dieu-cua-Quyet-dinh-so-31-2025-QD-UBND|bản làm sạch toàn văn]] – cùng nguồn DOCX, nội dung điều khoản trùng khớp (rà soát ngày 15/12/2026). Thẻ này là bản chính để tra cứu, trích dẫn.
 > - **Tra nhanh:** `[[TPHCM-QD-109-2026-QD-UBND-Sua-doi-QD-31-va-QD-36#^d1-k1]]` = khoản 1 Điều 1 · nhúng nguyên khoản: `![[TPHCM-QD-109-2026-QD-UBND-Sua-doi-QD-31-va-QD-36#^d1-k1]]`
 
 ## Mục lục

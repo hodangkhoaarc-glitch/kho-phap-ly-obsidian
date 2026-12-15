@@ -15,9 +15,12 @@ do_tin_cay: "Văn bản gốc – PDF có lớp chữ (bản lưu máy)"
 so_dieu: 0
 ten_file_pdf: "TT-37-2026-PL-1-Xay-dung-dinh-muc.pdf"
 duong_dan_goc: "01. Xây dựng – Quản lý dự án đầu tư công\\01 · Luật, nghị định, thông tư\\TT-37-2026-PL-1-Xay-dung-dinh-muc.pdf"
-ngay_cap_nhat: 2026-12-08
+ngay_cap_nhat: 2026-12-15
 co_quan_ban_hanh: "Bộ Xây dựng"
 ma_linh_vuc: "01"
+ngay_hieu_luc: "2026-07-01"
+ngay_ban_hanh: 2026-06-26
+trich_yeu_nguyen_van: "Hướng dẫn phương pháp xác định định mức dự toán và các chỉ tiêu kinh tế kỹ thuật"
 tags:
   - phap-ly
   - van-ban-phap-ly

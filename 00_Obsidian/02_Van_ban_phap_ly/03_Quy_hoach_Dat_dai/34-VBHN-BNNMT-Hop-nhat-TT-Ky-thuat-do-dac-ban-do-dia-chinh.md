@@ -16,9 +16,10 @@ do_tin_cay: "Văn bản gốc – PDF có lớp chữ (bản lưu máy)"
 so_dieu: 29
 ten_file_pdf: "34-VBHN-BNNMT-Hop-nhat-TT-Ky-thuat-do-dac-ban-do-dia-chinh.pdf"
 duong_dan_goc: "03. Quy hoạch – Đất đai\\34-VBHN-BNNMT-Hop-nhat-TT-Ky-thuat-do-dac-ban-do-dia-chinh.pdf"
-ngay_cap_nhat: 2026-12-08
+ngay_cap_nhat: 2026-12-15
 co_quan_ban_hanh: "Bộ Nông nghiệp và Môi trường"
 ma_linh_vuc: "03"
+trich_yeu_nguyen_van: "Quy định kỹ thuật về đo đạc lập bản đồ địa chính"
 tags:
   - phap-ly
   - van-ban-phap-ly

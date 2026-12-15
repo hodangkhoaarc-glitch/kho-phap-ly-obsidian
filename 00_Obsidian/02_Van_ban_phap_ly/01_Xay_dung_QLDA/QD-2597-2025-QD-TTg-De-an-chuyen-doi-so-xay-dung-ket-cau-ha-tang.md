@@ -18,11 +18,11 @@ loai_ghi_chu: van-ban-phap-ly
 van_ban_cap_tren: ""
 nguon: "Cổng TTĐT Chính phủ – PDF ký số (bản scan)"
 nguon_url: "https://vanban.chinhphu.vn/?docid=216010&pageid=27160"
-do_tin_cay: "OCR từ PDF ký số (bản scan, 16 trang) – phần thân đã soát lỗi nhận dạng; bảng Phụ lục chép lại từ ảnh trang"
+do_tin_cay: "OCR từ PDF ký số (bản scan, 16 trang) – phần thân đã soát lỗi nhận dạng, bảng Phụ lục chép lại từ ảnh trang; ngày 15/12/2026 đối chiếu độc lập toàn văn và 6 trang Phụ lục với ảnh trang: khớp"
 so_dieu: 3
 ten_file_pdf: "QD-2597-2025-QD-TTg-De-an-chuyen-doi-so-xay-dung-ket-cau-ha-tang.pdf"
 duong_dan_goc: "01. Xây dựng – Quản lý dự án đầu tư công\\01 · Luật, nghị định, thông tư\\QD-2597-2025-QD-TTg-De-an-chuyen-doi-so-xay-dung-ket-cau-ha-tang.pdf"
-ngay_cap_nhat: 2026-12-10
+ngay_cap_nhat: 2026-12-15
 tags:
   - phap-ly
   - van-ban-phap-ly
@@ -33,7 +33,6 @@ tags:
   - nguon/cong-ttdt-chinh-phu
   - chu-de/bim
   - chu-de/chuyen-doi-so
-  - can-doi-chieu
 aliases:
   - "2597/QĐ-TTg"
   - "QĐ 2597/QĐ-TTg"
@@ -46,7 +45,7 @@ aliases:
 > - **Văn bản cấp trên:** *Căn cứ ban hành:* Luật Tổ chức Chính phủ 2025; Luật Công nghệ thông tin 2006; Luật Dữ liệu 2024; NQ 57-NQ/TW, 06-NQ/TW, 52-NQ/TW của Bộ Chính trị; NQ 71/NQ-CP 2025; QĐ 749/QĐ-TTg 2020 – chưa có thẻ trong vault
 > - **Bản gốc (máy):** [QD-2597-2025-QD-TTg-De-an-chuyen-doi-so-xay-dung-ket-cau-ha-tang.pdf](file:///H:/My%20Drive/Th%C6%B0%20vi%E1%BB%87n%20ph%C3%A1p%20l%C3%BD/01.%20X%C3%A2y%20d%E1%BB%B1ng%20%E2%80%93%20Qu%E1%BA%A3n%20l%C3%BD%20d%E1%BB%B1%20%C3%A1n%20%C4%91%E1%BA%A7u%20t%C6%B0%20c%C3%B4ng/01%20%C2%B7%20Lu%E1%BA%ADt%2C%20ngh%E1%BB%8B%20%C4%91%E1%BB%8Bnh%2C%20th%C3%B4ng%20t%C6%B0/QD-2597-2025-QD-TTg-De-an-chuyen-doi-so-xay-dung-ket-cau-ha-tang.pdf)
 > - **Nguồn văn bản:** [Cổng TTĐT Chính phủ](https://vanban.chinhphu.vn/?docid=216010&pageid=27160) · [PDF ký số](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/11/2597-ttg.signed.pdf)
-> - **Độ tin cậy:** OCR từ PDF ký số (bản scan, 16 trang) – phần thân đã soát lỗi nhận dạng; bảng Phụ lục (6 trang) chép lại từ ảnh trang.
+> - **Độ tin cậy:** OCR từ PDF ký số (bản scan, 16 trang) – phần thân đã soát lỗi nhận dạng, bảng Phụ lục chép lại từ ảnh trang; ngày 15/12/2026 đối chiếu độc lập toàn văn và 6 trang Phụ lục với ảnh trang: khớp
 > - **Hiệu lực / Chuyển tiếp:** Hiệu lực: `2025-11-27`
 > - **Nội dung BIM chính:** mục tiêu đến 2026 ([[#^d1-m2-k2-a|Mục II.2.a]]); pháp lý hóa BIM, định mức chi phí ([[#^d1-m3-k1-b|Mục III.1.b]]); kho dữ liệu BIM quốc gia ([[#^d1-m3-k5-a|Mục III.5.a]], Phụ lục mục IV.3).
 

@@ -18,9 +18,10 @@ do_tin_cay: "Văn bản gốc – DOCX Công báo Chính phủ"
 so_dieu: 52
 ten_file_pdf: "ND-73-2026-Huong-dan-Luat-Ngan-sach.pdf"
 duong_dan_goc: "04. Đầu tư công – Ngân sách\\ND-73-2026-Huong-dan-Luat-Ngan-sach.pdf"
-ngay_cap_nhat: 2026-12-08
+ngay_cap_nhat: 2026-12-15
 ma_linh_vuc: "04"
 trich_yeu_nguyen_van: "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Ngân sách nhà nước"
+ghi_chu_hieu_luc: "Hiệu lực thi hành từ năm ngân sách 2026; ngoại lệ tại các Điều 13, 14, 15, 16 và 21 (khoản 1 Điều 51)"
 tags:
   - phap-ly
   - van-ban-phap-ly

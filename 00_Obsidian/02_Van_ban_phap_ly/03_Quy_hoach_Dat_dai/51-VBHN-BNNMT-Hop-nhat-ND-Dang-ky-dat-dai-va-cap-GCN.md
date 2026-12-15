@@ -16,9 +16,10 @@ do_tin_cay: "Văn bản gốc – PDF có lớp chữ (bản lưu máy)"
 so_dieu: 73
 ten_file_pdf: "51-VBHN-BNNMT-Hop-nhat-ND-Dang-ky-dat-dai-va-cap-GCN.pdf"
 duong_dan_goc: "03. Quy hoạch – Đất đai\\51-VBHN-BNNMT-Hop-nhat-ND-Dang-ky-dat-dai-va-cap-GCN.pdf"
-ngay_cap_nhat: 2026-12-08
+ngay_cap_nhat: 2026-12-15
 co_quan_ban_hanh: "Chính phủ"
 ma_linh_vuc: "03"
+trich_yeu_nguyen_van: "Quy định về điều tra cơ bản đất đai; đăng ký, cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất và Hệ thống thông tin đất đai"
 tags:
   - phap-ly
   - van-ban-phap-ly

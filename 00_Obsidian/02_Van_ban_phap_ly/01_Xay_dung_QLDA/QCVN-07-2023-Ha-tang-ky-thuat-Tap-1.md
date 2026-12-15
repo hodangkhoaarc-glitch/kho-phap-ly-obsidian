@@ -17,10 +17,11 @@ do_tin_cay: "Văn bản gốc – PDF có lớp chữ (bản lưu máy)"
 so_dieu: 3
 ten_file_pdf: "QCVN-07-2023-Ha-tang-ky-thuat-Tap-1.pdf"
 duong_dan_goc: "01. Xây dựng – Quản lý dự án đầu tư công\\02 · Quy chuẩn kỹ thuật\\QCVN-07-2023-Ha-tang-ky-thuat-Tap-1.pdf"
-ngay_cap_nhat: 2026-12-08
+ngay_cap_nhat: 2026-12-15
 co_quan_ban_hanh: "Bộ Xây dựng"
 trich_yeu_nguyen_van: "Ban hành QCVN 07:2023/BXD Quy chuẩn kỹ thuật quốc gia về Hệ thống công trình hạ tầng kỹ thuật"
 ma_linh_vuc: "01"
+ngay_hieu_luc: "2024-07-01"
 tags:
   - phap-ly
   - van-ban-phap-ly

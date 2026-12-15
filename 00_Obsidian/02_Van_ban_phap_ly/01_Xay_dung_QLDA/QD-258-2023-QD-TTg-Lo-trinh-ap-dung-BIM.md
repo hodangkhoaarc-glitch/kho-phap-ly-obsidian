@@ -18,11 +18,11 @@ loai_ghi_chu: van-ban-phap-ly
 van_ban_cap_tren: ""
 nguon: "Cổng TTĐT Chính phủ – PDF ký số (bản scan)"
 nguon_url: "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/3/258-ttg.signed.pdf"
-do_tin_cay: "OCR từ PDF ký số (bản scan, 4 trang) – đã soát lỗi nhận dạng, đối chiếu ảnh trang ở các chỗ nghi ngờ"
+do_tin_cay: "OCR từ PDF ký số (bản scan, 4 trang) – đã soát lỗi nhận dạng; ngày 15/12/2026 đối chiếu độc lập với bản nhận dạng lại toàn văn và ảnh trang: khớp"
 so_dieu: 4
 ten_file_pdf: "QD-258-2023-QD-TTg-Lo-trinh-ap-dung-BIM.pdf"
 duong_dan_goc: "01. Xây dựng – Quản lý dự án đầu tư công\\01 · Luật, nghị định, thông tư\\QD-258-2023-QD-TTg-Lo-trinh-ap-dung-BIM.pdf"
-ngay_cap_nhat: 2026-12-10
+ngay_cap_nhat: 2026-12-15
 tags:
   - phap-ly
   - van-ban-phap-ly
@@ -32,7 +32,6 @@ tags:
   - nam/y2023
   - nguon/cong-ttdt-chinh-phu
   - chu-de/bim
-  - can-doi-chieu
 aliases:
   - "258/QĐ-TTg"
   - "QĐ 258/QĐ-TTg"
@@ -45,7 +44,7 @@ aliases:
 > - **Văn bản cấp trên:** *Căn cứ ban hành:* Luật Tổ chức Chính phủ 2015 (sửa đổi 2019); Luật Xây dựng 2014 (sửa đổi 2020); NĐ 15/2021/NĐ-CP – các căn cứ này nay đã được thay thế, chưa có thẻ trong vault. Quy định hiện hành về đối tượng bắt buộc: [[91-2026-VBHN-BXD-Quan-ly-hoat-dong-xay-dung#^d8-k1|Điều 8 NĐ 217/2026 (VBHN 91)]]
 > - **Bản gốc (máy):** [QD-258-2023-QD-TTg-Lo-trinh-ap-dung-BIM.pdf](file:///H:/My%20Drive/Th%C6%B0%20vi%E1%BB%87n%20ph%C3%A1p%20l%C3%BD/01.%20X%C3%A2y%20d%E1%BB%B1ng%20%E2%80%93%20Qu%E1%BA%A3n%20l%C3%BD%20d%E1%BB%B1%20%C3%A1n%20%C4%91%E1%BA%A7u%20t%C6%B0%20c%C3%B4ng/01%20%C2%B7%20Lu%E1%BA%ADt%2C%20ngh%E1%BB%8B%20%C4%91%E1%BB%8Bnh%2C%20th%C3%B4ng%20t%C6%B0/QD-258-2023-QD-TTg-Lo-trinh-ap-dung-BIM.pdf)
 > - **Nguồn văn bản:** [Cổng TTĐT Chính phủ – PDF ký số](https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/3/258-ttg.signed.pdf)
-> - **Độ tin cậy:** OCR từ PDF ký số (bản scan, 4 trang) – đã soát lỗi nhận dạng, đối chiếu ảnh trang ở các chỗ nghi ngờ (số tờ trình, mốc năm).
+> - **Độ tin cậy:** OCR từ PDF ký số (bản scan, 4 trang) – đã soát lỗi nhận dạng; ngày 15/12/2026 đối chiếu độc lập với bản nhận dạng lại toàn văn và ảnh trang: khớp
 > - **Hiệu lực / Chuyển tiếp:** Hiệu lực: `2023-03-17` · Chưa tìm thấy văn bản bãi bỏ (tra 10/12/2026). Mốc bắt buộc theo lộ trình (đầu tư công: cấp I, đặc biệt từ 2023; cấp II trở lên từ 2025) nay được quy định tại [[91-2026-VBHN-BXD-Quan-ly-hoat-dong-xay-dung#^d8-k1|Điều 8 NĐ 217/2026]]: công trình xây dựng mới từ cấp II trở lên, không phân biệt nguồn vốn.
 > - **Tra nhanh:** `[[QD-258-2023-QD-TTg-Lo-trinh-ap-dung-BIM#^d1-k3]]` (lộ trình) · `[[QD-258-2023-QD-TTg-Lo-trinh-ap-dung-BIM#^d2-k1]]` (nhiệm vụ Bộ Xây dựng)
 

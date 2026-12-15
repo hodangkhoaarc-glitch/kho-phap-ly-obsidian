@@ -16,9 +16,10 @@ do_tin_cay: "Văn bản gốc – PDF có lớp chữ (bản lưu máy)"
 so_dieu: 0
 ten_file_pdf: "QD-1676-QD-BTC-va-5-VPSAS-Dot-1-Ban-tra-cuu-VACPA.pdf"
 duong_dan_goc: "04. Đầu tư công – Ngân sách\\Kế toán BQLDA – Thanh toán và quyết toán vốn\\QD-1676-QD-BTC-va-5-VPSAS-Dot-1-Ban-tra-cuu-VACPA.pdf"
-ngay_cap_nhat: 2026-12-09
+ngay_cap_nhat: 2026-12-15
 co_quan_ban_hanh: "Bộ Tài chính"
 ma_linh_vuc: "04"
+ngay_hieu_luc: "2021-09-01"
 tags:
   - phap-ly
   - van-ban-phap-ly

@@ -16,9 +16,10 @@ do_tin_cay: "Văn bản gốc – PDF có lớp chữ (bản lưu máy)"
 so_dieu: 40
 ten_file_pdf: "53-VBHN-BNNMT-Boi-thuong-ho-tro-tai-dinh-cu.pdf"
 duong_dan_goc: "03. Quy hoạch – Đất đai\\53-VBHN-BNNMT-Boi-thuong-ho-tro-tai-dinh-cu.pdf"
-ngay_cap_nhat: 2026-12-08
+ngay_cap_nhat: 2026-12-15
 co_quan_ban_hanh: "Chính phủ"
 ma_linh_vuc: "03"
+trich_yeu_nguyen_van: "Quy định về bồi thường, hỗ trợ, tái định cư khi Nhà nước thu hồi đất"
 tags:
   - phap-ly
   - van-ban-phap-ly

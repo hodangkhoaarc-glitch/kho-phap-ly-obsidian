@@ -16,9 +16,10 @@ do_tin_cay: "Văn bản gốc – PDF có lớp chữ (bản lưu máy)"
 so_dieu: 44
 ten_file_pdf: "52-VBHN-BNNMT-Gia-dat.pdf"
 duong_dan_goc: "03. Quy hoạch – Đất đai\\52-VBHN-BNNMT-Gia-dat.pdf"
-ngay_cap_nhat: 2026-12-08
+ngay_cap_nhat: 2026-12-15
 co_quan_ban_hanh: "Chính phủ"
 ma_linh_vuc: "03"
+trich_yeu_nguyen_van: "Quy định về giá đất"
 tags:
   - phap-ly
   - van-ban-phap-ly

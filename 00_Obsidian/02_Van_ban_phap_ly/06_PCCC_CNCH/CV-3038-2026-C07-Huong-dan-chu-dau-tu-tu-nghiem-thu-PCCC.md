@@ -21,8 +21,9 @@ qcvn_lien_quan:
   - "[[TT-103-2025-TT-BCA-kem-QCVN-10-2025-BCA]]"
 ten_file_pdf: "Huong-dan-nghiem-thu-PCCC-C07-3038-2026"
 duong_dan_goc: "06. PCCC và cứu nạn, cứu hộ\\Huong-dan-nghiem-thu-PCCC-C07-3038-2026"
-ngay_cap_nhat: 2026-12-09
+ngay_cap_nhat: 2026-12-15
 ma_linh_vuc: "06"
+trich_yeu_nguyen_van: "V/v: Triển khai thực hiện Kế hoạch số 118/KH-C07-P4 ngày 18/8/2026"
 tags:
   - phap-ly
   - van-ban-phap-ly

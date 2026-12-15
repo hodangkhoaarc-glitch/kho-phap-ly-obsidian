@@ -16,11 +16,12 @@ do_tin_cay: "Văn bản gốc – PDF có lớp chữ (bản lưu máy)"
 so_dieu: 0
 ten_file_pdf: "TT-38-2026-PL-4-Lap-dat-thiet-bi.pdf"
 duong_dan_goc: "01. Xây dựng – Quản lý dự án đầu tư công\\01 · Luật, nghị định, thông tư\\TT-38-2026-PL-4-Lap-dat-thiet-bi.pdf"
-ngay_cap_nhat: 2026-12-11
+ngay_cap_nhat: 2026-12-15
 ngay_hieu_luc: "2026-07-01"
 bi_sua_doi_boi: "[[TT-85-2026-PL-2-Sua-doi-Lap-dat-thiet-bi|Phụ lục II TT 85/2026/TT-BXD]] (hiệu lực từ 15/01/2027)"
 co_quan_ban_hanh: "Bộ Xây dựng"
 ma_linh_vuc: "01"
+trich_yeu_nguyen_van: "Ban hành định mức xây dựng"
 tags:
   - phap-ly
   - van-ban-phap-ly

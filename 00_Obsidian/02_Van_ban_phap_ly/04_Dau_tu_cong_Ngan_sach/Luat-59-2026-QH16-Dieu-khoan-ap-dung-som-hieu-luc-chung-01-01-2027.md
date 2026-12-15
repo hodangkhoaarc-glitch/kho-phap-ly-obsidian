@@ -12,15 +12,17 @@ co_phu_luc: false
 loai_ghi_chu: van-ban-phap-ly
 van_ban_cap_tren: "[[89-VBHN-VPQH-Luat-Ngan-sach-nha-nuoc]]"
 nguon: "PDF lưu tại Thư viện pháp lý"
-do_tin_cay: "PDF lớp chữ từ OCR của bên thứ ba – cần đối chiếu"
+do_tin_cay: "PDF lớp chữ từ OCR của bên thứ ba. Điều 1 đến Điều 18 (trang 1–17) đã đối chiếu ảnh trang ngày 15/12/2026: khớp. Thẻ chưa có Điều 19 đến Điều 103 (trang 18–99); Luật được Quốc hội khóa XVI, Kỳ họp thứ 2 thông qua ngày 21/11/2026"
 so_dieu: 18
 ten_file_pdf: "Luat-59-2026-QH16-Dieu-khoan-ap-dung-som-hieu-luc-chung-01-01-2027.pdf"
 duong_dan_goc: "04. Đầu tư công – Ngân sách\\Luat-59-2026-QH16-Dieu-khoan-ap-dung-som-hieu-luc-chung-01-01-2027.pdf"
-ngay_cap_nhat: 2026-12-14
+ngay_cap_nhat: 2026-12-15
 ngay_hieu_luc: "2027-01-01"
 dieu_chuyen_tiep: "Một số điều khoản áp dụng sớm từ 2026"
 co_quan_ban_hanh: "Quốc hội"
 ma_linh_vuc: "04"
+ngay_ban_hanh: 2026-11-21
+trich_yeu_nguyen_van: "Luật Ngân sách nhà nước"
 tags:
   - phap-ly
   - van-ban-phap-ly
@@ -39,7 +41,7 @@ aliases:
 > [!info] Thông tin & nguồn
 > - **Văn bản cấp trên:** [[89-VBHN-VPQH-Luat-Ngan-sach-nha-nuoc]]
 > - **PDF gốc (máy):** [Luat-59-2026-QH16-Dieu-khoan-ap-dung-som-hieu-luc-chung-01-01-2027.pdf](file:///H:/My%20Drive/Th%C6%B0%20vi%E1%BB%87n%20ph%C3%A1p%20l%C3%BD/04.%20%C4%90%E1%BA%A7u%20t%C6%B0%20c%C3%B4ng%20%E2%80%93%20Ng%C3%A2n%20s%C3%A1ch/Luat-59-2026-QH16-Dieu-khoan-ap-dung-som-hieu-luc-chung-01-01-2027.pdf)
-> - **Độ tin cậy:** PDF lớp chữ từ OCR của bên thứ ba – cần đối chiếu
+> - **Độ tin cậy:** PDF lớp chữ từ OCR của bên thứ ba. Điều 1 đến Điều 18 (trang 1–17) đã đối chiếu ảnh trang ngày 15/12/2026: khớp. Thẻ chưa có Điều 19 đến Điều 103 (trang 18–99); Luật được Quốc hội khóa XVI, Kỳ họp thứ 2 thông qua ngày 21/11/2026
 > - **Tra nhanh:** `[[Luat-59-2026-QH16-Dieu-khoan-ap-dung-som-hieu-luc-chung-01-01-2027#^d2-k1]]` = khoản 1 Điều 2 · nhúng nguyên khoản: `![[Luat-59-2026-QH16-Dieu-khoan-ap-dung-som-hieu-luc-chung-01-01-2027#^d2-k1]]`
 > - **Hiệu lực / Chuyển tiếp:** Hiệu lực: `2027-01-01` · Chuyển tiếp: `Một số điều khoản áp dụng sớm từ 2026`
 

@@ -15,11 +15,11 @@ loai_ghi_chu: van-ban-phap-ly
 van_ban_cap_tren: "[[03-VBHN-VPQH-Luat-Dau-tu-cong]]"
 nguon: "Cổng TTĐT Chính phủ (PDF ký số, bản scan)"
 nguon_url: "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/nq46qh_ctmtqg_0001.signed.pdf"
-do_tin_cay: "OCR từ PDF ký số (bản scan, 16 trang) – đã soát lỗi nhận dạng, cần đối chiếu bản gốc khi trích số liệu"
+do_tin_cay: "OCR từ PDF ký số (bản scan, 16 trang) – đã soát lỗi nhận dạng; ngày 15/12/2026 đối chiếu độc lập với bản nhận dạng lại toàn văn và ảnh trang: số liệu khớp"
 so_dieu: 6
 ten_file_pdf: "NQ-46-2026-QH16-CTMTQG-van-hoa-xa-hoi-nong-thon-dan-toc-mien-nui-2026-2035.pdf"
 duong_dan_goc: "04. Đầu tư công – Ngân sách\\Chương trình MTQG – Nông thôn mới 2026-2030\\NQ-46-2026-QH16-CTMTQG-van-hoa-xa-hoi-nong-thon-dan-toc-mien-nui-2026-2035.pdf"
-ngay_cap_nhat: 2026-12-10
+ngay_cap_nhat: 2026-12-15
 ma_linh_vuc: "04"
 trich_yeu_nguyen_van: "Phê duyệt chủ trương đầu tư Chương trình mục tiêu quốc gia phát triển văn hóa - xã hội, nông thôn, dân tộc và miền núi giai đoạn 2026 - 2035"
 thay_the: "NQ 162/2024/QH15, NQ 249/2025/QH15, NQ 257/2025/QH15, NQ 262/2025/QH15"
@@ -33,7 +33,6 @@ tags:
   - nam/y2026
   - nguon/cong-ttdt-chinh-phu
   - chu-de/nong-thon-moi
-  - can-doi-chieu
 aliases:
   - "NQ 46/2026/QH16"
   - "46/2026/QH16"
@@ -45,7 +44,7 @@ aliases:
 > - **Văn bản cấp trên:** [[03-VBHN-VPQH-Luat-Dau-tu-cong]] · *Căn cứ khác:* Luật Ngân sách nhà nước 89/2025/QH15 ([[89-VBHN-VPQH-Luat-Ngan-sach-nha-nuoc]])
 > - **Bản gốc (máy):** [NQ-46-2026-QH16-CTMTQG-van-hoa-xa-hoi-nong-thon-dan-toc-mien-nui-2026-2035.pdf](file:///H:/My%20Drive/Th%C6%B0%20vi%E1%BB%87n%20ph%C3%A1p%20l%C3%BD/04.%20%C4%90%E1%BA%A7u%20t%C6%B0%20c%C3%B4ng%20%E2%80%93%20Ng%C3%A2n%20s%C3%A1ch/Ch%C6%B0%C6%A1ng%20tr%C3%ACnh%20MTQG%20%E2%80%93%20N%C3%B4ng%20th%C3%B4n%20m%E1%BB%9Bi%202026-2030/NQ-46-2026-QH16-CTMTQG-van-hoa-xa-hoi-nong-thon-dan-toc-mien-nui-2026-2035.pdf)
 > - **Nguồn văn bản:** [Cổng TTĐT Chính phủ (PDF ký số, bản scan)](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/nq46qh_ctmtqg_0001.signed.pdf)
-> - **Độ tin cậy:** OCR từ PDF ký số (bản scan, 16 trang) – đã soát lỗi nhận dạng, cần đối chiếu bản gốc khi trích số liệu
+> - **Độ tin cậy:** OCR từ PDF ký số (bản scan, 16 trang) – đã soát lỗi nhận dạng; ngày 15/12/2026 đối chiếu độc lập với bản nhận dạng lại toàn văn và ảnh trang: số liệu khớp
 > - **Hiệu lực / Chuyển tiếp:** Hiệu lực: `2026-08-24` · Thay thế: NQ 162/2024/QH15, NQ 249/2025/QH15, NQ 257/2025/QH15, NQ 262/2025/QH15 · Hợp nhất 4 CTMTQG (văn hóa; giáo dục và đào tạo; nông thôn mới – giảm nghèo – DTTS&MN; y tế – dân số). Chuyển tiếp: Điều 2 khoản 2.
 > - **Tra nhanh:** `[[NQ-46-2026-QH16-CTMTQG-van-hoa-xa-hoi-nong-thon-dan-toc-mien-nui-2026-2035#^d1]]` · nhúng nguyên khoản: `![[NQ-46-2026-QH16-CTMTQG-van-hoa-xa-hoi-nong-thon-dan-toc-mien-nui-2026-2035#^d1]]`
 

@@ -16,9 +16,10 @@ do_tin_cay: "Văn bản gốc – PDF có lớp chữ (bản lưu máy)"
 so_dieu: 4
 ten_file_pdf: "92-2026-VBHN-BXD-QCVN-06-2022-An-toan-chay.pdf"
 duong_dan_goc: "01. Xây dựng – Quản lý dự án đầu tư công\\02 · Quy chuẩn kỹ thuật\\92-2026-VBHN-BXD-QCVN-06-2022-An-toan-chay.pdf"
-ngay_cap_nhat: 2026-12-08
+ngay_cap_nhat: 2026-12-15
 co_quan_ban_hanh: "Bộ Xây dựng"
 ma_linh_vuc: "01"
+trich_yeu_nguyen_van: "Ban hành QCVN 06:2022/BXD Quy chuẩn kỹ thuật quốc gia về An toàn cháy cho nhà và công trình"
 tags:
   - phap-ly
   - van-ban-phap-ly

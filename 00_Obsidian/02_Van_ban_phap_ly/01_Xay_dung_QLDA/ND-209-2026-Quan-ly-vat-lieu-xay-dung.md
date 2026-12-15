@@ -18,12 +18,13 @@ do_tin_cay: "Văn bản gốc – DOCX Công báo Chính phủ (Công báo số 
 so_dieu: 19
 ten_file_pdf: "ND-209-2026-ND-CP-Quan-ly-vat-lieu-xay-dung.pdf"
 duong_dan_goc: "01. Xây dựng – Quản lý dự án đầu tư công\\01 · Luật, nghị định, thông tư\\ND-209-2026-ND-CP-Quan-ly-vat-lieu-xay-dung.pdf"
-ngay_cap_nhat: 2026-12-14
+ngay_cap_nhat: 2026-12-15
 ngay_hieu_luc: "2026-07-01"
 thay_the: "NĐ 09/2021/NĐ-CP; bãi bỏ Điều 14 NĐ 144/2025/NĐ-CP"
 dieu_chuyen_tiep: "Điều 17"
 ma_linh_vuc: "01"
 ghi_chu_hieu_luc: "Hiệu lực 01/07/2026; thay thế NĐ 09/2021/NĐ-CP"
+trich_yeu_nguyen_van: "Quy định chi tiết một số điều và biện pháp thi hành Luật Xây dựng về quản lý vật liệu xây dựng"
 tags:
   - phap-ly
   - van-ban-phap-ly

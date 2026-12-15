@@ -18,12 +18,13 @@ do_tin_cay: "Văn bản gốc – DOC Công báo Chính phủ (Công báo số 1
 so_dieu: 32
 ten_file_pdf: "ND-108-2024-ND-CP-Nha-dat-tai-san-cong-giao-to-chuc-kinh-doanh-nha.pdf"
 duong_dan_goc: "05. Tài sản công và bàn giao công trình\\ND-108-2024-ND-CP-Nha-dat-tai-san-cong-giao-to-chuc-kinh-doanh-nha.pdf"
-ngay_cap_nhat: 2026-12-14
+ngay_cap_nhat: 2026-12-15
 ngay_hieu_luc: "2024-10-15"
 dieu_chuyen_tiep: "Điều 31"
 bi_sua_doi_boi: "[[ND-286-2025-ND-CP-kem-phu-luc]] (Điều 1, hiệu lực 03/11/2025)"
 ma_linh_vuc: "05"
 ghi_chu_hieu_luc: "Hiệu lực 15/10/2024; nhiều điều đã được sửa đổi, bổ sung bởi Điều 1 NĐ 286/2025/NĐ-CP (từ 03/11/2025)."
+trich_yeu_nguyen_van: "Quy định việc quản lý, sử dụng và khai thác nhà, đất là tài sản công không sử dụng vào mục đích để ở giao cho tổ chức có chức năng quản lý, kinh doanh nhà địa phương quản lý, khai thác"
 tags:
   - phap-ly
   - van-ban-phap-ly

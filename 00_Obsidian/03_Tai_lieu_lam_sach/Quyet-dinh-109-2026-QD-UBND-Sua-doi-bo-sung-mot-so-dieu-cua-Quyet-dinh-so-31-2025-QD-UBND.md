@@ -20,6 +20,9 @@ tags:
 > [TPHCM-QD-109-2026-QD-UBND-Sua-doi-QD-31-va-QD-36.docx](file:///H:/My%20Drive/Thư%20viện%20pháp%20lý/08.%20Giao%20thông/TPHCM-QD-109-2026-QD-UBND-Sua-doi-QD-31-va-QD-36.docx)
 > Làm sạch ngày 2026-12-12 bằng `/lamsach` (docx).
 
+> [!note] Bản chính
+> Bản chính để tra cứu, trích dẫn là thẻ pháp lý [[TPHCM-QD-109-2026-QD-UBND-Sua-doi-QD-31-va-QD-36|Quyết định 109/2026/QĐ-UBND]] (nhánh 08 Giao thông). Bản này giữ để đối chiếu; nội dung điều khoản trùng khớp (rà soát ngày 15/12/2026).
+
 | ỦY BAN NHÂN DÂN THÀNH PHỐ HỒ CHÍ MINH <br> Số: 109/2026/QĐ-UBND | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM <br> Độc lập - Tự do - Hạnh phúc <br> Thành phố Hồ Chí Minh, ngày 30 tháng 11 năm 2026 |
 | --- | --- |
 

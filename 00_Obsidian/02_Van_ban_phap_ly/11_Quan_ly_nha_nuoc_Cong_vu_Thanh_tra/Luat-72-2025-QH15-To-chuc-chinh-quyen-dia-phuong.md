@@ -20,7 +20,8 @@ do_tin_cay: "Văn bản gốc – DOC Công báo Chính phủ"
 so_dieu: 44
 ten_file_goc: "Luat-72-2025-QH15-To-chuc-chinh-quyen-dia-phuong.doc"
 duong_dan_goc: "11. Quản lý nhà nước – Công vụ – Thanh tra\\Luat-72-2025-QH15-To-chuc-chinh-quyen-dia-phuong.doc"
-ngay_cap_nhat: 2026-12-10
+ngay_cap_nhat: 2026-12-15
+ngay_hieu_luc: "2025-06-16"
 tags:
   - phap-ly
   - van-ban-phap-ly

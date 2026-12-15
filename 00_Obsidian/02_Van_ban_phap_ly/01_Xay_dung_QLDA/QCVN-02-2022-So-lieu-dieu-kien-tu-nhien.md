@@ -17,10 +17,12 @@ do_tin_cay: "Văn bản gốc – PDF Công báo (lớp chữ gốc)"
 so_dieu: 3
 ten_file_pdf: "QCVN-02-2022-So-lieu-dieu-kien-tu-nhien.pdf"
 duong_dan_goc: "01. Xây dựng – Quản lý dự án đầu tư công\\02 · Quy chuẩn kỹ thuật\\QCVN-02-2022-So-lieu-dieu-kien-tu-nhien.pdf"
-ngay_cap_nhat: 2026-12-08
+ngay_cap_nhat: 2026-12-15
 co_quan_ban_hanh: "Bộ Xây dựng"
 trich_yeu_nguyen_van: "Ban hành QCVN 02:2022/BXD Quy chuẩn kỹ thuật quốc gia về Số liệu điều kiện tự nhiên dùng trong xây dựng"
 ma_linh_vuc: "01"
+ngay_hieu_luc: "2023-03-26"
+ghi_chu_hieu_luc: "Hiệu lực sau 06 tháng kể từ ngày ban hành (26/9/2022)"
 tags:
   - phap-ly
   - van-ban-phap-ly

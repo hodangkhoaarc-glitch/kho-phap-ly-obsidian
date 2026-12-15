@@ -16,9 +16,10 @@ do_tin_cay: "Văn bản gốc – PDF có lớp chữ (bản lưu máy)"
 so_dieu: 124
 ten_file_pdf: "46-VBHN-BNNMT-Huong-dan-Luat-Dat-dai-kem-mau.pdf"
 duong_dan_goc: "03. Quy hoạch – Đất đai\\46-VBHN-BNNMT-Huong-dan-Luat-Dat-dai-kem-mau.pdf"
-ngay_cap_nhat: 2026-12-14
+ngay_cap_nhat: 2026-12-15
 co_quan_ban_hanh: "Chính phủ"
 ma_linh_vuc: "03"
+trich_yeu_nguyen_van: "Quy định chi tiết thi hành một số điều của Luật Đất đai"
 tags:
   - phap-ly
   - van-ban-phap-ly

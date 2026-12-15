@@ -17,9 +17,10 @@ do_tin_cay: "Văn bản gốc – PDF có lớp chữ (bản lưu máy)"
 so_dieu: 7
 ten_file_pdf: "TPHCM-QD-44-2026-Thu-tuc-dat-dai-kem-bieu-mau.pdf"
 duong_dan_goc: "03. Quy hoạch – Đất đai\\TPHCM-QD-44-2026-Thu-tuc-dat-dai-kem-bieu-mau.pdf"
-ngay_cap_nhat: 2026-12-14
+ngay_cap_nhat: 2026-12-15
 ma_linh_vuc: "03"
 trich_yeu_nguyen_van: "Ban hành quy định trình tự, thủ tục hành chính về đất đai trên địa bàn Thành phố Hồ Chí Minh"
+ngay_hieu_luc: "2026-07-01"
 tags:
   - phap-ly
   - van-ban-phap-ly

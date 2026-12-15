@@ -16,9 +16,10 @@ do_tin_cay: "Văn bản gốc – PDF có lớp chữ (bản lưu máy)"
 so_dieu: 166
 ten_file_pdf: "49-VBHN-BNNMT - Hợp nhất nghị định bảo vệ môi trường - kèm phụ lục.pdf"
 duong_dan_goc: "07. Môi trường công trình\\49-VBHN-BNNMT - Hợp nhất nghị định bảo vệ môi trường - kèm phụ lục.pdf"
-ngay_cap_nhat: 2026-12-14
+ngay_cap_nhat: 2026-12-15
 co_quan_ban_hanh: "Chính phủ"
 ma_linh_vuc: "07"
+trich_yeu_nguyen_van: "Quy định chi tiết một số điều của Luật Bảo vệ môi trường"
 tags:
   - phap-ly
   - van-ban-phap-ly

@@ -18,12 +18,13 @@ do_tin_cay: "Văn bản gốc – DOC Công báo Chính phủ (Công báo số 7
 so_dieu: 17
 ten_file_pdf: "ND-127-2025-ND-CP-Phan-cap-quan-ly-su-dung-tai-san-cong.pdf"
 duong_dan_goc: "05. Tài sản công và bàn giao công trình\\ND-127-2025-ND-CP-Phan-cap-quan-ly-su-dung-tai-san-cong.pdf"
-ngay_cap_nhat: 2026-12-14
+ngay_cap_nhat: 2026-12-15
 ngay_hieu_luc: "2025-07-01"
 dieu_chuyen_tiep: "Điều 16"
 bi_sua_doi_boi: "Điều 9 bãi bỏ bởi NĐ 74/2026"
 ma_linh_vuc: "05"
 ghi_chu_hieu_luc: "Hiệu lực từ 01/07/2025 đến hết 28/02/2027; Điều 9 bãi bỏ bởi NĐ 74/2026 (từ 14/03/2026)."
+trich_yeu_nguyen_van: "Quy định về phân cấp thẩm quyền quản lý nhà nước trong lĩnh vực quản lý, sử dụng tài sản công"
 tags:
   - phap-ly
   - van-ban-phap-ly

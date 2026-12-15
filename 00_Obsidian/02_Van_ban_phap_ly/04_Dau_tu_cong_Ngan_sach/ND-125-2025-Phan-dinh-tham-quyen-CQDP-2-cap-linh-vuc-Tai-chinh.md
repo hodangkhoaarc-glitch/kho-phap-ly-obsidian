@@ -18,12 +18,13 @@ do_tin_cay: "Văn bản gốc – DOC Công báo Chính phủ (Công báo số 7
 so_dieu: 45
 ten_file_pdf: "ND-125-2025-ND-CP-Phan-dinh-tham-quyen-CQDP-2-cap-linh-vuc-Tai-chinh.pdf"
 duong_dan_goc: "04. Đầu tư công – Ngân sách\\ND-125-2025-ND-CP-Phan-dinh-tham-quyen-CQDP-2-cap-linh-vuc-Tai-chinh.pdf"
-ngay_cap_nhat: 2026-12-14
+ngay_cap_nhat: 2026-12-15
 ngay_hieu_luc: "2025-07-01"
 dieu_chuyen_tiep: "Điều 45"
 bi_sua_doi_boi: "Khoản 2 Điều 5 thay bởi NĐ 358/2025; Điều 13 bãi bỏ (07/VBHN-BTC); Điều 18 bãi bỏ bởi NĐ 74/2026"
 ma_linh_vuc: "04"
 ghi_chu_hieu_luc: "Hiệu lực 01/07/2025 – hết hiệu lực 01/03/2027. Khoản 2 Điều 5 thay bởi NĐ 358/2025 (từ 31/12/2025); Điều 13 bãi bỏ từ 06/11/2025; Điều 18 bãi bỏ bởi NĐ 74/2026 (từ 14/03/2026)."
+trich_yeu_nguyen_van: "Quy định về phân định thẩm quyền của chính quyền địa phương 02 cấp trong lĩnh vực quản lý nhà nước của Bộ Tài chính"
 tags:
   - phap-ly
   - van-ban-phap-ly

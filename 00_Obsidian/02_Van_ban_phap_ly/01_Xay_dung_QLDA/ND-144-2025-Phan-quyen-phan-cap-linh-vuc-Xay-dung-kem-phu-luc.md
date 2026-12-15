@@ -18,11 +18,12 @@ do_tin_cay: "Văn bản gốc – DOC Công báo Chính phủ (Công báo số 7
 so_dieu: 47
 ten_file_pdf: "ND-144-2025-ND-CP-Phan-quyen-phan-cap-linh-vuc-Xay-dung_Phan1.pdf"
 duong_dan_goc: "01. Xây dựng – Quản lý dự án đầu tư công\\01 · Luật, nghị định, thông tư\\ND-144-2025-ND-CP-Phan-quyen-phan-cap-linh-vuc-Xay-dung_Phan1.pdf"
-ngay_cap_nhat: 2026-12-14
+ngay_cap_nhat: 2026-12-15
 ngay_hieu_luc: "2025-07-01"
 bi_sua_doi_boi: "Khoản 1 Điều 4, Điều 10, 11, Phụ lục III bãi bỏ bởi NĐ 217/2026; Điều 13 bãi bỏ bởi NĐ 207/2026; Điều 14 bãi bỏ bởi NĐ 209/2026"
 ma_linh_vuc: "01"
 ghi_chu_hieu_luc: "Hiệu lực 01/07/2025 – hết hiệu lực 01/03/2027. Từ 01/07/2026 đã bãi bỏ: khoản 1 Điều 4, Điều 10, Điều 11, Phụ lục III (NĐ 217/2026); Điều 13 (NĐ 207/2026); Điều 14 (NĐ 209/2026)."
+trich_yeu_nguyen_van: "Quy định về phân quyền, phân cấp trong lĩnh vực quản lý nhà nước của Bộ Xây dựng"
 tags:
   - phap-ly
   - van-ban-phap-ly

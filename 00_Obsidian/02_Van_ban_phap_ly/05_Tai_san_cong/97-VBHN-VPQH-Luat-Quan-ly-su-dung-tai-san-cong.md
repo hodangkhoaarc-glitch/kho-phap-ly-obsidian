@@ -17,9 +17,10 @@ do_tin_cay: "Văn bản gốc – PDF Công báo (lớp chữ gốc)"
 so_dieu: 140
 ten_file_pdf: "97-VBHN-VPQH-Luat-Quan-ly-su-dung-tai-san-cong.pdf"
 duong_dan_goc: "05. Tài sản công và bàn giao công trình\\97-VBHN-VPQH-Luat-Quan-ly-su-dung-tai-san-cong.pdf"
-ngay_cap_nhat: 2026-12-14
+ngay_cap_nhat: 2026-12-15
 co_quan_ban_hanh: "Quốc hội"
 ma_linh_vuc: "05"
+trich_yeu_nguyen_van: "Luật Quản lý, sử dụng tài sản công"
 tags:
   - phap-ly
   - van-ban-phap-ly

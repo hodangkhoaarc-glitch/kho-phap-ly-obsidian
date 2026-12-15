@@ -17,9 +17,10 @@ do_tin_cay: "Văn bản gốc – PDF có lớp chữ (bản lưu máy)"
 so_dieu: 11
 ten_file_pdf: "TPHCM-NQ-87-2025-Bang-gia-dat-2026-kem-phu-luc.pdf"
 duong_dan_goc: "03. Quy hoạch – Đất đai\\TPHCM-NQ-87-2025-Bang-gia-dat-2026-kem-phu-luc.pdf"
-ngay_cap_nhat: 2026-12-14
+ngay_cap_nhat: 2026-12-15
 co_quan_ban_hanh: "Hội đồng nhân dân Thành phố Hồ Chí Minh"
 ma_linh_vuc: "03"
+trich_yeu_nguyen_van: "Ban hành quy định Bảng giá đất lần đầu áp dụng từ ngày 01 tháng 01 năm 2026 trên địa bàn Thành phố Hồ Chí Minh"
 tags:
   - phap-ly
   - van-ban-phap-ly

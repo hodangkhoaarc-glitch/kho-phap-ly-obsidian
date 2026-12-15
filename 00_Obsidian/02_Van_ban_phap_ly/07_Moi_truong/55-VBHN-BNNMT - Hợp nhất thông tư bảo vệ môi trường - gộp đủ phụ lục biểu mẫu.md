@@ -16,9 +16,10 @@ do_tin_cay: "Văn bản gốc – PDF có lớp chữ (bản lưu máy)"
 so_dieu: 100
 ten_file_pdf: "55-VBHN-BNNMT - Hợp nhất thông tư bảo vệ môi trường - gộp đủ phụ lục biểu mẫu.pdf"
 duong_dan_goc: "07. Môi trường công trình\\55-VBHN-BNNMT - Hợp nhất thông tư bảo vệ môi trường - gộp đủ phụ lục biểu mẫu.pdf"
-ngay_cap_nhat: 2026-12-14
+ngay_cap_nhat: 2026-12-15
 co_quan_ban_hanh: "Bộ Nông nghiệp và Môi trường"
 ma_linh_vuc: "07"
+trich_yeu_nguyen_van: "Quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường"
 tags:
   - phap-ly
   - van-ban-phap-ly

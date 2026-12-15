@@ -16,12 +16,13 @@ do_tin_cay: "Văn bản gốc – PDF có lớp chữ (bản lưu máy)"
 so_dieu: 4
 ten_file_pdf: "04-VBHN-BGDDT-Phong-hoc-bo-mon.pdf"
 duong_dan_goc: "01. Xây dựng – Quản lý dự án đầu tư công\\03 · Tiêu chuẩn thiết kế và tra cứu\\04-VBHN-BGDDT-Phong-hoc-bo-mon.pdf"
-ngay_cap_nhat: 2026-12-08
+ngay_cap_nhat: 2026-12-15
 qcvn_lien_quan:
   - "[[QCVN-09-2017-Nang-luong-hieu-qua]]"
   - "[[QCVN-10-2024-Tiep-can-su-dung]]"
-co_quan_ban_hanh: "Chính phủ"
+co_quan_ban_hanh: "Bộ Giáo dục và Đào tạo"
 ma_linh_vuc: "01"
+trich_yeu_nguyen_van: "Ban hành Quy định phòng học bộ môn của cơ sở giáo dục phổ thông"
 tags:
   - phap-ly
   - van-ban-phap-ly

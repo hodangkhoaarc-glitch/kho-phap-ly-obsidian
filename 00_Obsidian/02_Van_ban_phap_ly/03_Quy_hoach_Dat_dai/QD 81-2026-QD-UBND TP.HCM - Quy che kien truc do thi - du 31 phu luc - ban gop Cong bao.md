@@ -13,11 +13,11 @@ co_phu_luc: true
 loai_ghi_chu: van-ban-phap-ly
 van_ban_cap_tren: "[[18-VBHN-BXD-ND178-Quy-hoach-do-thi-nong-thon]]"
 nguon: "PDF lưu tại Thư viện pháp lý"
-do_tin_cay: "Văn bản gốc – PDF có lớp chữ (bản lưu máy)"
+do_tin_cay: "Văn bản gốc – PDF Công báo có lớp chữ OCR. Phần Quyết định và Quy chế (trang 1–70) đã đối chiếu ảnh trang ngày 15/12/2026: bổ sung tiêu đề Điều 23, sửa các dấu ≥, ≤ bị nhận thành >, <. 31 phụ lục chưa đối chiếu; lưu ý dấu ≥, ≤ trong phụ lục có thể bị nhận thành >, <"
 so_dieu: 27
 ten_file_pdf: "QD 81-2026-QD-UBND TP.HCM - Quy che kien truc do thi - du 31 phu luc - ban gop Cong bao.pdf"
 duong_dan_goc: "03. Quy hoạch – Đất đai\\QD 81-2026-QD-UBND TP.HCM - Quy che kien truc do thi - du 31 phu luc - ban gop Cong bao.pdf"
-ngay_cap_nhat: 2026-12-14
+ngay_cap_nhat: 2026-12-15
 co_quan_ban_hanh: "Ủy ban nhân dân Thành phố Hồ Chí Minh"
 trich_yeu_nguyen_van: "Ban hành Quy chế quản lý kiến trúc đô thị Thành phố Hồ Chí Minh"
 ma_linh_vuc: "03"
@@ -39,7 +39,7 @@ aliases:
 > [!info] Thông tin & nguồn
 > - **Văn bản cấp trên:** [[18-VBHN-BXD-ND178-Quy-hoach-do-thi-nong-thon]]
 > - **PDF gốc (máy):** [QD 81-2026-QD-UBND TP.HCM - Quy che kien truc do thi - du 31 phu luc - ban gop Cong bao.pdf](file:///H:/My%20Drive/Th%C6%B0%20vi%E1%BB%87n%20ph%C3%A1p%20l%C3%BD/03.%20Quy%20ho%E1%BA%A1ch%20%E2%80%93%20%C4%90%E1%BA%A5t%20%C4%91ai/QD%2081-2026-QD-UBND%20TP.HCM%20-%20Quy%20che%20kien%20truc%20do%20thi%20-%20du%2031%20phu%20luc%20-%20ban%20gop%20Cong%20bao.pdf)
-> - **Độ tin cậy:** Văn bản gốc – PDF có lớp chữ (bản lưu máy)
+> - **Độ tin cậy:** Văn bản gốc – PDF Công báo có lớp chữ OCR. Phần Quyết định và Quy chế (trang 1–70) đã đối chiếu ảnh trang ngày 15/12/2026: bổ sung tiêu đề Điều 23, sửa các dấu ≥, ≤ bị nhận thành >, <. 31 phụ lục chưa đối chiếu; lưu ý dấu ≥, ≤ trong phụ lục có thể bị nhận thành >, <
 > - **Tra nhanh:** `[[QD 81-2026-QD-UBND TP.HCM - Quy che kien truc do thi - du 31 phu luc - ban gop Cong bao#^d2-k1]]` = khoản 1 Điều 2 · nhúng nguyên khoản: `![[QD 81-2026-QD-UBND TP.HCM - Quy che kien truc do thi - du 31 phu luc - ban gop Cong bao#^d2-k1]]`
 
 ## Mục lục
@@ -406,7 +406,7 @@ Là nhà chung cư chỉ có chức năng ở (gồm cả không gian được b
 
 18. Nhà chung cư với mục đích sử dụng hỗn hợp: ^p1-d3-k18
 
-Là nhà chung cư có chức năng ở và các chức năng khác, trong đó tỷ lệ diện tích sàn sử dụng cho chức năng ở > 50% của tổng diện tích sàn xây dựng công trình.
+Là nhà chung cư có chức năng ở và các chức năng khác, trong đó tỷ lệ diện tích sàn sử dụng cho chức năng ở ≥ 50% của tổng diện tích sàn xây dựng công trình.
 
 Nếu nhà chung cư với mục đích sử dụng hỗn hợp có diện tích sàn sử dụng cho các chức năng khác như thương mại dịch vụ, văn phòng khách sạn.... >50% thì được xác định là công trình hỗn hợp (theo Nghị định số 06/2021/NĐ-CP là loại công trình công cộng).
 
@@ -557,7 +557,7 @@ Hình 3-6 Minh họa khu vực cải tạo chỉnh trang đô thị
 
 26. Hợp khối kiến trúc công trình: Là giải pháp thiết kế kiến trúc khi xây dựng công trình trên ít nhất hai (02) lô đất riêng biệt trở lên tạo thành một chỉnh thể kiến trúc thống nhất khi quan sát từ bên ngoài. ^p1-d3-k26
 
-27. Không gian mở công cộng trong các lô đất: Là một không gian sân vườn lộ thiên (khuyến khích có mái che bằng vật liệu trong suốt) có cao độ trong giới hạn từ -5m đến +27m so với cao độ mặt đất đặt công trình theo quy hoạch được duyệt, với quy mô diện tích cây xanh > 30% diện tích lô đất (xem hình 3-7) và đảm bảo khả năng tiếp cận độc lập của mọi người dân về không gian cũng như thời gian với công năng công trình. Có thể được đóng vào ban đêm nếu có sự thống nhất cơ quan quản lý của thành phố. ^p1-d3-k27
+27. Không gian mở công cộng trong các lô đất: Là một không gian sân vườn lộ thiên (khuyến khích có mái che bằng vật liệu trong suốt) có cao độ trong giới hạn từ -5m đến +27m so với cao độ mặt đất đặt công trình theo quy hoạch được duyệt, với quy mô diện tích cây xanh ≥ 30% diện tích lô đất (xem hình 3-7) và đảm bảo khả năng tiếp cận độc lập của mọi người dân về không gian cũng như thời gian với công năng công trình. Có thể được đóng vào ban đêm nếu có sự thống nhất cơ quan quản lý của thành phố. ^p1-d3-k27
 
 %% trang 12 %%
 13
@@ -1269,7 +1269,7 @@ Bảng 15-1. Bảng mật độ xây dựng tối đa trên diện tích lô đ�
 
 Diện tích lô đất (m2)
 
-<50 100 200 300 500 >1.000
+≤50 100 200 300 500 ≥1.000
 
 Mật độ xây dựng tối đa 100 90 70 60 50 40 (%)
 
@@ -1312,13 +1312,13 @@ Khoảng lùi so với lộ giới tiếp giáp (lùi trước): Áp dụng theo
 
 Khoảng lùi xây dựng tum thang so với ranh chỉ giới xây dựng: tối thiểu 3,5m với chiều cao tối đa của tum thang là 3m (tính từ sàn mái đến đỉnh mái tum).
 
-Khoảng lùi phía sau đối với thửa đất (lùi sau) không bắt buộc, khuyến khích tạo khoảng trống thông thoáng với kích thước phù hợp phía sau nhà đối với thửa đất có diện tích S < 50m2. Đối với thửa đất có diện tích S >50m2 và có 01 (một) chỉ giới đường đỏ, được xác định theo chiều sâu (D) lớn nhất tính từ ranh lộ giới, khoảng lùi sau được quy định theo Bảng 15-3 sau đây:
+Khoảng lùi phía sau đối với thửa đất (lùi sau) không bắt buộc, khuyến khích tạo khoảng trống thông thoáng với kích thước phù hợp phía sau nhà đối với thửa đất có diện tích S ≤ 50m2. Đối với thửa đất có diện tích S >50m2 và có 01 (một) chỉ giới đường đỏ, được xác định theo chiều sâu (D) lớn nhất tính từ ranh lộ giới, khoảng lùi sau được quy định theo Bảng 15-3 sau đây:
 
 Bảng 15-3. Quy định khoảng lùi sau
 
 đối với thửa đất có diện tích S >50m2
 
-Chiêu sâu D < 12m 12m < D D> 18m
+Chiêu sâu D < 12m 12m ≤ D D≥ 18m
 
 D
 
@@ -1326,9 +1326,9 @@ D
 
 Khoảng
 
-\> 1m
+≥ 1m
 
-\> 2m
+≥ 2m
 
 lùi tối
 
@@ -1366,14 +1366,14 @@ c) Quy định cụ thể về hệ số sử dụng đất: ^p1-d15-k2-c
 
 Hệ số sử dụng đất của thửa đất xây dựng nhà ở riêng lẻ không vượt quá (<) 7 lần;
 
-Hệ số sử dụng đất của các thửa đất có diện tích đất không lớn hơn (<) 1000m2 (Z), theo công thức tại Bảng sau :
+Hệ số sử dụng đất của các thửa đất có diện tích đất không lớn hơn (≤) 1000m2 (Z), theo công thức tại Bảng sau :
 
-Bảng 15-4. Bảng tính hệ số sử dụng đất thửa đất nhà ở riêng lẻ < 1000m2
+Bảng 15-4. Bảng tính hệ số sử dụng đất thửa đất nhà ở riêng lẻ ≤ 1000m2
 
 %% trang 39 %%
 40
 
-Bảng 15-4. Bảng tính hệ số sử dụng đât thửa đât nhà ở riêng lẻ < 1000m2 Z=V/k +Y Trong đó: • S : Diện tích của ô phố hoặc ô chức năng; • s : Diện tích quy hoạch giao thông nhóm nhà ở trong ô phố hoặc ô chức năng • V: Hệ số sử dụng đất của ô phố hoặc ô chức năng theo quy hoạch được duyệt; • K : Là tỷ lệ % diện tích đất ở trên diện tích ô chức năng ở (k=(S - s)/ S); Trường hợp không xác định được s , thì lấy k = 82% (tương đương với chỉ tiêu đất giao thông cấp đơn vị ở bằng 18%); Trường hợp các lô đất trong ô phố đã tiếp giáp hệ thống đường cấp đơn vị ở trở lên và trong ô phố không cần bố trí hệ thống giao thông nhóm nhà ở thì lấy k =100%; • Y : Hệ số sử dụng đất cộng thêm hoặc giảm trừ (xem Bảng 15-5);
+Bảng 15-4. Bảng tính hệ số sử dụng đât thửa đât nhà ở riêng lẻ ≤ 1000m2 Z=V/k +Y Trong đó: • S : Diện tích của ô phố hoặc ô chức năng; • s : Diện tích quy hoạch giao thông nhóm nhà ở trong ô phố hoặc ô chức năng • V: Hệ số sử dụng đất của ô phố hoặc ô chức năng theo quy hoạch được duyệt; • K : Là tỷ lệ % diện tích đất ở trên diện tích ô chức năng ở (k=(S - s)/ S); Trường hợp không xác định được s , thì lấy k = 82% (tương đương với chỉ tiêu đất giao thông cấp đơn vị ở bằng 18%); Trường hợp các lô đất trong ô phố đã tiếp giáp hệ thống đường cấp đơn vị ở trở lên và trong ô phố không cần bố trí hệ thống giao thông nhóm nhà ở thì lấy k =100%; • Y : Hệ số sử dụng đất cộng thêm hoặc giảm trừ (xem Bảng 15-5);
 
 Bảng 15-5. Bảng hệ số sử dụng đât cộng thêm hoặc giảm trừ
 
@@ -1383,11 +1383,11 @@ Yếu tố cộng thêm hoặc giảm trừ
 
 Hệ số sử dụng đất cộng thêm hoặc giảm trừ
 
-Lộ giới > 25m
+Lộ giới ≥ 25m
 
 Tiếp giáp đường cấp khu vực hoặc đường cấp nội bộ
 
-25m > Lộ giới > 20m 20m > Lộ giới > 12m 7m > Lộ giới > 3,5m
+25m > Lộ giới ≥ 20m 20m > Lộ giới ≥ 12m 7m > Lộ giới ≥ 3,5m
 
 \+ 0,75 + 0,50 + 0,25 - 0,25 - 0,50
 
@@ -1879,7 +1879,7 @@ a) Với dự án, công trình chưa triển khai: ^p1-d18-k2-a
 
 Hình 18-1: Hàng rào dự án, công trình chưa triển khai b) Với dự án, công trình đang triển khai xây dựng:
 
-- Tổ chức bảo vệ dự án, công trình bằng hàng rào tạm, che chắn kín, chiều cao hàng rào tạm tùy thuộc vào yêu cầu bảo vệ an toàn của công trường; làm bằng khung thép, vách tôn; xây dựng đúng ranh lộ giới. Phần hàng rào tiếp giáp vỉa hè có người đi bộ phải có mái che chắn phía trên cách cao độ vỉa hè > 2,2m, rộng > 1m.
+- Tổ chức bảo vệ dự án, công trình bằng hàng rào tạm, che chắn kín, chiều cao hàng rào tạm tùy thuộc vào yêu cầu bảo vệ an toàn của công trường; làm bằng khung thép, vách tôn; xây dựng đúng ranh lộ giới. Phần hàng rào tiếp giáp vỉa hè có người đi bộ phải có mái che chắn phía trên cách cao độ vỉa hè ≥ 2,2m, rộng ≥ 1m.
 
 - Trường hợp xây dựng hàng rào trong phạm vi lộ giới mở rộng đường, cần có khoảng lùi tối thiểu 1,5m so với lòng đường hiện hữu để bảo đảm giao thông cho người đi bộ và được cơ quan chức năng quản lý giao thông đường bộ cấp phép.
 
@@ -1960,7 +1960,7 @@ Ngoại trừ các trường hợp đặc biệt, màu sơn tường công trìn
 
 2. Chiếu sáng bên ngoài công trình: ^p1-d19-k2
 
-a) Có phương án thiết kế chiếu sáng mỹ thuật công trình cho các tòa nhà có chiều cao > 50m nằm ở các vị trí quan trọng, lân cận các khu vực tập trung đông người, có thể nhìn thấy từ nhiều hướng. Phân chiếu sáng chiếm tối thiểu % chiều cao ^p1-d19-k2-a
+a) Có phương án thiết kế chiếu sáng mỹ thuật công trình cho các tòa nhà có chiều cao ≥ 50m nằm ở các vị trí quan trọng, lân cận các khu vực tập trung đông người, có thể nhìn thấy từ nhiều hướng. Phân chiếu sáng chiếm tối thiểu % chiều cao ^p1-d19-k2-a
 
 %% trang 57 %%
 58
@@ -2127,100 +2127,102 @@ với tình hình phát triển của Thành phố và trình Ủy ban nhân dâ
 
 a) Trong quá trình triển khai thực hiện quy chế, đối với các nội dung chưa được quy định tại Quy chế này và quy định pháp luật có liên quan, Sở Quy hoạch - Kiến trúc tổng hợp báo cáo Ủy ban nhân dân Thành phố Hồ Chí Minh gửi Bộ Xây dựng để được hướng dẫn thực hiện. ^p1-d22-k4-a
 
-b) Trường hợp quy định tại Quy chế này chưa phù hợp với quy định của cơ quan cấp có thẩm quyền cao hơn, thì áp dụng theo quy định của cơ quan cấp có thẩm quyền cao hơn. Điêu 23. Trách nhiệm của cơ quan, tô chức, cá nhân trong việc thực hiện Quy chế quản lý kiến trúc đô thị ^p1-d22-k4-b
+b) Trường hợp quy định tại Quy chế này chưa phù hợp với quy định của cơ quan cấp có thẩm quyền cao hơn, thì áp dụng theo quy định của cơ quan cấp có thẩm quyền cao hơn. ^p1-d22-k4-b
 
-1. Trách nhiệm của Hội đồng tư vấn về kiến trúc Thành phố Hồ Chí Minh: ^p1-d22-k1-r2
+#### Điều 23. Trách nhiệm của cơ quan, tổ chức, cá nhân trong việc thực hiện Quy chế quản lý kiến trúc đô thị
 
-a) Tham gia tư vấn, góp ý đối với các đề xuất định hướng về công tác quản lý kiến trúc của Thành phố và kiến nghị của Sở Quy hoạch - Kiến trúc; ^p1-d22-k1-a-r2
+1. Trách nhiệm của Hội đồng tư vấn về kiến trúc Thành phố Hồ Chí Minh: ^p1-d23-k1
 
-b) Tham gia tư vấn, góp ý về xây dựng bản sắc văn hóa dân tộc trong kiến trúc, các chương trình về bảo tồn và phát triển cảnh quan kiến trúc của Thành phố; phù hợp với điều kiện lịch sử phát triển của Thành phố; ^p1-d22-k1-b-r2
+a) Tham gia tư vấn, góp ý đối với các đề xuất định hướng về công tác quản lý kiến trúc của Thành phố và kiến nghị của Sở Quy hoạch - Kiến trúc; ^p1-d23-k1-a
 
-c) Tham gia tư vấn, góp ý đối với các đề xuất về các khu vực đô thị có yêu câu quản lý đặc thù, các yêu câu quản lý công trình kiến trúc chưa có trong Quy chế này; ^p1-d22-k1-c-r2
+b) Tham gia tư vấn, góp ý về xây dựng bản sắc văn hóa dân tộc trong kiến trúc, các chương trình về bảo tồn và phát triển cảnh quan kiến trúc của Thành phố; phù hợp với điều kiện lịch sử phát triển của Thành phố; ^p1-d23-k1-b
 
-d) Tư vấn, góp ý phương án, chọn giải pháp tối ưu cho các công trình kiến trúc quan trọng được quy định tại khoản 1 Điều 5 Quy chế này theo yêu câu của Chủ tịch Ủy ban nhân dân Thành phố; ^p1-d22-k1-d
+c) Tham gia tư vấn, góp ý đối với các đề xuất về các khu vực đô thị có yêu câu quản lý đặc thù, các yêu câu quản lý công trình kiến trúc chưa có trong Quy chế này; ^p1-d23-k1-c
 
-đ) Tham gia tư vấn, góp ý trong quá trình lập danh mục công trình kiến trúc có giá trị của Thành phố. ^p1-d22-k1-dd
+d) Tư vấn, góp ý phương án, chọn giải pháp tối ưu cho các công trình kiến trúc quan trọng được quy định tại khoản 1 Điều 5 Quy chế này theo yêu câu của Chủ tịch Ủy ban nhân dân Thành phố; ^p1-d23-k1-d
 
-2. Trách nhiệm của tổ chức, cá nhân tư vấn thiết kế: ^p1-d22-k2-r2
+đ) Tham gia tư vấn, góp ý trong quá trình lập danh mục công trình kiến trúc có giá trị của Thành phố. ^p1-d23-k1-dd
 
-a) Các hồ sơ thiết kế phải đảm bảo tuân thủ các quy định tại Quy chế này và quy định pháp luật có liên quan. ^p1-d22-k2-a
+2. Trách nhiệm của tổ chức, cá nhân tư vấn thiết kế: ^p1-d23-k2
 
-b) Trong quá trình áp dụng Quy chế này, cân phản hồi bằng văn bản các nội dung chưa hợp lý, chưa phù hợp điều kiện thực tế đến Sở Quy hoạch - Kiến trúc. ^p1-d22-k2-b
+a) Các hồ sơ thiết kế phải đảm bảo tuân thủ các quy định tại Quy chế này và quy định pháp luật có liên quan. ^p1-d23-k2-a
 
-3. Trách nhiệm của nhà thâu xây dựng: ^p1-d22-k3-r2
+b) Trong quá trình áp dụng Quy chế này, cân phản hồi bằng văn bản các nội dung chưa hợp lý, chưa phù hợp điều kiện thực tế đến Sở Quy hoạch - Kiến trúc. ^p1-d23-k2-b
+
+3. Trách nhiệm của nhà thâu xây dựng: ^p1-d23-k3
 
 %% trang 64 %%
 65
 
-a) Tuân thủ các quy định quản lý có liên quan tại Quy chế này và quy định pháp luật có liên quan. ^p1-d22-k3-a
+a) Tuân thủ các quy định quản lý có liên quan tại Quy chế này và quy định pháp luật có liên quan. ^p1-d23-k3-a
 
-b) Trong quá trình thi công, hoàn thiện, sửa chữa, bảo trì công trình phải có biện pháp hạn chế tối đa các ảnh hưởng xấu đến cộng đồng dân cư, đến không gian, kiến trúc, cảnh quan khu vực nơi có công trình do mình xây dựng. ^p1-d22-k3-b
+b) Trong quá trình thi công, hoàn thiện, sửa chữa, bảo trì công trình phải có biện pháp hạn chế tối đa các ảnh hưởng xấu đến cộng đồng dân cư, đến không gian, kiến trúc, cảnh quan khu vực nơi có công trình do mình xây dựng. ^p1-d23-k3-b
 
-c) Trong quá trình áp dụng Quy chế này, cần phản hồi về các nội dung chưa hợp lý, chưa phù hợp điều kiện thực tế đến Sở Quy hoạch - Kiến trúc. ^p1-d22-k3-c
+c) Trong quá trình áp dụng Quy chế này, cần phản hồi về các nội dung chưa hợp lý, chưa phù hợp điều kiện thực tế đến Sở Quy hoạch - Kiến trúc. ^p1-d23-k3-c
 
-4. Trách nhiệm của chủ sở hữu, chủ đầu tư, người sử dụng: ^p1-d22-k4-r2
+4. Trách nhiệm của chủ sở hữu, chủ đầu tư, người sử dụng: ^p1-d23-k4
 
-a) Tuân thủ các quy định của Quy chế này và quy định pháp luật có liên quan. ^p1-d22-k4-a-r2
+a) Tuân thủ các quy định của Quy chế này và quy định pháp luật có liên quan. ^p1-d23-k4-a
 
-b) Trong quá trình áp dụng Quy chế này, cần phản hồi bằng văn bản các nội dung chưa hợp lý, chưa phù hợp điều kiện thực tế đến Sở Quy hoạch - Kiến trúc. ^p1-d22-k4-b-r2
+b) Trong quá trình áp dụng Quy chế này, cần phản hồi bằng văn bản các nội dung chưa hợp lý, chưa phù hợp điều kiện thực tế đến Sở Quy hoạch - Kiến trúc. ^p1-d23-k4-b
 
-5. Trách nhiệm của các tổ chức chính trị - xã hội và nghề nghiệp: ^p1-d22-k5
+5. Trách nhiệm của các tổ chức chính trị - xã hội và nghề nghiệp: ^p1-d23-k5
 
-a) Thực hiện các chức năng tư vấn giám định và phản biện xã hội trong công tác quản lý nhà nước về kiến trúc đô thị; thiết kế cảnh quan đô thị; bảo vệ môi trường sinh thái; thiết kế công trình kiến trúc có ý nghĩa quan trọng của Thành phố theo quy định của pháp luật. ^p1-d22-k5-a
+a) Thực hiện các chức năng tư vấn giám định và phản biện xã hội trong công tác quản lý nhà nước về kiến trúc đô thị; thiết kế cảnh quan đô thị; bảo vệ môi trường sinh thái; thiết kế công trình kiến trúc có ý nghĩa quan trọng của Thành phố theo quy định của pháp luật. ^p1-d23-k5-a
 
-b) Nghiên cứu, lý luận và phê bình về kiến trúc, nâng cao trình độ chuyên môn cho hội viên và những người tham gia hoạt động trong các lĩnh vực có liên quan về kiến trúc. ^p1-d22-k5-b
+b) Nghiên cứu, lý luận và phê bình về kiến trúc, nâng cao trình độ chuyên môn cho hội viên và những người tham gia hoạt động trong các lĩnh vực có liên quan về kiến trúc. ^p1-d23-k5-b
 
-c) Tuyên truyền phổ biến chính sách, luật pháp, những kiến thức, kinh nghiệm về lĩnh vực kiến trúc và quản lý phát triển đô thị, xây dựng đô thị mang tính hiện đại và giữ gìn bản sắc văn hóa dân tộc. ^p1-d22-k5-c
+c) Tuyên truyền phổ biến chính sách, luật pháp, những kiến thức, kinh nghiệm về lĩnh vực kiến trúc và quản lý phát triển đô thị, xây dựng đô thị mang tính hiện đại và giữ gìn bản sắc văn hóa dân tộc. ^p1-d23-k5-c
 
-d) Trong quá trình áp dụng Quy chế này, cần phản hồi bằng văn bản các nội dung chưa hợp lý, chưa phù hợp điều kiện thực tế đến Sở Quy hoạch - Kiến trúc. ^p1-d22-k5-d
+d) Trong quá trình áp dụng Quy chế này, cần phản hồi bằng văn bản các nội dung chưa hợp lý, chưa phù hợp điều kiện thực tế đến Sở Quy hoạch - Kiến trúc. ^p1-d23-k5-d
 
-6. Trách nhiệm của Sở Quy hoạch - Kiến trúc: ^p1-d22-k6
+6. Trách nhiệm của Sở Quy hoạch - Kiến trúc: ^p1-d23-k6
 
-a) Tổ chức lập, điều chỉnh, bổ sung Quy chế quản lý kiến trúc đô thị Thành phố theo quy định; ^p1-d22-k6-a
+a) Tổ chức lập, điều chỉnh, bổ sung Quy chế quản lý kiến trúc đô thị Thành phố theo quy định; ^p1-d23-k6-a
 
-b) Hướng dẫn các Sở, ban ngành và Ủy ban nhân dân các phường, xã, đặc khu thực hiện Quy chế này. ^p1-d22-k6-b
+b) Hướng dẫn các Sở, ban ngành và Ủy ban nhân dân các phường, xã, đặc khu thực hiện Quy chế này. ^p1-d23-k6-b
 
-c) Tiếp nhận, rà soát đánh giá đối với các kiến nghị, đề xuất có nội dung liên quan đến Quy chế này từ phía cơ quan, tổ chức, cá nhân có liên quan để có giải thích, ^p1-d22-k6-c
+c) Tiếp nhận, rà soát đánh giá đối với các kiến nghị, đề xuất có nội dung liên quan đến Quy chế này từ phía cơ quan, tổ chức, cá nhân có liên quan để có giải thích, ^p1-d23-k6-c
 
 %% trang 65 %%
 66
 
 hướng dẫn phù hợp hoặc tổng hợp báo cáo đề xuất Ủy ban nhân dân Thành phố trong trường hợp cần thiết.
 
-d) Rà soát, đánh giá việc thực hiện quy chế quản lý kiến trúc theo quy định tại Điều 14 Nghị định số 85/2020/NĐ-CP ngày 17 tháng 7 năm 2020 của Chính phủ. ^p1-d22-k6-d
+d) Rà soát, đánh giá việc thực hiện quy chế quản lý kiến trúc theo quy định tại Điều 14 Nghị định số 85/2020/NĐ-CP ngày 17 tháng 7 năm 2020 của Chính phủ. ^p1-d23-k6-d
 
-đ) Chủ trì và phối hợp Sở, ban ngành, Ủy ban nhân dân các phường, xã, đặc khu và đơn vị liên quan để bổ sung, điều chỉnh các quy định cụ thể tại những khu vực có yêu cầu quản lý đặc thù và rà soát, bổ sung danh mục các khu vực có yêu cầu quản lý đặc thù vào Quy chế này sau khi có tổng hợp báo cáo và chấp thuận của Ủy ban nhân dân Thành phố. ^p1-d22-k6-dd
+đ) Chủ trì và phối hợp Sở, ban ngành, Ủy ban nhân dân các phường, xã, đặc khu và đơn vị liên quan để bổ sung, điều chỉnh các quy định cụ thể tại những khu vực có yêu cầu quản lý đặc thù và rà soát, bổ sung danh mục các khu vực có yêu cầu quản lý đặc thù vào Quy chế này sau khi có tổng hợp báo cáo và chấp thuận của Ủy ban nhân dân Thành phố. ^p1-d23-k6-dd
 
-e) Phối hợp với các sở ngành liên quan và Ủy ban nhân dân các phường, xã, đặc khu đẩy mạnh việc thực hiện chương trình hành động trong công tác bảo tồn cảnh quan kiến trúc đô thị trên địa bàn Thành phố Hồ Chí Minh, công tác lập danh mục công trình kiến trúc có giá trị trình Ủy ban nhân dân Thành phố phê duyệt, nhằm bổ sung đầy đủ nội dung và danh mục quản lý công trình kiến trúc có giá trị của bản Quy chế này. ^p1-d22-k6-e
+e) Phối hợp với các sở ngành liên quan và Ủy ban nhân dân các phường, xã, đặc khu đẩy mạnh việc thực hiện chương trình hành động trong công tác bảo tồn cảnh quan kiến trúc đô thị trên địa bàn Thành phố Hồ Chí Minh, công tác lập danh mục công trình kiến trúc có giá trị trình Ủy ban nhân dân Thành phố phê duyệt, nhằm bổ sung đầy đủ nội dung và danh mục quản lý công trình kiến trúc có giá trị của bản Quy chế này. ^p1-d23-k6-e
 
-g) Tăng cường ứng dụng công nghệ thông tin, công nghệ thông tin địa lý (GIS) vào công tác quản lý kiến trúc cảnh quan đô thị. ^p1-d22-k6-g
+g) Tăng cường ứng dụng công nghệ thông tin, công nghệ thông tin địa lý (GIS) vào công tác quản lý kiến trúc cảnh quan đô thị. ^p1-d23-k6-g
 
-h) Tổng hợp, đề xuất Ủy ban nhân dân Thành phố xem xét giải quyết đối với những trường hợp chưa quy định trong Quy chế này. ^p1-d22-k6-h
+h) Tổng hợp, đề xuất Ủy ban nhân dân Thành phố xem xét giải quyết đối với những trường hợp chưa quy định trong Quy chế này. ^p1-d23-k6-h
 
-7. Trách nhiệm của Sở Xây dựng: ^p1-d22-k7
+7. Trách nhiệm của Sở Xây dựng: ^p1-d23-k7
 
-a) Phối hợp với Sở Quy hoạch - Kiến trúc hướng dẫn các sở, ngành, Ủy ban nhân dân các phường, xã, đặc khu thực hiện Quy chế quản lý kiến trúc và các văn bản quy phạm pháp luật về xây dựng theo chuyên ngành quản lý. ^p1-d22-k7-a
+a) Phối hợp với Sở Quy hoạch - Kiến trúc hướng dẫn các sở, ngành, Ủy ban nhân dân các phường, xã, đặc khu thực hiện Quy chế quản lý kiến trúc và các văn bản quy phạm pháp luật về xây dựng theo chuyên ngành quản lý. ^p1-d23-k7-a
 
-b) Phối hợp với Sở Quy hoạch - Kiến trúc rà soát các quy định trong Quy chế để đề xuất bổ sung, chỉnh sửa cho phù hợp với tình hình phát triển đô thị và thực tiễn công tác quản lý xây dựng (bao gồm công tác cấp phép xây dựng, thẩm định thiết kế) trên địa bàn Thành phố Hồ Chí Minh. ^p1-d22-k7-b
+b) Phối hợp với Sở Quy hoạch - Kiến trúc rà soát các quy định trong Quy chế để đề xuất bổ sung, chỉnh sửa cho phù hợp với tình hình phát triển đô thị và thực tiễn công tác quản lý xây dựng (bao gồm công tác cấp phép xây dựng, thẩm định thiết kế) trên địa bàn Thành phố Hồ Chí Minh. ^p1-d23-k7-b
 
-c) Thực hiện kiểm tra trật tự xây dựng theo chức năng, kịp thời phát hiện các công trình xây dựng không đúng Quy chế này để xử lý hành vi vi phạm theo quy định. ^p1-d22-k7-c
+c) Thực hiện kiểm tra trật tự xây dựng theo chức năng, kịp thời phát hiện các công trình xây dựng không đúng Quy chế này để xử lý hành vi vi phạm theo quy định. ^p1-d23-k7-c
 
-8. Trách nhiệm của Sở, Ban ngành và tổ chức liên quan: ^p1-d22-k8
+8. Trách nhiệm của Sở, Ban ngành và tổ chức liên quan: ^p1-d23-k8
 
 %% trang 66 %%
 67
 
-a) Căn cứ chức năng, nhiệm vụ về các lĩnh vực quản lý chuyên ngành, các Sở, Ban ngành và tổ chức liên quan có trách nhiệm công bố công khai, hướng dẫn và cung cấp các thông tin quy định quản lý chuyên ngành đã được phê duyệt để nhà đầu tư và người dân biết và thực hiện đúng theo quy định. ^p1-d22-k8-a
+a) Căn cứ chức năng, nhiệm vụ về các lĩnh vực quản lý chuyên ngành, các Sở, Ban ngành và tổ chức liên quan có trách nhiệm công bố công khai, hướng dẫn và cung cấp các thông tin quy định quản lý chuyên ngành đã được phê duyệt để nhà đầu tư và người dân biết và thực hiện đúng theo quy định. ^p1-d23-k8-a
 
-b) Các đơn vị quản lý, cung cấp các dịch vụ công cộng, các hoạt động kinh doanh và các hoạt động dịch vụ khác có trách nhiệm phối hợp với cơ quan chức năng trong việc xử lý các công trình xây dựng sai phép, xây dựng không có giấy phép. ^p1-d22-k8-b
+b) Các đơn vị quản lý, cung cấp các dịch vụ công cộng, các hoạt động kinh doanh và các hoạt động dịch vụ khác có trách nhiệm phối hợp với cơ quan chức năng trong việc xử lý các công trình xây dựng sai phép, xây dựng không có giấy phép. ^p1-d23-k8-b
 
-c) Kiểm tra thường xuyên các dự án đầu tư xây dựng chuyên ngành. Thực hiện thanh tra, kiểm tra theo kế hoạch và đột xuất. Giải quyết các khiếu nại, tố cáo, xử lý vi phạm thuộc thẩm quyền. ^p1-d22-k8-c
+c) Kiểm tra thường xuyên các dự án đầu tư xây dựng chuyên ngành. Thực hiện thanh tra, kiểm tra theo kế hoạch và đột xuất. Giải quyết các khiếu nại, tố cáo, xử lý vi phạm thuộc thẩm quyền. ^p1-d23-k8-c
 
-9. Trách nhiệm của Ủy ban nhân dân các phường, xã, đặc khu: ^p1-d22-k9
+9. Trách nhiệm của Ủy ban nhân dân các phường, xã, đặc khu: ^p1-d23-k9
 
-a) Ủy ban nhân dân các phường, xã, đặc khu có trách nhiệm áp dụng Quy chế này trong công tác quản lý kiến trúc, cấp phép xây dựng tại địa bàn quản lý. ^p1-d22-k9-a
+a) Ủy ban nhân dân các phường, xã, đặc khu có trách nhiệm áp dụng Quy chế này trong công tác quản lý kiến trúc, cấp phép xây dựng tại địa bàn quản lý. ^p1-d23-k9-a
 
-b) Ghi nhận, tổng hợp các khó khăn, vướng mắc của địa phương trong quá trình triển khai thực hiện Quy chế và báo cáo Sở Quy hoạch - Kiến trúc xem xét, giải quyết theo thẩm quyền. ^p1-d22-k9-b
+b) Ghi nhận, tổng hợp các khó khăn, vướng mắc của địa phương trong quá trình triển khai thực hiện Quy chế và báo cáo Sở Quy hoạch - Kiến trúc xem xét, giải quyết theo thẩm quyền. ^p1-d23-k9-b
 
 #### Điều 24. Thanh tra, kiểm tra, báo cáo và xử lý vi phạm
 

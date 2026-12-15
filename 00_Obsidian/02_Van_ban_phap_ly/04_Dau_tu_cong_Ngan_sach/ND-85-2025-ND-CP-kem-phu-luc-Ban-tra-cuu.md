@@ -15,8 +15,12 @@ do_tin_cay: ""
 so_dieu: 0
 ten_file_pdf: "ND-85-2025-ND-CP-kem-phu-luc-Ban-tra-cuu.pdf"
 duong_dan_goc: "04. Đầu tư công – Ngân sách\\ND-85-2025-ND-CP-kem-phu-luc-Ban-tra-cuu.pdf"
-ngay_cap_nhat: 2026-12-09
+ngay_cap_nhat: 2026-12-15
 ma_linh_vuc: "04"
+ngay_hieu_luc: "2025-04-08"
+ngay_ban_hanh: 2025-04-08
+co_quan_ban_hanh: "Chính phủ"
+trich_yeu_nguyen_van: "Quy định chi tiết thi hành một số điều của Luật Đầu tư công"
 tags:
   - phap-ly
   - van-ban-phap-ly

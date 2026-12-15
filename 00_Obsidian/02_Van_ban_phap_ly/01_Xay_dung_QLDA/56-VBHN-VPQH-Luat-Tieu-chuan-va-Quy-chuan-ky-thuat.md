@@ -17,9 +17,10 @@ do_tin_cay: "Văn bản gốc – PDF Công báo (lớp chữ gốc)"
 so_dieu: 61
 ten_file_pdf: "56-VBHN-VPQH-Luat-Tieu-chuan-va-Quy-chuan-ky-thuat.pdf"
 duong_dan_goc: "01. Xây dựng – Quản lý dự án đầu tư công\\01 · Luật, nghị định, thông tư\\56-VBHN-VPQH-Luat-Tieu-chuan-va-Quy-chuan-ky-thuat.pdf"
-ngay_cap_nhat: 2026-12-14
+ngay_cap_nhat: 2026-12-15
 co_quan_ban_hanh: "Quốc hội"
 ma_linh_vuc: "01"
+trich_yeu_nguyen_van: "Luật Tiêu chuẩn và quy chuẩn kỹ thuật"
 tags:
   - phap-ly
   - van-ban-phap-ly

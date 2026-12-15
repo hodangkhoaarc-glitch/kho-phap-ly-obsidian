@@ -16,10 +16,11 @@ do_tin_cay: "Văn bản gốc – PDF có lớp chữ (bản lưu máy)"
 so_dieu: 7
 ten_file_pdf: "NQ 54-2026-NQ-HĐND TP.HCM - Hoạt động quy hoạch và kiến trúc.pdf"
 duong_dan_goc: "03. Quy hoạch – Đất đai\\NQ 54-2026-NQ-HĐND TP.HCM - Hoạt động quy hoạch và kiến trúc.pdf"
-ngay_cap_nhat: 2026-12-08
+ngay_cap_nhat: 2026-12-15
 co_quan_ban_hanh: "Hội đồng nhân dân Thành phố Hồ Chí Minh"
 trich_yeu_nguyen_van: "Quy định về loại quy hoạch, hoạt động quy hoạch đô thị và nông thôn, hoạt động kiến trúc trên địa bàn Thành phố Hồ Chí Minh"
 ma_linh_vuc: "03"
+ngay_hieu_luc: "2026-10-01"
 tags:
   - phap-ly
   - van-ban-phap-ly

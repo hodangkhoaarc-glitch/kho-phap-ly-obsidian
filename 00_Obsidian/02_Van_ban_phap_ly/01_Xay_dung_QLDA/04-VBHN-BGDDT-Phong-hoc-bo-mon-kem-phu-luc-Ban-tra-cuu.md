@@ -15,8 +15,11 @@ do_tin_cay: ""
 so_dieu: 0
 ten_file_pdf: "04-VBHN-BGDDT-Phong-hoc-bo-mon-kem-phu-luc-Ban-tra-cuu.pdf"
 duong_dan_goc: "01. Xây dựng – Quản lý dự án đầu tư công\\03 · Tiêu chuẩn thiết kế và tra cứu\\04-VBHN-BGDDT-Phong-hoc-bo-mon-kem-phu-luc-Ban-tra-cuu.pdf"
-ngay_cap_nhat: 2026-12-09
+ngay_cap_nhat: 2026-12-15
 ma_linh_vuc: "01"
+co_quan_ban_hanh: "Bộ Giáo dục và Đào tạo"
+ngay_ban_hanh: 2020-06-26
+trich_yeu_nguyen_van: "Ban hành Quy định phòng học bộ môn của cơ sở giáo dục phổ thông"
 tags:
   - phap-ly
   - van-ban-phap-ly
