@@ -34,12 +34,30 @@ tags:
 - [[64-VBHN-BXD-Quan-ly-cang-ben-duong-thuy-noi-dia|64/2026/VBHN-TT-BXD — Quản lý cảng, bến thủy nội địa, khu neo đậu]]
 - [[TPHCM-QD-36-2025-QD-UBND-Quan-ly-duong-do-thi-duong-xa|36/2025/QĐ-UBND TP.HCM — Quản lý đường đô thị, đường xã, đường thôn]]
 - [[TPHCM-QD-98-2026-QD-CTUBND-Phan-cap-tai-san-duong-bo|98/2026/QĐ-CTUBND TP.HCM — Phân cấp thẩm quyền giao quản lý, điều chuyển tài sản kết cấu hạ tầng đường bộ]]
-- [[TPHCM-QD-109-2026-QD-UBND-Sua-doi-QD-31-va-QD-36|109/2026/QĐ-UBND TP.HCM — Sửa đổi, bổ sung QĐ 31/2025 & QĐ 36/2025]]
+- [[TPHCM-QD-109-2026-QD-UBND-Sua-doi-QD-31-va-QD-36|109/2026/QĐ-UBND TP.HCM — Sửa đổi, bổ sung QĐ 31/2025 & QĐ 36/2025]] · [[Quyet-dinh-109-2026-QD-UBND-Sua-doi-bo-sung-mot-so-dieu-cua-Quyet-dinh-so-31-2025-QD-UBND|bản làm sạch toàn văn]]
 
 ## Tầng 4 · Quy chuẩn kỹ thuật (QCVN)
 
 - [[TT-51-2024-TT-BGTVT-QCVN-41-2024-Bao-hieu-duong-bo|51/2024/TT-BGTVT — QCVN 41:2024/BGTVT Quy chuẩn kỹ thuật quốc gia về báo hiệu đường bộ]]
 - *Liên kết chéo nhánh 01:* [[81-2026-VBHN-BXD-QCVN-07-2023-Ha-tang-ky-thuat|QCVN 07:2023/BXD (81/2026/VBHN-TT-BXD)]] · [[TT-34-2026-Phan-cap-cong-trinh|34/2026/TT-BXD (Phân cấp công trình)]]
+
+## Tầng 5 · Tiêu chuẩn kỹ thuật (TCVN, TCCS)
+
+### Thiết kế đường
+
+- [[TCVN-4054-2005-Duong-o-to-Yeu-cau-thiet-ke|TCVN 4054:2005 — Đường ô tô, yêu cầu thiết kế]]
+- [[TCVN-13592-2022-Duong-do-thi-Yeu-cau-thiet-ke|TCVN 13592:2022 — Đường đô thị, yêu cầu thiết kế]]
+- [[TCVN-10380-2014-Duong-giao-thong-nong-thon|TCVN 10380:2014 — Đường giao thông nông thôn, yêu cầu thiết kế]] *(kèm Hướng dẫn tiêu chí GTNT 2021–2025)*
+
+### Áo đường, mặt đường
+
+- [[TCCS-37-2022-TCDBVN-Ao-duong-mem-chi-so-ket-cau-SN|TCCS 37:2022/TCĐBVN — Áo đường mềm, thiết kế theo chỉ số kết cấu (SN)]]
+- [[TCCS-38-2022-TCDBVN-Ao-duong-mem-Yeu-cau-chi-dan-thiet-ke|TCCS 38:2022/TCĐBVN — Áo đường mềm, các yêu cầu và chỉ dẫn thiết kế]]
+- [[TCCS-39-2022-TCDBVN-Thiet-ke-mat-duong-BTXM|TCCS 39:2022 và TCCS 40:2022/TCĐBVN — Mặt đường bê tông xi măng, thiết kế và thi công, nghiệm thu]]
+
+### Thi công, nghiệm thu nền đường
+
+- [[TCVN-9436-2012-Nen-duong-o-to-Thi-cong-nghiem-thu|TCVN 9436:2012 — Nền đường ô tô, thi công và nghiệm thu]]
 
 ## Toàn bộ văn bản phân cấp trong lĩnh vực (Bảng lọc tự động)
 

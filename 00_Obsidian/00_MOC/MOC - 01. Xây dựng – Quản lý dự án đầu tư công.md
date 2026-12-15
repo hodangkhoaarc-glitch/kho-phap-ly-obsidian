@@ -40,6 +40,11 @@ tags:
 - [[ND-144-2025-Phan-quyen-phan-cap-linh-vuc-Xay-dung-kem-phu-luc|NĐ 144/2025/NĐ-CP]] – phân quyền, phân cấp lĩnh vực Bộ Xây dựng · *áp dụng một phần, hết hiệu lực 01/03/2027*
 - [[ND-209-2026-Quan-ly-vat-lieu-xay-dung|NĐ 209/2026/NĐ-CP]] – quản lý vật liệu xây dựng (thay NĐ 09/2021)
 
+## Quy chuẩn, tiêu chuẩn điện nhà ở và công trình công cộng
+
+- [[Quy-chuan-Ky-thuat-quoc-gia-ve-he-thong-dien-cua-nha-o-va-nha-cong-cong|QCVN 12:2014/BXD — Hệ thống điện của nhà ở và nhà công cộng]]
+- [[Tieu-chuan-Quoc-gia-tcvn-9206-2012-dat-thiet-bi-dien-trong-nha-o-va-cong-trinh-cong-cong|TCVN 9206:2012 — Đặt thiết bị điện trong nhà ở và công trình công cộng, tiêu chuẩn thiết kế]]
+
 ## Toàn bộ văn bản phân cấp trong lĩnh vực (Bảng lọc tự động)
 
 ```base

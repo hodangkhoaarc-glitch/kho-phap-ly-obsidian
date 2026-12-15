@@ -46,6 +46,8 @@ tags:
 
 - [[81-2026-VBHN-BXD-QCVN-07-2023-Ha-tang-ky-thuat|81/2026/VBHN-TT-BXD — QCVN 07:2023/BXD Hệ thống công trình hạ tầng kỹ thuật]]
 - [[QCVN-07-2023-Ha-tang-ky-thuat-Tap-1|QCVN 07:2023/BXD Tập 1]] · [[QCVN-07-2023-Ha-tang-ky-thuat-Tap-2|Tập 2]] · [[QCVN-07-2023-Sua-doi-1-2025|Sửa đổi 1:2025]]
+- [[Quy-chuan-Ky-thuat-quoc-gia-ve-ky-thuat-dien-he-thong-luoi-dien|QCVN 26:2025/BCT — Kỹ thuật điện, hệ thống lưới điện (Thông tư 51/2025/TT-BCT)]] *(hiệu lực từ 01/06/2026)*
+- [[11-TCN-18-2006-Quy-pham-trang-bi-dien-Phan-I|11 TCN-18-2006 — Quy phạm trang bị điện, Phần I: Quy định chung]] *(hết hiệu lực một phần)*
 
 ## Toàn bộ văn bản phân cấp trong lĩnh vực (Bảng lọc tự động)
 

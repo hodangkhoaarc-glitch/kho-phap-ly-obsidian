@@ -23,6 +23,12 @@ tags:
 
 - **[[58-VBHN-VPQH-Luat-PCCC-CNCH|58/VBHN-VPQH-Luat-PCCC-CNCH — 58-VBHN-VPQH-Luat-PCCC-CNCH]]** (3 văn bản cấp 2 hướng dẫn)
 
+## Tiêu chuẩn kỹ thuật PCCC (TCVN)
+
+- [[TCVN-7568-14-2025-He-thong-bao-chay-Thiet-ke-lap-dat|TCVN 7568-14:2025 — Thiết kế, lắp đặt hệ thống báo cháy cho nhà và công trình]] *(thay TCVN 7568-14:2015 và TCVN 5738:2021)*
+- [[Tieu-chuan-Viet-nam-tcvn-7435-1-2004-iso-11602-1-2000|TCVN 7435-1:2004 — Bình chữa cháy xách tay và xe đẩy chữa cháy, lựa chọn và bố trí]]
+- [[TCVN-13456-2022-Chieu-sang-su-co-chi-dan-thoat-nan|TCVN 13456:2022 — Phương tiện chiếu sáng sự cố và chỉ dẫn thoát nạn]] *(bản OCR, cần soát số liệu)*
+
 ## Toàn bộ văn bản phân cấp trong lĩnh vực (Bảng lọc tự động)
 
 ```base

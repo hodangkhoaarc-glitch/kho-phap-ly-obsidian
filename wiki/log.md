@@ -10,6 +10,17 @@ tags:
 
 # Nhật ký Ingest (`wiki-ingest`)
 
+## 2026-12-14 (bổ sung) – Gắn 17 thẻ làm sạch vào MOC
+
+- MOC 01: QCVN 12:2014/BXD, TCVN 9206:2012.
+- MOC 05 (liên kết chéo) và MOC 11: NĐ 63/2019/NĐ-CP, NĐ 55/2026/NĐ-CP.
+- MOC 06: TCVN 7568-14:2025, TCVN 7435-1:2004, TCVN 13456:2022.
+- MOC 08: 7 tiêu chuẩn đường (TCVN 4054, 9436, 10380, 13592; TCCS 37, 38, 39) và bản làm sạch QĐ 109/2026/QĐ-UBND.
+- MOC 09: QCVN 26:2025/BCT, 11 TCN-18-2006.
+- Ghi chú: QĐ 109/2026 hiện có 2 bản (thẻ pháp lý ở nhánh 08 và bản trong `03_Tai_lieu_lam_sach`), cùng nguồn DOCX.
+
+---
+
 ## 2026-12-14 (chiều) – Bổ sung 5 nghị định phân cấp/VLXD, chuẩn hóa NFC, alias VBHN, sửa OCR
 
 - **Văn bản mới (DOC Công báo, có ID khoản/điểm):**

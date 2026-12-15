@@ -57,6 +57,8 @@ tags:
 - [[ND-339-2026-ND-CP-Xu-phat-VPHC-xay-dung|Nghị định 339/2026/NĐ-CP — Xử phạt VPHC trong lĩnh vực xây dựng, HTKT, nhà ở, BĐS (thay NĐ 16/2022/NĐ-CP)]]
 - [[ND-122-2021-ND-CP-Xu-phat-VPHC-ke-hoach-dau-tu|Nghị định 122/2021/NĐ-CP — Xử phạt VPHC trong lĩnh vực kế hoạch và đầu tư]]
 - [[ND-288-2026-ND-CP-Sua-doi-ND-122-2021|Nghị định 288/2026/NĐ-CP — Sửa đổi, bổ sung NĐ 122/2021/NĐ-CP]]
+- [[nghi-dinh-63-2019-nd-cp|Nghị định 63/2019/NĐ-CP — Xử phạt VPHC về tài sản công, tiết kiệm chống lãng phí, dự trữ quốc gia, kho bạc nhà nước]]
+- [[Nghi-dinh-55-2026-ND-CP-Sua-doi-bo-sung-mot-so-dieu-cua-Nghi-dinh-so-63-2019-ND-CP-ngay-11|Nghị định 55/2026/NĐ-CP — Sửa đổi, bổ sung NĐ 63/2019/NĐ-CP]] *(hiệu lực từ 09/02/2026; bản OCR, cần soát số liệu)*
 
 ## Toàn bộ văn bản phân cấp trong lĩnh vực (Bảng lọc tự động)
 
