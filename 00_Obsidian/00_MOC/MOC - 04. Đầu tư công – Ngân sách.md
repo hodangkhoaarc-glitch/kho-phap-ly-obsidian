@@ -33,6 +33,10 @@ tags:
 
 - [[ND-125-2025-Phan-dinh-tham-quyen-CQDP-2-cap-linh-vuc-Tai-chinh|NĐ 125/2025/NĐ-CP]] – phân định thẩm quyền chính quyền 2 cấp (lĩnh vực Bộ Tài chính: đầu tư công, đấu thầu, tài sản công…) · *áp dụng một phần, hết hiệu lực 01/03/2027*
 
+## Nghị định liên quan khác
+
+- [[Nghi-dinh-96-2026-ND-CP-Quy-dinh-chi-tiet-va-huong-dan-thi-hanh-mot-so-dieu-cua-Luat-Dau|NĐ 96/2026/NĐ-CP]] – quy định chi tiết Luật Đầu tư; Điều 99 sửa đổi NĐ 19/2026 về thẩm định dự án quan trọng quốc gia và giám sát, đánh giá đầu tư
+
 ## Toàn bộ văn bản phân cấp trong lĩnh vực (Bảng lọc tự động)
 
 ```base

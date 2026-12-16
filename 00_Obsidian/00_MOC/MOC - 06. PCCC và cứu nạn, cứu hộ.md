@@ -29,6 +29,11 @@ tags:
 - [[Tieu-chuan-Viet-nam-tcvn-7435-1-2004-iso-11602-1-2000|TCVN 7435-1:2004 — Bình chữa cháy xách tay và xe đẩy chữa cháy, lựa chọn và bố trí]]
 - [[TCVN-13456-2022-Chieu-sang-su-co-chi-dan-thoat-nan|TCVN 13456:2022 — Phương tiện chiếu sáng sự cố và chỉ dẫn thoát nạn]] *(bản OCR, cần soát số liệu)*
 
+## Xử phạt vi phạm hành chính PCCC
+
+- [[Nghi-dinh-106-2025-ND-CP-Quy-dinh-xu-phat-vi-pham-hanh-chinh-trong-linh-vuc-phong-chay|NĐ 106/2025/NĐ-CP]] – xử phạt vi phạm hành chính trong lĩnh vực PCCC và CNCH
+- [[Nghi-dinh-69-2026-ND-CP-Sua-doi-bo-sung-mot-so-dieu-cua-Nghi-dinh-so-106-2025-ND-CP-ngay|NĐ 69/2026/NĐ-CP]] – sửa đổi, bổ sung NĐ 106/2025, hiệu lực 20/4/2026
+
 ## Toàn bộ văn bản phân cấp trong lĩnh vực (Bảng lọc tự động)
 
 ```base

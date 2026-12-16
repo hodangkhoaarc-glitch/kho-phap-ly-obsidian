@@ -10,6 +10,14 @@ tags:
 
 # Nhật ký Ingest (`wiki-ingest`)
 
+## 2026-12-16 (bổ sung) – Bổ sung NĐ 106/2025, NĐ 69/2026, NĐ 96/2026; đổi thêm liên kết ngoài về thẻ
+
+- **Làm sạch và đưa vào `03_Tai_lieu_lam_sach` (lamsach, đạt 2/2):** [[Nghi-dinh-106-2025-ND-CP-Quy-dinh-xu-phat-vi-pham-hanh-chinh-trong-linh-vuc-phong-chay|NĐ 106/2025/NĐ-CP]] (PDF có lớp chữ; sửa điểm c khoản 1 Điều 10 bị dựng nhầm thành bảng, dòng số trang 60, tiêu đề Điều 38; giữ "mô trưởng" đúng bản gốc), [[Nghi-dinh-69-2026-ND-CP-Sua-doi-bo-sung-mot-so-dieu-cua-Nghi-dinh-so-106-2025-ND-CP-ngay|NĐ 69/2026/NĐ-CP]] (docx), [[Nghi-dinh-96-2026-ND-CP-Quy-dinh-chi-tiet-va-huong-dan-thi-hanh-mot-so-dieu-cua-Luat-Dau|NĐ 96/2026/NĐ-CP]] (docx; hiệu lực từ ngày ký 31/3/2026, Điều 11, 12 từ 01/7/2026). Gắn vào MOC 04, MOC 06.
+- **Cẩm nang:** đổi thêm các liên kết ngoài sang thẻ đã có: TCVN 7568-14:2025, TCVN 13456:2022, QCVN 12:2014/BXD, 56/VBHN-VPQH, 98/VBHN-VPQH, 55/VBHN-BNNMT, VPSAS 17, VPSAS 24, QĐ 1074/QĐ-BXD, Mẫu 7B TT 79/2025, QĐ 81/2026, NĐ 106/2025, NĐ 69/2026, Điều 99 NĐ 96/2026.
+- **Chưa làm:** NĐ 67/2023 chỉ có bản scan (179 trang, nhiều bảng phí), OCR vỡ cấu trúc, chưa đưa vào kho. Phụ lục I–V QĐ 821/QĐ-KTNN bổ sung sau.
+
+---
+
 ## 2026-12-16 (bổ sung) – Khép kín kho: bỏ dẫn chiếu Drive/PDF trong cẩm nang
 
 - **11 cẩm nang, danh mục tại `01_Cam_nang_va_Danh_muc`:** đổi toàn bộ 117 liên kết Google Drive (96 tệp PDF, 21 thư mục) thành liên kết tới thẻ toàn văn tương ứng trong kho hoặc MOC của nhánh; đổi các câu "Xem PDF và bản tra cứu trong cùng nhánh", "đã có trong Drive", "Mở PDF và biểu mẫu trên Drive" thành dẫn tới thẻ, MOC.
