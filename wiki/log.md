@@ -10,6 +10,16 @@ tags:
 
 # Nhật ký Ingest (`wiki-ingest`)
 
+## 2026-12-16 – Bổ sung toàn văn Điều 18–103 Luật Ngân sách nhà nước số 59/2026/QH16
+
+- **[[Luat-59-2026-QH16-Dieu-khoan-ap-dung-som-hieu-luc-chung-01-01-2027|Luật 59/2026/QH16]]:** thẻ chỉ có Điều 1–18 (trang 1–17), phần sau là các mốc trang rỗng 18–100. Trang 18–99 của PDF tại `duong_dan_goc` là ảnh quét không có lớp chữ: dựng ảnh 300 dpi bằng PyMuPDF, OCR Tesseract (vie), sửa dấu, rồi đối chiếu ảnh từng trang. Bổ sung phần còn lại của Điều 18 và Điều 19–103, Chương III–XI, Mục 1–2 của Chương VII, dòng thông qua (khóa XVI, Kỳ họp thứ 2, ngày 21/11/2026) và chữ ký Chủ tịch Quốc hội Trần Thanh Mẫn. Bỏ mốc `%% trang 100 %%` (PDF chỉ có 99 trang). Tách tiêu đề Điều 18 khỏi khoản 1, sửa "TỎ CHỨC" thành "TỔ CHỨC" ở tiêu đề Chương II; bổ sung Chương III–XI vào mục lục; `so_dieu: 103`; cập nhật `do_tin_cay` và dòng Độ tin cậy.
+- **Số liệu chốt theo ảnh trang (OCR đọc sai):** 15% và 85% tại điểm g khoản 2 Điều 36 (OCR: 13%, 8554); "từ 02 đơn vị hành chính cấp xã" tại Điều 75 (OCR: 07); "ngày 01 tháng 5", "ngày 10 tháng 7" tại khoản 3 Điều 91; "12 tháng" tại khoản 5 Điều 92; "Luật số 135/2025/QH15" tại khoản 3 Điều 100 (OCR: 35/2025); "01 tháng 01 năm 2027" tại khoản 1 Điều 100; "83/2015/QH13" tại khoản 3 Điều 102. Đoạn không đánh số (ví dụ các ý của điểm d khoản 1 Điều 47, khoản 1 Điều 96) giữ đúng như bản in, không gắn block ID; Điều 95 một đoạn dùng `^d95`.
+- **Kiểm tra 2 vòng (lamsach):** vòng 1 đạt (giữ 99,5% số từ của nguồn, độ chính xác 98,6%, đủ số liệu sau khi sửa trong nguồn đối chiếu các số OCR thô đọc sai nêu trên và bỏ dòng quảng cáo của trang nguồn ở lớp chữ trang 1–17); soát độc lập vòng 2 đối chiếu ảnh trang: đạt (11 chỗ, 15 ảnh trang, không sai lệch; agent lamsach-reviewer không khởi chạy được do khai báo công cụ không hợp lệ nên dùng agent đa năng theo đúng quy trình soát của nó). Số Điều liên tục 1–103, 1.127 block ID không trùng.
+- **Còn lại:** Điều 1–17 vẫn là lớp chữ OCR của bên thứ ba, còn lỗi chính tả (chữ "chi" bị nhận thành "chỉ", "QUỐC HỌI"), khoản 1–3 Điều 2 gộp một đoạn, tiêu đề Điều 6 dính vào nội dung, Điều 15 thiếu block ID; giữ thẻ `can-doi-chieu`.
+- **Chỉ mục:** dựng lại chỉ mục tra cứu (322 tệp, 29.571 đoạn); `--get-article` trả đúng Điều 103; vault_doctor HEALTHY (0 liên kết hỏng, 0 block ID trùng).
+
+---
+
 ## 2026-12-16 (bổ sung) – Sửa ngày ban hành thẻ VBHN 91/2026/VBHN-NĐ-BXD
 
 - **[[91-2026-VBHN-BXD-Quan-ly-hoat-dong-xay-dung|VBHN 91/2026/VBHN-NĐ-BXD]]:** trường ngày ban hành đang để 2025-06-19 (lấy theo dòng gõ nhầm năm trong bản gốc). Sửa thành 2026-09-25 theo ngày ký ghi trên trang 1 bản PDF; sửa `nam` và thẻ năm thành 2026.

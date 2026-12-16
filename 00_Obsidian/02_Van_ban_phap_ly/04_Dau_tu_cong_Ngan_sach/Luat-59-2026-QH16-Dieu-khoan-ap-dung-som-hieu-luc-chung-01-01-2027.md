@@ -12,11 +12,11 @@ co_phu_luc: false
 loai_ghi_chu: van-ban-phap-ly
 van_ban_cap_tren: "[[89-VBHN-VPQH-Luat-Ngan-sach-nha-nuoc]]"
 nguon: "PDF lưu tại Thư viện pháp lý"
-do_tin_cay: "PDF lớp chữ từ OCR của bên thứ ba. Điều 1 đến Điều 18 (trang 1–17) đã đối chiếu ảnh trang ngày 15/12/2026: khớp. Thẻ chưa có Điều 19 đến Điều 103 (trang 18–99); Luật được Quốc hội khóa XVI, Kỳ họp thứ 2 thông qua ngày 21/11/2026"
-so_dieu: 18
+do_tin_cay: "Điều 1 đến Điều 17 (trang 1–17): lớp chữ OCR của bên thứ ba, đã đối chiếu ảnh trang ngày 15/12/2026, nội dung khớp nhưng còn lỗi chính tả do OCR (ví dụ chữ chi bị nhận thành chỉ) và một số tiêu đề Điều dính vào nội dung. Điều 18 đến Điều 103 (trang 17–99): trang 18–99 không có lớp chữ, đã OCR bằng Tesseract và đối chiếu ảnh từng trang ngày 16/12/2026; mọi con số, tỷ lệ phần trăm, số hiệu văn bản đã chốt theo ảnh. Luật được Quốc hội khóa XVI, Kỳ họp thứ 2 thông qua ngày 21/11/2026"
+so_dieu: 103
 ten_file_pdf: "Luat-59-2026-QH16-Dieu-khoan-ap-dung-som-hieu-luc-chung-01-01-2027.pdf"
 duong_dan_goc: "04. Đầu tư công – Ngân sách\\Luat-59-2026-QH16-Dieu-khoan-ap-dung-som-hieu-luc-chung-01-01-2027.pdf"
-ngay_cap_nhat: 2026-12-15
+ngay_cap_nhat: 2026-12-16
 ngay_hieu_luc: "2027-01-01"
 dieu_chuyen_tiep: "Một số điều khoản áp dụng sớm từ 2026"
 co_quan_ban_hanh: "Quốc hội"
@@ -41,14 +41,23 @@ aliases:
 > [!info] Thông tin & nguồn
 > - **Văn bản cấp trên:** [[89-VBHN-VPQH-Luat-Ngan-sach-nha-nuoc]]
 > - **PDF gốc (máy):** [Luat-59-2026-QH16-Dieu-khoan-ap-dung-som-hieu-luc-chung-01-01-2027.pdf](file:///H:/My%20Drive/Th%C6%B0%20vi%E1%BB%87n%20ph%C3%A1p%20l%C3%BD/04.%20%C4%90%E1%BA%A7u%20t%C6%B0%20c%C3%B4ng%20%E2%80%93%20Ng%C3%A2n%20s%C3%A1ch/Luat-59-2026-QH16-Dieu-khoan-ap-dung-som-hieu-luc-chung-01-01-2027.pdf)
-> - **Độ tin cậy:** PDF lớp chữ từ OCR của bên thứ ba. Điều 1 đến Điều 18 (trang 1–17) đã đối chiếu ảnh trang ngày 15/12/2026: khớp. Thẻ chưa có Điều 19 đến Điều 103 (trang 18–99); Luật được Quốc hội khóa XVI, Kỳ họp thứ 2 thông qua ngày 21/11/2026
+> - **Độ tin cậy:** Điều 1 đến Điều 17 (trang 1–17): lớp chữ OCR của bên thứ ba, đã đối chiếu ảnh trang ngày 15/12/2026, nội dung khớp nhưng còn lỗi chính tả do OCR (ví dụ chữ chi bị nhận thành chỉ) và một số tiêu đề Điều dính vào nội dung. Điều 18 đến Điều 103 (trang 17–99): trang 18–99 không có lớp chữ, đã OCR bằng Tesseract và đối chiếu ảnh từng trang ngày 16/12/2026; mọi con số, tỷ lệ phần trăm, số hiệu văn bản đã chốt theo ảnh. Luật được Quốc hội khóa XVI, Kỳ họp thứ 2 thông qua ngày 21/11/2026
 > - **Tra nhanh:** `[[Luat-59-2026-QH16-Dieu-khoan-ap-dung-som-hieu-luc-chung-01-01-2027#^d2-k1]]` = khoản 1 Điều 2 · nhúng nguyên khoản: `![[Luat-59-2026-QH16-Dieu-khoan-ap-dung-som-hieu-luc-chung-01-01-2027#^d2-k1]]`
 > - **Hiệu lực / Chuyển tiếp:** Hiệu lực: `2027-01-01` · Chuyển tiếp: `Một số điều khoản áp dụng sớm từ 2026`
 
 ## Mục lục
 
 - [[#Chương I – NHỮNG QUY ĐỊNH CHUNG|Chương I – NHỮNG QUY ĐỊNH CHUNG]]
-- [[#Chương II – NHIỆM VỤ, QUYỀN HẠN CỦA CÁC CƠ QUAN NHÀ NƯỚC VÀ QUYỀN, TRÁCH NHIỆM, NGHĨA VỤ CỦA TỎ CHỨC, CÁ NHÂN VỀ NGÂN SÁCH NHÀ NƯỚC|Chương II – NHIỆM VỤ, QUYỀN HẠN CỦA CÁC CƠ QUAN NHÀ NƯỚC VÀ QUYỀN, TRÁCH NHIỆM, NGHĨA VỤ CỦA TỎ CHỨC, CÁ NHÂN VỀ NGÂN SÁCH NHÀ NƯỚC]]
+- [[#Chương II – NHIỆM VỤ, QUYỀN HẠN CỦA CÁC CƠ QUAN NHÀ NƯỚC VÀ QUYỀN, TRÁCH NHIỆM, NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN VỀ NGÂN SÁCH NHÀ NƯỚC|Chương II – NHIỆM VỤ, QUYỀN HẠN CỦA CÁC CƠ QUAN NHÀ NƯỚC VÀ QUYỀN, TRÁCH NHIỆM, NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN VỀ NGÂN SÁCH NHÀ NƯỚC]]
+- [[#Chương III – NGUỒN THU, NHIỆM VỤ CHI CỦA NGÂN SÁCH CÁC CẤP|Chương III – NGUỒN THU, NHIỆM VỤ CHI CỦA NGÂN SÁCH CÁC CẤP]]
+- [[#Chương IV – KẾ HOẠCH TÀI CHÍNH 05 NĂM|Chương IV – KẾ HOẠCH TÀI CHÍNH 05 NĂM]]
+- [[#Chương V – LẬP DỰ TOÁN NGÂN SÁCH NHÀ NƯỚC HẰNG NĂM|Chương V – LẬP DỰ TOÁN NGÂN SÁCH NHÀ NƯỚC HẰNG NĂM]]
+- [[#Chương VI – CHẤP HÀNH NGÂN SÁCH NHÀ NƯỚC HẰNG NĂM|Chương VI – CHẤP HÀNH NGÂN SÁCH NHÀ NƯỚC HẰNG NĂM]]
+- [[#Chương VII – CHỦ TRƯƠNG ĐẦU TƯ, QUYẾT ĐỊNH ĐẦU TƯ, THEO DÕI, KIỂM TRA, ĐÁNH GIÁ CHƯƠNG TRÌNH, DỰ ÁN, NHIỆM VỤ ĐẦU TƯ CÔNG|Chương VII – CHỦ TRƯƠNG ĐẦU TƯ, QUYẾT ĐỊNH ĐẦU TƯ, THEO DÕI, KIỂM TRA, ĐÁNH GIÁ CHƯƠNG TRÌNH, DỰ ÁN, NHIỆM VỤ ĐẦU TƯ CÔNG]]
+- [[#Chương VIII – KẾ TOÁN, KIỂM TOÁN VÀ QUYẾT TOÁN NGÂN SÁCH NHÀ NƯỚC HẰNG NĂM|Chương VIII – KẾ TOÁN, KIỂM TOÁN VÀ QUYẾT TOÁN NGÂN SÁCH NHÀ NƯỚC HẰNG NĂM]]
+- [[#Chương IX – CÔNG KHAI, GIÁM SÁT NGÂN SÁCH NHÀ NƯỚC|Chương IX – CÔNG KHAI, GIÁM SÁT NGÂN SÁCH NHÀ NƯỚC]]
+- [[#Chương X – ĐẦU TƯ TỪ NGUỒN THU HỢP PHÁP CỦA CƠ QUAN NHÀ NƯỚC, ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP|Chương X – ĐẦU TƯ TỪ NGUỒN THU HỢP PHÁP CỦA CƠ QUAN NHÀ NƯỚC, ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP]]
+- [[#Chương XI – ĐIỀU KHOẢN THI HÀNH|Chương XI – ĐIỀU KHOẢN THI HÀNH]]
 
 ---
 
@@ -517,11 +526,11 @@ c) Chủ chương trình, chủ đầu tư thông đồng với tổ chức tư 
 
 14. Hành vi bị nghiêm cấm khác trong lĩnh vực ngân sách nhà nước theo quy định của pháp luật có liên quan. ^d17-k14
 
-## Chương II – NHIỆM VỤ, QUYỀN HẠN CỦA CÁC CƠ QUAN NHÀ NƯỚC VÀ QUYỀN, TRÁCH NHIỆM, NGHĨA VỤ CỦA TỎ CHỨC, CÁ NHÂN VỀ NGÂN SÁCH NHÀ NƯỚC
+## Chương II – NHIỆM VỤ, QUYỀN HẠN CỦA CÁC CƠ QUAN NHÀ NƯỚC VÀ QUYỀN, TRÁCH NHIỆM, NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN VỀ NGÂN SÁCH NHÀ NƯỚC
 
-#### Điều 18
+#### Điều 18. Nhiệm vụ, quyền hạn của Quốc hội
 
-Nhiệm vụ, quyền hạn của Quốc hội 1. Làm luật, ban hành nghị quyết trong lĩnh vực tài chính - ngân sách.
+1. Làm luật, ban hành nghị quyết trong lĩnh vực tài chính - ngân sách. ^d18-k1
 
 2. Quyết định chính sách cơ bản về tài chính - ngân sách; quy định, sửa đổi hoặc bãi bỏ các thứ thuế; quyết định các chỉ tiêu an toàn nợ quốc gia, nợ công, nợ Chính phủ. ^d18-k2
 
@@ -531,88 +540,2434 @@ Nhiệm vụ, quyền hạn của Quốc hội 1. Làm luật, ban hành nghị 
 
 a) Tổng số thu ngân sách nhà nước bao gồm thu nội địa, thu dầu thô, thu từ hoạt động xuất khẩu và nhập khẩu, thu viện trợ không hoàn lại; ^d18-k4-a
 
-b) Tổng số chi ngân sách nhà nước bao gồm chi ngân sách trung ương và chỉ ngân sách địa phương; chi tiết theo chi đầu tư phát triển, chi dự trữ quốc gia, chi ^d18-k4-b
+b) Tổng số chi ngân sách nhà nước bao gồm chi ngân sách trung ương và chi ngân sách địa phương; chi tiết theo chi đầu tư phát triển, chi dự trữ quốc gia, chi thường xuyên, chi trả nợ lãi, chi viện trợ, chi cho vay, chi bổ sung quỹ dự trữ tài chính, dự phòng ngân sách; ^d18-k4-b
 
 %% trang 18 %%
+18
+
+c) Bội chi ngân sách nhà nước bao gồm bội chi ngân sách trung ương và bội chi ngân sách địa phương (chi tiết bội chi theo từng địa phương); nguồn bù đắp bội chi ngân sách nhà nước; ^d18-k4-c
+
+d) Tổng mức vay của ngân sách nhà nước; ^d18-k4-d
+
+đ) Nguồn trả nợ gốc vay của ngân sách trung ương. ^d18-k4-dd
+
+5. Quyết định phân bổ ngân sách trung ương hằng năm: ^d18-k5
+
+a) Tổng số chi ngân sách trung ương bao gồm các khoản đã phân bổ chi tiết và các khoản chưa phân bổ chi tiết; chi đầu tư phát triển, chi thường xuyên, chi dự trữ quốc gia, chi trả nợ lãi, chi viện trợ, chi cho vay, chi bổ sung quỹ dự trữ tài chính, dự phòng ngân sách; ^d18-k5-a
+
+b) Dự toán chi của từng Bộ, cơ quan ngang Bộ và cơ quan khác ở trung ương, chi tiết theo chi đầu tư phát triển, chi thường xuyên, chi dự trữ quốc gia, chi viện trợ, chi cho vay; ^d18-k5-b
+
+c) Mức bổ sung từ ngân sách trung ương cho ngân sách từng địa phương bao gồm bổ sung cân đối ngân sách và bổ sung có mục tiêu. ^d18-k5-c
+
+6. Quyết định tỷ lệ phần trăm (%) phân chia giữa ngân sách trung ương và ngân sách từng địa phương đối với các khoản thu quy định tại khoản 2 Điều 36 của Luật này (không bao gồm việc phân chia thuế giá trị gia tăng cho từng địa phương theo quy định tại điểm e khoản 2 Điều 36 của Luật này). ^d18-k6
+
+7. Quyết định chủ trương đầu tư các chương trình mục tiêu quốc gia, dự án quan trọng quốc gia, trừ dự án nhà máy điện hạt nhân quy định tại điểm b khoản 3 Điều 73 của Luật này; quyết định điều chỉnh tiêu chí phân loại dự án quan trọng quốc gia quy định tại khoản 3 Điều 73 của Luật này. ^d18-k7
+
+8. Quyết định điều chỉnh dự toán ngân sách nhà nước theo quy định tại khoản 1 Điều 62 của Luật này. ^d18-k8
+
+9. Phê chuẩn quyết toán ngân sách nhà nước hằng năm. ^d18-k9
+
+10. Giám sát việc thực hiện ngân sách nhà nước, chính sách cơ bản về tài chính - ngân sách quốc gia, nghị quyết của Quốc hội về ngân sách nhà nước, kế hoạch tài chính 05 năm quốc gia, chương trình mục tiêu quốc gia, dự án quan trọng quốc gia. ^d18-k10
+
+11. Bãi bỏ văn bản về lĩnh vực tài chính - ngân sách theo thẩm quyền quy định tại Hiến pháp và pháp luật có liên quan. ^d18-k11
+
+#### Điều 19. Nhiệm vụ, quyền hạn của Ủy ban Thường vụ Quốc hội
+
+1. Ban hành pháp lệnh, nghị quyết về lĩnh vực tài chính - ngân sách theo quy định của pháp luật. ^d19-k1
+
 %% trang 19 %%
+19
+
+2. Cho ý kiến về dự án luật, nghị quyết và các báo cáo, dự án khác về lĩnh vực tài chính - ngân sách do Chính phủ trình Quốc hội. ^d19-k2
+
+3. Ban hành nghị quyết về quy chế thẩm tra, quyết định kế hoạch tài chính 05 năm quốc gia, dự toán ngân sách nhà nước, phương án phân bổ ngân sách trung ương và phê chuẩn quyết toán ngân sách nhà nước hằng năm. ^d19-k3
+
+4. Ban hành nghị quyết về nguyên tắc, tiêu chí và định mức phân bổ chi ngân sách nhà nước và được sửa đổi, bổ sung định kỳ 05 năm hoặc thời gian khác do Ủy ban Thường vụ Quốc hội quyết định. ^d19-k4
+
+5. Cho ý kiến về các chế độ chi ngân sách quan trọng, phạm vi ảnh hưởng rộng, liên quan đến việc thực hiện nhiệm vụ kinh tế - xã hội của đất nước do Chính phủ trình. ^d19-k5
+
+6. Quyết định phân bổ dự phòng chung đầu tư công nguồn ngân sách trung ương của kế hoạch tài chính 05 năm quốc gia. ^d19-k6
+
+7. Giám sát việc thực hiện luật, nghị quyết của Quốc hội; pháp lệnh, nghị quyết của Ủy ban Thường vụ Quốc hội về lĩnh vực tài chính - ngân sách. ^d19-k7
+
+8. Đình chỉ, bãi bỏ các văn bản về lĩnh vực tài chính - ngân sách theo thẩm quyền quy định tại Hiến pháp và pháp luật có liên quan. ^d19-k8
+
+#### Điều 20. Nhiệm vụ, quyền hạn của Ủy ban Kinh tế và Tài chính của Quốc hội
+
+1. Thẩm tra dự án luật, nghị quyết, pháp lệnh và các báo cáo, dự án khác về lĩnh vực tài chính - ngân sách do Quốc hội, Ủy ban Thường vụ Quốc hội giao. ^d20-k1
+
+2. Chủ trì thẩm tra dự toán ngân sách nhà nước, phương án phân bổ ngân sách trung ương, phương án điều chỉnh dự toán ngân sách nhà nước, báo cáo về thực hiện ngân sách nhà nước và quyết toán ngân sách nhà nước hằng năm, nguyên tắc, tiêu chí và định mức phân bổ chi ngân sách nhà nước, kế hoạch tài chính 05 năm do Chính phủ trình Quốc hội, Ủy ban Thường vụ Quốc hội. ^d20-k2
+
+3. Thẩm tra các chế độ chi ngân sách quan trọng, phạm vi ảnh hưởng rộng, liên quan đến việc thực hiện nhiệm vụ kinh tế - xã hội của đất nước do Chính phủ trình Ủy ban Thường vụ Quốc hội. ^d20-k3
+
+4. Giám sát việc thực hiện luật, nghị quyết của Quốc hội, pháp lệnh, nghị quyết của Ủy ban Thường vụ Quốc hội về lĩnh vực tài chính - ngân sách; giám sát việc thực hiện ngân sách nhà nước và chính sách tài chính - ngân sách. ^d20-k4
+
+5. Giám sát văn bản quy phạm pháp luật của Chính phủ, Thủ tướng Chính phủ, Bộ trưởng, Thủ trưởng cơ quan ngang Bộ và các cơ quan có liên quan, văn bản quy phạm pháp luật liên tịch giữa các cơ quan có thẩm quyền ở trung ương về lĩnh vực tài chính - ngân sách. ^d20-k5
+
+6. Kiến nghị các vấn đề trong lĩnh vực tài chính - ngân sách. ^d20-k6
+
 %% trang 20 %%
+20
+
+#### Điều 21. Nhiệm vụ, quyền hạn của Hội đồng Dân tộc và các Ủy ban khác của Quốc hội
+
+1. Trong phạm vi nhiệm vụ, quyền hạn của mình, phối hợp với Ủy ban Kinh tế và Tài chính của Quốc hội, các cơ quan của Chính phủ và các cơ quan khác có liên quan để thẩm tra dự án luật, nghị quyết, pháp lệnh, kế hoạch tài chính 05 năm quốc gia, dự toán ngân sách nhà nước, phương án phân bổ ngân sách trung ương, báo cáo về tình hình thực hiện ngân sách nhà nước, quyết toán ngân sách nhà nước hằng năm và các dự án, báo cáo khác về lĩnh vực tài chính - ngân sách được phân công phụ trách do Chính phủ trình Quốc hội, Ủy ban Thường vụ Quốc hội. ^d21-k1
+
+2. Giám sát việc thực hiện luật, nghị quyết của Quốc hội, pháp lệnh, nghị quyết của Ủy ban Thường vụ Quốc hội về tài chính - ngân sách; giám sát việc thực hiện ngân sách nhà nước và chính sách tài chính - ngân sách trong lĩnh vực phụ trách. ^d21-k2
+
+3. Kiến nghị các vấn đề về tài chính - ngân sách trong lĩnh vực phụ trách. ^d21-k3
+
+#### Điều 22. Nhiệm vụ, quyền hạn của Kiểm toán nhà nước
+
+1. Thực hiện kiểm toán ngân sách nhà nước và báo cáo kết quả kiểm toán với Quốc hội, Ủy ban Thường vụ Quốc hội; gửi báo cáo kiểm toán cho Chủ tịch nước, Chính phủ, Thủ tướng Chính phủ, Hội đồng Dân tộc, các Ủy ban của Quốc hội và cơ quan khác có liên quan theo quy định của Luật Kiểm toán nhà nước. ^d22-k1
+
+2. Trình Quốc hội báo cáo kiểm toán quyết toán ngân sách nhà nước để Quốc hội xem xét, phê chuẩn quyết toán ngân sách nhà nước. ^d22-k2
+
+3. Tham gia với Ủy ban Kinh tế và Tài chính, cơ quan khác của Quốc hội, Chính phủ trong việc xem xét, thẩm tra báo cáo về kế hoạch tài chính 05 năm quốc gia, dự toán ngân sách nhà nước, phương án phân bổ ngân sách trung ương, phương án điều chỉnh dự toán ngân sách nhà nước thuộc thẩm quyền của Quốc hội; phương án bố trí vốn ngân sách nhà nước đối với chương trình mục tiêu quốc gia, dự án quan trọng quốc gia do Quốc hội quyết định chủ trương đầu tư. ^d22-k3
+
+4. Trình ý kiến của Kiểm toán nhà nước để Quốc hội xem xét, quyết định dự toán ngân sách nhà nước, phương án phân bổ ngân sách trung ương, phương án điều chỉnh dự toán ngân sách nhà nước thuộc thẩm quyền của Quốc hội. ^d22-k4
+
+#### Điều 23. Nhiệm vụ, quyền hạn của Chủ tịch nước
+
+1. Công bố luật, pháp lệnh về lĩnh vực tài chính - ngân sách. ^d23-k1
+
+2. Thực hiện nhiệm vụ, quyền hạn do Hiến pháp và pháp luật quy định trong việc tiến hành đàm phán, ký kết, quyết định phê chuẩn hoặc trình Quốc hội phê chuẩn điều ước quốc tế về lĩnh vực tài chính - ngân sách. ^d23-k2
+
+3. Yêu cầu Chính phủ họp bàn về hoạt động tài chính - ngân sách khi cần thiết. ^d23-k3
+
 %% trang 21 %%
+21
+
+#### Điều 24. Nhiệm vụ, quyền hạn của Ủy ban Mặt trận Tổ quốc Việt Nam
+
+1. Chủ trì tổ chức giám sát của cộng đồng và phản biện xã hội về ngân sách nhà nước theo quy định của Luật này, Luật Mặt trận Tổ quốc Việt Nam và quy định khác của pháp luật có liên quan. ^d24-k1
+
+2. Tổ chức lấy ý kiến cộng đồng về chủ trương đầu tư các chương trình, dự án trên địa bàn theo quy định của Luật này và quy định của pháp luật về thực hiện dân chủ ở cơ sở. ^d24-k2
+
+#### Điều 25. Nhiệm vụ, quyền hạn của Chính phủ
+
+1. Trình Quốc hội, Ủy ban Thường vụ Quốc hội dự án luật, nghị quyết, pháp lệnh và các báo cáo, dự án khác về lĩnh vực tài chính - ngân sách; ban hành các văn bản quy phạm pháp luật về lĩnh vực tài chính - ngân sách theo thẩm quyền. ^d25-k1
+
+2. Lập và trình Quốc hội quyết định kế hoạch tài chính 05 năm quốc gia và điều chỉnh kế hoạch tài chính 05 năm quốc gia theo quy định tại khoản 1 Điều 48 và khoản 1 Điều 51 của Luật này. ^d25-k2
+
+3. Lập và trình Quốc hội dự toán ngân sách nhà nước và phương án phân bổ ngân sách trung ương hằng năm; dự toán điều chỉnh ngân sách nhà nước hằng năm theo quy định tại khoản 1 Điều 62 của Luật này. ^d25-k3
+
+4. Điều chỉnh dự toán thu, chi của một số Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương và một số tỉnh, thành phố theo quy định tại khoản 2 Điều 62 của Luật này. ^d25-k4
+
+5. Quyết định sử dụng tăng thu so với dự toán, dự toán chi còn lại của ngân sách trung ương và báo cáo Ủy ban Thường vụ Quốc hội kết quả phân bổ, báo cáo Quốc hội tại kỳ họp thường lệ gần nhất theo quy định tại điểm b khoản 1 và khoản 2 Điều 69 của Luật này. ^d25-k5
+
+6. Thống nhất quản lý nhà nước về ngân sách nhà nước và đầu tư công, bảo đảm sự phối hợp chặt chẽ giữa cơ quan quản lý ngành, lĩnh vực và địa phương trong việc thực hiện ngân sách nhà nước và hoạt động đầu tư công. ^d25-k6
+
+7. Quyết định các giải pháp và tổ chức điều hành thực hiện ngân sách nhà nước và đầu tư công được Quốc hội quyết định; kiểm tra việc thực hiện ngân sách nhà nước; báo cáo Quốc hội, Ủy ban Thường vụ Quốc hội về tình hình thực hiện ngân sách nhà nước, các chương trình mục tiêu quốc gia, dự án quan trọng quốc gia do Quốc hội quyết định chủ trương đầu tư. ^d25-k7
+
+8. Báo cáo Quốc hội, Ủy ban Thường vụ Quốc hội về tài chính - ngân sách khi có yêu cầu. ^d25-k8
+
+9. Quy định trình tự, thủ tục lập dự toán, phân bổ ngân sách; bổ sung dự toán ngân sách trong năm; thu nộp ngân sách, kiểm soát, thanh toán chi ngân sách, quyết toán ngân sách; ứng trước dự toán ngân sách năm sau; chi cho vay của ngân sách nhà nước; sử dụng dự phòng ngân sách; sử dụng quỹ dự trữ tài chính và các quỹ tài chính khác của Nhà nước theo quy định của Luật này và quy định khác của pháp luật có liên quan; quy chế thẩm tra, quyết định kế hoạch tài chính 05 năm tỉnh, thành phố, dự toán và phân bổ, phê chuẩn quyết toán ngân sách địa phương hằng năm; chi tiết về lĩnh vực chi đầu tư công tại điểm a khoản 1 Điều 37 và điểm a khoản 1 Điều 39 của Luật này. ^d25-k9
+
 %% trang 22 %%
+22
+
+10. Quyết định chế độ chi ngân sách quan trọng, phạm vi ảnh hưởng rộng, liên quan đến việc thực hiện nhiệm vụ kinh tế - xã hội của cả nước sau khi xin ý kiến Ủy ban Thường vụ Quốc hội. ^d25-k10
+
+11. Quyết định chế độ, tiêu chuẩn, định mức, mức chi ngân sách thực hiện trên cả nước; quy định khung, mức tối đa hoặc tối thiểu đối với một số chế độ, tiêu chuẩn, định mức, mức chi ngân sách và giao Hội đồng nhân dân cấp tỉnh quyết định cụ thể để phù hợp đặc điểm của địa phương, trừ trường hợp có quy định khác của pháp luật quản lý ngành, lĩnh vực. ^d25-k11
+
+12. Xây dựng nguyên tắc, tiêu chí và định mức phân bổ ngân sách nhà nước trình Ủy ban Thường vụ Quốc hội quyết định làm căn cứ lập dự toán, phân bổ ngân sách cho các Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương và các địa phương. ^d25-k12
+
+13. Xây dựng, trình Ủy ban Thường vụ Quốc hội ban hành nghị quyết về quy chế thẩm tra, quyết định kế hoạch tài chính 05 năm quốc gia, dự toán ngân sách nhà nước, phương án phân bổ ngân sách trung ương và phê chuẩn quyết toán ngân sách nhà nước hằng năm. ^d25-k13
+
+14. Hướng dẫn, kiểm tra Hội đồng nhân dân trong việc thực hiện văn bản của cơ quan nhà nước cấp trên; kiểm tra văn bản quy phạm pháp luật trong lĩnh vực tài chính - ngân sách theo quy định của pháp luật. ^d25-k14
+
+15. Lập và trình Quốc hội quyết toán ngân sách nhà nước; báo cáo Quốc hội kết quả thực hiện các dự án đầu tư công quan trọng quốc gia do Quốc hội quyết định chủ trương đầu tư. ^d25-k15
+
+16. Quy định cụ thể điều kiện được bội chi ngân sách địa phương để bảo đảm phù hợp với khả năng trả nợ của địa phương và tổng mức bội chi chung của ngân sách nhà nước. ^d25-k16
+
+17. Quy định việc quản lý khoản tài trợ, đóng góp tự nguyện; khoản viện trợ không hoàn lại cho Nhà nước, Chính phủ Việt Nam và chính quyền địa phương. ^d25-k17
+
+18. Quy định việc ngân sách nhà nước hỗ trợ các tổ chức xã hội thực hiện các nhiệm vụ được Nhà nước giao. ^d25-k18
+
+19. Quy định việc chi đầu tư phát triển của ngân sách địa phương cho các dự án đầu tư xây dựng công trình kết cấu hạ tầng trên địa bàn thuộc nhiệm vụ chi của ngân sách cấp trên trực tiếp; tham gia hoặc hỗ trợ địa phương khác đầu tư xây dựng dự án, công trình trọng điểm, liên kết vùng, liên kết quốc gia, liên kết quốc tế, có sức lan tỏa, tạo động lực phát triển kinh tế - xã hội và nhiệm vụ quan trọng khác. ^d25-k19
+
 %% trang 23 %%
+23
+
+20. Quy định việc thực hiện quản lý ngân sách theo kết quả thực hiện nhiệm vụ. ^d25-k20
+
+21. Quy định tiêu chí phân loại dự án đầu tư công nhóm A, B và C theo quy định tại điểm a khoản 2 Điều 73 của Luật này. ^d25-k21
+
+22. Quy định việc quản lý thực hiện nhiệm vụ chuẩn bị đầu tư, nhiệm vụ lập, công bố và điều chỉnh quy hoạch; việc quản lý thực hiện dự án đầu tư công không có cấu phần xây dựng, chương trình, dự án đầu tư công sử dụng vốn vay ODA, vốn vay ưu đãi nước ngoài và trình tự, thủ tục dừng sử dụng nguồn vốn này. ^d25-k22
+
+23. Quyết định chủ trương đầu tư chương trình đầu tư công sử dụng vốn ngân sách trung ương theo quy định tại khoản 2 Điều 75 của Luật này. ^d25-k23
+
+24. Tổ chức thực hiện kế hoạch tài chính 05 năm quốc gia; quyết định phân bổ chi tiết mức chi đầu tư công 05 năm còn lại chưa phân bổ chi tiết; trình Quốc hội cho chủ trương và trình Ủy ban Thường vụ Quốc hội quyết định phân bổ dự phòng chung đầu tư công nguồn ngân sách trung ương của kế hoạch tài chính 05 năm quốc gia theo quy định tại khoản 3 Điều 50 của Luật này. ^d25-k24
+
+25. Quy định nguyên tắc hỗ trợ có mục tiêu từ ngân sách trung ương cho ngân sách địa phương theo quy định tại khoản 3 Điều 43 của Luật này. ^d25-k25
+
+26. Quy định quy trình đánh giá hiệu quả đầu tư chương trình, dự án, nhiệm vụ đầu tư công theo quy định tại khoản 9 Điều 9 của Luật này. ^d25-k26
+
+#### Điều 26. Nhiệm vụ, quyền hạn của Thủ tướng Chính phủ
+
+1. Quy định việc xây dựng kế hoạch phát triển kinh tế - xã hội, dự toán ngân sách nhà nước năm sau. ^d26-k1
+
+2. Căn cứ vào nghị quyết của Quốc hội về dự toán ngân sách nhà nước và phân bổ ngân sách trung ương, quyết định: ^d26-k2
+
+a) Giao nhiệm vụ thu, chi ngân sách cho từng Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương; chi đầu tư phát triển bao gồm chi đầu tư công theo tổng mức và cơ cấu vốn trong nước và vốn ngoài nước, chi đầu tư phát triển khác và chi tiết lĩnh vực giáo dục, đào tạo và dạy nghề, lĩnh vực khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số; chi thường xuyên chi tiết theo từng lĩnh vực; ^d26-k2-a
+
+b) Giao nhiệm vụ thu, chi, bội chi, vay và mức bổ sung từ ngân sách trung ương cho từng tỉnh, thành phố theo nội dung quy định tại các điểm a, b, c và d khoản 4, điểm c khoản 5 Điều 18 của Luật này; chi đầu tư phát triển; chi thường xuyên, chi tiết lĩnh vực giáo dục, đào tạo và dạy nghề, lĩnh vực khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số; ^d26-k2-b
+
+c) Dự toán chi thường xuyên chi tiết theo từng lĩnh vực và chi đầu tư phát triển chi tiết cho lĩnh vực giáo dục, đào tạo và dạy nghề, lĩnh vực khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số từ khoản dự toán chi ngân sách trung ương chưa phân bổ chi tiết đã được Quốc hội quyết định theo quy định tại điểm a khoản 5 Điều 18 của Luật này; ^d26-k2-c
+
 %% trang 24 %%
+24
+
+d) Phân bổ, giao bổ sung dự toán cho các Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương và tỉnh, thành phố từ khoản dự toán chi ngân sách trung ương chưa phân bổ chi tiết quy định tại điểm a khoản 5 Điều 18 của Luật này và điểm c khoản này, bảo đảm kịp thời, tuân thủ đúng quy định của pháp luật, định kỳ hằng quý báo cáo Chính phủ để báo cáo Ủy ban Thường vụ Quốc hội và báo cáo Quốc hội tại kỳ họp thường lệ gần nhất. ^d26-k2-d
+
+3. Quyết định sử dụng dự phòng ngân sách trung ương theo quy định tại khoản 2 và điểm a khoản 4 Điều 11 của Luật này. ^d26-k3
+
+4. Điều phối, lồng ghép các nguồn vốn thực hiện các chương trình đầu tư công sử dụng vốn ngân sách nhà nước của các Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương và tỉnh, thành phố sử dụng vốn đầu tư công nhưng không làm thay đổi mục tiêu thực hiện của chương trình. ^d26-k4
+
+5. Quyết định chủ trương đầu tư dự án nhà máy điện hạt nhân theo quy định tại khoản 3 Điều 75 của Luật này. ^d26-k5
+
+6. Căn cứ nghị quyết của Quốc hội về kế hoạch tài chính 05 năm quốc gia và nghị quyết của Ủy ban Thường vụ Quốc hội về phân bổ dự phòng chung đầu tư công 05 năm nguồn ngân sách trung ương, nghị quyết của Chính phủ về phân bổ chi tiết đối với số chi đầu tư công nguồn ngân sách trung ương chưa phân bổ chi tiết của kế hoạch tài chính 05 năm quốc gia, quyết định giao danh mục và mức chi đầu tư công 05 năm nguồn ngân sách trung ương cho các Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương và tỉnh, thành phố theo quy định tại khoản 1 Điều 50 của Luật này. ^d26-k6
+
+Quyết định điều chỉnh danh mục và mức chi đầu tư công 05 năm nguồn ngân sách trung ương trong phạm vi tổng mức chi đầu tư công 05 năm đã được Quốc hội quyết định theo quy định tại khoản 2 Điều 51 của Luật này.
+
+7. Căn cứ nghị quyết của Chính phủ về phương án sử dụng nguồn tăng thu và dự toán chi còn lại của ngân sách trung ương, quyết định giao dự toán chi ngân sách nhà nước từ nguồn tăng thu, dự toán chi còn lại của ngân sách trung ương cho các Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương và tỉnh, thành phố. ^d26-k7
+
+8. Quyết định giao một Ủy ban nhân dân cấp tỉnh là cơ quan chủ quản thực hiện dự án trên địa bàn từ 02 đơn vị hành chính cấp tỉnh trở lên. ^d26-k8
+
+#### Điều 27. Nhiệm vụ, quyền hạn của Bộ Tài chính
+
+1. Trình Chính phủ dự án luật, nghị quyết của Quốc hội, pháp lệnh, nghị quyết của Ủy ban Thường vụ Quốc hội về lĩnh vực tài chính - ngân sách, kế hoạch tài chính 05 năm quốc gia và các báo cáo, dự án khác về lĩnh vực tài chính - ngân sách; ban hành các văn bản về lĩnh vực tài chính - ngân sách theo thẩm quyền. ^d27-k1
+
 %% trang 25 %%
+25
+
+2. Xây dựng nguyên tắc, tiêu chí và định mức phân bổ chi ngân sách nhà nước trình Chính phủ trình Ủy ban Thường vụ Quốc hội; các chế độ, tiêu chuẩn, định mức, mức chi ngân sách, cơ chế quản lý tài chính - ngân sách, pháp luật về kế toán, thanh toán, quyết toán, mục lục ngân sách nhà nước, chế độ báo cáo, công khai tài chính - ngân sách trình Chính phủ quy định hoặc quy định theo phân cấp của Chính phủ để thi hành thống nhất trong cả nước. ^d27-k2
+
+3. Quyết định chế độ, tiêu chuẩn, định mức, mức chi ngân sách theo phân công của Chính phủ, Thủ tướng Chính phủ. Riêng đối với lĩnh vực khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số thực hiện theo quy định tại khoản 1 Điều 28 của Luật này. ^d27-k3
+
+4. Tổng hợp, lập, trình Chính phủ dự toán ngân sách nhà nước, phương án phân bổ ngân sách trung ương; dự toán điều chỉnh ngân sách nhà nước; phương án sử dụng nguồn tăng thu, dự toán chi còn lại của ngân sách trung ương; quyết toán ngân sách nhà nước hằng năm. ^d27-k4
+
+5. Tổng hợp, trình Thủ tướng Chính phủ quyết định phân bổ chi tiết đối với các khoản dự toán chi hằng năm chưa phân bổ chi tiết theo quy định tại điểm c và điểm d khoản 2 Điều 26 của Luật này. ^d27-k5
+
+6. Quyết định giao chi tiết nhiệm vụ thu, chi ngân sách nhà nước theo quyết định của Thủ tướng Chính phủ và chi tiết nhiệm vụ thu, chi ngân sách nhà nước để thực hiện chức năng, nhiệm vụ quản lý ngành cho từng Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương và từng tỉnh, thành phố. ^d27-k6
+
+7. Tổ chức thực hiện ngân sách nhà nước; thống nhất quản lý và chỉ đạo công tác thu thuế, phí, lệ phí, các khoản vay và thu khác của ngân sách, các khoản viện trợ quốc tế; tổ chức thực hiện chi ngân sách nhà nước theo đúng dự toán được giao. ^d27-k7
+
+8. Chủ trì trình Thủ tướng Chính phủ quyết định sử dụng dự phòng ngân sách trung ương theo quy định tại khoản 3 Điều 26 của Luật này. ^d27-k8
+
+9. Chủ trì xây dựng, trình cấp có thẩm quyền phê duyệt kế hoạch vay, trả nợ công 05 năm; kế hoạch vay, trả nợ công hằng năm. ^d27-k9
+
+10. Kiểm tra các quy định về tài chính - ngân sách của các Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương, Hội đồng nhân dân, Ủy ban nhân dân và Chủ tịch Ủy ban nhân dân cấp tỉnh; trường hợp quy định trong các văn bản đó trái với Hiến pháp, luật, nghị quyết của Quốc hội, pháp lệnh, nghị quyết của Ủy ban Thường vụ Quốc hội và các văn bản của các cơ quan nhà nước cấp trên thì kiến nghị xử lý theo quy định của pháp luật. ^d27-k10
+
+11. Kiểm tra tài chính - ngân sách, xử lý hoặc kiến nghị cấp có thẩm quyền xử lý theo quy định của pháp luật đối với các hành vi vi phạm về chế độ quản lý tài chính - ngân sách của các Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương, địa phương, tổ chức kinh tế, đơn vị hành chính, đơn vị sự nghiệp công lập và đối tượng khác có nghĩa vụ nộp ngân sách nhà nước và sử dụng ngân sách nhà nước. ^d27-k11
+
 %% trang 26 %%
+26
+
+12. Quản lý quỹ ngân sách nhà nước, quỹ dự trữ nhà nước, ngân quỹ nhà nước và các quỹ khác của Nhà nước theo quy định của pháp luật. ^d27-k12
+
+13. Tổng hợp, đánh giá hiệu quả chi ngân sách nhà nước trên cơ sở báo cáo đánh giá hiệu quả chi của các Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương, địa phương. ^d27-k13
+
+14. Thực hiện công khai ngân sách nhà nước theo quy định tại Điều 96 của Luật này. ^d27-k14
+
+15. Trình Thủ tướng Chính phủ quyết định giao, điều chỉnh, bổ sung danh mục và mức chi đầu tư công 05 năm nguồn ngân sách trung ương; trình Chính phủ xem xét, báo cáo Quốc hội việc điều chỉnh kế hoạch tài chính 05 năm quốc gia theo quy định tại khoản 1 Điều 51 của Luật này; trình Chính phủ xem xét, báo cáo Quốc hội, Ủy ban Thường vụ Quốc hội việc sử dụng dự phòng chung đầu tư công nguồn ngân sách trung ương của kế hoạch tài chính 05 năm quốc gia theo quy định tại khoản 3 Điều 50 của Luật này. ^d27-k15
+
+16. Chủ trì, phối hợp với các cơ quan liên quan thẩm định, đánh giá nguồn vốn và khả năng cân đối vốn theo quy định tại khoản 2 và khoản 3 Điều 79 của Luật này. ^d27-k16
+
+17. Trình cấp có thẩm quyền ban hành các quy định về quản lý các chương trình mục tiêu quốc gia; chủ trì tổng hợp, cân đối trình cấp có thẩm quyền quyết định, giao mức chi đầu tư công trong kế hoạch tài chính 05 năm và dự toán ngân sách trung ương hằng năm của các chương trình mục tiêu quốc gia. ^d27-k17
+
+18. Tổ chức thực hiện, theo dõi, kiểm tra, giám sát, đánh giá danh mục và mức chi đầu tư công 05 năm, dự toán chi đầu tư công nguồn ngân sách nhà nước hằng năm, chương trình, dự án và các nhiệm vụ quản lý nhà nước khác về đầu tư công. ^d27-k18
+
+19. Đầu mối giúp Chính phủ thực hiện quản lý nhà nước về đầu tư công; báo cáo Chính phủ tình hình giải ngân dự toán chi đầu tư công hằng năm. ^d27-k19
+
+#### Điều 28. Nhiệm vụ, quyền hạn của Bộ Khoa học và Công nghệ
+
+1. Quyết định hoặc trình cấp có thẩm quyền quyết định chế độ, tiêu chuẩn, định mức, mức chi ngân sách đối với lĩnh vực khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số. ^d28-k1
+
+2. Hướng dẫn, tổng hợp và đề xuất dự toán chi ngân sách nhà nước hằng năm cho lĩnh vực khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số (bao gồm chi đầu tư phát triển và chi thường xuyên) của các Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương và các địa phương theo quy định của Luật này và pháp luật quản lý ngành, lĩnh vực, bảo đảm tổng mức và cơ cấu phù hợp với chủ trương của Đảng và pháp luật của Nhà nước, gửi Bộ Tài chính tổng hợp, trình cấp có thẩm quyền xem xét, quyết định. ^d28-k2
+
 %% trang 27 %%
+27
+
+3. Tổng hợp, đề xuất dự toán chi cho các nhiệm vụ phát sinh trong năm ngân sách thuộc lĩnh vực khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số theo đề nghị của các Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương và tỉnh, thành phố, gửi Bộ Tài chính để tổng hợp, trình Chính phủ, Thủ tướng Chính phủ xem xét, quyết định phân bổ theo thẩm quyền từ các nguồn dự toán chưa phân bổ chi tiết, dự phòng, tăng thu và dự toán chi còn lại của ngân sách trung ương (nếu có). ^d28-k3
+
+4. Hướng dẫn, tổng hợp danh mục và đề xuất mức chi đầu tư công 05 năm từ nguồn ngân sách trung ương cho lĩnh vực khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số của các Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương và các địa phương, gửi Bộ Tài chính tổng hợp trong kế hoạch tài chính 05 năm quốc gia, trình cấp có thẩm quyền xem xét, quyết định theo quy định tại điểm đ khoản 2 Điều 44 của Luật này. ^d28-k4
+
+#### Điều 29. Nhiệm vụ, quyền hạn của Ngân hàng Nhà nước Việt Nam
+
+1. Phối hợp với Bộ Tài chính xây dựng và triển khai thực hiện phương án vay để bù đắp bội chi ngân sách nhà nước. ^d29-k1
+
+2. Tạm ứng cho ngân sách trung ương để xử lý thiếu hụt tạm thời quỹ ngân sách trung ương theo quyết định của Thủ tướng Chính phủ. ^d29-k2
+
+#### Điều 30. Nhiệm vụ, quyền hạn của các Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương
+
+1. Lập dự toán ngân sách hằng năm, lập danh mục và mức chi đầu tư công 05 năm của cơ quan mình. ^d30-k1
+
+2. Phối hợp với Bộ Tài chính và các Bộ, cơ quan khác có liên quan trong quá trình tổng hợp dự toán ngân sách nhà nước, phương án phân bổ ngân sách trung ương hằng năm, kế hoạch tài chính 05 năm quốc gia, quyết toán ngân sách nhà nước hằng năm thuộc ngành, lĩnh vực phụ trách. ^d30-k2
+
+3. Kiểm tra, theo dõi tình hình thực hiện ngân sách thuộc ngành, lĩnh vực phụ trách; thực hiện chức năng quản lý nhà nước về đầu tư công theo quy định của pháp luật; theo dõi, đánh giá, giám sát, kiểm tra tình hình thực hiện danh mục và mức chi đầu tư công 05 năm, dự toán chi đầu tư công hằng năm, chương trình, dự án đầu tư công thuộc phạm vi quản lý. ^d30-k3
+
+4. Báo cáo tình hình thực hiện, kết quả, hiệu quả sử dụng ngân sách thuộc ngành, lĩnh vực phụ trách theo quy định của pháp luật; tình hình thực hiện danh mục và mức chi đầu tư công 05 năm, tình hình và kết quả giải ngân dự toán chi đầu tư công được giao hằng năm của các chương trình, dự án đầu tư công thuộc phạm vi quản lý. ^d30-k4
+
 %% trang 28 %%
+28
+
+5. Ban hành theo thẩm quyền hoặc trình cấp có thẩm quyền ban hành, hướng dẫn, kiểm tra, giám sát việc thực hiện tiêu chuẩn, quy chuẩn, định mức kinh tế - kỹ thuật (bao gồm các định mức kinh tế - kỹ thuật làm cơ sở cho việc quản lý ngân sách theo kết quả thực hiện nhiệm vụ), tiêu chí đánh giá hiệu quả đầu tư thuộc ngành, lĩnh vực phụ trách theo quy định của pháp luật. Trường hợp ban hành tiêu chuẩn, quy chuẩn, định mức kinh tế - kỹ thuật có tác động tới chi ngân sách nhà nước phải có ý kiến thống nhất của Bộ Tài chính về khả năng cân đối nguồn lực thực hiện trước khi ban hành. ^d30-k5
+
+6. Phối hợp với Bộ Tài chính trình Chính phủ trong việc xây dựng chế độ, tiêu chuẩn, định mức, mức chi ngân sách thuộc phạm vi quản lý theo quy định. ^d30-k6
+
+7. Quản lý, tổ chức thực hiện, quyết toán, công khai đối với dự toán ngân sách được giao; bảo đảm thu, chi ngân sách nhà nước đúng quy định của pháp luật và hiệu quả ngân sách nhà nước. ^d30-k7
+
+8. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, cơ quan khác ở trung ương tổ chức thực hiện đúng nhiệm vụ, quyền hạn được giao trong lĩnh vực tài chính - ngân sách, giải trình với cơ quan chức năng khi được yêu cầu và chịu trách nhiệm về những sai sót, sai phạm thuộc phạm vi quản lý theo quy định của pháp luật. ^d30-k8
+
+9. Chủ trì, phối hợp với các cơ quan liên quan thẩm định, đánh giá nguồn vốn và khả năng cân đối vốn các dự án theo quy định tại khoản 4 Điều 79 của Luật này. ^d30-k9
+
+10. Quyết định chủ trương đầu tư chương trình, dự án đầu tư công quy định tại khoản 4 và khoản 8 Điều 75 của Luật này; quyết định đầu tư chương trình, dự án đầu tư công quy định tại điểm a và điểm b khoản 1, khoản 4 Điều 81 của Luật này và cho ý kiến về sự cần thiết, nguồn vốn, khả năng cân đối vốn trước khi cấp có thẩm quyền quyết định đầu tư dự án nhóm C quy định tại điểm c khoản 1 và điểm b khoản 4 Điều 81 của Luật này. ^d30-k10
+
+11. Phối hợp với các Bộ, địa phương, cơ quan khác có liên quan trong việc thực hiện danh mục và mức chi đầu tư công 05 năm, chương trình, dự án đầu tư công theo chức năng, nhiệm vụ được giao. ^d30-k11
+
+#### Điều 31. Nhiệm vụ, quyền hạn của Hội đồng nhân dân các cấp
+
+1. Căn cứ vào nhiệm vụ thu, chi ngân sách được cấp trên giao và tình hình thực tế tại địa phương, quyết định: ^d31-k1
+
+a) Dự toán thu ngân sách nhà nước trên địa bàn bao gồm thu nội địa, thu dầu thô, thu từ hoạt động xuất khẩu, nhập khẩu và thu viện trợ không hoàn lại; bảo đảm không thấp hơn dự toán thu ngân sách nhà nước được cấp trên giao; ^d31-k1-a
+
+b) Dự toán thu ngân sách địa phương bao gồm các khoản thu ngân sách địa phương hưởng 100%, phần ngân sách địa phương được hưởng từ các khoản thu phân chia theo tỷ lệ phần trăm (%) và thu bổ sung từ ngân sách cấp trên; ^d31-k1-b
+
 %% trang 29 %%
+29
+
+c) Dự toán chi ngân sách địa phương bao gồm chi ngân sách cấp mình và chi ngân sách địa phương cấp dưới, chi tiết theo chi đầu tư phát triển, chi thường xuyên, chi trả nợ lãi, chi viện trợ, chi cho vay, chi bổ sung quỹ dự trữ tài chính, dự phòng ngân sách; ^d31-k1-c
+
+Đối với dự toán chi lĩnh vực giáo dục, đào tạo và dạy nghề, lĩnh vực khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số, bảo đảm không thấp hơn dự toán được cấp trên giao;
+
+d) Tổng mức vay của ngân sách địa phương. ^d31-k1-d
+
+2. Quyết định phân bổ dự toán ngân sách cấp mình: ^d31-k2
+
+a) Tổng số chi ngân sách bao gồm các khoản đã phân bổ chi tiết và các khoản chưa phân bổ chi tiết; chi đầu tư phát triển, chi thường xuyên, chi bổ sung quỹ dự trữ tài chính địa phương; dự phòng ngân sách; ^d31-k2-a
+
+b) Dự toán chi đầu tư phát triển và chi thường xuyên của từng cơ quan, đơn vị thuộc cấp mình; đối với chi đầu tư công, phân bổ chi tiết danh mục và mức chi cho từng dự án, nhiệm vụ; ^d31-k2-b
+
+c) Mức bổ sung cho ngân sách từng địa phương cấp xã bao gồm bổ sung cân đối ngân sách, bổ sung có mục tiêu; đối với số bổ sung có mục tiêu chi đầu tư công, phân bổ chi tiết danh mục và mức chi cho từng dự án, nhiệm vụ. ^d31-k2-c
+
+3. Phê chuẩn quyết toán ngân sách địa phương. ^d31-k3
+
+4. Quyết định các chủ trương, biện pháp để triển khai thực hiện ngân sách địa phương. ^d31-k4
+
+5. Quyết định điều chỉnh dự toán ngân sách địa phương theo quy định tại các khoản 1, 4 và 5 Điều 62 của Luật này. ^d31-k5
+
+6. Giám sát việc thực hiện ngân sách đã được Hội đồng nhân dân quyết định. ^d31-k6
+
+7. Đình chỉ, bãi bỏ các văn bản về lĩnh vực tài chính - ngân sách theo thẩm quyền quy định tại Hiến pháp và pháp luật có liên quan. ^d31-k7
+
+8. Giám sát các dự án sử dụng vốn đầu tư công nguồn ngân sách nhà nước giao cho địa phương quản lý, bao gồm vốn ngân sách trung ương, vốn ngân sách địa phương; các dự án sử dụng vốn từ nguồn thu hợp pháp của các cơ quan nhà nước, đơn vị sự nghiệp công lập dành để đầu tư do địa phương quản lý. ^d31-k8
+
+9. Ngoài nhiệm vụ, quyền hạn quy định tại các khoản 1, 2, 3, 4, 5, 6, 7 và 8 Điều này, Hội đồng nhân dân cấp tỉnh có các nhiệm vụ, quyền hạn sau đây: ^d31-k9
+
+a) Quyết định kế hoạch tài chính 05 năm và điều chỉnh kế hoạch tài chính 05 năm của địa phương theo quy định tại khoản 2 Điều 48 và khoản 4 Điều 51 của Luật này; ^d31-k9-a
+
 %% trang 30 %%
+30
+
+b) Quyết định dự toán chi trả nợ lãi, chi viện trợ, chi cho vay, chi bổ sung quỹ dự trữ tài chính địa phương, bội chi ngân sách địa phương và nguồn bù đắp bội chi ngân sách địa phương hằng năm; ^d31-k9-b
+
+c) Quyết định nguồn trả nợ gốc vay của ngân sách địa phương hằng năm; ^d31-k9-c
+
+d) Quyết định việc phân cấp nguồn thu, nhiệm vụ chi giữa ngân sách cấp tỉnh và ngân sách cấp xã theo quy định tại khoản 3 Điều 10 và Điều 41 của Luật này; ^d31-k9-d
+
+đ) Quyết định tỷ lệ phần trăm (%) phân chia giữa ngân sách cấp tỉnh và ngân sách cấp xã đối với phần ngân sách địa phương được hưởng theo phân cấp quy định tại khoản 1 và khoản 2 Điều 38 của Luật này; ^d31-k9-dd
+
+e) Quyết định thu phí, lệ phí và các khoản đóng góp của nhân dân theo quy định của pháp luật; được ban hành một số khoản thu phí, lệ phí ngoài danh mục quy định của Luật Phí và lệ phí. ^d31-k9-e
+
+Việc ban hành khoản thu phí, lệ phí ngoài danh mục quy định tại điểm này phải phù hợp với khả năng và yêu cầu phát triển của địa phương; tạo môi trường sản xuất, kinh doanh thuận lợi cho doanh nghiệp; bảo đảm sự thống nhất của thị trường, không làm cản trở lưu thông hàng hóa, dịch vụ; thực hiện điều tiết hợp lý đối với hàng hóa, dịch vụ và nguồn thu nhập hợp pháp của tổ chức, cá nhân trên địa bàn địa phương;
+
+g) Quyết định nguyên tắc, tiêu chí và định mức phân bổ chi ngân sách của ngân sách địa phương; ^d31-k9-g
+
+h) Quyết định cụ thể hoặc giao cho Ủy ban nhân dân cấp tỉnh quyết định cụ thể đối với một số chế độ, tiêu chuẩn, định mức, mức chi ngân sách căn cứ khung, mức tối đa hoặc tối thiểu do Chính phủ hoặc Bộ Tài chính ban hành và phù hợp với khả năng cân đối của ngân sách địa phương; ^d31-k9-h
+
+i) Quyết định giao Hội đồng nhân dân cấp xã ban hành chế độ chi ngân sách phù hợp với khả năng quản lý và khả năng cân đối của ngân sách cấp xã; ^d31-k9-i
+
+k) Quy định về việc thưởng vượt thu so với dự toán từ ngân sách cấp tỉnh cho ngân sách cấp xã; ^d31-k9-k
+
+l) Quyết định các chế độ chi ngân sách để thực hiện nhiệm vụ phát triển kinh tế - xã hội, an sinh xã hội, bảo đảm trật tự, an toàn xã hội trên địa bàn, phù hợp với tình hình thực tế và khả năng cân đối của ngân sách địa phương; ^d31-k9-l
+
+m) Quyết định chi viện trợ; ^d31-k9-m
+
+n) Quyết định chủ trương đầu tư chương trình, dự án của địa phương được đầu tư từ nguồn ngân sách nhà nước quy định tại khoản 5 Điều 75 của Luật này. ^d31-k9-n
+
 %% trang 31 %%
+31
+
+10. Ngoài nhiệm vụ, quyền hạn quy định tại các khoản 1, 2, 3, 4, 5, 6, 7 và 8 Điều này, Hội đồng nhân dân cấp xã quyết định danh mục và mức chi đầu tư công 05 năm của mình theo quy định tại điểm b khoản 2 Điều 50 của Luật này. ^d31-k10
+
+11. Chính phủ quy định chi tiết các điểm h, l và m khoản 9 Điều này. ^d31-k11
+
+#### Điều 32. Nhiệm vụ, quyền hạn của Ủy ban nhân dân các cấp
+
+1. Lập dự toán ngân sách địa phương, phương án phân bổ ngân sách cấp mình theo các nội dung quy định tại khoản 1 và khoản 2 Điều 31 của Luật này; dự toán điều chỉnh ngân sách địa phương trong các trường hợp quy định tại các khoản 1, 4 và 5 Điều 62 của Luật này, trình Hội đồng nhân dân cùng cấp quyết định. ^d32-k1
+
+Căn cứ nghị quyết của Hội đồng nhân dân cùng cấp, Ủy ban nhân dân cấp xã báo cáo Ủy ban nhân dân cấp tỉnh và cơ quan tài chính cấp tỉnh, Ủy ban nhân dân cấp tỉnh báo cáo Bộ Tài chính dự toán ngân sách địa phương, dự toán điều chỉnh ngân sách địa phương và phương án phân bổ ngân sách cấp mình.
+
+2. Lập quyết toán ngân sách địa phương trình Hội đồng nhân dân cùng cấp phê chuẩn. Căn cứ nghị quyết của Hội đồng nhân dân cùng cấp, Ủy ban nhân dân cấp xã báo cáo Ủy ban nhân dân cấp tỉnh và cơ quan tài chính cấp tỉnh, Ủy ban nhân dân cấp tỉnh báo cáo Bộ Tài chính quyết toán ngân sách địa phương. ^d32-k2
+
+3. Quyết định sử dụng số tăng thu so với dự toán, dự toán chi còn lại của ngân sách cấp mình, báo cáo Thường trực Hội đồng nhân dân cùng cấp kết quả phân bổ, báo cáo Hội đồng nhân dân cùng cấp tại kỳ họp thường lệ gần nhất theo quy định tại điểm b khoản 1 và khoản 2 Điều 69 của Luật này. ^d32-k3
+
+4. Căn cứ vào nghị quyết của Hội đồng nhân dân cùng cấp, quyết định: ^d32-k4
+
+a) Giao nhiệm vụ thu, chi ngân sách cho từng cơ quan, đơn vị trực thuộc; chi đầu tư phát triển bao gồm chi đầu tư công chi tiết danh mục và mức chi cho từng dự án, nhiệm vụ, chi đầu tư phát triển khác và chi tiết lĩnh vực giáo dục, đào tạo và dạy nghề, lĩnh vực khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số; chi thường xuyên chi tiết theo từng lĩnh vực; ^d32-k4-a
+
+b) Giao nhiệm vụ thu, chi, mức bổ sung cho ngân sách cấp dưới và tỷ lệ phần trăm (%) phân chia giữa ngân sách cấp tỉnh và ngân sách cấp xã đối với các khoản thu phân chia; chi đầu tư phát triển, chi thường xuyên chi tiết lĩnh vực giáo dục, đào tạo và dạy nghề, lĩnh vực khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số. Đối với số bổ sung có mục tiêu chi đầu tư công, chi tiết danh mục và mức chi cho từng dự án, nhiệm vụ; ^d32-k4-b
+
+c) Phân bổ chi tiết theo từng lĩnh vực chi thường xuyên và phân bổ chi tiết chi đầu tư phát triển cho lĩnh vực giáo dục, đào tạo và dạy nghề, lĩnh vực khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số từ khoản dự toán chi chưa phân bổ chi tiết của ngân sách cấp mình đã được Hội đồng nhân dân cùng cấp quyết định theo quy định tại điểm a khoản 2 Điều 31 của Luật này; ^d32-k4-c
+
 %% trang 32 %%
+32
+
+d) Phân bổ, giao bổ sung dự toán cho các cơ quan, đơn vị và ngân sách cấp dưới từ khoản dự toán chi chưa phân bổ chi tiết của ngân sách cấp mình quy định tại điểm a khoản 2 Điều 31 của Luật này và điểm c khoản này; dự toán kinh phí do ngân sách cấp trên bổ sung có mục tiêu trong năm, bảo đảm kịp thời, tiết kiệm, hiệu quả, tuân thủ đúng quy định của pháp luật, định kỳ báo cáo Thường trực Hội đồng nhân dân cùng cấp và báo cáo Hội đồng nhân dân cùng cấp tại kỳ họp thường lệ gần nhất; ^d32-k4-d
+
+đ) Giao danh mục và mức chi đầu tư công 05 năm nguồn vốn ngân sách địa phương theo quy định tại Điều 50 của Luật này. ^d32-k4-dd
+
+5. Điều chỉnh dự toán ngân sách địa phương theo quy định tại khoản 3 Điều 62 của Luật này. ^d32-k5
+
+6. Quyết định các giải pháp và tổ chức thực hiện dự toán ngân sách địa phương được Hội đồng nhân dân quyết định; kiểm tra, báo cáo việc thực hiện ngân sách địa phương. ^d32-k6
+
+7. Phối hợp với các cơ quan nhà nước cấp trên trong việc quản lý ngân sách nhà nước trên địa bàn. ^d32-k7
+
+8. Báo cáo, công khai ngân sách nhà nước theo quy định của Luật này, quy định khác của pháp luật có liên quan. ^d32-k8
+
+9. Thực hiện quản lý ngân sách theo kết quả thực hiện nhiệm vụ theo quy định của Chính phủ. ^d32-k9
+
+10. Chỉ đạo cơ quan tài chính địa phương chủ trì, phối hợp với các cơ quan liên quan giúp Ủy ban nhân dân thực hiện nhiệm vụ theo quy định tại các khoản 1, 2, 3, 4, 5, 6, 7, 8, 9, 11 và 12 Điều này. ^d32-k10
+
+11. Ngoài các nhiệm vụ, quyền hạn quy định tại các khoản 1, 2, 3, 4, 5, 6, 7, 8, 9 và 10 Điều này, Ủy ban nhân dân cấp tỉnh có nhiệm vụ, quyền hạn sau đây: ^d32-k11
+
+a) Quyết định cụ thể đối với một số chế độ, tiêu chuẩn, định mức, mức chi ngân sách do Hội đồng nhân dân giao. ^d32-k11-a
+
+Quyết định một số chế độ chi ngân sách cấp bách phòng, chống, khắc phục hậu quả thiên tai, thảm họa, dịch bệnh và báo cáo Hội đồng nhân dân tại kỳ họp thường lệ gần nhất;
+
+b) Lập và trình Hội đồng nhân dân cấp tỉnh quyết định các nội dung quy định tại khoản 9 Điều 31 của Luật này; ^d32-k11-b
+
+c) Quyết định sử dụng quỹ dự trữ tài chính và các quỹ tài chính khác của Nhà nước theo quy định của Luật này, quy định khác của pháp luật có liên quan; ^d32-k11-c
+
+d) Kiểm tra nghị quyết của Hội đồng nhân dân cấp xã về lĩnh vực tài chính - ngân sách; ^d32-k11-d
+
 %% trang 33 %%
+33
+
+đ) Thực hiện chức năng quản lý nhà nước về đầu tư công trên địa bàn theo quy định của pháp luật; ^d32-k11-dd
+
+e) Quyết định chủ trương đầu tư dự án theo quy định tại khoản 6 Điều 75 của Luật này, báo cáo Hội đồng nhân dân cấp tỉnh tại kỳ họp thường lệ gần nhất; cho ý kiến về sự cần thiết, nguồn vốn, khả năng cân đối vốn trước khi cấp có thẩm quyền quyết định đầu tư dự án nhóm C theo quy định tại điểm d khoản 2 Điều 81 của Luật này; ^d32-k11-e
+
+g) Tổ chức thực hiện, theo dõi, đánh giá, giám sát, kiểm tra, thanh tra tình hình thực hiện danh mục và mức chi đầu tư công 05 năm, tình hình và kết quả giải ngân dự toán chi đầu tư công được giao hằng năm của các chương trình, dự án đầu tư công thuộc phạm vi quản lý; phối hợp với Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương tổ chức thực hiện, theo dõi, kiểm tra, đánh giá chương trình, dự án đầu tư công trên địa bàn tỉnh; ^d32-k11-g
+
+h) Quy định nguyên tắc hỗ trợ có mục tiêu từ ngân sách cấp tỉnh cho ngân sách cấp xã theo quy định tại khoản 3 Điều 43 của Luật này. ^d32-k11-h
+
+12. Ngoài các nhiệm vụ, quyền hạn quy định tại các khoản 1, 2, 3, 4, 5, 6, 7, 8, 9 và 10 Điều này, Ủy ban nhân dân cấp xã có nhiệm vụ, quyền hạn sau đây: ^d32-k12
+
+a) Tổ chức thẩm định dự án thuộc cấp mình quản lý; ^d32-k12-a
+
+b) Tổ chức lập, trình Hội đồng nhân dân cấp xã quyết định danh mục và mức chi đầu tư công 05 năm thuộc cấp mình quản lý; ^d32-k12-b
+
+c) Quyết định chủ trương đầu tư dự án đầu tư công theo quy định tại khoản 7 Điều 75 của Luật này, báo cáo Hội đồng nhân dân cấp xã tại kỳ họp thường lệ gần nhất; cho ý kiến về sự cần thiết, nguồn vốn, khả năng cân đối vốn trước khi cấp có thẩm quyền quyết định đầu tư dự án nhóm C theo quy định tại điểm b khoản 3 Điều 81 của Luật này; ^d32-k12-c
+
+d) Tổ chức thực hiện, theo dõi, đánh giá, giám sát, kiểm tra danh mục và mức chi đầu tư công 05 năm, tình hình và kết quả giải ngân dự toán chi đầu tư công được giao hằng năm của các chương trình, dự án và các nhiệm vụ quản lý nhà nước khác về đầu tư công theo phân cấp quản lý; phối hợp với cơ quan, tổ chức có liên quan triển khai thực hiện, theo dõi, kiểm tra, đánh giá chương trình, dự án trên địa bàn xã. ^d32-k12-d
+
+13. Chủ tịch Ủy ban nhân dân các cấp tổ chức thực hiện đúng nhiệm vụ, quyền hạn được giao trong lĩnh vực tài chính - ngân sách, giải trình với cơ quan chức năng khi được yêu cầu và chịu trách nhiệm về những hành vi vi phạm pháp luật thuộc phạm vi quản lý theo quy định của pháp luật. ^d32-k13
+
+14. Chủ tịch Ủy ban nhân dân cấp tỉnh có nhiệm vụ, quyền hạn sau đây: ^d32-k14
+
+a) Quyết định đầu tư chương trình, dự án đầu tư công theo thẩm quyền quy định tại khoản 2 Điều 81 của Luật này; ^d32-k14-a
+
 %% trang 34 %%
+34
+
+b) Phân công Phó Chủ tịch Ủy ban nhân dân cấp tỉnh, ủy quyền cho Chủ tịch Ủy ban nhân dân cấp xã hoặc người đứng đầu cơ quan chuyên môn quyết định đầu tư đối với dự án đầu tư công nhóm B, nhóm C thuộc cấp tỉnh quản lý; ^d32-k14-b
+
+c) Giao một Ủy ban nhân dân cấp xã là cơ quan chủ quản thực hiện dự án đầu tư công trên địa bàn từ 02 đơn vị hành chính cấp xã trở lên; ^d32-k14-c
+
+d) Quyết định việc điều phối, lồng ghép các nguồn vốn thực hiện các chương trình, dự án sử dụng vốn đầu tư công nguồn ngân sách địa phương, các khoản vốn vay khác của ngân sách địa phương để đầu tư nhưng không làm thay đổi mục tiêu thực hiện của chương trình, dự án. ^d32-k14-d
+
+15. Chủ tịch Ủy ban nhân dân cấp xã quyết định đầu tư dự án đầu tư công theo quy định tại khoản 3 Điều 81 của Luật này. ^d32-k15
+
+#### Điều 33. Nhiệm vụ, quyền hạn của đơn vị dự toán ngân sách
+
+1. Lập dự toán thu, chi ngân sách hằng năm; thực hiện phân bổ dự toán ngân sách được cấp có thẩm quyền giao cho các đơn vị trực thuộc, đơn vị được giao dự toán theo quy định tại khoản 1 Điều 59 của Luật này và điều chỉnh phân bổ dự toán đã giao cho các đơn vị sử dụng ngân sách theo quy định tại Điều 63 của Luật này. ^d33-k1
+
+2. Tổ chức thực hiện dự toán thu, chi ngân sách được giao; nộp đầy đủ, đúng hạn các khoản phải nộp ngân sách theo quy định của pháp luật; chi đúng chế độ, chính sách, đúng mục đích, đúng đối tượng, bảo đảm tiết kiệm, hiệu quả. ^d33-k2
+
+3. Hướng dẫn, kiểm tra việc thực hiện thu, chi ngân sách đối với các đơn vị trực thuộc, đơn vị được giao dự toán theo quy định tại khoản 1 Điều 59 của Luật này. ^d33-k3
+
+4. Chấp hành đúng quy định của pháp luật về kế toán, thống kê; báo cáo, quyết toán và công khai ngân sách theo quy định của pháp luật; xét duyệt quyết toán đối với các đơn vị dự toán cấp dưới. ^d33-k4
+
+5. Ngoài nhiệm vụ, quyền hạn quy định tại các khoản 1, 2, 3 và 4 Điều này, đơn vị sự nghiệp công lập được chủ động sử dụng nguồn thu phí và các nguồn thu hợp pháp khác để phát triển và nâng cao chất lượng, hiệu quả hoạt động theo quy định của Chính phủ. ^d33-k5
+
+6. Đơn vị sự nghiệp công lập và cơ quan nhà nước thực hiện cơ chế tự chủ, tự chịu trách nhiệm về sử dụng biên chế và kinh phí phải ban hành quy chế chi tiêu nội bộ phù hợp với dự toán được giao tự chủ theo quy định của pháp luật. ^d33-k6
+
+7. Thủ trưởng các đơn vị dự toán ngân sách thực hiện đúng nhiệm vụ, quyền hạn được giao trong lĩnh vực tài chính - ngân sách, giải trình với cơ quan chức năng khi được yêu cầu và chịu trách nhiệm toàn diện theo quy định của pháp luật về việc lập dự toán, thực hiện dự toán, quyết toán ngân sách và những hành vi vi phạm pháp luật thuộc phạm vi quản lý; thực hiện đánh giá hiệu quả đầu tư trong đề xuất, phân bổ, quản lý, sử dụng ngân sách nhà nước chi đầu tư công cho các chương trình, dự án, nhiệm vụ thuộc phạm vi quản lý. ^d33-k7
+
 %% trang 35 %%
+35
+
+#### Điều 34. Nhiệm vụ, quyền hạn của chủ chương trình, chủ đầu tư dự án đầu tư công
+
+1. Chịu trách nhiệm trước pháp luật về lập chương trình, dự án và nội dung của hồ sơ trình cấp có thẩm quyền thẩm định, thẩm tra, quyết định chương trình, dự án đầu tư. ^d34-k1
+
+2. Cung cấp các tài liệu cần thiết cho các cơ quan thẩm định, thẩm tra chương trình, dự án. ^d34-k2
+
+3. Đề xuất giải pháp huy động các nguồn vốn để thực hiện chương trình, dự án theo đúng tiến độ, thời gian quy định. ^d34-k3
+
+4. Chịu trách nhiệm tổ chức quản lý, thực hiện chương trình, dự án bảo đảm đúng mục tiêu, tiến độ, chất lượng và hiệu quả của chương trình, dự án; quản lý, sử dụng ngân sách nhà nước chi đầu tư công và tổ chức thực hiện giải ngân theo đúng dự toán được giao hằng năm theo quy định của pháp luật. ^d34-k4
+
+5. Chấp hành đúng quy định của pháp luật về hợp đồng, kế toán, thống kê, báo cáo, quyết toán, công khai và lưu trữ hồ sơ dự án. ^d34-k5
+
+Báo cáo, cung cấp thông tin cho các cơ quan quản lý, Ủy ban Mặt trận Tổ quốc Việt Nam các cấp về việc thực hiện chương trình, dự án theo quy định của Luật này và quy định khác của pháp luật có liên quan.
+
+#### Điều 35. Quyền, trách nhiệm, nghĩa vụ của cơ quan, tổ chức, đơn vị, cá nhân có liên quan đến ngân sách nhà nước
+
+1. Quyền, nghĩa vụ của cơ quan, tổ chức, đơn vị, cá nhân có liên quan đến ngân sách nhà nước: ^d35-k1
+
+a) Nộp đầy đủ, đúng hạn các khoản thuế, phí, lệ phí và các khoản phải nộp khác vào ngân sách nhà nước theo quy định của pháp luật; ^d35-k1-a
+
+b) Trường hợp được Nhà nước trợ cấp, hỗ trợ vốn và kinh phí theo dự toán được giao thì phải quản lý, sử dụng các khoản vốn và kinh phí đó đúng mục đích, đúng chế độ, tiết kiệm, hiệu quả và quyết toán với cơ quan tài chính; ^d35-k1-b
+
+c) Chấp hành đúng quy định của pháp luật về kế toán, thống kê và công khai ngân sách; ^d35-k1-c
+
+d) Được cung cấp thông tin, tham gia giám sát cộng đồng về tài chính - ngân sách theo quy định của pháp luật; ^d35-k1-d
+
+đ) Chịu trách nhiệm về những sai sót, sai phạm theo quy định của pháp luật. ^d35-k1-dd
+
 %% trang 36 %%
+36
+
+2. Quyền và trách nhiệm của cơ quan, tổ chức, cá nhân trong việc đề xuất chủ trương đầu tư chương trình, dự án đầu tư công: ^d35-k2
+
+a) Đề xuất chương trình, dự án phù hợp với chiến lược, kế hoạch phát triển kinh tế - xã hội và quy hoạch theo quy định của pháp luật về quy hoạch trong từng thời kỳ; đánh giá hiệu quả đầu tư của chương trình, dự án đề xuất; ^d35-k2-a
+
+b) Bảo đảm huy động và cân đối được nguồn lực để thực hiện chương trình, dự án hoàn thành đúng tiến độ, thời gian quy định; ^d35-k2-b
+
+c) Đề xuất cấp có thẩm quyền xem xét, quyết định chủ trương đầu tư khi chương trình không trùng lặp với chương trình khác và với nhiệm vụ thường xuyên theo chức năng, nhiệm vụ được giao; ^d35-k2-c
+
+d) Chịu trách nhiệm về thông tin, số liệu liên quan đến chương trình, dự án đề xuất. ^d35-k2-d
+
+3. Quyền và trách nhiệm của cơ quan, tổ chức, cá nhân liên quan đến tư vấn thiết kế chương trình, dự án đầu tư công: ^d35-k3
+
+a) Tổ chức tư vấn thiết kế có quyền yêu cầu chủ chương trình, chủ đầu tư cung cấp thông tin, tài liệu liên quan đến việc thiết kế chương trình, dự án; ^d35-k3-a
+
+b) Thiết kế chương trình, dự án theo đúng quy chuẩn, tiêu chuẩn áp dụng, định mức và giải pháp kỹ thuật bảo đảm chất lượng; ^d35-k3-b
+
+c) Chịu trách nhiệm trước pháp luật và chủ chương trình, chủ đầu tư về kết quả thiết kế chương trình, dự án. ^d35-k3-c
+
+4. Quyền và trách nhiệm của cơ quan, tổ chức, cá nhân liên quan đến thẩm định chương trình, dự án đầu tư công: ^d35-k4
+
+a) Yêu cầu chủ chương trình, chủ đầu tư và các cơ quan liên quan cung cấp đầy đủ thông tin, tài liệu phục vụ công tác thẩm định theo quy định của pháp luật; ^d35-k4-a
+
+b) Thực hiện việc thẩm định theo quy định của pháp luật, chịu trách nhiệm về kết quả thẩm định và những kiến nghị của mình; ^d35-k4-b
+
+c) Việc thẩm định phải bảo đảm tính độc lập, trung thực, khách quan, tuân thủ quy định của Luật này và quy định khác của pháp luật có liên quan; ^d35-k4-c
+
+d) Chịu trách nhiệm trước pháp luật về tính chính xác, trung thực của kết quả thẩm định và các kiến nghị của mình. ^d35-k4-d
+
+5. Quyền và trách nhiệm của Ban quản lý chương trình, dự án đầu tư công: ^d35-k5
+
+a) Đề xuất các phương án, giải pháp và tổ chức quản lý, thực hiện chương trình, dự án bảo đảm đúng mục tiêu, tiến độ, chất lượng theo ủy quyền của chủ chương trình, chủ đầu tư; ^d35-k5-a
+
+b) Quản lý, sử dụng ngân sách nhà nước chi đầu tư công và tổ chức thực hiện giải ngân theo đúng dự toán được giao hằng năm theo quy định của pháp luật; ^d35-k5-b
+
 %% trang 37 %%
+37
+
+c) Định kỳ hoặc đột xuất báo cáo chủ chương trình, chủ đầu tư về tình hình triển khai thực hiện chương trình, dự án và kết quả giải ngân dự toán chi đầu tư công được giao. ^d35-k5-c
+
+6. Quyền và trách nhiệm của cơ quan, tổ chức, cá nhân thực hiện theo dõi, đánh giá và kiểm tra danh mục và mức chi đầu tư công 05 năm, dự toán chi đầu tư công hằng năm, chương trình, dự án đầu tư công: ^d35-k6
+
+a) Yêu cầu chủ chương trình, chủ đầu tư và các cơ quan liên quan cung cấp đầy đủ thông tin, tài liệu phục vụ công tác theo dõi, đánh giá, giám sát, kiểm tra theo quy định của pháp luật; ^d35-k6-a
+
+b) Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, cơ quan khác ở trung ương, Chủ tịch Ủy ban nhân dân các cấp, chủ chương trình, chủ đầu tư chịu trách nhiệm về hậu quả do không tổ chức thực hiện việc theo dõi, đánh giá, giám sát, kiểm tra danh mục và mức chi đầu tư công 05 năm, dự toán chi đầu tư công hằng năm, chương trình, dự án hoặc không báo cáo theo quy định; ^d35-k6-b
+
+c) Cơ quan, tổ chức, cá nhân được giao nhiệm vụ thực hiện theo dõi, đánh giá, giám sát, kiểm tra danh mục và mức chi đầu tư công 05 năm, dự toán chi đầu tư công hằng năm, chương trình, dự án và chịu trách nhiệm về nội dung các báo cáo của mình; ^d35-k6-c
+
+d) Chủ chương trình, chủ đầu tư dự án đầu tư công chịu trách nhiệm về nội dung báo cáo và chịu trách nhiệm theo quy định của pháp luật nếu báo cáo, cung cấp thông tin không chính xác về tình hình thực hiện đầu tư công trong phạm vi quản lý. ^d35-k6-d
+
+## Chương III – NGUỒN THU, NHIỆM VỤ CHI CỦA NGÂN SÁCH CÁC CẤP
+
+#### Điều 36. Nguồn thu của ngân sách trung ương
+
+1. Các khoản thu ngân sách trung ương hưởng 100% bao gồm: ^d36-k1
+
+a) Thuế xuất khẩu, thuế nhập khẩu, thuế nhập khẩu bổ sung; ^d36-k1-a
+
+b) Thuế tiêu thụ đặc biệt thu từ hàng hóa nhập khẩu; ^d36-k1-b
+
+c) Thuế tài nguyên, thuế giá trị gia tăng, thuế thu nhập doanh nghiệp, lãi được chia cho nước chủ nhà và các khoản thu khác từ hoạt động thăm dò, khai thác dầu, khí; ^d36-k1-c
+
+d) Viện trợ không hoàn lại của Chính phủ các nước, tổ chức quốc tế, tổ chức khác, cá nhân nước ngoài cho Nhà nước, Chính phủ Việt Nam; ^d36-k1-d
+
+đ) Phí thu từ các hoạt động dịch vụ do các cơ quan nhà nước trung ương thực hiện. Các khoản phí thu từ hoạt động dịch vụ do đơn vị sự nghiệp công lập và tổ chức do trung ương quản lý được cơ quan có thẩm quyền giao cung cấp dịch vụ công nộp ngân sách nhà nước theo quy định của pháp luật; ^d36-k1-dd
+
 %% trang 38 %%
+38
+
+e) Lệ phí do các cơ quan nhà nước trung ương thu, trừ lệ phí trước bạ quy định tại điểm e khoản 1 Điều 38 của Luật này; ^d36-k1-e
+
+g) Tiền thu từ xử phạt vi phạm hành chính, phạt khác theo quy định của pháp luật do các cơ quan nhà nước trung ương thực hiện; ^d36-k1-g
+
+h) Thu nộp ngân sách nhà nước từ khai thác, xử lý tài sản công do cơ quan, tổ chức, đơn vị, doanh nghiệp thuộc trung ương quản lý, xử lý theo quy định của pháp luật về quản lý, sử dụng tài sản công; ^d36-k1-h
+
+i) Các khoản thu hồi vốn của ngân sách trung ương đầu tư tại các tổ chức kinh tế; cổ tức được chia bằng tiền, lợi nhuận được chia tại công ty cổ phần, công ty trách nhiệm hữu hạn hai thành viên trở lên có vốn góp của Nhà nước do Bộ, cơ quan ngang Bộ, tổ chức được Chính phủ giao là cơ quan đại diện chủ sở hữu; thu phần lợi nhuận sau thuế còn lại nộp ngân sách nhà nước của doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ do Bộ, cơ quan ngang Bộ, tổ chức được Chính phủ giao là cơ quan đại diện chủ sở hữu theo quy định của pháp luật về quản lý và đầu tư vốn nhà nước tại doanh nghiệp; chênh lệch thu lớn hơn chi của Ngân hàng Nhà nước Việt Nam sau khi trừ khoản dự phòng rủi ro, trích lập các quỹ và bù đắp chênh lệch chi lớn hơn thu các năm trước (nếu có) theo quy định của pháp luật; ^d36-k1-i
+
+k) Thu từ quỹ dự trữ tài chính trung ương; ^d36-k1-k
+
+l) Thu kết dư ngân sách trung ương; ^d36-k1-l
+
+m) Thu chuyển nguồn ngân sách trung ương từ năm trước chuyển sang; ^d36-k1-m
+
+n) Thuế thu nhập doanh nghiệp bổ sung theo quy định chống xói mòn cơ sở thuế toàn cầu; ^d36-k1-n
+
+o) Thu từ nhà cung cấp nước ngoài; ^d36-k1-o
+
+p) Thu tiền cấp quyền sử dụng tần số vô tuyến điện; ^d36-k1-p
+
+q) Các khoản thu khác theo quy định của pháp luật. ^d36-k1-q
+
+2. Các khoản thu phân chia và tỷ lệ phần trăm (%) giữa ngân sách trung ương và ngân sách địa phương bao gồm: ^d36-k2
+
+a) Thuế thu nhập doanh nghiệp (không bao gồm thuế thu nhập doanh nghiệp thu từ hoạt động thăm dò, khai thác dầu, khí, hoạt động xổ số, thu từ nhà cung cấp nước ngoài và thuế thu nhập doanh nghiệp bổ sung theo quy định chống xói mòn cơ sở thuế toàn cầu); ^d36-k2-a
+
+b) Thuế thu nhập cá nhân; ^d36-k2-b
+
+c) Thuế tiêu thụ đặc biệt (không bao gồm thuế tiêu thụ đặc biệt thu từ hàng hóa nhập khẩu, thu từ hoạt động xổ số) sau khi trừ số thuế tiêu thụ đặc biệt được hoàn theo quy định của pháp luật; ^d36-k2-c
+
+d) Thuế bảo vệ môi trường; ^d36-k2-d
+
 %% trang 39 %%
+39
+
+đ) Thu tiền cấp quyền khai thác khoáng sản, tài nguyên nước do cơ quan có thẩm quyền của trung ương cấp phép thực hiện phân chia: ngân sách trung ương hưởng 70%, ngân sách địa phương hưởng 30%; ^d36-k2-dd
+
+e) Thuế giá trị gia tăng (không bao gồm số thuế giá trị gia tăng thu từ hoạt động thăm dò, khai thác dầu, khí, hoạt động xổ số, nhà cung cấp nước ngoài), sau khi trừ số thuế giá trị gia tăng được hoàn theo quy định của pháp luật, thực hiện phân chia: ngân sách trung ương hưởng 70%, ngân sách các địa phương hưởng 30%. Việc phân chia cho từng địa phương trên cơ sở nguyên tắc, tiêu chí trong từng giai đoạn do Ủy ban Thường vụ Quốc hội xem xét, quyết định; ^d36-k2-e
+
+g) Tiền sử dụng đất, tiền thuê đất, không bao gồm thu tiền sử dụng đất gắn với tài sản trên đất do các cơ quan, tổ chức, đơn vị thuộc trung ương quản lý quy định tại điểm h khoản 1 Điều này và tiền thu từ khai thác quỹ đất khu vực phát triển đô thị theo định hướng giao thông công cộng (TOD) quy định tại điểm h khoản này và điểm p khoản 1 Điều 38 của Luật này: các địa phương không nhận bổ sung cân đối, ngân sách trung ương hưởng 20%, ngân sách địa phương hưởng 80%; các địa phương nhận bổ sung cân đối, ngân sách trung ương hưởng 15%, ngân sách địa phương hưởng 85%; ^d36-k2-g
+
+h) Tiền thu từ khai thác quỹ đất khu vực TOD đối với đường sắt quốc gia, sau khi trừ đi chi phí tổ chức thực hiện công tác bồi thường, hỗ trợ, tái định cư khu vực TOD và chi phí khác có liên quan theo quy định của pháp luật: ngân sách trung ương hưởng 50%, ngân sách địa phương hưởng 50%. ^d36-k2-h
+
+3. Chính phủ xây dựng phương án tỷ lệ cụ thể phân chia từng khoản thu giữa ngân sách trung ương và ngân sách địa phương quy định tại các điểm a, b, c và d khoản 2 Điều này, bảo đảm vai trò chủ đạo của ngân sách trung ương, tỷ lệ được ổn định lâu dài để chủ động ngân sách địa phương, trình Quốc hội xem xét, quyết định. ^d36-k3
+
+Trong trường hợp có biến động lớn về thu, chi ngân sách nhà nước hoặc có chênh lệch lớn về số thu, chi ngân sách nhà nước giữa các địa phương cần phải điều chỉnh tỷ lệ cụ thể phân chia các khoản thu cho phù hợp, Chính phủ xây dựng lại phương án tỷ lệ cụ thể phân chia các khoản thu quy định tại các điểm a, b, c, d, đ và g khoản 2 Điều này, trình Quốc hội xem xét, quyết định.
+
+#### Điều 37. Nhiệm vụ chi của ngân sách trung ương
+
+1. Chi đầu tư phát triển: ^d37-k1
+
+a) Chi đầu tư công cho các chương trình, dự án, nhiệm vụ thuộc các lĩnh vực quy định tại khoản 3 Điều này của Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương; ^d37-k1-a
+
+b) Chi đầu tư phát triển khác cho các Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương và các doanh nghiệp, tổ chức kinh tế, tổ chức tài chính thuộc trung ương quản lý. ^d37-k1-b
+
+2. Chi dự trữ quốc gia. ^d37-k2
+
 %% trang 40 %%
+40
+
+3. Chi thường xuyên của Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương được phân cấp trong các lĩnh vực: ^d37-k3
+
+a) Quốc phòng; ^d37-k3-a
+
+b) An ninh và trật tự, an toàn xã hội; ^d37-k3-b
+
+c) Giáo dục, đào tạo và dạy nghề; ^d37-k3-c
+
+d) Khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số; ^d37-k3-d
+
+đ) Y tế, dân số và gia đình; ^d37-k3-dd
+
+e) Văn hóa, thông tin; ^d37-k3-e
+
+g) Phát thanh, truyền hình, thông tấn; ^d37-k3-g
+
+h) Thể dục, thể thao; ^d37-k3-h
+
+i) Bảo vệ môi trường; ^d37-k3-i
+
+k) Các hoạt động kinh tế; ^d37-k3-k
+
+l) Hoạt động của các cơ quan quản lý nhà nước, cơ quan tham mưu của tổ chức chính trị, Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam và các tổ chức chính trị - xã hội trực thuộc Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam; hỗ trợ các tổ chức xã hội theo quy định của pháp luật; ^d37-k3-l
+
+m) Chi bảo đảm xã hội; ^d37-k3-m
+
+n) Các khoản chi khác theo quy định của pháp luật. ^d37-k3-n
+
+4. Chi trả nợ lãi các khoản do Chính phủ vay. ^d37-k4
+
+5. Chi viện trợ theo quy định của Chính phủ. ^d37-k5
+
+6. Chi cho vay theo quy định của Chính phủ. ^d37-k6
+
+7. Chi bổ sung quỹ dự trữ tài chính trung ương. ^d37-k7
+
+8. Chi chuyển nguồn ngân sách trung ương sang năm sau. ^d37-k8
+
+9. Chi bổ sung cân đối ngân sách, bổ sung có mục tiêu cho ngân sách địa phương. ^d37-k9
+
+#### Điều 38. Nguồn thu của ngân sách địa phương
+
+1. Các khoản thu ngân sách địa phương hưởng 100% bao gồm: ^d38-k1
+
+a) Thuế tài nguyên, trừ thuế tài nguyên thu từ hoạt động thăm dò, khai thác dầu, khí; ^d38-k1-a
+
+b) Thuế sử dụng đất nông nghiệp; ^d38-k1-b
+
+c) Thuế sử dụng đất phi nông nghiệp; ^d38-k1-c
+
+d) Tiền sử dụng khu vực biển; ^d38-k1-d
+
+đ) Tiền cho thuê và tiền bán nhà ở thuộc tài sản công do Nhà nước đại diện sở hữu; ^d38-k1-dd
+
 %% trang 41 %%
+41
+
+e) Lệ phí trước bạ; ^d38-k1-e
+
+g) Thu từ hoạt động xổ số; ^d38-k1-g
+
+h) Các khoản thu hồi vốn của ngân sách địa phương đầu tư tại các tổ chức kinh tế; cổ tức được chia bằng tiền, lợi nhuận được chia tại công ty cổ phần, công ty trách nhiệm hữu hạn hai thành viên trở lên có vốn góp của Nhà nước do Ủy ban nhân dân cấp tỉnh là cơ quan đại diện chủ sở hữu; thu phần lợi nhuận sau thuế còn lại nộp ngân sách nhà nước của doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ do Ủy ban nhân dân cấp tỉnh là cơ quan đại diện chủ sở hữu theo quy định của pháp luật về quản lý và đầu tư vốn nhà nước tại doanh nghiệp; ^d38-k1-h
+
+i) Thu từ quỹ dự trữ tài chính địa phương; ^d38-k1-i
+
+k) Thu nộp ngân sách nhà nước từ khai thác, xử lý tài sản công do cơ quan, tổ chức, đơn vị, doanh nghiệp thuộc địa phương quản lý, xử lý theo quy định của pháp luật về quản lý, sử dụng tài sản công; ^d38-k1-k
+
+l) Viện trợ không hoàn lại của các tổ chức quốc tế, tổ chức khác, cá nhân nước ngoài trực tiếp cho chính quyền địa phương; ^d38-k1-l
+
+m) Phí thu từ các hoạt động dịch vụ do các cơ quan nhà nước địa phương thực hiện. Các khoản phí thu từ các hoạt động dịch vụ công do đơn vị sự nghiệp công lập và tổ chức do địa phương quản lý được cơ quan có thẩm quyền giao cung cấp dịch vụ công nộp ngân sách nhà nước theo quy định của pháp luật; ^d38-k1-m
+
+n) Lệ phí do các cơ quan nhà nước địa phương thực hiện thu; ^d38-k1-n
+
+o) Thu tiền cấp quyền khai thác khoáng sản, tài nguyên nước do cơ quan có thẩm quyền của địa phương cấp phép; ^d38-k1-o
+
+p) Thu từ khai thác quỹ đất khu vực TOD đối với đường sắt địa phương; ^d38-k1-p
+
+q) Tiền thu từ xử phạt vi phạm hành chính, phạt khác theo quy định của pháp luật do các cơ quan nhà nước địa phương thực hiện; ^d38-k1-q
+
+r) Thu từ quỹ đất công ích và thu hoa lợi công sản khác; ^d38-k1-r
+
+s) Huy động đóng góp từ các cơ quan, tổ chức, cá nhân theo quy định của pháp luật; ^d38-k1-s
+
+t) Thu kết dư ngân sách địa phương; ^d38-k1-t
+
+u) Thu chuyển nguồn ngân sách địa phương từ năm trước chuyển sang; ^d38-k1-u
+
+v) Các khoản thu khác theo quy định của pháp luật (bao gồm cả thu tiền bảo vệ, phát triển đất trồng lúa; thu tiền bồi thường cho Nhà nước khi gây thiệt hại trong quản lý và sử dụng đất đai; thu ngân sách cấp xã nộp lên). ^d38-k1-v
+
+2. Các khoản thu phân chia theo tỷ lệ phần trăm (%) giữa ngân sách trung ương và ngân sách địa phương theo quy định tại khoản 2 Điều 36 của Luật này. ^d38-k2
+
+3. Thu bổ sung cân đối ngân sách, bổ sung có mục tiêu từ ngân sách trung ương. ^d38-k3
+
 %% trang 42 %%
+42
+
+#### Điều 39. Nhiệm vụ chi của ngân sách địa phương
+
+1. Chi đầu tư phát triển: ^d39-k1
+
+a) Chi đầu tư công cho các chương trình, dự án, nhiệm vụ do địa phương quản lý thuộc các lĩnh vực quy định tại khoản 2 Điều này và thực hiện nhiệm vụ chi quy định tại điểm d khoản 5 Điều 10 của Luật này; ^d39-k1-a
+
+b) Chi đầu tư phát triển khác cho các cơ quan, đơn vị ở địa phương và các doanh nghiệp, tổ chức kinh tế, tổ chức tài chính thuộc địa phương quản lý. ^d39-k1-b
+
+2. Chi thường xuyên của các cơ quan, đơn vị ở địa phương được phân cấp trong các lĩnh vực: ^d39-k2
+
+a) Giáo dục, đào tạo và dạy nghề; ^d39-k2-a
+
+b) Khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số; ^d39-k2-b
+
+c) Quốc phòng, an ninh, trật tự, an toàn xã hội phần giao địa phương quản lý; hỗ trợ thực hiện một số nhiệm vụ chi thuộc nhiệm vụ của ngân sách trung ương; ^d39-k2-c
+
+d) Y tế, dân số và gia đình; ^d39-k2-d
+
+đ) Văn hóa, thông tin; ^d39-k2-dd
+
+e) Phát thanh, truyền hình; ^d39-k2-e
+
+g) Thể dục, thể thao; ^d39-k2-g
+
+h) Bảo vệ môi trường; ^d39-k2-h
+
+i) Các hoạt động kinh tế; ^d39-k2-i
+
+k) Hoạt động của các cơ quan quản lý nhà nước, cơ quan tham mưu của tổ chức chính trị, Ủy ban Mặt trận Tổ quốc Việt Nam cấp tỉnh, cấp xã và các tổ chức chính trị - xã hội trực thuộc Ủy ban Mặt trận Tổ quốc Việt Nam cấp tỉnh, cấp xã; hỗ trợ các tổ chức xã hội theo quy định của pháp luật; ^d39-k2-k
+
+l) Chi bảo đảm xã hội; ^d39-k2-l
+
+m) Các khoản chi khác theo quy định của pháp luật. ^d39-k2-m
+
+3. Chi trả nợ lãi các khoản do chính quyền địa phương vay. ^d39-k3
+
+4. Chi bổ sung quỹ dự trữ tài chính địa phương. ^d39-k4
+
+5. Chi viện trợ theo quy định của Chính phủ. ^d39-k5
+
+6. Chi cho vay theo quy định của Chính phủ. ^d39-k6
+
+7. Chi chuyển nguồn ngân sách địa phương sang năm sau. ^d39-k7
+
+8. Chi bổ sung cân đối ngân sách, bổ sung có mục tiêu cho ngân sách cấp xã. ^d39-k8
+
+9. Chi hỗ trợ thực hiện nhiệm vụ quy định tại điểm b và điểm c khoản 5 Điều 10 của Luật này. ^d39-k9
+
 %% trang 43 %%
+43
+
+#### Điều 40. Các nhiệm vụ chi ngân sách nhà nước được bố trí từ hai nguồn chi đầu tư phát triển và chi thường xuyên
+
+1. Mua sắm, thuê hàng hóa, dịch vụ; sửa chữa, cải tạo, nâng cấp tài sản, trang thiết bị; sửa chữa, cải tạo, nâng cấp, mở rộng, xây dựng mới hạng mục công trình trong các dự án đã đầu tư xây dựng. ^d40-k1
+
+2. Nhiệm vụ chuẩn bị đầu tư dự án đầu tư công; chi phí chuẩn bị dự án, chi phí tổ chức thẩm định, chi phí tổ chức lựa chọn nhà đầu tư và ký kết hợp đồng của dự án PPP theo quy định của Luật Đầu tư theo phương thức đối tác công tư. ^d40-k2
+
+3. Nhiệm vụ lập, công bố và điều chỉnh quy hoạch theo quy định của Luật Quy hoạch. ^d40-k3
+
+4. Chính phủ quy định chi tiết Điều này. ^d40-k4
+
+#### Điều 41. Phân cấp nguồn thu, nhiệm vụ chi giữa ngân sách cấp tỉnh và ngân sách cấp xã
+
+1. Căn cứ quy định tại Điều 38, Điều 39 và khoản 3 Điều 10 của Luật này, Hội đồng nhân dân cấp tỉnh quyết định phân cấp cụ thể nguồn thu, tỷ lệ phần trăm (%) phân chia các khoản thu và nhiệm vụ chi giữa ngân sách cấp tỉnh và ngân sách cấp xã phù hợp với phân cấp nhiệm vụ kinh tế - xã hội, quốc phòng, an ninh đối với từng lĩnh vực và đặc điểm kinh tế, địa lý, dân cư, khả năng quản lý của từng địa phương. ^d41-k1
+
+2. Việc quyết định tỷ lệ phần trăm (%) phân chia các khoản thu giữa ngân sách cấp tỉnh và ngân sách từng xã có thể áp dụng cho từng khoản thu, bảo đảm tỷ lệ được ổn định lâu dài để chủ động cho ngân sách cấp xã. ^d41-k2
+
+Trường hợp trung ương quyết định điều chỉnh tỷ lệ phân chia khoản thu giữa ngân sách trung ương và ngân sách địa phương hoặc có biến động lớn về thu, chi ngân sách địa phương hoặc có chênh lệch lớn về số thu, chi ngân sách giữa cấp tỉnh và cấp xã hoặc giữa các địa phương cấp xã cần phải điều chỉnh tỷ lệ phân chia các khoản thu cho phù hợp, Ủy ban nhân dân cấp tỉnh trình Hội đồng nhân dân cùng cấp điều chỉnh tỷ lệ phần trăm (%) phân chia các khoản thu giữa ngân sách cấp tỉnh và ngân sách cấp xã.
+
+3. Ngân sách cấp xã được phân cấp thực hiện nhiệm vụ chi đầu tư phát triển và chi thường xuyên để bảo đảm nguyên tắc được quy định tại khoản 3 Điều 10 của Luật này. ^d41-k3
+
+4. Chính phủ quy định chi tiết Điều này. ^d41-k4
+
+#### Điều 42. Xác định số bổ sung cân đối ngân sách
+
+1. Ngân sách địa phương được sử dụng nguồn thu từ các khoản thu được hưởng 100%, các khoản thu được phân chia theo tỷ lệ phần trăm (%) đối với các khoản thu phân chia và số bổ sung cân đối từ ngân sách cấp trên để cân đối thu, chi ngân sách cấp mình, bảo đảm thực hiện các nhiệm vụ phát triển kinh tế - xã hội, quốc phòng, an ninh được giao. ^d42-k1
+
 %% trang 44 %%
+44
+
+2. Số bổ sung cân đối được xác định trên cơ sở: ^d42-k2
+
+a) Tính toán các nguồn thu, nhiệm vụ chi quy định tại các điều 36, 38 và 39 của Luật này theo quy định của pháp luật về thuế, phí, lệ phí và các khoản thu khác thuộc ngân sách, nguyên tắc, tiêu chí và định mức phân bổ ngân sách nhà nước theo quy định tại khoản 4 Điều 19 và điểm g khoản 9 Điều 31 của Luật này. ^d42-k2-a
+
+Nguyên tắc, tiêu chí và định mức phân bổ ngân sách nhà nước được xây dựng theo các tiêu chí về dân số, điều kiện tự nhiên và điều kiện kinh tế - xã hội của từng vùng; ưu tiên xã an toàn khu, vùng đồng bào dân tộc thiểu số, vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn, khó khăn, biên giới, hải đảo, vùng có diện tích đất trồng lúa nước lớn, vùng rừng phòng hộ, rừng đặc dụng, vùng kinh tế trọng điểm;
+
+b) Các khoản thu phí, lệ phí ngoài danh mục quy định tại Luật Phí và lệ phí do Hội đồng nhân dân cấp tỉnh ban hành theo quy định tại điểm e khoản 9 Điều 31 của Luật này, thu tiền sử dụng đất ngân sách địa phương được hưởng theo quy định tại điểm g và điểm h khoản 2 Điều 36, điểm p khoản 1 Điều 38 của Luật này và thu từ hoạt động xổ số theo quy định tại điểm g khoản 1 Điều 38 của Luật này không dùng để xác định số bổ sung cân đối từ ngân sách trung ương cho ngân sách địa phương. ^d42-k2-b
+
+#### Điều 43. Xác định số bổ sung có mục tiêu
+
+1. Số bổ sung có mục tiêu từ ngân sách cấp trên cho ngân sách cấp dưới được xác định theo nguyên tắc, tiêu chí và định mức phân bổ ngân sách, các chế độ, tiêu chuẩn, định mức, mức chi ngân sách và khả năng ngân sách cấp trên, khả năng cân đối ngân sách của từng địa phương cấp dưới. ^d43-k1
+
+2. Ngân sách cấp trên bổ sung có mục tiêu hỗ trợ ngân sách cấp dưới trong các trường hợp sau đây: ^d43-k2
+
+a) Thực hiện các chính sách, chế độ do cấp trên ban hành chưa được tính trong nguyên tắc, tiêu chí và định mức phân bổ ngân sách nhà nước và chưa được bố trí trong dự toán ngân sách hằng năm; ^d43-k2-a
+
+b) Thực hiện các chương trình mục tiêu quốc gia và các chương trình, dự án khác của cấp trên phần giao cho cấp dưới thực hiện; ^d43-k2-b
+
+c) Hỗ trợ chi phòng, chống, khắc phục thiên tai, thảm họa, dịch bệnh, nhiệm vụ quan trọng về quốc phòng, an ninh và các nhiệm vụ cần thiết khác; ^d43-k2-c
+
+d) Hỗ trợ thực hiện một số chương trình, dự án quan trọng quốc gia, chương trình, dự án trọng điểm có ý nghĩa lớn đối với phát triển kinh tế - xã hội, dự án, nhiệm vụ cụ thể khác của địa phương; ^d43-k2-d
+
 %% trang 45 %%
+45
+
+đ) Thưởng vượt dự toán thu, hỗ trợ bù giảm thu cho các địa phương từ nguồn tăng thu của ngân sách trung ương cho các địa phương theo quy định tại khoản 3 và khoản 5 Điều 69 của Luật này. ^d43-k2-dd
+
+3. Chính phủ quy định nguyên tắc hỗ trợ có mục tiêu từ ngân sách trung ương cho ngân sách địa phương, Ủy ban nhân dân cấp tỉnh quy định nguyên tắc hỗ trợ có mục tiêu từ ngân sách cấp tỉnh cho ngân sách cấp xã thực hiện các nhiệm vụ quy định tại điểm a khoản 2 Điều này. ^d43-k3
+
+## Chương IV – KẾ HOẠCH TÀI CHÍNH 05 NĂM
+
+#### Điều 44. Thời gian, đối tượng lập kế hoạch tài chính 05 năm
+
+1. Kế hoạch tài chính 05 năm được lập cùng với kế hoạch phát triển kinh tế - xã hội 05 năm, nhằm thực hiện các mục tiêu kế hoạch phát triển kinh tế - xã hội 05 năm của quốc gia, ngành, lĩnh vực và địa phương. Kế hoạch tài chính 05 năm xác định mục tiêu tổng quát, mục tiêu cụ thể về tài chính, ngân sách; các định hướng lớn về tài chính - ngân sách, phân bổ chi đầu tư phát triển; số thu và cơ cấu thu nội địa, thu dầu thô, thu từ hoạt động xuất khẩu, nhập khẩu; số chi và cơ cấu chi đầu tư phát triển, chi trả nợ lãi, viện trợ, chi thường xuyên; định hướng về bội chi ngân sách; chỉ tiêu an toàn nợ công; các giải pháp chủ yếu để thực hiện kế hoạch. ^d44-k1
+
+2. Đối tượng lập kế hoạch tài chính 05 năm: ^d44-k2
+
+a) Bộ Tài chính chủ trì, phối hợp với các Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương và các tỉnh, thành phố tổng hợp, lập, trình Chính phủ kế hoạch tài chính 05 năm quốc gia báo cáo Quốc hội xem xét, cho ý kiến cùng thời điểm trình dự toán ngân sách nhà nước năm đầu của kế hoạch tài chính 05 năm quốc gia giai đoạn sau và trình Quốc hội khóa mới tại kỳ họp thứ nhất để xem xét, quyết định kế hoạch tài chính 05 năm quốc gia giai đoạn sau; ^d44-k2-a
+
+b) Các Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương và cơ quan, đơn vị ở địa phương lập danh mục và mức chi đầu tư công 05 năm nguồn ngân sách nhà nước của các chương trình, dự án, nhiệm vụ đầu tư công thuộc phạm vi quản lý, gửi cơ quan tài chính cùng cấp để tổng hợp, lập kế hoạch tài chính 05 năm; ^d44-k2-b
+
+c) Ủy ban nhân dân cấp tỉnh chỉ đạo cơ quan tài chính cấp tỉnh chủ trì, phối hợp với các cơ quan có liên quan khác ở địa phương xây dựng kế hoạch tài chính 05 năm tỉnh, thành phố, trong đó đối với dự kiến danh mục và mức chi đầu tư công 05 năm nguồn ngân sách trung ương báo cáo Hội đồng nhân dân cùng cấp cho ý kiến để gửi Bộ Tài chính tổng hợp, lập kế hoạch tài chính 05 năm quốc gia. ^d44-k2-c
+
+Ủy ban nhân dân cấp tỉnh trình Hội đồng nhân dân cùng cấp xem xét, cho ý kiến cùng thời điểm trình dự toán ngân sách năm đầu thời kỳ kế hoạch tài chính 05 năm giai đoạn sau và trình Hội đồng nhân dân cùng cấp khóa mới tại kỳ họp thứ nhất để xem xét, quyết định kế hoạch tài chính 05 năm tỉnh, thành phố giai đoạn sau;
+
 %% trang 46 %%
+46
+
+d) Ủy ban nhân dân cấp xã tổ chức lập danh mục và mức chi đầu tư công 05 năm của các chương trình, dự án, nhiệm vụ đầu tư công của ngân sách địa phương, gồm ngân sách cấp tỉnh bổ sung có mục tiêu và ngân sách cấp xã, trình Hội đồng nhân dân cùng cấp cho ý kiến để gửi cơ quan tài chính cấp tỉnh tổng hợp, lập kế hoạch tài chính 05 năm của tỉnh, thành phố; ^d44-k2-d
+
+đ) Các Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương và Ủy ban nhân dân cấp tỉnh gửi Bộ Khoa học và Công nghệ danh mục và mức chi đầu tư công 05 năm nguồn ngân sách trung ương của các chương trình, dự án, nhiệm vụ đầu tư công thuộc lĩnh vực khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số; Bộ Khoa học và Công nghệ tổng hợp danh mục và đề xuất mức chi đầu tư công 05 năm nguồn ngân sách trung ương thuộc lĩnh vực khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số gửi Bộ Tài chính để tổng hợp, lập kế hoạch tài chính 05 năm quốc gia. ^d44-k2-dd
+
+3. Chính phủ quy định chi tiết về trình tự lập kế hoạch tài chính 05 năm. ^d44-k3
+
+#### Điều 45. Căn cứ lập kế hoạch tài chính 05 năm
+
+1. Căn cứ lập kế hoạch tài chính 05 năm quốc gia: ^d45-k1
+
+a) Tình hình thực hiện kế hoạch phát triển kinh tế - xã hội, kế hoạch tài chính 05 năm quốc gia giai đoạn trước; ^d45-k1-a
+
+b) Các chiến lược phát triển kinh tế - xã hội, tài chính, nợ công và cải cách hệ thống thuế; quy hoạch theo quy định của pháp luật về quy hoạch; dự kiến mục tiêu, chỉ tiêu và định hướng phát triển kinh tế - xã hội 05 năm kế hoạch của quốc gia, ngành và lĩnh vực; ^d45-k1-b
+
+c) Quy định của pháp luật về tài chính - ngân sách, bao gồm cả điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên; định hướng sửa đổi, bổ sung, ban hành chính sách mới trong thời gian 05 năm kế hoạch; ^d45-k1-c
+
+d) Dự báo tác động của tình hình thế giới và trong nước đến khả năng huy động và nhu cầu sử dụng các nguồn lực tài chính - ngân sách; ^d45-k1-d
+
+đ) Chỉ đạo của Thủ tướng Chính phủ về xây dựng kế hoạch phát triển kinh tế - xã hội và kế hoạch tài chính 05 năm; ^d45-k1-dd
+
+e) Nhu cầu và dự báo khả năng huy động các nguồn vốn đầu tư để xây dựng kết cấu hạ tầng kinh tế - xã hội, mục tiêu ưu tiên và khả năng cân đối vốn ngân sách nhà nước cho đầu tư công trong thời gian 05 năm kế hoạch; cơ chế, chính sách thu hút các nguồn vốn đầu tư của các thành phần kinh tế. ^d45-k1-e
+
 %% trang 47 %%
+47
+
+2. Căn cứ lập kế hoạch tài chính 05 năm tỉnh, thành phố: ^d45-k2
+
+a) Tình hình thực hiện kế hoạch phát triển kinh tế - xã hội 05 năm và kế hoạch tài chính 05 năm giai đoạn trước của địa phương; ^d45-k2-a
+
+b) Các chiến lược phát triển kinh tế - xã hội, tài chính, nợ công; quy hoạch theo quy định của pháp luật về quy hoạch; dự kiến mục tiêu, chỉ tiêu và định hướng phát triển kinh tế - xã hội 05 năm kế hoạch của quốc gia, ngành, lĩnh vực và địa phương; ^d45-k2-b
+
+c) Dự báo tình hình kinh tế - xã hội có ảnh hưởng đến khả năng huy động và nhu cầu sử dụng các nguồn lực tài chính - ngân sách của địa phương trong thời gian 05 năm kế hoạch; ^d45-k2-c
+
+d) Quy định của pháp luật về tài chính - ngân sách, bao gồm cả điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên; định hướng sửa đổi, bổ sung, ban hành mới trong thời gian 05 năm kế hoạch; ^d45-k2-d
+
+đ) Chỉ đạo của Thủ tướng Chính phủ, Ủy ban nhân dân cấp tỉnh về xây dựng kế hoạch phát triển kinh tế - xã hội và kế hoạch tài chính 05 năm; ^d45-k2-dd
+
+e) Nhu cầu và dự báo khả năng huy động các nguồn vốn đầu tư để xây dựng kết cấu hạ tầng kinh tế - xã hội, mục tiêu ưu tiên đầu tư và khả năng cân đối vốn ngân sách địa phương cho đầu tư công trong thời gian 05 năm kế hoạch; cơ chế, chính sách thu hút các nguồn vốn đầu tư của các thành phần kinh tế. ^d45-k2-e
+
+#### Điều 46. Yêu cầu lập kế hoạch tài chính 05 năm
+
+1. Phù hợp với mục tiêu, nhiệm vụ và giải pháp đề ra trong chiến lược về phát triển kinh tế - xã hội, tài chính, nợ công, cải cách hệ thống thuế; dự kiến mục tiêu, chỉ tiêu, định hướng phát triển kinh tế - xã hội 05 năm kế hoạch của quốc gia, ngành, lĩnh vực và địa phương. ^d46-k1
+
+2. Phù hợp với dự báo tình hình kinh tế - xã hội, khả năng cân đối nguồn thu ngân sách nhà nước, huy động và trả nợ, các yêu cầu bảo đảm an toàn tài chính quốc gia trong thời gian 05 năm kế hoạch; phù hợp với các nguyên tắc cân đối, quản lý, phân cấp nguồn thu, nhiệm vụ chi ngân sách nhà nước, khả năng cân đối vốn đầu tư công và thu hút các nguồn vốn đầu tư của các thành phần kinh tế khác; bảo đảm cân đối vĩ mô, quản lý an toàn nợ công. ^d46-k2
+
+3. Ưu tiên bố trí ngân sách nhà nước để thực hiện các chủ trương, chính sách lớn của Đảng, Nhà nước, các ngành, lĩnh vực, vùng lãnh thổ theo mục tiêu và định hướng phát triển trong từng thời kỳ. ^d46-k3
+
+4. Công khai, minh bạch, công bằng, hiệu quả. ^d46-k4
+
+5. Danh mục và mức chi đầu tư công 05 năm của các Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương và cơ quan, đơn vị ở địa phương phải tuân thủ nguyên tắc, tiêu chí và định mức phân bổ chi đầu tư công trong từng giai đoạn đã được cấp có thẩm quyền phê duyệt; bảo đảm quản lý tập trung, thống nhất về mục tiêu, cơ chế, chính sách; thực hiện phân cấp trong quản lý đầu tư, tạo quyền chủ động cho Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương và tỉnh, thành phố theo quy định của pháp luật nhằm bảo đảm mục tiêu và hiệu quả đầu tư về kinh tế - xã hội, quốc phòng, an ninh và phát triển bền vững. ^d46-k5
+
 %% trang 48 %%
+48
+
+#### Điều 47. Nội dung báo cáo kế hoạch tài chính 05 năm trình cấp có thẩm quyền phê duyệt
+
+1. Nội dung báo cáo kế hoạch tài chính 05 năm quốc gia: ^d47-k1
+
+a) Đánh giá tình hình thực hiện các mục tiêu, chỉ tiêu, nhiệm vụ chủ yếu trong kế hoạch tài chính 05 năm quốc gia giai đoạn trước, những kết quả đạt được, hạn chế yếu kém và nguyên nhân, bài học kinh nghiệm; phương hướng hoặc kế hoạch phát triển kinh tế - xã hội của quốc gia giai đoạn 05 năm kế hoạch; ^d47-k1-a
+
+b) Mục tiêu tổng quát; ^d47-k1-b
+
+c) Mục tiêu cụ thể về tài chính - ngân sách nhà nước, bao gồm: thu và cơ cấu thu ngân sách; chi và cơ cấu chi ngân sách; bội chi ngân sách nhà nước; huy động và phân phối các nguồn lực, cơ cấu ngân sách nhà nước trong thời gian 05 năm kế hoạch; mục tiêu, định hướng cơ cấu đầu tư theo ngành, lĩnh vực, chương trình đầu tư công trong 05 năm; các chỉ tiêu an toàn nợ công, mức dư nợ công, nợ Chính phủ, nợ nước ngoài của quốc gia; tổng mức vay, nghĩa vụ trả nợ của Chính phủ; các giải pháp về chính sách và quản lý nhằm bảo đảm an toàn, bền vững nợ công; ^d47-k1-c
+
+d) Khung cân đối ngân sách nhà nước, bao gồm: ^d47-k1-d
+
+Tổng thu ngân sách nhà nước (số tuyệt đối và tỷ lệ so với tổng sản phẩm trong nước - GDP), chi tiết thu nội địa, thu dầu thô, thu từ hoạt động xuất khẩu, nhập khẩu và thu viện trợ; các yếu tố tác động đến thu ngân sách nhà nước và các giải pháp chủ yếu để thực hiện.
+
+Tổng chi ngân sách nhà nước (số tuyệt đối và tỷ lệ so với GDP), chi tiết chi đầu tư phát triển (bao gồm chi đầu tư công và chi đầu tư phát triển khác), chi dự trữ quốc gia, chi trả nợ lãi, chi viện trợ, chi thường xuyên; các yếu tố tác động đến chi ngân sách nhà nước và các giải pháp chủ yếu để thực hiện. Trong đó chi đầu tư công, chi tiết cơ cấu nguồn ngân sách trung ương, ngân sách địa phương; mức chi đầu tư công nguồn ngân sách trung ương theo từng ngành, lĩnh vực cho từng Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương và bổ sung có mục tiêu cho các tỉnh, thành phố; sắp xếp thứ tự ưu tiên, lựa chọn danh mục dự án dự kiến và mức chi đầu tư công cho từng chương trình, dự án, nhiệm vụ theo nguyên tắc, tiêu chí và định mức phân bổ chi đầu tư công trong 05 năm.
+
+Cân đối ngân sách nhà nước bao gồm: bội chi ngân sách nhà nước (số tuyệt đối và tỷ lệ so với GDP); tổng mức vay của ngân sách nhà nước; các yếu tố rủi ro tài khóa tác động và các giải pháp để bảo đảm an ninh, an toàn, bền vững ngân sách nhà nước;
+
+đ) Các giải pháp để thực hiện kế hoạch tài chính 05 năm quốc gia. ^d47-k1-dd
+
 %% trang 49 %%
+49
+
+2. Nội dung báo cáo kế hoạch tài chính 05 năm tỉnh, thành phố: ^d47-k2
+
+a) Đánh giá tình hình thực hiện các mục tiêu, chỉ tiêu, nhiệm vụ chủ yếu trong kế hoạch tài chính 05 năm của tỉnh, thành phố giai đoạn trước, những kết quả đạt được, hạn chế yếu kém và nguyên nhân, bài học kinh nghiệm; phương hướng hoặc kế hoạch phát triển kinh tế - xã hội của địa phương giai đoạn 05 năm kế hoạch; ^d47-k2-a
+
+b) Mục tiêu tổng quát; ^d47-k2-b
+
+c) Mục tiêu cụ thể về tài chính - ngân sách của địa phương bao gồm: thu và cơ cấu thu ngân sách, chi và cơ cấu chi ngân sách, bội chi ngân sách địa phương; nợ của ngân sách cấp tỉnh; huy động và phân phối các nguồn lực, cơ cấu ngân sách địa phương trong thời gian 05 năm kế hoạch; ^d47-k2-c
+
+d) Khung cân đối ngân sách địa phương, bao gồm: ^d47-k2-d
+
+Tổng thu ngân sách nhà nước trên địa bàn, chi tiết thu nội địa, thu dầu thô, thu từ hoạt động xuất khẩu, nhập khẩu và thu viện trợ; thu ngân sách địa phương; các yếu tố tác động đến thu ngân sách nhà nước và các giải pháp chủ yếu để thực hiện.
+
+Tổng chi ngân sách địa phương (số tuyệt đối và tỷ lệ so với GRDP), chi tiết chi đầu tư phát triển (bao gồm chi đầu tư công và chi đầu tư phát triển khác), chi trả nợ lãi, chi viện trợ, chi thường xuyên; các yếu tố tác động đến chi ngân sách địa phương và các giải pháp chủ yếu để thực hiện. Trong đó chi đầu tư công, chi tiết cơ cấu nguồn ngân sách trung ương bổ sung có mục tiêu, ngân sách địa phương; mức chi đầu tư công nguồn ngân sách cấp tỉnh theo từng ngành, lĩnh vực cho cơ quan, đơn vị cấp tỉnh và bổ sung có mục tiêu cho ngân sách cấp xã; sắp xếp thứ tự ưu tiên, lựa chọn danh mục dự án dự kiến và mức chi đầu tư công cho từng chương trình, dự án, nhiệm vụ theo nguyên tắc, tiêu chí và định mức phân bổ chi đầu tư công trong 05 năm.
+
+Cân đối ngân sách địa phương, bao gồm: bội chi ngân sách địa phương; tổng mức vay của ngân sách địa phương; các yếu tố tác động và giải pháp để bảo đảm an toàn, bền vững ngân sách địa phương;
+
+đ) Các chỉ tiêu về quản lý nợ của địa phương, bao gồm: hạn mức vay, dư nợ vay của chính quyền địa phương; dự kiến vay, trả nợ; các giải pháp nhằm bảo đảm an toàn, bền vững ngân sách địa phương; ^d47-k2-dd
+
+e) Các giải pháp tài chính khác nhằm thực hiện kế hoạch tài chính 05 năm tỉnh, thành phố. ^d47-k2-e
+
+#### Điều 48. Nội dung quyết định kế hoạch tài chính 05 năm
+
+1. Quốc hội quyết định kế hoạch tài chính 05 năm quốc gia, bao gồm: ^d48-k1
+
+a) Các mục tiêu tổng quát, mục tiêu cụ thể, định hướng lớn trong thời hạn 05 năm về tài chính, ngân sách nhà nước, đầu tư công, nợ công; ^d48-k1-a
+
 %% trang 50 %%
+50
+
+b) Số thu và cơ cấu thu nội địa, thu dầu thô, thu từ hoạt động xuất khẩu, nhập khẩu; số chi và cơ cấu chi đầu tư phát triển, chi thường xuyên; bội chi và vay của ngân sách nhà nước; ^d48-k1-b
+
+c) Tổng mức và cân đối chi đầu tư công nguồn ngân sách nhà nước, bao gồm ngân sách trung ương và ngân sách địa phương; tổng mức chi đầu tư công của ngân sách trung ương, bao gồm dự kiến mức chi phân bổ cho từng Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương, mức chi bổ sung có mục tiêu từ ngân sách trung ương cho ngân sách từng địa phương, mức dự phòng chung đầu tư công nguồn ngân sách trung ương (nếu có). Danh mục và mức chi của các dự án đầu tư công quan trọng quốc gia, chương trình mục tiêu quốc gia; ^d48-k1-c
+
+d) Các giải pháp chủ yếu để thực hiện kế hoạch. ^d48-k1-d
+
+2. Hội đồng nhân dân cấp tỉnh quyết định kế hoạch tài chính 05 năm tỉnh, thành phố, bao gồm: ^d48-k2
+
+a) Các mục tiêu tổng quát, mục tiêu cụ thể, định hướng lớn trong giai đoạn 05 năm về tài chính, ngân sách địa phương; ^d48-k2-a
+
+b) Số thu ngân sách nhà nước trên địa bàn; thu, chi, bội chi và giới hạn mức vay của ngân sách địa phương; ^d48-k2-b
+
+c) Tổng mức chi đầu tư công nguồn ngân sách nhà nước, bao gồm: ngân sách trung ương bổ sung có mục tiêu và ngân sách địa phương; mức chi đầu tư công của ngân sách cấp tỉnh của từng cơ quan, đơn vị trực thuộc và mức chi bổ sung cho ngân sách cấp xã chi tiết theo từng dự án, nhiệm vụ (riêng đối với nhiệm vụ lập, công bố và điều chỉnh quy hoạch, nhiệm vụ chuẩn bị đầu tư giao theo tổng mức chi); mức dự phòng chung đầu tư công nguồn ngân sách cấp tỉnh (nếu có); ^d48-k2-c
+
+d) Giải pháp chủ yếu để thực hiện kế hoạch. ^d48-k2-d
+
+#### Điều 49. Nguyên tắc, điều kiện bố trí chi đầu tư công 05 năm
+
+1. Nguyên tắc bố trí chi đầu tư công cho các chương trình, dự án, nhiệm vụ: ^d49-k1
+
+a) Nhằm thực hiện mục tiêu, định hướng phát triển trong chiến lược, quy hoạch, phương hướng hoặc kế hoạch phát triển kinh tế - xã hội; ^d49-k1-a
+
+b) Tuân thủ nguyên tắc, tiêu chí và định mức phân bổ được cấp có thẩm quyền quyết định; ^d49-k1-b
+
+c) Tập trung bố trí để hoàn thành và đẩy nhanh tiến độ chương trình mục tiêu quốc gia, dự án quan trọng quốc gia, chương trình, dự án trọng điểm có ý nghĩa lớn đối với phát triển kinh tế - xã hội, dự án trọng điểm về công nghiệp quốc phòng, an ninh; ^d49-k1-c
+
+d) Thứ tự ưu tiên bố trí chi đầu tư công theo quy định tại khoản 2 Điều này; ^d49-k1-d
+
+đ) Việc bố trí chi đầu tư công cho chương trình, dự án khởi công mới phải đáp ứng các yêu cầu sau đây: chương trình, dự án cần thiết, có đủ điều kiện được bố trí theo quy định tại khoản 3 Điều này; tuân thủ thứ tự ưu tiên theo quy định tại khoản 2 Điều này và bảo đảm bố trí đủ chi đầu tư công để hoàn thành chương trình, dự án theo tiến độ đầu tư đã được phê duyệt; ^d49-k1-dd
+
 %% trang 51 %%
+51
+
+e) Hội đồng nhân dân các cấp quyết định phân bổ dự phòng chung đầu tư công ngân sách cấp mình khi bảo đảm nguồn. ^d49-k1-e
+
+2. Thứ tự ưu tiên bố trí chi đầu tư công cho các chương trình, dự án, nhiệm vụ như sau: ^d49-k2
+
+a) Dự án đầu tư công đặc biệt, dự án đầu tư công khẩn cấp; ^d49-k2-a
+
+b) Chương trình mục tiêu quốc gia, dự án quan trọng quốc gia; ^d49-k2-b
+
+c) Hoàn trả vốn ứng trước; ^d49-k2-c
+
+d) Dự án đã hoàn thành và bàn giao đưa vào sử dụng nhưng chưa bố trí đủ vốn; ^d49-k2-d
+
+đ) Chương trình, dự án sử dụng vốn ODA, vốn vay ưu đãi nước ngoài, bao gồm cả vốn đối ứng; ^d49-k2-dd
+
+e) Đầu tư của Nhà nước tham gia thực hiện dự án PPP theo quy định của pháp luật về đầu tư theo phương thức đối tác công tư; ^d49-k2-e
+
+g) Dự án chuyển tiếp hoàn thành trong kỳ kế hoạch; ^d49-k2-g
+
+h) Dự án chuyển tiếp thực hiện theo tiến độ được phê duyệt; ^d49-k2-h
+
+i) Nhiệm vụ lập, công bố và điều chỉnh quy hoạch, nhiệm vụ chuẩn bị đầu tư; ^d49-k2-i
+
+k) Thanh toán nợ đọng xây dựng cơ bản phát sinh trước ngày 01 tháng 01 năm 2015 (nếu có); ^d49-k2-k
+
+l) Cấp bù lãi suất tín dụng ưu đãi, phí quản lý; cấp vốn điều lệ cho các ngân hàng chính sách, quỹ tài chính nhà nước ngoài ngân sách; hỗ trợ đầu tư cho các đối tượng khác theo quyết định của Chính phủ hoặc quyết định của Thủ tướng Chính phủ; ^d49-k2-l
+
+m) Bố trí vốn ngân sách địa phương để ủy thác cho vay qua ngân hàng chính sách thực hiện các chính sách tín dụng ưu đãi theo nghị quyết của Hội đồng nhân dân cấp tỉnh; ^d49-k2-m
+
+n) Dự án khởi công mới đáp ứng yêu cầu quy định tại điểm đ khoản 1 Điều này. ^d49-k2-n
+
+3. Điều kiện để chương trình, dự án, nhiệm vụ được đưa vào danh mục đầu tư công 05 năm phải bảo đảm tuân thủ quy định của pháp luật về nguyên tắc, tiêu chí và định mức phân bổ chi đầu tư công và đáp ứng một trong các điều kiện sau đây: ^d49-k3
+
+a) Dự án chuyển tiếp thuộc danh mục đầu tư công 05 năm giai đoạn trước; ^d49-k3-a
+
+b) Chương trình, dự án đã được cấp có thẩm quyền quyết định chủ trương đầu tư; ^d49-k3-b
+
 %% trang 52 %%
+52
+
+c) Nhiệm vụ, dự án không phải quyết định chủ trương đầu tư theo quy định tại các điểm a, b, c, d, đ, e, g và h khoản 6 Điều 76 của Luật này; ^d49-k3-c
+
+d) Dự án nhóm C đã được cấp có thẩm quyền quyết định đầu tư; ^d49-k3-d
+
+đ) Nhiệm vụ quy định tại điểm e và điểm g khoản 1 Điều 6 của Luật này. ^d49-k3-dd
+
+#### Điều 50. Quyết định giao danh mục và mức chi đầu tư công 05 năm nguồn ngân sách nhà nước
+
+1. Thủ tướng Chính phủ giao cho các Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương và tỉnh, thành phố: ^d50-k1
+
+a) Tổng mức chi đầu tư công 05 năm nguồn ngân sách trung ương; ^d50-k1-a
+
+b) Danh mục, mức chi đầu tư công 05 năm nguồn ngân sách trung ương của từng chương trình, dự án, nhiệm vụ (riêng đối với nhiệm vụ chuẩn bị đầu tư, nhiệm vụ lập, công bố và điều chỉnh quy hoạch giao theo tổng mức chi). ^d50-k1-b
+
+2. Quyết định giao mức chi đầu tư công 05 năm nguồn ngân sách nhà nước ở địa phương thực hiện như sau: ^d50-k2
+
+a) Trong thời hạn 30 ngày kể từ ngày Hội đồng nhân dân cấp tỉnh ban hành nghị quyết về kế hoạch tài chính 05 năm tỉnh, thành phố, Ủy ban nhân dân cấp tỉnh giao tổng mức chi đầu tư công 05 năm của địa phương, bao gồm nguồn ngân sách trung ương bổ sung có mục tiêu và ngân sách địa phương; danh mục và mức chi đầu tư công nguồn ngân sách trung ương và ngân sách cấp tỉnh của từng cơ quan, đơn vị và bổ sung có mục tiêu cho ngân sách từng địa phương cấp xã, chi tiết theo chương trình, dự án, nhiệm vụ (riêng đối với nhiệm vụ chuẩn bị đầu tư, nhiệm vụ lập, công bố và điều chỉnh quy hoạch giao theo tổng mức chi); báo cáo Bộ Tài chính để tổng hợp, báo cáo Chính phủ; ^d50-k2-a
+
+b) Căn cứ nghị quyết của Hội đồng nhân dân cấp tỉnh về kế hoạch tài chính 05 năm, quyết định của Ủy ban nhân dân cấp tỉnh giao danh mục và mức chi đầu tư công 05 năm, Hội đồng nhân dân cấp xã quyết định danh mục và tổng mức chi đầu tư công 05 năm của mình, bao gồm nguồn ngân sách cấp trên bổ sung có mục tiêu và nguồn ngân sách cấp xã, mức chi đầu tư công 05 năm của từng cơ quan, đơn vị, chi tiết theo từng chương trình, dự án, nhiệm vụ (riêng đối với nhiệm vụ chuẩn bị đầu tư, nhiệm vụ lập, công bố và điều chỉnh quy hoạch giao theo tổng mức chi). ^d50-k2-b
+
+Trong thời hạn 30 ngày kể từ ngày Hội đồng nhân dân cấp xã ban hành nghị quyết, Ủy ban nhân dân cấp xã giao danh mục và mức chi đầu tư công 05 năm cho từng cơ quan, đơn vị, chi tiết theo từng chương trình, dự án, nhiệm vụ (riêng đối với nhiệm vụ chuẩn bị đầu tư, nhiệm vụ lập, công bố và điều chỉnh quy hoạch giao theo tổng mức chi); báo cáo cơ quan tài chính cấp tỉnh để tổng hợp, báo cáo Ủy ban nhân dân cấp tỉnh.
+
 %% trang 53 %%
+53
+
+3. Trên cơ sở đánh giá giữa kỳ về tình hình triển khai kế hoạch tài chính 05 năm, Quốc hội xem xét, quyết định chủ trương việc sử dụng dự phòng chung đầu tư công của kế hoạch tài chính 05 năm vốn ngân sách trung ương. ^d50-k3
+
+Căn cứ nghị quyết của Quốc hội, Chính phủ trình Ủy ban Thường vụ Quốc hội xem xét, quyết định phân bổ từ nguồn dự phòng chung đầu tư công 05 năm nguồn ngân sách trung ương cho các Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương và Ủy ban nhân dân các tỉnh, thành phố để thực hiện các chương trình, dự án, nhiệm vụ khi bảo đảm nguồn vốn, báo cáo Quốc hội tại kỳ họp thường lệ gần nhất. Căn cứ nghị quyết của Ủy ban Thường vụ Quốc hội, Thủ tướng Chính phủ giao mức chi đầu tư công 05 năm theo quy định tại khoản 1 Điều này.
+
+4. Chính phủ quy định chi tiết: ^d50-k4
+
+a) Trình tự lập, phê duyệt, giao danh mục và mức chi đầu tư công 05 năm; ^d50-k4-a
+
+b) Việc theo dõi, đánh giá, giám sát, kiểm tra đầu tư công 05 năm. ^d50-k4-b
+
+#### Điều 51. Điều chỉnh kế hoạch tài chính 05 năm
+
+1. Quốc hội quyết định điều chỉnh kế hoạch tài chính 05 năm trong các trường hợp: ^d51-k1
+
+a) Điều chỉnh mục tiêu của chiến lược, kế hoạch phát triển kinh tế - xã hội của quốc gia; ^d51-k1-a
+
+b) Biến động lớn về cân đối nguồn lực tài chính, ngân sách nhà nước, khả năng huy động các nguồn vốn. ^d51-k1-b
+
+2. Thủ tướng Chính phủ quyết định điều chỉnh danh mục và mức chi đầu tư công 05 năm nguồn ngân sách trung ương trong các trường hợp: ^d51-k2
+
+a) Quốc hội quyết định điều chỉnh kế hoạch tài chính 05 năm theo quy định tại khoản 1 Điều này làm thay đổi tổng mức chi đầu tư công 05 năm nguồn ngân sách trung ương; ^d51-k2-a
+
+b) Điều chỉnh, bổ sung danh mục và mức chi đầu tư công 05 năm nguồn ngân sách trung ương đã giao cho các Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương và Ủy ban nhân dân các tỉnh, thành phố trong trường hợp không vượt tổng mức chi đầu tư công nguồn ngân sách trung ương đã được Quốc hội quyết định trong kế hoạch tài chính 05 năm quốc gia; tổng hợp báo cáo Chính phủ để báo cáo Ủy ban Thường vụ Quốc hội và báo cáo Quốc hội tại kỳ họp cuối năm. ^d51-k2-b
+
+Hằng năm, Bộ Tài chính chủ trì tổng hợp, báo cáo Thủ tướng Chính phủ điều chỉnh danh mục và mức chi đầu tư công 05 năm của các chương trình, dự án, nhiệm vụ chưa đủ điều kiện để triển khai thực hiện, không thể giải ngân dự toán hằng năm, bổ sung danh mục các chương trình, dự án, nhiệm vụ mới đã hoàn thiện thủ tục đầu tư, có thể thực hiện giải ngân dự toán hằng năm (nếu có) theo quy định.
+
 %% trang 54 %%
+54
+
+3. Người đứng đầu Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương quyết định điều chỉnh danh mục và mức chi đầu tư công 05 năm nguồn ngân sách trung ương trong các trường hợp: ^d51-k3
+
+a) Thủ tướng Chính phủ quyết định điều chỉnh danh mục, mức chi đầu tư công 05 năm nguồn ngân sách trung ương theo quy định tại khoản 2 Điều này; ^d51-k3-a
+
+b) Điều chỉnh mức chi đầu tư công 05 năm giữa các chương trình, dự án, nhiệm vụ thuộc phạm vi quản lý trong trường hợp không làm thay đổi danh mục dự án và tổng mức chi đầu tư công 05 năm nguồn ngân sách trung ương đã được Thủ tướng Chính phủ giao, báo cáo Bộ Tài chính để theo dõi, quản lý. ^d51-k3-b
+
+4. Hội đồng nhân dân cấp tỉnh điều chỉnh kế hoạch tài chính 05 năm tỉnh, thành phố trong các trường hợp: ^d51-k4
+
+a) Điều chỉnh mục tiêu của kế hoạch phát triển kinh tế - xã hội của địa phương; ^d51-k4-a
+
+b) Biến động lớn về cân đối thu, chi ngân sách địa phương, khả năng huy động các nguồn vốn đầu tư của địa phương hoặc điều chỉnh, bổ sung danh mục, tổng mức chi đầu tư công 05 năm nguồn ngân sách cấp tỉnh. ^d51-k4-b
+
+5. Ủy ban nhân dân cấp tỉnh quyết định điều chỉnh danh mục và mức chi đầu tư công 05 năm trong các trường hợp: ^d51-k5
+
+a) Hội đồng nhân dân cấp tỉnh điều chỉnh kế hoạch tài chính 05 năm theo quy định tại khoản 4 Điều này làm thay đổi danh mục, mức chi đầu tư công 05 năm nguồn ngân sách cấp tỉnh; ^d51-k5-a
+
+b) Điều chỉnh danh mục và mức chi đầu tư công 05 năm nguồn ngân sách trung ương đã được Thủ tướng Chính phủ quyết định điều chỉnh theo quy định tại khoản 2 Điều này, báo cáo Hội đồng nhân dân cấp tỉnh tại kỳ họp thường lệ gần nhất; ^d51-k5-b
+
+c) Điều chỉnh mức chi đầu tư công 05 năm nguồn ngân sách trung ương giữa các chương trình, dự án, nhiệm vụ trong trường hợp không làm thay đổi danh mục dự án, nhiệm vụ và tổng mức chi đầu tư công 05 năm nguồn ngân sách trung ương đã được Thủ tướng Chính phủ giao, báo cáo Hội đồng nhân dân cấp tỉnh tại kỳ họp thường lệ gần nhất và Bộ Tài chính để theo dõi, quản lý; ^d51-k5-c
+
+d) Điều chỉnh mức chi đầu tư công 05 năm nguồn ngân sách cấp tỉnh của các cơ quan, đơn vị và bổ sung có mục tiêu cho ngân sách cấp xã trong trường hợp không làm thay đổi danh mục dự án, nhiệm vụ và tổng mức chi đầu tư công 05 năm nguồn ngân sách cấp tỉnh đã được Hội đồng nhân dân cấp tỉnh quyết định, báo cáo Hội đồng nhân dân cấp tỉnh tại kỳ họp thường lệ gần nhất. ^d51-k5-d
+
+6. Hội đồng nhân dân cấp xã điều chỉnh danh mục và mức chi đầu tư công 05 năm nguồn ngân sách cấp trên bổ sung có mục tiêu và ngân sách cấp xã trong các trường hợp: ^d51-k6
+
 %% trang 55 %%
+55
+
+a) Ủy ban nhân dân cấp tỉnh quyết định điều chỉnh danh mục, mức chi đầu tư công 05 năm nguồn ngân sách cấp trên bổ sung có mục tiêu theo quy định tại khoản 5 Điều này; ^d51-k6-a
+
+b) Biến động lớn về cân đối thu, chi ngân sách cấp xã, khả năng huy động các nguồn vốn đầu tư hoặc điều chỉnh, bổ sung danh mục, tổng mức chi đầu tư công 05 năm nguồn ngân sách cấp xã. ^d51-k6-b
+
+7. Ủy ban nhân dân cấp xã quyết định điều chỉnh danh mục và mức chi đầu tư công 05 năm nguồn ngân sách cấp trên bổ sung có mục tiêu và ngân sách cấp xã trong các trường hợp: ^d51-k7
+
+a) Điều chỉnh danh mục và mức chi đầu tư công 05 năm nguồn ngân sách cấp trên bổ sung có mục tiêu đã được Ủy ban nhân dân cấp tỉnh quyết định theo quy định tại khoản 5 Điều này, báo cáo Hội đồng nhân dân cấp xã tại kỳ họp thường lệ gần nhất; ^d51-k7-a
+
+b) Điều chỉnh mức chi đầu tư công 05 năm nguồn ngân sách cấp xã của các cơ quan, đơn vị trong trường hợp không làm thay đổi danh mục dự án và tổng mức chi đầu tư công 05 năm nguồn ngân sách cấp xã đã được Hội đồng nhân dân cùng cấp quyết định, báo cáo Hội đồng nhân dân cùng cấp tại kỳ họp thường lệ gần nhất. ^d51-k7-b
+
+8. Chính phủ quy định chi tiết Điều này. ^d51-k8
+
+## Chương V – LẬP DỰ TOÁN NGÂN SÁCH NHÀ NƯỚC HẰNG NĂM
+
+#### Điều 52. Căn cứ lập dự toán ngân sách nhà nước
+
+1. Nhiệm vụ phát triển kinh tế - xã hội và bảo đảm quốc phòng, an ninh, đối ngoại, bình đẳng giới. ^d52-k1
+
+2. Chức năng, nhiệm vụ của các Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương, các cơ quan, tổ chức, đơn vị ở địa phương. ^d52-k2
+
+3. Quy định của pháp luật về thuế, phí, lệ phí và các khoản thu khác thuộc ngân sách; về chi ngân sách, định mức phân bổ ngân sách, chế độ, tiêu chuẩn, định mức, mức chi ngân sách nhà nước. ^d52-k3
+
+4. Phân cấp nguồn thu, nhiệm vụ chi ngân sách và tỷ lệ phần trăm (%) phân chia đối với các khoản thu phân chia và mức bổ sung cân đối ngân sách của ngân sách cấp trên cho ngân sách cấp dưới. ^d52-k4
+
+5. Văn bản pháp luật của các cấp, cơ quan nhà nước có thẩm quyền hướng dẫn xây dựng kế hoạch phát triển kinh tế - xã hội và dự toán ngân sách nhà nước năm sau. ^d52-k5
+
 %% trang 56 %%
+56
+
+6. Kế hoạch tài chính 05 năm, kế hoạch vay và trả nợ công 05 năm; các quy hoạch đã được phê duyệt. ^d52-k6
+
+7. Tình hình thực hiện ngân sách nhà nước năm trước. ^d52-k7
+
+8. Nhu cầu và khả năng cân đối vốn đầu tư công nguồn ngân sách nhà nước và thu hút các nguồn lực khác để đầu tư xây dựng kết cấu hạ tầng kinh tế - xã hội trong năm dự toán. ^d52-k8
+
+#### Điều 53. Yêu cầu lập dự toán ngân sách nhà nước
+
+1. Phù hợp với mục tiêu, nhiệm vụ và giải pháp đề ra tại phương hướng hoặc kế hoạch phát triển kinh tế - xã hội 05 năm và hằng năm, kế hoạch tài chính, kế hoạch vay và trả nợ công 05 năm của quốc gia; dự báo tình hình kinh tế - xã hội, khả năng cân đối nguồn thu ngân sách nhà nước, vay và trả nợ, các yêu cầu bảo đảm an ninh, an toàn tài chính quốc gia trong năm dự toán. ^d53-k1
+
+2. Tuân thủ các nguyên tắc cân đối, quản lý, phân cấp nguồn thu, nhiệm vụ chi ngân sách nhà nước, bảo đảm lập dự toán các khoản chi phù hợp với từng nguồn vốn theo quy định của Luật này. ^d53-k2
+
+3. Dự toán ngân sách nhà nước phải tổng hợp theo từng khoản thu, chi và theo cơ cấu chi đầu tư phát triển, chi thường xuyên, chi dự trữ quốc gia, chi trả nợ lãi và chi viện trợ, chi bổ sung quỹ dự trữ tài chính, dự phòng ngân sách. ^d53-k3
+
+4. Dự toán ngân sách của đơn vị dự toán ngân sách và dự toán của từng cấp ngân sách được lập phải thể hiện đầy đủ các khoản thu, chi theo đúng biểu mẫu, thời hạn do cơ quan nhà nước có thẩm quyền quy định, trong đó: ^d53-k4
+
+a) Dự toán thu ngân sách được lập trên cơ sở dự báo các chỉ tiêu kinh tế vĩ mô và các chỉ tiêu khác có liên quan, các quy định của pháp luật về thuế, phí, lệ phí và các khoản thu khác thuộc ngân sách; ^d53-k4-a
+
+b) Dự toán chi đầu tư phát triển được lập trên cơ sở quy hoạch, kế hoạch, chương trình, dự án, nhiệm vụ chi đã được cấp có thẩm quyền phê duyệt theo quy định của pháp luật hoặc đã có chủ trương của cấp có thẩm quyền; kế hoạch tài chính 05 năm (đối với mức chi đầu tư công năm đầu tiên của giai đoạn 05 năm căn cứ vào định hướng, dự kiến phân bổ dự toán chi đầu tư công 05 năm); khả năng cân đối các nguồn lực trong năm dự toán và thứ tự ưu tiên bố trí vốn theo quy định tại khoản 2 Điều 49 của Luật này; ^d53-k4-b
+
+c) Dự toán chi thường xuyên được lập trên cơ sở kế hoạch phát triển của ngành, lĩnh vực, chương trình, dự án, đề án đã được cấp có thẩm quyền phê duyệt theo quy định của pháp luật; chế độ, chính sách, tiêu chuẩn, định mức, mức chi (nếu có); các nhiệm vụ chi cần thiết khác đã có chủ trương, kế hoạch của cấp có thẩm quyền dự kiến phát sinh cần bố trí nguồn để thực hiện; ^d53-k4-c
+
+d) Việc lập dự toán ngân sách của các cơ quan nhà nước thực hiện chế độ tự chủ, tự chịu trách nhiệm về sử dụng biên chế và kinh phí quản lý hành chính; đơn vị sự nghiệp công lập thực hiện quyền tự chủ, tự chịu trách nhiệm về thực hiện nhiệm vụ, tổ chức bộ máy, biên chế và tài chính; kinh phí thực hiện hoạt động cung cấp dịch vụ, thu phí của các cơ quan hành chính nhà nước thực hiện theo quy định của Chính phủ; ^d53-k4-d
+
 %% trang 57 %%
+57
+
+đ) Ưu tiên bố trí dự toán chi ngân sách nhà nước đối với lĩnh vực giáo dục, đào tạo và dạy nghề; lĩnh vực khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số theo chủ trương của Đảng và pháp luật của Nhà nước đối với từng lĩnh vực; ^d53-k4-dd
+
+e) Dự toán chi thực hiện các chương trình, đề án, dự án, nhiệm vụ được cấp có thẩm quyền phê duyệt trong nhiều năm được lập trên cơ sở khả năng thực hiện hằng năm và tổng mức kinh phí đã được phê duyệt (nếu có); ^d53-k4-e
+
+g) Dự toán chi trả nợ được lập trên cơ sở bảo đảm trả các khoản nợ đến hạn của năm dự toán ngân sách; ^d53-k4-g
+
+h) Dự toán vay để bù đắp bội chi ngân sách nhà nước phải căn cứ vào cân đối ngân sách nhà nước, khả năng từng nguồn vay, khả năng trả nợ và trong giới hạn các chỉ tiêu an toàn về nợ theo nghị quyết của Quốc hội. ^d53-k4-h
+
+#### Điều 54. Thời gian lập, xây dựng, tổng hợp, quyết định và giao dự toán ngân sách nhà nước
+
+1. Trước ngày 15 tháng 5, Thủ tướng Chính phủ ban hành quy định về việc lập, xây dựng, tổng hợp kế hoạch phát triển kinh tế - xã hội, dự toán ngân sách nhà nước năm sau. ^d54-k1
+
+2. Tại kỳ họp thường lệ cuối năm của Quốc hội, Chính phủ trình Quốc hội xem xét quyết định dự toán ngân sách nhà nước và phương án phân bổ ngân sách trung ương năm sau. ^d54-k2
+
+3. Trước ngày 10 tháng 11, Quốc hội quyết định và ban hành nghị quyết về dự toán ngân sách nhà nước, phân bổ ngân sách trung ương năm sau. ^d54-k3
+
+4. Trước ngày 30 tháng 11, Thủ tướng Chính phủ giao dự toán thu, chi ngân sách năm sau cho từng Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương và từng tỉnh, thành phố. ^d54-k4
+
+5. Trước ngày 10 tháng 12, Hội đồng nhân dân cấp tỉnh quyết định dự toán ngân sách địa phương, phân bổ ngân sách cấp tỉnh năm sau. Hội đồng nhân dân cấp xã quyết định dự toán ngân sách địa phương, phân bổ ngân sách năm sau của cấp mình chậm nhất là 10 ngày, kể từ ngày Hội đồng nhân dân cấp tỉnh quyết định dự toán và phân bổ ngân sách. Trong đó, đối với dự toán chi đầu tư công của cấp mình, Hội đồng nhân dân các cấp quyết định chi tiết danh mục và dự toán chi đầu tư công bố trí cho từng dự án. ^d54-k5
+
+6. Chậm nhất là 05 ngày làm việc, kể từ ngày Hội đồng nhân dân quyết định dự toán ngân sách, Ủy ban nhân dân cùng cấp giao dự toán ngân sách năm sau cho từng cơ quan, đơn vị thuộc cấp mình và cấp dưới; đồng thời, báo cáo Ủy ban nhân dân và cơ quan tài chính cấp trên trực tiếp, Ủy ban nhân dân cấp tỉnh báo cáo Bộ Tài chính về dự toán ngân sách đã được Hội đồng nhân dân cấp tỉnh quyết định. ^d54-k6
+
 %% trang 58 %%
+58
+
+7. Trước ngày 31 tháng 12, các Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương, Ủy ban nhân dân các cấp phải hoàn thành việc giao dự toán ngân sách cho từng cơ quan, đơn vị trực thuộc, đơn vị được giao dự toán theo quy định tại khoản 1 Điều 59 của Luật này và Ủy ban nhân dân cấp dưới. ^d54-k7
+
+8. Riêng đối với dự toán chi đầu tư công năm đầu tiên của giai đoạn sau, căn cứ vào dự toán chi ngân sách nhà nước của năm đầu tiên, Chính phủ trình Quốc hội xem xét, quyết định tại kỳ họp cuối năm của năm thứ năm nhiệm kỳ Quốc hội. Đối với dự toán chi đầu tư công vốn ngân sách địa phương năm đầu tiên của giai đoạn sau, căn cứ vào dự toán chi ngân sách địa phương, Ủy ban nhân dân trình Hội đồng nhân dân cùng cấp xem xét, quyết định. ^d54-k8
+
+9. Chính phủ quy định chi tiết Điều này. ^d54-k9
+
+#### Điều 55. Trách nhiệm của các cơ quan, tổ chức, đơn vị trong việc lập dự toán ngân sách
+
+1. Cơ quan thu ngân sách ở địa phương lập dự toán thu ngân sách nhà nước trên địa bàn từng địa phương gửi cơ quan thu ngân sách cấp trên và cơ quan tài chính từng địa phương. Cơ quan thu ngân sách ở trung ương lập dự toán thu ngân sách nhà nước theo lĩnh vực được giao phụ trách, gửi Bộ Tài chính để tổng hợp, lập dự toán ngân sách nhà nước. ^d55-k1
+
+2. Đơn vị sử dụng ngân sách, đơn vị dự toán ngân sách lập dự toán thu, chi ngân sách trong phạm vi nhiệm vụ được giao, chịu trách nhiệm về hồ sơ, số liệu đã báo cáo đơn vị dự toán ngân sách cấp trên trực tiếp; đơn vị dự toán cấp I tổng hợp và chịu trách nhiệm về hồ sơ, số liệu báo cáo cơ quan tài chính cùng cấp. ^d55-k2
+
+3. Cơ quan tài chính các cấp ở địa phương tổng hợp, cân đối dự toán ngân sách của các cơ quan, tổ chức, đơn vị cùng cấp, dự toán ngân sách địa phương cấp dưới; chủ trì, phối hợp với cơ quan liên quan trong việc tổng hợp, lập dự toán ngân sách địa phương, phương án phân bổ ngân sách cấp mình theo các chỉ tiêu quy định tại khoản 1 và khoản 2 Điều 31 của Luật này, báo cáo Ủy ban nhân dân cùng cấp. ^d55-k3
+
+4. Ủy ban nhân dân tổng hợp, lập dự toán ngân sách địa phương báo cáo Thường trực Hội đồng nhân dân cùng cấp xem xét, cho ý kiến, Ủy ban nhân dân cấp tỉnh gửi Bộ Tài chính và các cơ quan theo quy định để tổng hợp, lập dự toán ngân sách nhà nước trình Chính phủ. ^d55-k4
+
+5. Các cơ quan quản lý ngành, lĩnh vực ở trung ương và địa phương phối hợp với cơ quan tài chính cùng cấp tổng hợp, lập dự toán ngân sách nhà nước theo ngành, lĩnh vực được giao phụ trách. ^d55-k5
+
+6. Bộ Tài chính tổng hợp, cân đối dự toán ngân sách của các Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương và tỉnh, thành phố; chủ trì, phối hợp với các bộ, ngành có liên quan trong việc tổng hợp, lập dự toán ngân sách nhà nước, phương án phân bổ ngân sách trung ương trình Chính phủ theo các nội dung quy định tại Điều 57 của Luật này. Riêng đối với chi khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số thực hiện theo quy định tại Điều 28 của Luật này và pháp luật về khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số. ^d55-k6
+
 %% trang 59 %%
+59
+
+#### Điều 56. Thảo luận và quyết định dự toán ngân sách nhà nước, phương án phân bổ ngân sách hằng năm
+
+1. Các Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương và các cơ quan, đơn vị ở địa phương tổ chức thảo luận về dự toán với các cơ quan, đơn vị trực thuộc. ^d56-k1
+
+2. Cơ quan tài chính các cấp chủ trì tổ chức: ^d56-k2
+
+a) Thảo luận về dự toán ngân sách với các cơ quan, đơn vị cùng cấp; ^d56-k2-a
+
+b) Cơ quan tài chính cấp tỉnh thảo luận với Ủy ban nhân dân cấp xã về dự toán thu ngân sách nhà nước, dự toán chi ngân sách cấp xã và số bổ sung cân đối ngân sách, bổ sung có mục tiêu từ ngân sách cấp tỉnh cho ngân sách cấp xã; ^d56-k2-b
+
+c) Bộ Tài chính thảo luận với Ủy ban nhân dân cấp tỉnh về dự toán thu ngân sách nhà nước, dự toán chi ngân sách địa phương và số bổ sung cân đối ngân sách, bổ sung có mục tiêu từ ngân sách trung ương cho ngân sách địa phương. ^d56-k2-c
+
+3. Trong quá trình thảo luận dự toán ngân sách, phương án phân bổ ngân sách, trường hợp có những khoản thu, chi trong dự toán chưa đúng quy định của pháp luật, chưa phù hợp với khả năng ngân sách và định hướng phát triển kinh tế - xã hội thì cơ quan tài chính yêu cầu điều chỉnh lại, nếu còn ý kiến khác nhau giữa cơ quan tài chính với các cơ quan, đơn vị cùng cấp và Ủy ban nhân dân cấp dưới thì cơ quan tài chính ở địa phương báo cáo Ủy ban nhân dân cùng cấp quyết định; Bộ Tài chính báo cáo Thủ tướng Chính phủ quyết định. ^d56-k3
+
+4. Trình tự, thủ tục trình Quốc hội quyết định dự toán ngân sách nhà nước và phương án phân bổ ngân sách trung ương: ^d56-k4
+
+a) Chính phủ xem xét, thông qua các dự thảo báo cáo của Chính phủ do Bộ Tài chính trình trước khi trình Ủy ban Thường vụ Quốc hội; ^d56-k4-a
+
+b) Ủy ban Kinh tế và Tài chính của Quốc hội chủ trì, phối hợp với Hội đồng Dân tộc và các Ủy ban của Quốc hội thẩm tra các báo cáo của Chính phủ trình Ủy ban Thường vụ Quốc hội, Quốc hội; ^d56-k4-b
+
+c) Trên cơ sở ý kiến thẩm tra của Ủy ban Kinh tế và Tài chính của Quốc hội và ý kiến của Ủy ban Thường vụ Quốc hội, Chính phủ hoàn chỉnh các báo cáo trình Quốc hội; ^d56-k4-c
+
+d) Quốc hội thảo luận, quyết định dự toán ngân sách nhà nước, phương án phân bổ ngân sách trung ương năm sau. Trong quá trình thảo luận, quyết định dự toán ngân sách nhà nước, phương án phân bổ ngân sách trung ương, trường hợp quyết định điều chỉnh thu, chi ngân sách, Quốc hội quyết định các giải pháp để bảo đảm cân đối ngân sách. ^d56-k4-d
+
 %% trang 60 %%
+60
+
+5. Trình tự, thủ tục thẩm tra của các cơ quan của Quốc hội về dự toán ngân sách nhà nước, phương án phân bổ ngân sách trung ương do Ủy ban Thường vụ Quốc hội quy định. ^d56-k5
+
+#### Điều 57. Các tài liệu Chính phủ trình Quốc hội về dự toán ngân sách nhà nước và phương án phân bổ ngân sách trung ương
+
+1. Đánh giá tình hình thực hiện ngân sách nhà nước năm hiện hành; các căn cứ lập dự toán ngân sách nhà nước và phân bổ ngân sách trung ương; những nội dung cơ bản và giải pháp nhằm thực hiện dự toán ngân sách nhà nước. ^d57-k1
+
+2. Dự toán thu ngân sách nhà nước kèm theo các giải pháp nhằm huy động nguồn thu cho ngân sách nhà nước. ^d57-k2
+
+3. Dự toán chi ngân sách nhà nước, trong đó nêu rõ các ưu tiên chính sách, mục tiêu, chương trình quan trọng của Đảng và Nhà nước có liên quan đến ngân sách nhà nước. ^d57-k3
+
+Riêng đối với dự toán chi đầu tư công nêu rõ định hướng đầu tư công, khả năng huy động và cân đối các nguồn vốn thực hiện trong năm dự toán; lựa chọn danh mục dự án dự kiến và mức bố trí cho từng chương trình, dự án, nhiệm vụ; giải pháp điều hành, tổ chức thực hiện và dự kiến kết quả đạt được.
+
+4. Bội chi ngân sách nhà nước và các nguồn bù đắp; tỷ lệ bội chi so với tổng sản phẩm trong nước. ^d57-k4
+
+5. Báo cáo thông tin về nợ công theo quy định của Luật Quản lý nợ công, trong đó nêu rõ số nợ đến hạn phải trả, số nợ quá hạn phải trả (nếu có), số lãi phải trả trong năm, số nợ sẽ phát sinh thêm do phải vay để bù đắp bội chi, vay để trả nợ gốc ngân sách nhà nước, khả năng trả nợ trong năm và số nợ đến cuối năm. ^d57-k5
+
+6. Báo cáo tình hình thực hiện kế hoạch tài chính, dự kiến kế hoạch tài chính năm sau của các quỹ tài chính nhà nước ngoài ngân sách do trung ương quản lý. ^d57-k6
+
+7. Các yếu tố rủi ro tài khóa tác động đến cân đối ngân sách nhà nước và chính sách, biện pháp cụ thể nhằm ổn định tài chính, ngân sách nhà nước. ^d57-k7
+
+8. Danh mục, tiến độ thực hiện và dự toán chi đầu tư công đối với các chương trình, dự án quan trọng quốc gia sử dụng vốn ngân sách nhà nước đã được Quốc hội quyết định. ^d57-k8
+
+9. Dự toán chi của từng Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương theo từng lĩnh vực; nhiệm vụ thu, chi, mức bội chi và số bổ sung từ ngân sách trung ương cho ngân sách từng tỉnh, thành phố. ^d57-k9
+
 %% trang 61 %%
+61
+
+10. Các tài liệu khác nhằm thuyết minh dự toán thu, chi ngân sách nhà nước và phương án phân bổ ngân sách trung ương; tình hình miễn, giảm thuế, phí, lệ phí (nếu có) trong báo cáo dự toán ngân sách nhà nước trình Quốc hội. ^d57-k10
+
+#### Điều 58. Lập lại dự toán ngân sách nhà nước
+
+1. Trong trường hợp dự toán ngân sách nhà nước hoặc phương án phân bổ ngân sách trung ương chưa được Quốc hội thông qua, Chính phủ lập lại dự toán đối với nội dung chưa được thông qua, trình Quốc hội vào thời gian do Quốc hội quyết định. ^d58-k1
+
+2. Trường hợp dự toán ngân sách địa phương hoặc phương án phân bổ ngân sách cấp mình chưa được Hội đồng nhân dân thông qua, Ủy ban nhân dân lập lại dự toán đối với nội dung chưa được thông qua, trình Hội đồng nhân dân vào thời gian do Hội đồng nhân dân quyết định, nhưng không được chậm hơn thời gian Chính phủ quy định. ^d58-k2
+
+3. Chính phủ quy định thời gian lập lại dự toán ngân sách địa phương tại khoản 2 Điều này. ^d58-k3
+
+## Chương VI – CHẤP HÀNH NGÂN SÁCH NHÀ NƯỚC HẰNG NĂM
+
+#### Điều 59. Phân bổ và giao dự toán ngân sách nhà nước
+
+1. Sau khi được Thủ tướng Chính phủ, Ủy ban nhân dân, cơ quan tài chính giao dự toán ngân sách, các đơn vị dự toán cấp I ở trung ương và địa phương thực hiện phân bổ và giao dự toán ngân sách cho các đơn vị sử dụng ngân sách thuộc phạm vi quản lý, đơn vị được giao quản lý tài sản kết cấu hạ tầng theo quy định của pháp luật về quản lý, sử dụng tài sản công, đơn vị được phân cấp quản lý vận hành khai thác, bảo trì tài sản kết cấu hạ tầng, đơn vị được giao thực hiện nhiệm vụ theo quy định của Chính phủ và đơn vị thuộc ngân sách cấp dưới trong trường hợp có ủy quyền thực hiện nhiệm vụ chi của mình, gửi cơ quan tài chính cùng cấp và Kho bạc Nhà nước nơi giao dịch để thực hiện. Việc phân bổ và giao dự toán phải bảo đảm thời hạn và yêu cầu quy định tại Điều 60 của Luật này. ^d59-k1
+
+2. Cơ quan tài chính cùng cấp thực hiện kiểm tra dự toán đơn vị dự toán cấp I đã giao cho các đơn vị sử dụng ngân sách về tổng mức và chi tiết theo từng lĩnh vực của dự toán được giao, kinh phí bố trí cho các nhiệm vụ, loại hình nhiệm vụ (đối với lĩnh vực khoa học, công nghệ, đổi mới sáng tạo), đề án, dự án (nếu có) đã được Thủ tướng Chính phủ, Ủy ban nhân dân, cơ quan tài chính giao dự toán. Trường hợp phát hiện việc phân bổ không đúng tổng mức và chi tiết theo từng lĩnh vực, nhiệm vụ, loại hình nhiệm vụ (đối với lĩnh vực khoa học, công nghệ, đổi mới sáng tạo), đề án, dự án của dự toán ngân sách đã được giao; chương trình, dự án, nhiệm vụ đầu tư công không bảo đảm quy định về thời gian bố trí vốn và điều kiện bố trí dự toán chi đầu tư công, cơ quan tài chính yêu cầu đơn vị dự toán cấp I điều chỉnh lại chậm nhất là 10 ngày làm việc kể từ ngày nhận được báo cáo phân bổ của đơn vị dự toán cấp I. Sau khi điều chỉnh, đơn vị dự toán cấp I gửi cơ quan tài chính cùng cấp và Kho bạc Nhà nước để thực hiện. ^d59-k2
+
 %% trang 62 %%
+62
+
+3. Ngoài cơ quan có thẩm quyền giao dự toán ngân sách, không tổ chức hoặc cá nhân nào được thay đổi nhiệm vụ ngân sách đã được giao. ^d59-k3
+
+#### Điều 60. Yêu cầu và thời hạn về phân bổ và giao dự toán ngân sách nhà nước cho các đơn vị sử dụng ngân sách
+
+1. Việc phân bổ và giao dự toán (không bao gồm chi đầu tư công tại khoản 2 Điều này) phải bảo đảm: ^d60-k1
+
+a) Đúng với dự toán ngân sách được giao cả về tổng mức và chi tiết theo từng lĩnh vực, nhiệm vụ thu, chi được giao; ^d60-k1-a
+
+b) Đúng chính sách, chế độ, tiêu chuẩn, định mức, mức chi; ^d60-k1-b
+
+c) Phân bổ đủ vốn, kinh phí để thu hồi các khoản đã ứng trước dự toán đến hạn thu hồi trong năm, vốn đối ứng các dự án sử dụng vốn ODA của các nhà tài trợ nước ngoài theo cam kết; ^d60-k1-c
+
+d) Đối với phân bổ các khoản bổ sung có mục tiêu từ ngân sách cấp trên cho ngân sách cấp dưới phải bảo đảm đúng mục tiêu, đúng đối tượng và thực hiện đúng các cam kết hoặc quy định về bố trí ngân sách địa phương cho mục tiêu đó. ^d60-k1-d
+
+2. Việc phân bổ và giao dự toán chi đầu tư công phải bảo đảm giao chi tiết danh mục và mức chi cho từng dự án, nhiệm vụ trong phạm vi tổng mức được giao; thời gian bố trí vốn thực hiện dự án theo quy định tại Điều 74 và thứ tự ưu tiên bố trí chi theo quy định tại khoản 2 Điều 49 của Luật này. Điều kiện để chương trình, dự án, nhiệm vụ đầu tư công được giao dự toán chi đầu tư công hằng năm như sau: ^d60-k2
+
+a) Các chương trình, dự án, nhiệm vụ phải có trong danh mục đầu tư công 05 năm, trừ dự án đầu tư công khẩn cấp, dự án đầu tư công đặc biệt, dự án đầu tư sử dụng vốn ODA không hoàn lại; ^d60-k2-a
+
+b) Chương trình, dự án, nhiệm vụ đã được cấp có thẩm quyền quyết định theo quy định của pháp luật. Trường hợp dự án đầu tư công khẩn cấp đã được cấp có thẩm quyền giao danh mục và mức chi đầu tư công 05 năm, trong thời gian chưa được cấp có thẩm quyền quyết định đầu tư thì được bố trí dự toán chi đầu tư công hằng năm dựa trên mức chi đầu tư công 05 năm; ^d60-k2-b
+
+c) Nhiệm vụ chuẩn bị đầu tư, nhiệm vụ lập, công bố và điều chỉnh quy hoạch đã được cấp có thẩm quyền phê duyệt dự toán. ^d60-k2-c
+
 %% trang 63 %%
+63
+
+3. Thời hạn phân bổ và giao dự toán ngân sách nhà nước: ^d60-k3
+
+a) Đối với dự toán ngân sách được giao theo quy định tại khoản 4 và khoản 6 Điều 54 của Luật này, các đơn vị dự toán cấp I phải hoàn thành việc phân bổ và giao dự toán cho các đơn vị sử dụng ngân sách trước ngày 31 tháng 12 năm trước theo quy định tại khoản 7 Điều 54 của Luật này; ^d60-k3-a
+
+b) Trường hợp được giao bổ sung dự toán, chậm nhất 10 ngày làm việc kể từ ngày được giao, đơn vị dự toán cấp trên và Ủy ban nhân dân cấp dưới hoàn thành việc phân bổ và giao dự toán theo quy định; Ủy ban nhân dân cấp dưới báo cáo Hội đồng nhân dân cùng cấp tại kỳ họp thường lệ gần nhất về việc quyết định giao dự toán bổ sung. ^d60-k3-b
+
+#### Điều 61. Tạm cấp ngân sách
+
+1. Việc tạm cấp ngân sách được thực hiện trong các trường hợp sau đây: ^d61-k1
+
+a) Vào đầu năm ngân sách, khi Quốc hội, Hội đồng nhân dân chưa quyết định dự toán ngân sách hoặc Thủ tướng Chính phủ, Ủy ban nhân dân chưa giao dự toán ngân sách; ^d61-k1-a
+
+b) Trong năm ngân sách, phải trình cấp có thẩm quyền quyết định điều chỉnh hoặc xác định lại dự toán ngân sách của các Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương và tỉnh, thành phố. ^d61-k1-b
+
+2. Cơ quan tài chính và Kho bạc Nhà nước có trách nhiệm thực hiện tạm cấp ngân sách cho các nhiệm vụ chi không thể trì hoãn sau đây: ^d61-k2
+
+a) Chi lương và các khoản có tính chất tiền lương; ^d61-k2-a
+
+b) Chi nghiệp vụ phí và công vụ phí; ^d61-k2-b
+
+c) Chi bổ sung cân đối cho ngân sách cấp dưới; ^d61-k2-c
+
+d) Một số khoản chi cần thiết khác để bảo đảm hoạt động của bộ máy nhà nước, trừ các khoản mua sắm trang thiết bị, sửa chữa; ^d61-k2-d
+
+đ) Chi cho dự án chuyển tiếp thuộc các chương trình mục tiêu quốc gia, dự án quan trọng quốc gia; các dự án đầu tư chuyển tiếp quan trọng, cấp bách khác để khắc phục hậu quả thiên tai, thảm họa, dịch bệnh. ^d61-k2-dd
+
+3. Mức tạm cấp hằng tháng tối đa cho các nhiệm vụ quy định tại các điểm a, b, c và d khoản 2 Điều này không quá mức chi bình quân 01 tháng của năm trước. ^d61-k3
+
+4. Chi đầu tư các chương trình, dự án sử dụng vốn vay ODA và vốn vay ưu đãi nước ngoài chưa được dự toán hoặc vượt so với dự toán được giao, Chính phủ báo cáo Ủy ban Thường vụ Quốc hội cho ý kiến trước khi thực hiện và báo cáo Quốc hội tại kỳ họp thường lệ gần nhất. ^d61-k4
+
 %% trang 64 %%
+64
+
+#### Điều 62. Điều chỉnh dự toán ngân sách nhà nước
+
+1. Chính phủ lập dự toán điều chỉnh ngân sách nhà nước trong trường hợp có biến động làm tăng mức vay, bội chi ngân sách nhà nước so với dự toán đã phân bổ cần phải điều chỉnh, trình Quốc hội quyết định. Căn cứ vào nghị quyết của Quốc hội về dự toán điều chỉnh và nhiệm vụ thu, chi ngân sách được cấp trên giao, Ủy ban nhân dân các cấp lập dự toán điều chỉnh ngân sách địa phương trình Hội đồng nhân dân cùng cấp quyết định. ^d62-k1
+
+2. Chính phủ quyết định điều chỉnh dự toán thu, chi của một số Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương và một số tỉnh, thành phố nhưng không làm tăng tổng mức vay, bội chi ngân sách nhà nước; định kỳ báo cáo Ủy ban Thường vụ Quốc hội và báo cáo Quốc hội tại kỳ họp thường lệ gần nhất trong các trường hợp sau đây: ^d62-k2
+
+a) Số thu dự kiến không đạt so với dự toán cần phải điều chỉnh nhiệm vụ chi (bao gồm cả điều chỉnh giảm dự phòng trong trường hợp giảm thu) so với dự toán được Quốc hội quyết định; ^d62-k2-a
+
+b) Điều chỉnh cơ cấu giữa chi đầu tư phát triển và chi thường xuyên hoặc điều chỉnh giữa các khoản chi đã được Quốc hội quyết định nhưng tổng thể cả giai đoạn phải bảo đảm các định hướng, mục tiêu cụ thể, tỷ lệ chi đầu tư phát triển trong tổng chi ngân sách nhà nước theo kế hoạch tài chính 05 năm; ^d62-k2-b
+
+c) Có yêu cầu cấp bách về quốc phòng, an ninh hoặc vì lý do khách quan cần phải điều chỉnh; ^d62-k2-c
+
+d) Điều chỉnh mức vay, bội chi ngân sách giữa các địa phương bảo đảm trong tổng mức vay, bội chi ngân sách địa phương đã được Quốc hội quyết định; ^d62-k2-d
+
+đ) Khi cần điều chỉnh dự toán chi đầu tư phát triển nguồn ngân sách trung ương. ^d62-k2-dd
+
+3. Ủy ban nhân dân các cấp quyết định điều chỉnh dự toán ngân sách địa phương, định kỳ báo cáo Thường trực Hội đồng nhân dân và báo cáo Hội đồng nhân dân tại kỳ họp thường lệ gần nhất trong các trường hợp sau đây: ^d62-k3
+
+a) Số thu dự kiến không đạt so với dự toán cần phải điều chỉnh nhiệm vụ chi (bao gồm cả điều chỉnh giảm dự phòng trong trường hợp giảm thu) so với dự toán được Hội đồng nhân dân quyết định; ^d62-k3-a
+
+b) Điều chỉnh cơ cấu giữa chi đầu tư phát triển và chi thường xuyên, dự toán chi hằng năm được Ủy ban nhân dân giao chi tiết hoặc điều chỉnh giữa các lĩnh vực chi đã được Hội đồng nhân dân quyết định nhưng tổng thể cả giai đoạn phải bảo đảm các định hướng, mục tiêu cụ thể, tỷ lệ chi đầu tư phát triển trong tổng chi ngân sách địa phương theo kế hoạch tài chính 05 năm; ^d62-k3-b
+
+c) Có yêu cầu cấp bách về quốc phòng, an ninh hoặc vì lý do khách quan cần phải điều chỉnh; ^d62-k3-c
+
 %% trang 65 %%
+65
+
+d) Chính phủ quyết định điều chỉnh dự toán ngân sách theo quy định tại khoản 2 Điều này; Ủy ban nhân dân cấp trên điều chỉnh dự toán ngân sách theo quy định tại khoản này; ^d62-k3-d
+
+đ) Khi cần điều chỉnh dự toán ngân sách của một số đơn vị dự toán hoặc địa phương cấp dưới. ^d62-k3-dd
+
+4. Chính phủ yêu cầu Hội đồng nhân dân cấp tỉnh điều chỉnh dự toán ngân sách nếu việc bố trí ngân sách địa phương không phù hợp với nghị quyết của Quốc hội. ^d62-k4
+
+5. Ủy ban nhân dân cấp tỉnh yêu cầu Hội đồng nhân dân cấp xã điều chỉnh dự toán ngân sách nếu việc bố trí ngân sách địa phương không phù hợp với nghị quyết của Hội đồng nhân dân cấp tỉnh. ^d62-k5
+
+#### Điều 63. Điều chỉnh dự toán ngân sách đã giao cho các đơn vị sử dụng ngân sách
+
+1. Đơn vị dự toán cấp I điều chỉnh dự toán ngân sách đã giao cho các đơn vị sử dụng ngân sách (không bao gồm dự toán chi đầu tư công quy định tại khoản 2 Điều này, dự toán được bổ sung từ nguồn tăng thu, dự phòng ngân sách nhà nước và dự toán năm trước chuyển sang) trong các trường hợp sau đây: ^d63-k1
+
+a) Do điều chỉnh dự toán ngân sách theo quy định tại Điều 62 của Luật này; ^d63-k1-a
+
+b) Cơ quan tài chính yêu cầu đơn vị dự toán cấp I điều chỉnh dự toán ngân sách theo quy định tại khoản 2 Điều 59 của Luật này; ^d63-k1-b
+
+c) Cần điều chỉnh dự toán ngân sách đã giao cho các đơn vị sử dụng ngân sách trong phạm vi tổng mức và chi tiết theo từng lĩnh vực chi được giao. ^d63-k1-c
+
+2. Điều chỉnh dự toán chi đầu tư công (không bao gồm dự toán được bổ sung từ nguồn tăng thu, dự toán chi còn lại, dự phòng ngân sách nhà nước và dự toán năm trước chuyển sang) cho các chương trình, dự án, nhiệm vụ: ^d63-k2
+
+a) Do điều chỉnh dự toán ngân sách theo quy định tại Điều 62 của Luật này; ^d63-k2-a
+
+b) Cơ quan tài chính yêu cầu đơn vị dự toán cấp I điều chỉnh dự toán ngân sách theo quy định tại khoản 2 Điều 59 của Luật này; ^d63-k2-b
+
+c) Đơn vị dự toán cấp I ở trung ương điều chỉnh dự toán chi đầu tư công nguồn ngân sách trung ương đã giao cho các chương trình, dự án, nhiệm vụ thuộc danh mục, tổng mức chi đầu tư công 05 năm nguồn ngân sách trung ương trong trường hợp không làm thay đổi tổng mức chi đã được Thủ tướng Chính phủ giao; ^d63-k2-c
+
+d) Ủy ban nhân dân cấp tỉnh điều chỉnh dự toán chi đầu tư công nguồn ngân sách trung ương đã giao cho các chương trình, dự án, nhiệm vụ thuộc danh mục, tổng mức chi đầu tư công 05 năm nguồn ngân sách trung ương trong trường hợp không làm thay đổi tổng mức chi đã được Thủ tướng Chính phủ giao; ^d63-k2-d
+
 %% trang 66 %%
+66
+
+đ) Ủy ban nhân dân các cấp điều chỉnh dự toán chi đầu tư công nguồn ngân sách địa phương do cấp mình quản lý giữa các nhiệm vụ, dự án trong danh mục, tổng mức chi đầu tư công 05 năm đã được Hội đồng nhân dân cùng cấp quyết định và không thay đổi tổng dự toán chi đầu tư công hằng năm đã được Hội đồng nhân dân cùng cấp quyết định, báo cáo Hội đồng nhân dân cùng cấp tại kỳ họp thường lệ gần nhất. ^d63-k2-dd
+
+3. Việc điều chỉnh dự toán ngân sách phải bảo đảm các yêu cầu về phân bổ và giao dự toán quy định tại khoản 1 và khoản 2 Điều 60 của Luật này. Sau khi thực hiện điều chỉnh dự toán ngân sách, đơn vị dự toán cấp I gửi cơ quan tài chính cùng cấp để kiểm tra, đồng thời gửi Kho bạc Nhà nước nơi giao dịch để thực hiện. ^d63-k3
+
+4. Thời gian điều chỉnh dự toán ngân sách đã giao cho các đơn vị sử dụng ngân sách hoàn thành trước ngày 15 tháng 12 năm hiện hành. ^d63-k4
+
+#### Điều 64. Tổ chức điều hành ngân sách nhà nước
+
+1. Các cơ quan, tổ chức, đơn vị, cá nhân trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm đề ra những biện pháp cần thiết nhằm bảo đảm hoàn thành nhiệm vụ thu, chi ngân sách được giao, thực hiện tiết kiệm, chống lãng phí, chống tham nhũng; chấp hành nghiêm kỷ cương, kỷ luật tài chính. ^d64-k1
+
+2. Mọi cơ quan, tổ chức, đơn vị, cá nhân phải chấp hành nghĩa vụ nộp ngân sách theo đúng quy định của pháp luật; sử dụng ngân sách đúng mục đích, đúng chế độ, tiết kiệm, hiệu quả. ^d64-k2
+
+3. Cơ quan tài chính có trách nhiệm bảo đảm nguồn để thanh toán kịp thời các khoản chi theo dự toán. ^d64-k3
+
+#### Điều 65. Tổ chức thu ngân sách nhà nước
+
+1. Chỉ cơ quan thu ngân sách được tổ chức thu ngân sách. ^d65-k1
+
+2. Cơ quan thu ngân sách có nhiệm vụ, quyền hạn sau đây: ^d65-k2
+
+a) Phối hợp với các cơ quan nhà nước liên quan tổ chức thu đúng, đủ, kịp thời theo quy định của pháp luật; chịu sự chỉ đạo, kiểm tra của Bộ Tài chính, cơ quan quản lý cấp trên, Ủy ban nhân dân và sự giám sát của Hội đồng nhân dân về công tác thu ngân sách tại địa phương; phối hợp với Mặt trận Tổ quốc Việt Nam và các tổ chức thành viên tuyên truyền, vận động tổ chức, cá nhân thực hiện nghiêm nghĩa vụ nộp ngân sách theo quy định của Luật này, quy định khác của pháp luật có liên quan; ^d65-k2-a
+
+b) Tổ chức quản lý và thực hiện thu thuế, phí, lệ phí và các khoản thu khác thuộc ngân sách nộp vào Kho bạc Nhà nước; trường hợp được phép thu qua ủy nhiệm thu thì phải nộp đầy đủ, đúng thời hạn vào Kho bạc Nhà nước theo quy định của Bộ Tài chính; ^d65-k2-b
+
 %% trang 67 %%
+67
+
+c) Cơ quan thu ngân sách có trách nhiệm kiểm tra các cơ quan, tổ chức, đơn vị, cá nhân nộp đầy đủ, đúng hạn các khoản thu phải nộp vào ngân sách nhà nước; ^d65-k2-c
+
+d) Kiểm tra, kiểm soát các nguồn thu của ngân sách; kiểm tra việc chấp hành kê khai, thu, nộp ngân sách và xử lý hành vi vi phạm theo quy định của pháp luật. ^d65-k2-d
+
+3. Kho bạc Nhà nước được mở tài khoản tại Ngân hàng Nhà nước Việt Nam và ngân hàng thương mại để tập trung các khoản thu của ngân sách nhà nước; hạch toán đầy đủ, kịp thời các khoản thu vào ngân sách, điều tiết các khoản thu cho ngân sách các cấp theo quy định của pháp luật. ^d65-k3
+
+#### Điều 66. Tổ chức chi ngân sách nhà nước
+
+1. Các dự án đầu tư và nhiệm vụ chi cấp thiết khác được tạm ứng vốn, kinh phí để thực hiện các công việc được giao và hợp đồng đã ký kết. Mức tạm ứng căn cứ vào giá trị của hợp đồng, khối lượng công việc, trong phạm vi dự toán ngân sách được giao và theo quy định của pháp luật có liên quan; vốn, kinh phí tạm ứng được thu hồi khi thanh toán khối lượng, nhiệm vụ hoàn thành. ^d66-k1
+
+2. Ngân sách cấp dưới được tạm ứng từ quỹ ngân sách cấp trên để xử lý thiếu hụt tạm thời bảo đảm nguồn thực hiện nhiệm vụ chi theo dự toán ngân sách được giao theo quy định tại khoản 2 và khoản 3 Điều 68 của Luật này. ^d66-k2
+
+3. Căn cứ vào dự toán ngân sách được giao và yêu cầu thực hiện nhiệm vụ: ^d66-k3
+
+a) Thủ trưởng đơn vị sử dụng ngân sách chịu trách nhiệm về việc quản lý, sử dụng ngân sách đúng quy định của pháp luật theo dự toán được giao, bảo đảm hiệu quả, tiết kiệm và đáp ứng điều kiện chi theo quy định tại khoản 2 Điều 13 của Luật này, thực hiện rút dự toán tại Kho bạc Nhà nước nơi giao dịch; ^d66-k3-a
+
+b) Cơ quan tài chính cấp dưới thực hiện rút số bổ sung từ ngân sách cấp trên tại Kho bạc Nhà nước. ^d66-k3-b
+
+4. Căn cứ đề nghị của đơn vị sử dụng ngân sách, Kho bạc Nhà nước nơi giao dịch thực hiện chi ngân sách khi các khoản chi trong phạm vi dự toán ngân sách được cấp có thẩm quyền giao hoặc trong trường hợp tạm cấp ngân sách theo quy định tại Điều 61 và ứng trước dự toán năm sau theo quy định tại Điều 67 của Luật này. ^d66-k4
+
+5. Thời hạn chi, tạm ứng ngân sách đối với các nhiệm vụ bố trí trong dự toán ngân sách nhà nước hằng năm được thực hiện chậm nhất đến hết ngày 31 tháng 12. Việc chi, thanh toán các khoản tạm ứng trong thời gian chỉnh lý quyết toán thực hiện theo quy định tại khoản 2 Điều 86 của Luật này. ^d66-k5
+
+Kết thúc năm ngân sách, các khoản dư dự toán chi, dư tạm ứng thực hiện xử lý theo quy định tại khoản 2 và khoản 3 Điều 86 của Luật này.
+
+6. Cơ quan tài chính, Kho bạc Nhà nước thực hiện kiểm tra việc tổ chức chi của các đơn vị sử dụng ngân sách, chủ đầu tư theo quy định của pháp luật. ^d66-k6
+
+7. Chính phủ quy định chi tiết Điều này. ^d66-k7
+
 %% trang 68 %%
+68
+
+#### Điều 67. Ứng trước dự toán ngân sách năm sau
+
+1. Ngân sách các cấp được ứng trước dự toán ngân sách năm sau để thực hiện các chương trình, dự án, nhiệm vụ quan trọng, cấp bách đã được cấp có thẩm quyền quyết định. Mức ứng trước không vượt quá 30% tổng dự toán chi của chương trình, dự án, nhiệm vụ. Khi phân bổ dự toán ngân sách năm sau, phải bố trí đủ dự toán để thu hồi hết số đã ứng trước; không được ứng trước dự toán năm sau khi chưa thu hồi hết số ngân sách đã ứng trước. ^d67-k1
+
+2. Chính phủ quy định thẩm quyền quyết định, nguyên tắc, tiêu chí và điều kiện ứng trước dự toán ngân sách năm sau. ^d67-k2
+
+#### Điều 68. Xử lý thiếu hụt tạm thời quỹ ngân sách nhà nước
+
+1. Trường hợp quỹ ngân sách trung ương thiếu hụt tạm thời thì được tạm ứng từ quỹ dự trữ tài chính trung ương, ngân quỹ nhà nước và các nguồn tài chính hợp pháp khác để xử lý; nếu quỹ dự trữ tài chính, ngân quỹ nhà nước và các nguồn tài chính hợp pháp khác không đáp ứng được thì Ngân hàng Nhà nước Việt Nam tạm ứng cho ngân sách trung ương theo quyết định của Thủ tướng Chính phủ. Việc tạm ứng từ Ngân hàng Nhà nước Việt Nam phải được hoàn trả trong năm ngân sách, trừ trường hợp đặc biệt do Ủy ban Thường vụ Quốc hội quyết định. ^d68-k1
+
+2. Trường hợp quỹ ngân sách cấp tỉnh thiếu hụt tạm thời chưa đáp ứng được nhu cầu chi theo dự toán thì được tạm ứng từ quỹ dự trữ tài chính địa phương, ngân quỹ nhà nước, quỹ dự trữ tài chính trung ương, quỹ ngân sách trung ương, các nguồn tài chính hợp pháp khác để xử lý và phải hoàn trả trong vòng 12 tháng kể từ ngày tạm ứng. ^d68-k2
+
+3. Trường hợp quỹ ngân sách cấp xã thiếu hụt tạm thời chưa đáp ứng được nhu cầu chi theo dự toán thì được tạm ứng từ quỹ dự trữ tài chính cấp tỉnh, quỹ ngân sách cấp tỉnh, các nguồn tài chính hợp pháp khác để xử lý và phải hoàn trả trong vòng 12 tháng kể từ ngày tạm ứng. ^d68-k3
+
+#### Điều 69. Xử lý tăng, giảm thu, chi so với dự toán trong quá trình chấp hành ngân sách nhà nước
+
+1. Trong quá trình chấp hành ngân sách nhà nước: ^d69-k1
+
+a) Trường hợp số thu dự kiến không đạt so với dự toán được Quốc hội, Hội đồng nhân dân quyết định, Chính phủ, Ủy ban nhân dân các cấp quyết định điều chỉnh nhiệm vụ chi theo quy định tại điểm a khoản 2 và điểm a khoản 3 Điều 62 của Luật này; ^d69-k1-a
+
+b) Trường hợp trong năm số thu thực hiện vượt dự toán được Quốc hội, Hội đồng nhân dân quyết định, Chính phủ, Ủy ban nhân dân các cấp được phân bổ sử dụng cho các nội dung quy định tại khoản 2 Điều này; Chính phủ báo cáo Ủy ban Thường vụ Quốc hội kết quả phân bổ, báo cáo Quốc hội tại kỳ họp thường lệ gần nhất, Ủy ban nhân dân báo cáo Thường trực Hội đồng nhân dân cùng cấp kết quả phân bổ, báo cáo Hội đồng nhân dân cùng cấp tại kỳ họp thường lệ gần nhất. ^d69-k1-b
+
 %% trang 69 %%
+69
+
+2. Kết thúc năm ngân sách, số tăng thu so với dự toán (không bao gồm số đã phân bổ sử dụng quy định tại điểm b khoản 1 Điều này) và dự toán chi còn lại của cấp ngân sách được sử dụng cho các nội dung sau đây: ^d69-k2
+
+a) Giảm bội chi, tăng chi trả nợ, bao gồm trả nợ gốc và lãi; ^d69-k2-a
+
+b) Bổ sung nguồn thực hiện chính sách tiền lương; ^d69-k2-b
+
+c) Bổ sung tăng dự phòng ngân sách trong phạm vi quy định tại khoản 1 Điều 11 của Luật này và tăng quỹ dự trữ tài chính trong phạm vi quy định tại khoản 1 Điều 12 của Luật này; ^d69-k2-c
+
+d) Tăng chi đầu tư một số chương trình, dự án, nhiệm vụ quan trọng; ^d69-k2-d
+
+đ) Thực hiện một số chính sách an sinh xã hội; ^d69-k2-dd
+
+e) Chi ứng phó, khắc phục tình trạng khẩn cấp vì lợi ích quốc gia, dân tộc, ổn định kinh tế vĩ mô; ^d69-k2-e
+
+g) Thực hiện nhiệm vụ quy định tại khoản 3 và khoản 5 Điều này. ^d69-k2-g
+
+Chính phủ quyết định sử dụng số tăng thu so với dự toán, dự toán chi còn lại của ngân sách trung ương và báo cáo Ủy ban Thường vụ Quốc hội kết quả phân bổ, báo cáo Quốc hội tại kỳ họp thường lệ gần nhất; Ủy ban nhân dân quyết định sử dụng số tăng thu so với dự toán, dự toán chi còn lại của ngân sách cấp mình và báo cáo Thường trực Hội đồng nhân dân cùng cấp kết quả phân bổ, báo cáo Hội đồng nhân dân cùng cấp tại kỳ họp thường lệ gần nhất.
+
+3. Thưởng vượt dự toán thu: ^d69-k3
+
+a) Trường hợp có tăng thu so với dự toán từ các khoản thu phân chia quy định tại các điểm a, b, c và d khoản 2 Điều 36 của Luật này và ngân sách trung ương không hụt thu so với dự toán, ngân sách trung ương trích một phần theo tỷ lệ không quá 20% của số tăng thu các khoản thu phân chia này để thưởng cho địa phương có tăng thu nhưng không vượt quá số tăng thu so với mức thực hiện năm trước; ^d69-k3-a
+
+b) Trường hợp địa phương có số thu thuế xuất khẩu, thuế nhập khẩu qua biên giới đất liền tăng so với dự toán trung ương giao, ngân sách trung ương trích một phần theo tỷ lệ không quá 10% số tăng thu thưởng cho địa phương nhưng không vượt quá số tăng thu so với mức thực hiện năm trước; ^d69-k3-b
+
+c) Căn cứ vào mức thưởng do Chính phủ quyết định, Ủy ban nhân dân cấp tỉnh quyết định sử dụng số được thưởng vượt thu để đầu tư xây dựng các chương trình, dự án kết cấu hạ tầng, thực hiện các nhiệm vụ quan trọng, thưởng cho ngân sách cấp xã; ^d69-k3-c
+
 %% trang 70 %%
+70
+
+d) Ủy ban nhân dân cấp tỉnh trình Hội đồng nhân dân cùng cấp quy định việc thưởng vượt thu so với dự toán từ các khoản thu phân chia giữa ngân sách cấp tỉnh và ngân sách cấp xã. ^d69-k3-d
+
+4. Trường hợp phân bổ vốn theo quy định tại khoản 2 và khoản 3 Điều này cho các chương trình, dự án, nhiệm vụ ngoài danh mục hoặc mức chi đầu tư công 05 năm được cấp có thẩm quyền giao thì thực hiện theo quy định của Chính phủ. ^d69-k4
+
+5. Kết thúc năm ngân sách, trường hợp ngân sách địa phương hụt thu so với dự toán do nguyên nhân khách quan, sau khi đã thực hiện điều chỉnh giảm nhiệm vụ chi theo quy định tại điểm a khoản 1 Điều này và sử dụng các nguồn lực tài chính hợp pháp khác của địa phương mà chưa bảo đảm được cân đối ngân sách địa phương thì ngân sách cấp trên hỗ trợ ngân sách cấp dưới trực tiếp theo khả năng của ngân sách cấp trên. ^d69-k5
+
+#### Điều 70. Báo cáo tình hình chấp hành ngân sách nhà nước
+
+1. Cơ quan thuế và cơ quan hải quan các cấp định kỳ báo cáo cơ quan tài chính và các cơ quan có liên quan về thực hiện thu ngân sách nhà nước theo quy định của pháp luật. ^d70-k1
+
+2. Kho bạc Nhà nước định kỳ báo cáo cơ quan tài chính và các cơ quan có liên quan về thực hiện thu, chi ngân sách nhà nước theo quy định của pháp luật. ^d70-k2
+
+3. Đơn vị dự toán cấp I định kỳ báo cáo cơ quan tài chính và các cơ quan có liên quan về thực hiện thu, chi ngân sách nhà nước theo quy định của pháp luật. ^d70-k3
+
+4. Cơ quan tài chính các cấp ở địa phương định kỳ báo cáo Ủy ban nhân dân cùng cấp và các cơ quan có liên quan về thực hiện thu, chi ngân sách địa phương; báo cáo cơ quan tài chính cấp trên về tình hình sử dụng các khoản bổ sung có mục tiêu từ ngân sách cấp trên theo quy định của pháp luật. ^d70-k4
+
+5. Ủy ban nhân dân báo cáo Thường trực Hội đồng nhân dân và Hội đồng nhân dân cùng cấp các nội dung theo quy định tại khoản 3 Điều 62, điểm b khoản 1 và khoản 2 Điều 69 của Luật này; báo cáo Hội đồng nhân dân cùng cấp tình hình thực hiện ngân sách địa phương tại kỳ họp cuối năm và báo cáo đánh giá bổ sung tại kỳ họp thường lệ gần nhất của năm sau. ^d70-k5
+
+6. Ủy ban nhân dân cấp dưới định kỳ báo cáo cơ quan tài chính cấp trên về thực hiện thu, chi ngân sách địa phương, Ủy ban nhân dân cấp tỉnh định kỳ báo cáo Bộ Tài chính về tình hình thực hiện thu ngân sách nhà nước trên địa bàn, tình hình thực hiện thu, chi ngân sách địa phương. ^d70-k6
+
+7. Bộ Tài chính định kỳ báo cáo Chính phủ và các cơ quan có liên quan về thực hiện thu, chi ngân sách nhà nước theo quy định của pháp luật. ^d70-k7
+
+8. Chính phủ báo cáo Ủy ban Thường vụ Quốc hội các nội dung theo quy định tại khoản 2 Điều 62, điểm b khoản 1 và khoản 2 Điều 69 của Luật này; Chính phủ báo cáo Quốc hội tình hình thực hiện thu, chi ngân sách nhà nước tại kỳ họp cuối năm và báo cáo đánh giá bổ sung về tình hình thực hiện thu, chi ngân sách tại kỳ họp thường lệ gần nhất của năm sau. ^d70-k8
+
 %% trang 71 %%
+71
+
+#### Điều 71. Quản lý, sử dụng ngân sách của đơn vị sử dụng ngân sách
+
+1. Thủ trưởng đơn vị sử dụng ngân sách chịu trách nhiệm về việc quản lý, sử dụng ngân sách, đánh giá kết quả thực hiện nhiệm vụ theo dự toán được giao, bảo đảm hiệu quả, tiết kiệm, đúng chính sách, chế độ, tiêu chuẩn, định mức, mức chi ngân sách. ^d71-k1
+
+2. Người phụ trách công tác tài chính, kế toán tại đơn vị sử dụng ngân sách có nhiệm vụ thực hiện đúng chế độ quản lý tài chính - ngân sách, pháp luật về kế toán, chế độ kiểm tra nội bộ và có trách nhiệm ngăn ngừa, phát hiện các hành vi vi phạm về quản lý tài chính - ngân sách trong đơn vị, báo cáo thủ trưởng đơn vị xử lý, trường hợp cần thiết thì báo cáo đơn vị quản lý cấp trên trực tiếp hoặc cơ quan tài chính cùng cấp xử lý theo quy định của pháp luật. ^d71-k2
+
+#### Điều 72. Quản lý ngân quỹ nhà nước
+
+1. Ngân quỹ nhà nước là toàn bộ các khoản tiền bằng Đồng Việt Nam và bằng ngoại tệ của Nhà nước có trên các tài khoản của Kho bạc Nhà nước mở tại Ngân hàng Nhà nước Việt Nam và các ngân hàng thương mại, tiền mặt tại các đơn vị Kho bạc Nhà nước. Ngân quỹ nhà nước được hình thành từ quỹ ngân sách các cấp và tiền gửi của quỹ dự trữ tài chính, quỹ tài chính nhà nước ngoài ngân sách, đơn vị, tổ chức kinh tế tại Kho bạc Nhà nước. ^d72-k1
+
+2. Kho bạc Nhà nước quản lý tập trung, thống nhất ngân quỹ nhà nước để đáp ứng đầy đủ, kịp thời nhu cầu chi của ngân sách nhà nước và các đơn vị giao dịch tại Kho bạc Nhà nước; bảo đảm quản lý và sử dụng an toàn, có hiệu quả ngân quỹ nhà nước. Kho bạc Nhà nước mở tài khoản thanh toán tại Ngân hàng Nhà nước Việt Nam và các ngân hàng thương mại để quản lý, sử dụng ngân quỹ nhà nước. ^d72-k2
+
+3. Việc quản lý, sử dụng ngân quỹ nhà nước được thực hiện theo quy định của Chính phủ. ^d72-k3
+
+## Chương VII – CHỦ TRƯƠNG ĐẦU TƯ, QUYẾT ĐỊNH ĐẦU TƯ, THEO DÕI, KIỂM TRA, ĐÁNH GIÁ CHƯƠNG TRÌNH, DỰ ÁN, NHIỆM VỤ ĐẦU TƯ CÔNG
+
+### Mục 1 – LẬP, THẨM ĐỊNH, QUYẾT ĐỊNH CHỦ TRƯƠNG ĐẦU TƯ
+
+#### Điều 73. Phân loại dự án đầu tư công
+
+1. Căn cứ vào tính chất, dự án đầu tư công được phân loại như sau: ^d73-k1
+
 %% trang 72 %%
+72
+
+a) Dự án có cấu phần xây dựng là dự án sử dụng vốn đầu tư công để đầu tư xây dựng mới, cải tạo, nâng cấp, mở rộng dự án đã đầu tư xây dựng, bao gồm cả phần mua tài sản, mua trang thiết bị của dự án (nếu có); ^d73-k1-a
+
+b) Dự án không có cấu phần xây dựng là dự án sử dụng vốn đầu tư công để mua tài sản, nhận chuyển nhượng quyền sử dụng đất, mua, sửa chữa, nâng cấp trang thiết bị, máy móc và dự án khác không quy định tại điểm a khoản này; ^d73-k1-b
+
+c) Trường hợp sử dụng vốn ngoài danh mục và mức chi đầu tư công 05 năm để thực hiện các nhiệm vụ, dự án quy định tại điểm a và điểm b khoản này được thực hiện theo quy định của Chính phủ. ^d73-k1-c
+
+2. Căn cứ mức độ quan trọng, quy mô, ngành, lĩnh vực sử dụng vốn, dự án đầu tư công được phân loại như sau: ^d73-k2
+
+a) Dự án quan trọng quốc gia theo tiêu chí quy định tại khoản 3 Điều này; dự án nhóm A, dự án nhóm B, dự án nhóm C theo tiêu chí do Chính phủ quy định; ^d73-k2-a
+
+b) Dự án đầu tư công liên quan đến nhiều ngành, lĩnh vực khác nhau thì việc phân nhóm theo ngành, lĩnh vực dự án căn cứ vào tỷ trọng vốn đầu tư theo ngành, lĩnh vực chiếm tỷ trọng lớn nhất trong tổng mức đầu tư dự án. ^d73-k2-b
+
+3. Dự án quan trọng quốc gia là dự án đầu tư độc lập hoặc cụm công trình liên kết chặt chẽ với nhau thuộc một trong các tiêu chí sau đây: ^d73-k3
+
+a) Sử dụng vốn đầu tư công từ 30.000 tỷ đồng trở lên; ^d73-k3-a
+
+b) Nhà máy điện hạt nhân; ^d73-k3-b
+
+c) Sử dụng đất có yêu cầu chuyển mục đích sử dụng rừng đặc dụng từ 50 ha trở lên, rừng phòng hộ đầu nguồn, rừng phòng hộ biên giới từ 50 ha trở lên, rừng phòng hộ chắn gió, chắn cát bay, chắn sóng, lấn biển từ 500 ha trở lên, rừng sản xuất từ 1.000 ha trở lên; ^d73-k3-c
+
+d) Sử dụng đất có yêu cầu chuyển mục đích sử dụng đất trồng lúa nước từ hai vụ trở lên với quy mô từ 500 ha trở lên; ^d73-k3-d
+
+đ) Di dân tái định cư từ 20.000 người trở lên ở miền núi, từ 50.000 người trở lên ở các vùng khác; ^d73-k3-dd
+
+e) Dự án đòi hỏi phải áp dụng cơ chế, chính sách đặc biệt cần được Quốc hội quyết định. ^d73-k3-e
+
+#### Điều 74. Thời gian bố trí vốn thực hiện chương trình, dự án đầu tư công
+
+1. Vốn thực hiện dự án được bố trí để bồi thường, hỗ trợ, tái định cư, giải phóng mặt bằng, lập thiết kế kỹ thuật, lập thiết kế bản vẽ thi công, lập dự toán của dự án hoặc hạng mục của dự án, tổ chức thi công và thực hiện các công việc khác theo quyết định đầu tư dự án. ^d74-k1
+
+2. Thời gian bố trí vốn ngân sách nhà nước thực hiện dự án đầu tư công được tính liên tục, từ năm đầu tiên dự án được bố trí dự toán thực hiện dự án cho đến năm nghiệm thu, hoàn thành dự án, bàn giao đưa vào sử dụng, không bao gồm thời gian bố trí dự toán thực hiện nhiệm vụ chuẩn bị đầu tư và thực hiện quyết toán vốn đầu tư công dự án. ^d74-k2
+
 %% trang 73 %%
+73
+
+3. Thời gian bố trí vốn thực hiện chương trình, dự án được quy định như sau: ^d74-k3
+
+a) Chương trình mục tiêu quốc gia, dự án quan trọng quốc gia thực hiện theo nghị quyết của Quốc hội; ^d74-k3-a
+
+b) Dự án nhóm A không quá 06 năm; ^d74-k3-b
+
+c) Dự án nhóm B không quá 04 năm; ^d74-k3-c
+
+d) Dự án nhóm C không quá 03 năm; ^d74-k3-d
+
+đ) Thời gian thực hiện dự án thành phần độc lập bồi thường, hỗ trợ, tái định cư, giải phóng mặt bằng được tính trong tổng thời gian bố trí vốn thực hiện dự án; ^d74-k3-dd
+
+e) Đối với dự án sử dụng vốn ODA, vốn vay ưu đãi nước ngoài, thời hạn bố trí vốn nước ngoài và vốn đối ứng của dự án không bao gồm thời gian chuẩn bị đầu tư và thời gian quyết toán vốn đầu tư công dự án, tối đa bằng thời hạn giải ngân quy định tại điều ước quốc tế, thỏa thuận về vốn ODA, vốn vay ưu đãi nước ngoài và quy định về thời hạn giải ngân của nhà tài trợ nước ngoài, bao gồm cả trường hợp được điều chỉnh hoặc gia hạn. ^d74-k3-e
+
+Dự toán chi đầu tư công vốn nước ngoài của chương trình, dự án sử dụng vốn ODA, vốn vay ưu đãi nước ngoài do ngân sách trung ương cấp phát và khoản vay lại của ngân sách địa phương được giải ngân theo dự toán ngân sách nhà nước hằng năm, không phụ thuộc vào tỷ lệ cấp phát và cho vay lại. Việc nhận nợ của chính quyền địa phương thực hiện theo quy định của Chính phủ;
+
+g) Trường hợp không đáp ứng thời hạn bố trí vốn quy định tại các điểm a, b, c và d khoản này, cần gia hạn thời gian bố trí vốn, Chính phủ trình Quốc hội xem xét, quyết định đối với chương trình mục tiêu quốc gia, dự án quan trọng quốc gia; việc gia hạn đối với dự án khác thực hiện theo quy định của Chính phủ. ^d74-k3-g
+
+4. Chính phủ quy định chi tiết Điều này. ^d74-k4
+
+#### Điều 75. Thẩm quyền quyết định chủ trương đầu tư chương trình, dự án đầu tư công
+
+1. Quốc hội quyết định chủ trương đầu tư chương trình, dự án sau đây: ^d75-k1
+
+a) Chương trình mục tiêu quốc gia; ^d75-k1-a
+
+b) Dự án quan trọng quốc gia, trừ dự án nhà máy điện hạt nhân. ^d75-k1-b
+
+2. Chính phủ quyết định chủ trương đầu tư chương trình đầu tư công sử dụng vốn ngân sách trung ương, trừ chương trình quy định tại khoản 4 Điều này. ^d75-k2
+
+3. Thủ tướng Chính phủ quyết định chủ trương đầu tư dự án nhà máy điện hạt nhân. ^d75-k3
+
 %% trang 74 %%
+74
+
+4. Người đứng đầu Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương quyết định chủ trương đầu tư dự án nhóm A, nhóm B và chương trình, dự án sử dụng vốn ODA, vốn vay ưu đãi nước ngoài do cơ quan, tổ chức mình quản lý, bao gồm dự án có sử dụng vốn ngân sách địa phương theo quy định tại điểm b và điểm d khoản 5 Điều 10 của Luật này. ^d75-k4
+
+Thẩm quyền quyết định chủ trương đầu tư dự án nhóm A, nhóm B của doanh nghiệp nhà nước thực hiện theo quy định tại khoản 8 Điều này.
+
+5. Hội đồng nhân dân cấp tỉnh quyết định chủ trương đầu tư chương trình, dự án sau đây: ^d75-k5
+
+a) Chương trình đầu tư công sử dụng vốn ngân sách địa phương, bao gồm cả vốn bổ sung có mục tiêu từ ngân sách trung ương, nguồn vốn hợp pháp của địa phương thuộc cấp mình quản lý; ^d75-k5-a
+
+b) Dự án nhóm A sử dụng vốn ngân sách địa phương các cấp, bao gồm cả vốn bổ sung có mục tiêu từ ngân sách trung ương, nguồn vốn hợp pháp của địa phương trên địa bàn cấp tỉnh, dự án nhóm A thực hiện trên địa bàn từ 02 đơn vị hành chính cấp tỉnh trở lên do Ủy ban nhân dân cấp tỉnh là cơ quan chủ quản theo quyết định của Thủ tướng Chính phủ; ^d75-k5-b
+
+c) Dự án nhóm A sử dụng toàn bộ vốn ngân sách địa phương hỗ trợ thực hiện nhiệm vụ chi của ngân sách trung ương sau khi thống nhất với Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương hoặc cơ quan, tổ chức được giao trực tiếp quản lý dự án. ^d75-k5-c
+
+6. Ủy ban nhân dân cấp tỉnh quyết định chủ trương đầu tư dự án sau đây: ^d75-k6
+
+a) Dự án nhóm B sử dụng vốn ngân sách địa phương, bao gồm cả vốn bổ sung có mục tiêu từ ngân sách cấp trên, nguồn vốn hợp pháp của địa phương thuộc cấp mình quản lý; ^d75-k6-a
+
+b) Dự án nhóm B thực hiện trên địa bàn từ 02 đơn vị hành chính cấp tỉnh trở lên do Ủy ban nhân dân cấp tỉnh là cơ quan chủ quản theo quyết định của Thủ tướng Chính phủ; ^d75-k6-b
+
+c) Dự án nhóm B sử dụng toàn bộ vốn ngân sách địa phương hỗ trợ thực hiện nhiệm vụ chi của ngân sách trung ương sau khi thống nhất với Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương hoặc cơ quan, tổ chức được giao trực tiếp quản lý dự án. ^d75-k6-c
+
+7. Ủy ban nhân dân cấp xã quyết định chủ trương đầu tư dự án sau đây: ^d75-k7
+
+a) Dự án nhóm B sử dụng vốn ngân sách cấp xã, bao gồm cả vốn bổ sung có mục tiêu từ ngân sách cấp trên, nguồn vốn hợp pháp của địa phương thuộc cấp mình quản lý; ^d75-k7-a
+
 %% trang 75 %%
+75
+
+b) Dự án nhóm B thực hiện trên địa bàn từ 02 đơn vị hành chính cấp xã trở lên do Chủ tịch Ủy ban nhân dân cấp tỉnh giao Ủy ban nhân dân cấp xã là cấp quyết định chủ trương đầu tư. ^d75-k7-b
+
+8. Hội đồng thành viên hoặc Chủ tịch công ty hoặc Hội đồng quản trị của doanh nghiệp nhà nước quyết định chủ trương đầu tư dự án nhóm A, nhóm B được giao thực hiện đầu tư theo quyết định của Thủ tướng Chính phủ. ^d75-k8
+
+9. Trường hợp điều chỉnh chủ trương đầu tư chương trình, dự án, thẩm quyền quyết định điều chỉnh chủ trương đầu tư chương trình, dự án thực hiện theo quy định tại khoản 1 Điều 80 của Luật này. ^d75-k9
+
+10. Cấp có thẩm quyền khi quyết định chủ trương đầu tư dự án quan trọng quốc gia, dự án nhóm A, nhóm B có quyền quyết định việc tách hoặc không tách nội dung bồi thường, hỗ trợ, tái định cư, giải phóng mặt bằng thành dự án thành phần độc lập. ^d75-k10
+
+11. Chính phủ quy định các nội dung sau đây: ^d75-k11
+
+a) Trình tự, thủ tục quyết định chủ trương đầu tư đối với dự án có sử dụng vốn ngân sách địa phương do cơ quan trung ương thực hiện, dự án có sử dụng vốn ngân sách cấp xã do cơ quan cấp tỉnh thực hiện; ^d75-k11-a
+
+b) Hồ sơ, nội dung và thời gian thẩm định, quyết định chủ trương đầu tư chương trình, dự án; ^d75-k11-b
+
+c) Trình tự, thủ tục quyết định chủ trương đầu tư chương trình, dự án thuộc thẩm quyền của Chính phủ, Thủ tướng Chính phủ, người đứng đầu Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương, Hội đồng nhân dân cấp tỉnh, Ủy ban nhân dân các cấp; dự án nhóm A, nhóm B sử dụng vốn đầu tư công do doanh nghiệp nhà nước quản lý; dự án thực hiện trên địa bàn từ 02 đơn vị hành chính cấp tỉnh, cấp xã trở lên; dự án đầu tư công nhóm A, nhóm B tại nước ngoài. ^d75-k11-c
+
+#### Điều 76. Điều kiện quyết định chủ trương đầu tư chương trình, dự án đầu tư công
+
+1. Phù hợp với chiến lược, phương hướng, kế hoạch phát triển kinh tế - xã hội và quy hoạch theo quy định của pháp luật về quy hoạch đã được cấp có thẩm quyền quyết định hoặc phê duyệt. ^d76-k1
+
+2. Không trùng lặp với các chương trình, dự án đã có quyết định chủ trương đầu tư hoặc đã có quyết định đầu tư. ^d76-k2
+
+3. Phù hợp với khả năng cân đối nguồn vốn đầu tư công và khả năng huy động các nguồn vốn khác đối với chương trình, dự án sử dụng nhiều nguồn vốn. ^d76-k3
+
+4. Phù hợp với khả năng vay, trả nợ công, nợ Chính phủ và nợ chính quyền địa phương. ^d76-k4
+
 %% trang 76 %%
+76
+
+5. Bảo đảm hiệu quả kinh tế - xã hội, quốc phòng, an ninh và phát triển bền vững. ^d76-k5
+
+6. Các nhiệm vụ, dự án không phải quyết định chủ trương đầu tư, bao gồm: ^d76-k6
+
+a) Nhiệm vụ chuẩn bị đầu tư; ^d76-k6-a
+
+b) Nhiệm vụ lập, công bố và điều chỉnh quy hoạch; ^d76-k6-b
+
+c) Dự án đầu tư công khẩn cấp; ^d76-k6-c
+
+d) Dự án đầu tư công đặc biệt; ^d76-k6-d
+
+đ) Dự án đầu tư xây dựng đường sắt địa phương, dự án đường sắt địa phương theo mô hình TOD nằm trong quy hoạch đã được cấp có thẩm quyền phê duyệt; ^d76-k6-dd
+
+e) Dự án thuộc chương trình mục tiêu quốc gia, chương trình đầu tư công; ^d76-k6-e
+
+g) Dự án thành phần thuộc dự án đã được cấp có thẩm quyền quyết định chủ trương đầu tư; ^d76-k6-g
+
+h) Dự án đầu tư sử dụng vốn ODA không hoàn lại, dự án hỗ trợ kỹ thuật sử dụng vốn ODA không hoàn lại để chuẩn bị dự án đầu tư; ^d76-k6-h
+
+i) Dự án nhóm C. ^d76-k6-i
+
+#### Điều 77. Trình tự, thủ tục, hồ sơ quyết định chủ trương đầu tư chương trình mục tiêu quốc gia, dự án quan trọng quốc gia
+
+1. Trình tự, thủ tục quyết định chủ trương đầu tư chương trình mục tiêu quốc gia, dự án quan trọng quốc gia: ^d77-k1
+
+a) Cơ quan được giao nhiệm vụ chuẩn bị đầu tư chương trình, dự án có trách nhiệm sau đây: ^d77-k1-a
+
+Giao đơn vị trực thuộc lập báo cáo đề xuất chủ trương đầu tư đối với chương trình mục tiêu quốc gia, báo cáo nghiên cứu tiền khả thi đối với dự án quan trọng quốc gia;
+
+Thành lập Hội đồng để thẩm định báo cáo đề xuất chủ trương đầu tư, báo cáo nghiên cứu tiền khả thi;
+
+Hoàn thiện báo cáo đề xuất chủ trương đầu tư, báo cáo nghiên cứu tiền khả thi trình Thủ tướng Chính phủ;
+
+b) Thủ tướng Chính phủ thành lập Hội đồng thẩm định nhà nước do Bộ trưởng, Thủ trưởng cơ quan ngang Bộ làm Chủ tịch để thẩm định báo cáo đề xuất chủ trương đầu tư chương trình mục tiêu quốc gia, báo cáo nghiên cứu tiền khả thi dự án quan trọng quốc gia. Việc thành lập Hội đồng thẩm định nhà nước được thực hiện đồng thời với quá trình lập báo cáo đề xuất chủ trương đầu tư chương trình mục tiêu quốc gia, lập báo cáo nghiên cứu tiền khả thi dự án quan trọng quốc gia; ^d77-k1-b
+
+c) Chính phủ trình Quốc hội xem xét, quyết định chủ trương đầu tư chương trình mục tiêu quốc gia, dự án quan trọng quốc gia; ^d77-k1-c
+
 %% trang 77 %%
+77
+
+d) Cơ quan của Quốc hội thẩm tra hồ sơ về chương trình mục tiêu quốc gia, dự án quan trọng quốc gia do Chính phủ trình; ^d77-k1-d
+
+đ) Quốc hội xem xét, thông qua nghị quyết về chủ trương đầu tư đối với chương trình mục tiêu quốc gia, dự án quan trọng quốc gia với nội dung chủ yếu sau đây: ^d77-k1-dd
+
+Đối với chương trình mục tiêu quốc gia, bao gồm: mục tiêu, phạm vi, tổng vốn đầu tư, địa điểm, thời gian thực hiện, cơ chế, giải pháp và chính sách thực hiện.
+
+Đối với dự án quan trọng quốc gia, bao gồm: mục tiêu, quy mô, sơ bộ tổng mức đầu tư, địa điểm, thời gian thực hiện, cơ chế, giải pháp và chính sách thực hiện.
+
+2. Hồ sơ quyết định chủ trương đầu tư chương trình mục tiêu quốc gia, dự án quan trọng quốc gia bao gồm: ^d77-k2
+
+a) Tờ trình của Chính phủ; ^d77-k2-a
+
+b) Báo cáo đề xuất chủ trương đầu tư đối với chương trình mục tiêu quốc gia, báo cáo nghiên cứu tiền khả thi đối với dự án quan trọng quốc gia; ^d77-k2-b
+
+c) Báo cáo thẩm định của Hội đồng thẩm định nhà nước; ^d77-k2-c
+
+d) Tài liệu khác có liên quan. ^d77-k2-d
+
+3. Thủ tục và nội dung thẩm tra chủ trương đầu tư chương trình mục tiêu quốc gia, dự án quan trọng quốc gia: ^d77-k3
+
+a) Thủ tục thẩm tra được quy định như sau: ^d77-k3-a
+
+Chậm nhất là 60 ngày trước ngày khai mạc kỳ họp Quốc hội, Chính phủ gửi hồ sơ quyết định chủ trương đầu tư chương trình mục tiêu quốc gia, dự án quan trọng quốc gia đến cơ quan chủ trì thẩm tra.
+
+Cơ quan chủ trì thẩm tra có quyền yêu cầu Chính phủ và cơ quan, tổ chức, cá nhân có liên quan báo cáo về những vấn đề thuộc nội dung chương trình mục tiêu quốc gia, dự án quan trọng quốc gia; tổ chức khảo sát thực tế về những vấn đề thuộc nội dung chương trình mục tiêu quốc gia, dự án quan trọng quốc gia.
+
+Cơ quan, tổ chức, cá nhân được cơ quan chủ trì thẩm tra yêu cầu có trách nhiệm cung cấp đầy đủ thông tin, tài liệu phục vụ cho việc thẩm tra;
+
+b) Nội dung thẩm tra bao gồm: việc đáp ứng tiêu chí xác định chương trình mục tiêu quốc gia, dự án quan trọng quốc gia; sự cần thiết đầu tư chương trình, dự án; việc tuân thủ các quy định của pháp luật; sự phù hợp với chiến lược, phương hướng, kế hoạch phát triển kinh tế - xã hội và quy hoạch theo quy định của pháp luật về quy hoạch; những thông số cơ bản của chương trình, dự án bao gồm: mục tiêu, quy mô, hình thức đầu tư, phạm vi, địa điểm, diện tích đất cần sử dụng, thời gian, tiến độ thực hiện, giải pháp bảo vệ môi trường, nguồn vốn, khả năng thu hồi vốn và trả nợ vốn vay; đánh giá hiệu quả kinh tế - xã hội, bảo đảm quốc phòng, an ninh và phát triển bền vững; đánh giá mức độ rủi ro tại quốc gia đầu tư đối với dự án quan trọng quốc gia đầu tư tại nước ngoài. ^d77-k3-b
+
 %% trang 78 %%
+78
+
+4. Trình tự, thủ tục, hồ sơ quyết định chủ trương đầu tư dự án nhà máy điện hạt nhân thực hiện theo quy định của Chính phủ. ^d77-k4
+
+#### Điều 78. Nội dung báo cáo nghiên cứu tiền khả thi, báo cáo đề xuất chủ trương đầu tư chương trình, dự án đầu tư công
+
+1. Báo cáo nghiên cứu tiền khả thi dự án quan trọng quốc gia và dự án nhóm A có cấu phần xây dựng bao gồm các nội dung sau đây: ^d78-k1
+
+a) Thiết kế sơ bộ theo pháp luật về xây dựng; ^d78-k1-a
+
+b) Các nội dung theo quy định tại khoản 2 Điều này. ^d78-k1-b
+
+2. Báo cáo nghiên cứu tiền khả thi dự án quan trọng quốc gia và dự án nhóm A không có cấu phần xây dựng bao gồm các nội dung chủ yếu sau đây: ^d78-k2
+
+a) Sự cần thiết đầu tư, các điều kiện để thực hiện đầu tư, đánh giá về sự phù hợp với quy hoạch theo quy định của pháp luật về quy hoạch; ^d78-k2-a
+
+b) Dự báo nhu cầu, phạm vi phục vụ và dự kiến mục tiêu đầu tư, quy mô và hình thức đầu tư; ^d78-k2-b
+
+c) Khu vực, địa điểm đầu tư, dự kiến nhu cầu diện tích sử dụng đất và nhu cầu sử dụng tài nguyên khác; ^d78-k2-c
+
+d) Phân tích, lựa chọn sơ bộ về công nghệ, kỹ thuật và các điều kiện cung cấp vật tư, thiết bị, nguyên liệu, năng lượng, dịch vụ, hạ tầng; ^d78-k2-d
+
+đ) Phân tích, lựa chọn sơ bộ các phương án đầu tư và quy mô các hạng mục đầu tư; ^d78-k2-dd
+
+e) Phương án tổng thể bồi thường, hỗ trợ, tái định cư, giải phóng mặt bằng, biện pháp bảo vệ môi trường; ^d78-k2-e
+
+g) Phân tích, đánh giá sơ bộ tác động xã hội; đánh giá sơ bộ tác động môi trường (nếu có) theo quy định của pháp luật về bảo vệ môi trường; ^d78-k2-g
+
+h) Căn cứ, nguyên tắc để xác định, tính toán sơ bộ tổng mức đầu tư; sơ bộ tổng mức đầu tư, phương án huy động vốn, cơ cấu nguồn vốn; ^d78-k2-h
+
+i) Xác định sơ bộ chi phí liên quan trong quá trình thực hiện và chi phí vận hành dự án sau khi hoàn thành; ^d78-k2-i
+
+k) Dự kiến mức vốn bố trí, tiến độ thực hiện dự án, phân chia giai đoạn đầu tư; ^d78-k2-k
+
+l) Đánh giá sơ bộ hiệu quả đầu tư về kinh tế - xã hội của dự án; ^d78-k2-l
+
+m) Phân chia các dự án thành phần hoặc tiểu dự án (nếu có); ^d78-k2-m
+
+n) Giải pháp tổ chức thực hiện. ^d78-k2-n
+
 %% trang 79 %%
+79
+
+3. Báo cáo đề xuất chủ trương đầu tư chương trình mục tiêu quốc gia, chương trình đầu tư công bao gồm các nội dung chủ yếu sau đây: ^d78-k3
+
+a) Sự cần thiết của chương trình để thực hiện các mục tiêu chiến lược, kế hoạch phát triển kinh tế - xã hội và quy hoạch theo quy định của pháp luật về quy hoạch; ^d78-k3-a
+
+b) Mục tiêu, phạm vi chương trình; ^d78-k3-b
+
+c) Dự kiến tổng mức vốn và cơ cấu nguồn lực thực hiện chương trình, khả năng cân đối vốn đầu tư công, huy động các nguồn vốn và nguồn lực khác; ^d78-k3-c
+
+d) Danh mục dự án thành phần (nếu có) đối với chương trình mục tiêu quốc gia, chương trình đầu tư công khác; ^d78-k3-d
+
+đ) Dự kiến mức vốn bố trí và tiến độ thực hiện chương trình phù hợp với điều kiện thực tế và khả năng huy động các nguồn lực theo thứ tự ưu tiên hợp lý, bảo đảm đầu tư tập trung, có hiệu quả; ^d78-k3-dd
+
+e) Xác định chi phí liên quan trong quá trình thực hiện và chi phí vận hành sau khi chương trình kết thúc; ^d78-k3-e
+
+g) Phân tích, đánh giá sơ bộ những ảnh hưởng, tác động về môi trường, xã hội của chương trình, hiệu quả đầu tư về mặt kinh tế - xã hội của chương trình; ^d78-k3-g
+
+h) Giải pháp tổ chức thực hiện. ^d78-k3-h
+
+4. Báo cáo đề xuất chủ trương đầu tư dự án nhóm B bao gồm các nội dung chủ yếu sau đây: ^d78-k4
+
+a) Sự cần thiết đầu tư, các điều kiện để thực hiện đầu tư, đánh giá về sự phù hợp với quy hoạch theo quy định của pháp luật về quy hoạch; ^d78-k4-a
+
+b) Mục tiêu, quy mô, địa điểm và phạm vi đầu tư; ^d78-k4-b
+
+c) Dự kiến sơ bộ tổng mức đầu tư và cơ cấu nguồn vốn đầu tư, khả năng cân đối vốn đầu tư công và việc huy động các nguồn vốn, nguồn lực khác để thực hiện dự án; ^d78-k4-c
+
+d) Dự kiến tiến độ triển khai thực hiện đầu tư, dự kiến mức vốn bố trí phù hợp với điều kiện thực tế và khả năng huy động các nguồn lực theo thứ tự ưu tiên hợp lý, bảo đảm đầu tư tập trung, có hiệu quả; ^d78-k4-d
+
+đ) Xác định sơ bộ chi phí liên quan trong quá trình thực hiện và chi phí vận hành dự án sau khi hoàn thành; ^d78-k4-dd
+
+e) Phân tích, đánh giá sơ bộ tác động về môi trường, xã hội, hiệu quả đầu tư về kinh tế - xã hội; ^d78-k4-e
+
+g) Phân chia các dự án thành phần (nếu có); ^d78-k4-g
+
+h) Giải pháp tổ chức thực hiện. ^d78-k4-h
+
 %% trang 80 %%
+80
+
+#### Điều 79. Phân cấp thẩm định, đánh giá nguồn vốn, khả năng cân đối vốn và hạn mức thẩm định nguồn vốn, khả năng cân đối vốn chương trình, dự án đầu tư công
+
+1. Việc thẩm định, đánh giá nguồn vốn, khả năng cân đối vốn là một nội dung trong thẩm định chủ trương đầu tư, quyết định đầu tư dự án nhóm C. ^d79-k1
+
+2. Bộ Tài chính chủ trì đánh giá nguồn vốn, khả năng cân đối vốn, phương án bố trí vốn đối với các chương trình, dự án sau đây: ^d79-k2
+
+a) Chương trình mục tiêu quốc gia; ^d79-k2-a
+
+b) Dự án quan trọng quốc gia. ^d79-k2-b
+
+3. Bộ Tài chính thẩm định nguồn vốn và khả năng cân đối vốn đối với chương trình đầu tư công do Chính phủ quyết định chủ trương đầu tư. ^d79-k3
+
+4. Người đứng đầu Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương, Hội đồng thành viên hoặc Chủ tịch công ty hoặc Hội đồng quản trị của doanh nghiệp nhà nước, tổ chức thẩm định nguồn vốn, khả năng cân đối vốn đối với chương trình, dự án sử dụng vốn đầu tư công thuộc cơ quan mình quản lý. ^d79-k4
+
+5. Chủ tịch Ủy ban nhân dân các cấp tổ chức thẩm định nguồn vốn, khả năng cân đối vốn đối với chương trình, dự án sử dụng vốn đầu tư công thuộc cấp mình quản lý. ^d79-k5
+
+6. Đối với vốn ODA, vốn vay ưu đãi nước ngoài, cơ quan có thẩm quyền quy định tại các khoản 2, 3, 4 và 5 Điều này căn cứ thư quan tâm hoặc văn bản cam kết của nhà tài trợ nước ngoài, đề xuất khoản vay được Thủ tướng Chính phủ phê duyệt để đánh giá nguồn vốn và khả năng cân đối vốn theo quy định của Chính phủ. ^d79-k6
+
+7. Hạn mức thẩm định nguồn vốn và khả năng cân đối vốn chương trình, dự án: ^d79-k7
+
+a) Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương và Ủy ban nhân dân các cấp được chủ động chuẩn bị đầu tư các chương trình, dự án thực hiện trong danh mục đầu tư công 05 năm giai đoạn sau. ^d79-k7-a
+
+Hạn mức để thẩm định nguồn vốn và khả năng cân đối vốn các chương trình, dự án đầu tư công tại khoản 4 và khoản 5 Điều này không vượt quá hai lần mức chi đầu tư công của danh mục đầu tư công 05 năm giai đoạn hiện tại đã được giao theo từng nguồn vốn cho các Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương và Ủy ban nhân dân các cấp. Trường hợp giai đoạn hiện tại chưa được cấp có thẩm quyền giao mức chi đầu tư công 05 năm, căn cứ xác định hạn mức để thẩm định nguồn vốn và khả năng cân đối vốn là dự kiến tổng mức chi đầu tư công 05 năm giai đoạn hiện tại đã được cấp có thẩm quyền thông báo.
+
 %% trang 81 %%
+81
+
+Hạn mức để thẩm định nguồn vốn và khả năng cân đối vốn nêu trên không bao gồm mức chi đã bố trí cho các chương trình mục tiêu quốc gia, dự án quan trọng quốc gia trong danh mục đầu tư công 05 năm giai đoạn hiện tại. Việc đánh giá nguồn vốn và khả năng cân đối vốn cho các chương trình mục tiêu quốc gia, dự án quan trọng quốc gia thực hiện theo quy định tại khoản 2 Điều này. Trường hợp Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương và Ủy ban nhân dân các cấp không được bố trí mức chi đầu tư công 05 năm giai đoạn hiện hành hoặc khi được giao thực hiện chương trình, dự án cần quyết định chủ trương đầu tư có tổng giá trị sơ bộ tổng mức đầu tư vượt quá quy định tại khoản này thì Thủ tướng Chính phủ xem xét, quyết định đối với vốn ngân sách trung ương, Chủ tịch Ủy ban nhân dân cấp tỉnh xem xét, quyết định đối với ngân sách địa phương;
+
+b) Sau khi có thông báo tổng số vốn giai đoạn sau theo quy định của Chính phủ, các Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương và tỉnh, thành phố chịu trách nhiệm sắp xếp thứ tự ưu tiên bố trí vốn theo quy định tại khoản 2 Điều 49 của Luật này; ^d79-k7-b
+
+c) Chính phủ quy định chi tiết khoản này. ^d79-k7-c
+
+#### Điều 80. Điều chỉnh, dừng chủ trương đầu tư chương trình, dự án đầu tư công
+
+1. Cấp quyết định chủ trương đầu tư chương trình, dự án thì có thẩm quyền quyết định điều chỉnh, dừng chủ trương đầu tư chương trình, dự án đó và chịu trách nhiệm về quyết định của mình. ^d80-k1
+
+2. Việc điều chỉnh chủ trương đầu tư chương trình, dự án thực hiện trong trường hợp chương trình, dự án phát sinh thay đổi về mục tiêu, địa điểm, vượt sơ bộ tổng mức vốn đầu tư công so với nội dung tại chủ trương đầu tư chương trình, dự án. ^d80-k2
+
+3. Trình tự, thủ tục quyết định điều chỉnh chủ trương đầu tư chương trình, dự án đầu tư công được quy định như sau: ^d80-k3
+
+a) Đối với chương trình mục tiêu quốc gia, dự án quan trọng quốc gia (trừ dự án nhà máy điện hạt nhân) thực hiện theo quy định tại Điều 77 của Luật này; ^d80-k3-a
+
+b) Đối với chương trình đầu tư công, dự án nhà máy điện hạt nhân, dự án đầu tư công nhóm A, nhóm B, dự án thực hiện trên địa bàn từ 02 đơn vị hành chính cấp tỉnh trở lên do Ủy ban nhân dân cấp tỉnh là cơ quan chủ quản, dự án thực hiện trên địa bàn từ 02 đơn vị hành chính cấp xã trở lên do Ủy ban nhân dân cấp xã là cấp quyết định chủ trương đầu tư thực hiện theo quy định của Chính phủ. ^d80-k3-b
+
+4. Chính phủ quy định về hồ sơ, trình tự, thủ tục, nội dung điều chỉnh chủ trương đầu tư chương trình, dự án; các trường hợp dừng chủ trương đầu tư chương trình, dự án và trình tự, thủ tục thực hiện. ^d80-k4
+
 %% trang 82 %%
+82
+
+### Mục 2 – LẬP, THẨM ĐỊNH, QUYẾT ĐỊNH ĐẦU TƯ, THEO DÕI, KIỂM TRA, ĐÁNH GIÁ CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG
+
+#### Điều 81. Thẩm quyền quyết định đầu tư chương trình, dự án đầu tư công
+
+1. Người đứng đầu Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương có thẩm quyền sau đây: ^d81-k1
+
+a) Quyết định đầu tư chương trình mục tiêu quốc gia, dự án quan trọng quốc gia đã được Quốc hội quyết định chủ trương đầu tư, chương trình đầu tư công đã được Chính phủ quyết định chủ trương đầu tư, dự án đầu tư công đã được Thủ tướng Chính phủ quyết định chủ trương đầu tư do Bộ, cơ quan mình là chủ chương trình hoặc cơ quan chủ quản; ^d81-k1-a
+
+b) Quyết định đầu tư chương trình sử dụng vốn ODA, vốn vay ưu đãi nước ngoài, dự án nhóm A, nhóm B, nhóm C thuộc thẩm quyền quản lý; ^d81-k1-b
+
+c) Phân cấp hoặc ủy quyền cho cơ quan, đơn vị trực thuộc quyết định đầu tư đối với dự án nhóm B, nhóm C quy định tại điểm b khoản này. ^d81-k1-c
+
+Cơ quan, đơn vị trực thuộc quyết định đầu tư dự án đã được người đứng đầu Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương quyết định chủ trương đầu tư đối với dự án nhóm B hoặc cho ý kiến thống nhất về sự cần thiết, nguồn vốn, khả năng cân đối vốn đối với dự án nhóm C.
+
+2. Chủ tịch Ủy ban nhân dân cấp tỉnh quyết định đầu tư chương trình, dự án sau đây: ^d81-k2
+
+a) Dự án quan trọng quốc gia đã được Quốc hội quyết định chủ trương đầu tư do Ủy ban nhân dân cấp tỉnh là cơ quan chủ quản; ^d81-k2-a
+
+b) Chương trình đầu tư công, dự án nhóm A đã được Hội đồng nhân dân cấp tỉnh quyết định chủ trương đầu tư; ^d81-k2-b
+
+c) Dự án nhóm B, bao gồm dự án sử dụng vốn vay ODA, vốn vay ưu đãi nước ngoài đã được Ủy ban nhân dân cấp tỉnh quyết định chủ trương đầu tư; ^d81-k2-c
+
+d) Dự án nhóm C, bao gồm dự án sử dụng vốn vay ODA, vốn vay ưu đãi nước ngoài thuộc thẩm quyền quản lý, sau khi xin ý kiến Ủy ban nhân dân cấp tỉnh thống nhất về sự cần thiết, nguồn vốn, khả năng cân đối vốn của dự án; ^d81-k2-d
+
+đ) Dự án sử dụng vốn ODA không hoàn lại thuộc thẩm quyền quản lý. ^d81-k2-dd
+
+3. Chủ tịch Ủy ban nhân dân cấp xã quyết định đầu tư: ^d81-k3
+
+a) Dự án nhóm B đã được Ủy ban nhân dân cấp xã quyết định chủ trương đầu tư; ^d81-k3-a
+
+b) Dự án nhóm C do cấp xã quản lý sau khi xin ý kiến Ủy ban nhân dân cấp xã thống nhất về sự cần thiết, nguồn vốn, khả năng cân đối vốn của dự án. ^d81-k3-b
+
 %% trang 83 %%
+83
+
+4. Giám đốc hoặc Tổng giám đốc doanh nghiệp nhà nước quyết định đầu tư: ^d81-k4
+
+a) Dự án nhóm A, nhóm B, bao gồm dự án sử dụng vốn vay ODA, vốn vay ưu đãi nước ngoài đã được Hội đồng thành viên hoặc Chủ tịch công ty hoặc Hội đồng quản trị quyết định chủ trương đầu tư; ^d81-k4-a
+
+b) Dự án nhóm C thuộc thẩm quyền quản lý sau khi xin ý kiến Hội đồng thành viên hoặc Chủ tịch công ty hoặc Hội đồng quản trị thống nhất về sự cần thiết, nguồn vốn, khả năng cân đối vốn của dự án; ^d81-k4-b
+
+c) Dự án sử dụng vốn ODA không hoàn lại được giao thực hiện. ^d81-k4-c
+
+5. Chính phủ quy định: ^d81-k5
+
+a) Trình tự lập, thẩm định, quyết định đầu tư chương trình, dự án đầu tư công, dự án đầu tư công đặc biệt, dự án đầu tư công khẩn cấp; ^d81-k5-a
+
+b) Hồ sơ, nội dung, thời gian thẩm định, quyết định chương trình, dự án. ^d81-k5-b
+
+6. Người đứng đầu Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương, Chủ tịch Ủy ban nhân dân các cấp, Giám đốc hoặc Tổng giám đốc doanh nghiệp nhà nước quyết định đầu tư, tạm ngừng, hủy bỏ chương trình, dự án thuộc phạm vi quản lý, chịu trách nhiệm về hiệu quả đầu tư các chương trình, dự án được phê duyệt. ^d81-k6
+
+#### Điều 82. Căn cứ lập, thẩm định, quyết định đầu tư và nội dung báo cáo nghiên cứu khả thi chương trình, dự án đầu tư công
+
+1. Căn cứ lập, thẩm định, quyết định đầu tư chương trình, dự án bao gồm: ^d82-k1
+
+a) Chiến lược và kế hoạch phát triển kinh tế - xã hội; ^d82-k1-a
+
+b) Quy hoạch theo quy định của pháp luật về quy hoạch; ^d82-k1-b
+
+c) Sự cần thiết, đánh giá hiệu quả đầu tư của chương trình, dự án; ^d82-k1-c
+
+d) Mục tiêu của chương trình, dự án; ^d82-k1-d
+
+đ) Chủ trương đầu tư đã được cấp có thẩm quyền quyết định hoặc có ý kiến thống nhất về sự cần thiết, nguồn vốn, khả năng cân đối vốn của dự án đầu tư công nhóm C theo thẩm quyền quy định tại khoản 10 Điều 30, điểm e khoản 11 và điểm c khoản 12 Điều 32 của Luật này; ^d82-k1-dd
+
+e) Khả năng huy động và cân đối nguồn vốn đầu tư công và các nguồn vốn khác để thực hiện chương trình, dự án. ^d82-k1-e
+
+2. Nội dung báo cáo nghiên cứu khả thi chương trình, dự án đầu tư công theo quy định của Chính phủ. ^d82-k2
+
+#### Điều 83. Điều chỉnh chương trình, dự án đầu tư công
+
+1. Việc điều chỉnh chương trình được thực hiện trong các trường hợp sau đây: ^d83-k1
+
+a) Khi điều chỉnh mục tiêu và thay đổi điều kiện thực hiện trong chiến lược, kế hoạch phát triển kinh tế - xã hội và quy hoạch theo quy định của pháp luật về quy hoạch; ^d83-k1-a
+
 %% trang 84 %%
+84
+
+b) Khi điều chỉnh chủ trương đầu tư của cấp có thẩm quyền; ^d83-k1-b
+
+c) Do nguyên nhân bất khả kháng làm thay đổi về mục tiêu, phạm vi, chi phí và thời gian thực hiện chương trình. ^d83-k1-c
+
+2. Việc điều chỉnh dự án được thực hiện trong các trường hợp sau đây: ^d83-k2
+
+a) Khi điều chỉnh chủ trương đầu tư của cấp có thẩm quyền; ^d83-k2-a
+
+b) Khi điều chỉnh quy hoạch ảnh hưởng trực tiếp tới dự án; ^d83-k2-b
+
+c) Do nguyên nhân bất khả kháng làm thay đổi về mục tiêu, quy mô đầu tư, chi phí và thời gian thực hiện dự án; ^d83-k2-c
+
+d) Do ảnh hưởng của sự cố thiên tai, hỏa hoạn hoặc yếu tố bất khả kháng khác khi đã hết thời gian bảo hiểm của dự án; ^d83-k2-d
+
+đ) Xuất hiện các yếu tố mang lại hiệu quả cao hơn về tài chính, kinh tế - xã hội do việc điều chỉnh dự án mang lại và được cơ quan có thẩm quyền thẩm định; ^d83-k2-dd
+
+e) Khi chỉ số giá trong thời gian thực hiện dự án lớn hơn chỉ số giá được sử dụng để tính dự phòng trượt giá trong tổng mức đầu tư dự án được cấp có thẩm quyền quyết định. ^d83-k2-e
+
+3. Cấp quyết định đầu tư chương trình, dự án có thẩm quyền quyết định điều chỉnh chương trình, dự án đó và chịu trách nhiệm về quyết định của mình. ^d83-k3
+
+4. Cấp có thẩm quyền chỉ được điều chỉnh chương trình, dự án sau khi chương trình, dự án đã được thực hiện thẩm định, kiểm tra, đánh giá theo quy định của Luật này và pháp luật về xây dựng. ^d83-k4
+
+5. Trường hợp thay đổi một trong các nội dung về mục tiêu, địa điểm, vượt mức vốn đầu tư công so với sơ bộ tổng mức vốn đầu tư công đã được cấp có thẩm quyền quyết định chủ trương đầu tư thì phải thực hiện trình tự, thủ tục quyết định điều chỉnh chủ trương đầu tư chương trình, dự án trước khi cấp có thẩm quyền quyết định điều chỉnh chương trình, dự án. ^d83-k5
+
+6. Chính phủ quy định nội dung, trình tự, thủ tục lập, thẩm định điều chỉnh chương trình, dự án. ^d83-k6
+
+#### Điều 84. Giám sát, kiểm tra, đánh giá, báo cáo tình hình thực hiện chương trình mục tiêu quốc gia, chương trình, dự án đầu tư công
+
+1. Cơ quan chủ quản, chủ chương trình và chủ đầu tư, người có thẩm quyền quyết định đầu tư chương trình, dự án và cơ quan quản lý nhà nước về đầu tư công thực hiện theo dõi, kiểm tra toàn bộ quá trình thực hiện đầu tư chương trình, dự án theo nội dung và các chỉ tiêu đã được phê duyệt nhằm bảo đảm mục tiêu và hiệu quả đầu tư. ^d84-k1
+
+2. Đánh giá chương trình mục tiêu quốc gia, chương trình, dự án đầu tư công: ^d84-k2
+
+a) Đánh giá chương trình mục tiêu quốc gia, chương trình, dự án bao gồm đánh giá ban đầu, đánh giá giữa kỳ hoặc giai đoạn, đánh giá kết thúc, đánh giá tác động và đánh giá đột xuất; ^d84-k2-a
+
 %% trang 85 %%
+85
+
+b) Đối với chương trình mục tiêu quốc gia, chương trình đầu tư công, phải thực hiện đánh giá giữa kỳ hoặc giai đoạn, đánh giá kết thúc và đánh giá tác động; ^d84-k2-b
+
+c) Đối với dự án quan trọng quốc gia, dự án nhóm A phải thực hiện đánh giá ban đầu, đánh giá giữa kỳ, đánh giá kết thúc và đánh giá tác động; ^d84-k2-c
+
+d) Đối với dự án nhóm B, nhóm C phải thực hiện đánh giá kết thúc và đánh giá tác động; ^d84-k2-d
+
+đ) Ngoài quy định tại các điểm b, c và d khoản này, cơ quan chủ quản, người có thẩm quyền quyết định đầu tư và cơ quan quản lý nhà nước về đầu tư công quyết định thực hiện đánh giá khác được quy định tại điểm a khoản này khi cần thiết. ^d84-k2-dd
+
+3. Tổ chức thực hiện theo dõi, đánh giá, giám sát, kiểm tra, báo cáo tình hình thực hiện chương trình mục tiêu quốc gia, chương trình, dự án đầu tư công: ^d84-k3
+
+a) Chủ chương trình và chủ đầu tư chịu trách nhiệm tổ chức thực hiện theo dõi, giám sát, kiểm tra và đánh giá ban đầu, giữa kỳ và kết thúc chương trình, dự án; ^d84-k3-a
+
+b) Cơ quan chủ quản, người quyết định đầu tư và cơ quan quản lý nhà nước về đầu tư công tổ chức thực hiện theo dõi, giám sát, kiểm tra và đánh giá tác động, đánh giá đột xuất chương trình, dự án được giao quản lý; ^d84-k3-b
+
+c) Cơ quan, tổ chức thực hiện đánh giá hoặc thuê chuyên gia, tổ chức tư vấn có đủ năng lực, kinh nghiệm để đánh giá. ^d84-k3-c
+
+4. Chính phủ quy định chi tiết việc theo dõi, đánh giá, giám sát, kiểm tra, báo cáo tình hình thực hiện chương trình mục tiêu quốc gia, chương trình, dự án. ^d84-k4
+
+## Chương VIII – KẾ TOÁN, KIỂM TOÁN VÀ QUYẾT TOÁN NGÂN SÁCH NHÀ NƯỚC HẰNG NĂM
+
+#### Điều 85. Kế toán, quyết toán ngân sách nhà nước
+
+1. Các cơ quan, tổ chức, đơn vị có liên quan đến thu, chi ngân sách nhà nước phải tổ chức hạch toán kế toán, báo cáo và quyết toán ngân sách nhà nước theo quy định của pháp luật về kế toán và quy định của Luật này. ^d85-k1
+
+2. Cơ quan tài chính có quyền tạm đình chỉ chi ngân sách của các cơ quan, tổ chức, đơn vị dự toán ngân sách cùng cấp không chấp hành đúng chế độ báo cáo kế toán, quyết toán, báo cáo tài chính khác và chịu trách nhiệm về quyết định của mình. ^d85-k2
+
+3. Kho bạc Nhà nước tổ chức hạch toán kế toán ngân sách nhà nước; tổng hợp số liệu thu, chi ngân sách nhà nước, báo cáo cơ quan tài chính, các cơ quan có liên quan theo chế độ quy định. ^d85-k3
+
 %% trang 86 %%
+86
+
+#### Điều 86. Xử lý thu, chi ngân sách nhà nước cuối năm
+
+1. Kết thúc năm ngân sách, các cơ quan, tổ chức, đơn vị có liên quan đến thu, chi ngân sách thực hiện khóa sổ kế toán và lập báo cáo quyết toán ngân sách nhà nước. ^d86-k1
+
+2. Thời gian chỉnh lý quyết toán ngân sách nhà nước kết thúc vào ngày 31 tháng 01 năm sau. ^d86-k2
+
+Trong thời gian chỉnh lý quyết toán được tiếp tục thanh toán các khoản tạm ứng đã đủ điều kiện chi ngân sách, thanh toán khối lượng nhiệm vụ được giao trong dự toán ngân sách đã thực hiện từ ngày 31 tháng 12 trở về trước và được hạch toán, quyết toán vào ngân sách năm giao dự toán.
+
+Chính phủ quy định chi tiết việc xử lý đối với các khoản đã tạm ứng theo chế độ đến hết thời gian chỉnh lý quyết toán chưa đủ thủ tục để thanh toán.
+
+3. Đến hết năm ngân sách, kể cả thời gian chỉnh lý quyết toán ngân sách theo quy định tại khoản 2 Điều này, các khoản dự toán chi (bao gồm cả các khoản bổ sung trong năm) chưa thực hiện hoặc chưa chi hết phải hủy bỏ, hoàn trả ngân sách, trừ khoản dự toán chi còn lại phân bổ sử dụng quy định tại khoản 2 Điều 69 của Luật này và một số khoản được chuyển nguồn sang năm sau (bao gồm các khoản dự toán chi chưa phân bổ chi tiết của cấp ngân sách còn lại được chuyển nguồn để thực hiện các nhiệm vụ quy định tại các điểm b, c và d khoản này) để thực hiện và hạch toán quyết toán vào ngân sách năm sau bao gồm: ^d86-k3
+
+a) Các khoản dự toán được Thủ tướng Chính phủ, Ủy ban nhân dân các cấp bổ sung sau ngày 30 tháng 9 năm thực hiện dự toán, trừ trường hợp đã hết nhiệm vụ chi; ^d86-k3-a
+
+b) Nguồn thực hiện chính sách tiền lương, phụ cấp, trợ cấp và các chính sách, chế độ tính theo tiền lương cơ sở, chính sách trợ giúp xã hội và trợ cấp hưu trí xã hội; ^d86-k3-b
+
+c) Chi khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số; ^d86-k3-c
+
+d) Đối với các chương trình mục tiêu quốc gia đang trong thời gian thực hiện theo nghị quyết của Quốc hội; ^d86-k3-d
+
+đ) Các khoản chi đã đầy đủ hồ sơ, đã ký hợp đồng hoặc đã phê duyệt kết quả lựa chọn nhà thầu theo quy định của pháp luật về đấu thầu đến hết ngày 31 tháng 12 năm thực hiện dự toán, bao gồm: chi mua sắm, thuê hàng hóa, dịch vụ; sửa chữa, cải tạo, nâng cấp tài sản, trang thiết bị; sửa chữa, cải tạo, nâng cấp, mở rộng, xây dựng mới hạng mục công trình trong các dự án đã đầu tư xây dựng, đặt hàng, giao nhiệm vụ; ^d86-k3-dd
+
+e) Chi đầu tư công (trừ các khoản chi theo quy định tại các điểm a, c và d khoản này) đối với các dự án quan trọng quốc gia; dự án bồi thường, hỗ trợ, tái định cư, giải phóng mặt bằng; dự án được bố trí vốn để hoàn thành, đưa vào sử dụng trong năm nhưng không được bố trí vốn dự toán năm sau; dự án bị ảnh hưởng tiến độ do thiên tai, thảm họa, dịch bệnh; dự án của cơ quan đại diện và cơ quan khác của Việt Nam ở nước ngoài; ^d86-k3-e
+
 %% trang 87 %%
+87
+
+g) Kinh phí được giao tự chủ của các đơn vị sự nghiệp công lập và các cơ quan nhà nước; ^d86-k3-g
+
+h) Chi dự trữ quốc gia; ^d86-k3-h
+
+i) Chi viện trợ; ^d86-k3-i
+
+k) Các khoản chi từ nguồn viện trợ không hoàn lại cho Việt Nam, các khoản tài trợ, đóng góp tự nguyện đã được xác định nhiệm vụ chi cụ thể; ^d86-k3-k
+
+l) Các khoản kinh phí phải hoàn trả ngân sách cấp trên theo kết luận, kiến nghị của cơ quan thanh tra, kiểm toán. ^d86-k3-l
+
+4. Các khoản tăng thu so với dự toán, dự toán chi còn lại của cấp ngân sách được sử dụng theo quy định tại khoản 2 Điều 69 của Luật này, trường hợp phương án sử dụng được cấp có thẩm quyền quyết định sử dụng vào năm sau thì được chuyển nguồn sang năm sau để thực hiện. ^d86-k4
+
+5. Thời gian thực hiện chi của các khoản được chuyển nguồn theo quy định tại khoản 3 Điều này không quá ngày 31 tháng 12 năm sau, trừ các khoản kinh phí thực hiện chính sách tiền lương, phụ cấp, trợ cấp và các khoản tính theo tiền lương quy định tại điểm b khoản 3 Điều này. ^d86-k5
+
+6. Thẩm quyền quyết định chuyển nguồn dự toán chi đầu tư công quy định tại điểm e khoản 3 Điều này: ^d86-k6
+
+a) Người đứng đầu các Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương quyết định đối với nguồn vốn ngân sách trung ương được giao quản lý; ^d86-k6-a
+
+b) Ủy ban nhân dân cấp tỉnh quyết định chuyển nguồn đối với nguồn vốn ngân sách trung ương bổ sung có mục tiêu; ^d86-k6-b
+
+c) Ủy ban nhân dân cấp xã quyết định chuyển nguồn đối với nguồn vốn ngân sách cấp tỉnh bổ sung có mục tiêu cho cấp xã; ^d86-k6-c
+
+d) Chủ tịch Ủy ban nhân dân các cấp quyết định chuyển nguồn đối với nguồn vốn ngân sách địa phương do cấp mình quản lý; ^d86-k6-d
+
+đ) Người đứng đầu Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương, Ủy ban nhân dân, Chủ tịch Ủy ban nhân dân các cấp chịu trách nhiệm về danh mục, mức vốn ngân sách được phép chuyển nguồn và kết quả giải ngân số vốn được chuyển nguồn. ^d86-k6-dd
+
+7. Nguồn tích lũy cải cách tiền lương được hạch toán, quản lý và theo dõi riêng. Việc sử dụng thực hiện theo quy định của Luật này và quyết định của cấp có thẩm quyền. ^d86-k7
+
+8. Chính phủ quy định chi tiết Điều này. ^d86-k8
+
 %% trang 88 %%
+88
+
+#### Điều 87. Yêu cầu quyết toán ngân sách nhà nước
+
+1. Số liệu quyết toán ngân sách nhà nước phải chính xác, trung thực, đầy đủ. ^d87-k1
+
+2. Số quyết toán thu ngân sách nhà nước là số thu đã thực nộp và số thu đã hạch toán thu ngân sách nhà nước theo quy định. Các khoản thu thuộc ngân sách các năm trước nộp ngân sách năm sau phải hạch toán vào thu ngân sách năm sau. Số quyết toán chi ngân sách nhà nước là số chi đã thực thanh toán và số chi đã hạch toán chi ngân sách nhà nước theo quy định. ^d87-k2
+
+3. Số liệu quyết toán ngân sách của đơn vị sử dụng ngân sách, của chủ đầu tư và của ngân sách các cấp phải được đối chiếu, xác nhận với Kho bạc Nhà nước nơi giao dịch. ^d87-k3
+
+4. Nội dung báo cáo quyết toán ngân sách nhà nước phải theo đúng các nội dung ghi trong dự toán ngân sách nhà nước được giao và theo mục lục ngân sách nhà nước; chi từ các khoản viện trợ không hoàn lại được quyết toán theo thực tế giải ngân. ^d87-k4
+
+5. Báo cáo quyết toán của ngân sách cấp xã không được quyết toán chi ngân sách lớn hơn thu ngân sách. ^d87-k5
+
+6. Báo cáo quyết toán của đơn vị sử dụng ngân sách, đơn vị dự toán cấp trên, ngân sách các cấp phải kèm theo thuyết minh đánh giá kết quả, hiệu quả chi ngân sách gắn với kết quả thực hiện nhiệm vụ của đơn vị, địa phương, lĩnh vực, chương trình, mục tiêu được giao phụ trách. ^d87-k6
+
+7. Báo cáo quyết toán của các quỹ tài chính nhà nước ngoài ngân sách phải kèm theo thuyết minh đánh giá kết quả, hiệu quả thực hiện nhiệm vụ của quỹ. ^d87-k7
+
+8. Khoản thu ngân sách nhà nước không đúng quy định của pháp luật phải được hoàn trả cho cơ quan, tổ chức, đơn vị, cá nhân đã nộp ngân sách nhà nước; khoản nợ thu ngân sách nhà nước phải được truy thu đầy đủ, kịp thời vào ngân sách nhà nước; khoản chi ngân sách nhà nước không đúng với quy định của pháp luật phải được thu hồi đầy đủ, kịp thời cho ngân sách; khoản nộp trả ngân sách cấp trên phải nộp trả kịp thời. ^d87-k8
+
+#### Điều 88. Lập quyết toán ngân sách nhà nước của đơn vị sử dụng ngân sách và chủ đầu tư
+
+1. Đơn vị được giao dự toán ngân sách quy định tại khoản 1 Điều 59 của Luật này lập quyết toán thu, chi ngân sách nhà nước của đơn vị mình gửi đơn vị dự toán cấp trên trực tiếp hoặc đơn vị giao dự toán. Trường hợp đơn vị sử dụng ngân sách đồng thời là đơn vị dự toán cấp I thì lập quyết toán thu, chi ngân sách nhà nước gửi cơ quan tài chính cùng cấp. ^d88-k1
+
 %% trang 89 %%
+89
+
+2. Chủ đầu tư dự án đầu tư công: ^d88-k2
+
+a) Kết thúc năm ngân sách phải báo cáo quyết toán nguồn vốn sử dụng, quyết toán nguồn vốn ngân sách nhà nước, tình hình sử dụng vốn và giá trị khối lượng hoàn thành đã được quyết toán trong năm, gửi cơ quan thanh toán vốn đầu tư phát triển, cơ quan cấp trên của chủ đầu tư và cơ quan tài chính cùng cấp; ^d88-k2-a
+
+b) Khi dự án đầu tư công hoàn thành phải lập báo cáo quyết toán toàn bộ nguồn vốn, quyết toán nguồn vốn ngân sách nhà nước kèm theo báo cáo thuyết minh tình hình sử dụng vốn gửi cơ quan thanh toán vốn đầu tư phát triển và cơ quan có thẩm quyền xét duyệt báo cáo quyết toán dự án theo chế độ quy định; ^d88-k2-b
+
+c) Đối với dự án quan trọng quốc gia do Quốc hội quyết định chủ trương đầu tư, ngoài các quy định tại điểm a và điểm b khoản này còn phải lập báo cáo quyết toán trình Chính phủ xem xét để báo cáo Quốc hội. ^d88-k2-c
+
+#### Điều 89. Xét duyệt quyết toán ngân sách nhà nước năm
+
+1. Đơn vị dự toán cấp trên trực tiếp của đơn vị sử dụng ngân sách, đơn vị giao dự toán thực hiện xét duyệt, thông báo xét duyệt quyết toán đối với đơn vị sử dụng ngân sách thuộc phạm vi quản lý, đơn vị được giao dự toán theo quy định tại khoản 1 Điều 59 của Luật này; tổng hợp chung báo cáo quyết toán ngân sách nhà nước thuộc phạm vi quản lý đã được xét duyệt gửi đơn vị dự toán cấp trên trực tiếp. ^d89-k1
+
+2. Việc xét duyệt quyết toán được thực hiện theo các nội dung sau đây: ^d89-k2
+
+a) Xét duyệt thu, chi phát sinh tại đơn vị bảo đảm các điều kiện thu, chi quy định tại Điều 13 của Luật này và phải hạch toán theo quy định của pháp luật về kế toán, đúng mục lục ngân sách nhà nước, đúng niên độ ngân sách; ^d89-k2-a
+
+b) Số liệu trong báo cáo quyết toán phải khớp đúng với số liệu trong sổ kế toán và số liệu xác nhận của Kho bạc Nhà nước. ^d89-k2-b
+
+3. Khi xét duyệt quyết toán, cơ quan xét duyệt có quyền: ^d89-k3
+
+a) Đề nghị Kiểm toán nhà nước hoặc thuê đơn vị kiểm toán độc lập theo quy định của pháp luật kiểm toán các báo cáo quyết toán của các dự án, chương trình mục tiêu có quy mô lớn để có thêm căn cứ cho việc xét duyệt; ^d89-k3-a
+
+b) Yêu cầu đơn vị giải trình hoặc cung cấp thông tin, số liệu cần thiết để thực hiện việc xét duyệt quyết toán; ^d89-k3-b
+
+c) Yêu cầu đơn vị nộp các khoản phải nộp ngân sách nhà nước theo quy định và xuất toán các khoản chi sai chế độ, chi không đúng dự toán được duyệt; xử lý theo thẩm quyền hoặc đề nghị cơ quan có thẩm quyền xử lý đối với thủ trưởng đơn vị chi sai chế độ, gây thất thoát ngân sách nhà nước; ^d89-k3-c
+
+d) Điều chỉnh những sai sót hoặc yêu cầu đơn vị cấp dưới lập lại báo cáo quyết toán nếu thấy cần thiết. ^d89-k3-d
+
 %% trang 90 %%
+90
+
+4. Thủ trưởng đơn vị xét duyệt quyết toán phải chịu trách nhiệm về kết quả duyệt quyết toán, trường hợp phát hiện vi phạm mà không xử lý sẽ bị xử lý theo quy định của pháp luật. ^d89-k4
+
+5. Trường hợp đơn vị dự toán cấp I đồng thời là đơn vị sử dụng ngân sách, đơn vị lập báo cáo quyết toán gửi cơ quan tài chính để kiểm tra về tính đầy đủ, khớp đúng giữa các số liệu quyết toán với xác nhận của Kho bạc Nhà nước. Thủ trưởng đơn vị chịu trách nhiệm về quyết toán ngân sách của đơn vị mình. ^d89-k5
+
+6. Chính phủ quy định chi tiết Điều này. ^d89-k6
+
+#### Điều 90. Tổng hợp quyết toán ngân sách nhà nước
+
+1. Cơ quan tổng hợp quyết toán: ^d90-k1
+
+a) Đơn vị dự toán cấp trên kiểm tra, tổng hợp chung báo cáo quyết toán ngân sách nhà nước thuộc phạm vi quản lý đã được xét duyệt, tổng hợp theo quy định tại Điều 89 của Luật này gửi đơn vị dự toán cấp trên trực tiếp; đơn vị dự toán cấp I kiểm tra và tổng hợp gửi cơ quan tài chính cùng cấp; ^d90-k1-a
+
+b) Cơ quan tài chính các cấp kiểm tra quyết toán của đơn vị dự toán ngân sách cấp I cùng cấp về tính đầy đủ, khớp đúng giữa các số liệu quyết toán và xác nhận số liệu của Kho bạc Nhà nước theo quy định; tổng hợp quyết toán năm của các đơn vị dự toán cấp I thuộc ngân sách cấp mình và quyết toán năm của ngân sách cấp dưới. ^d90-k1-b
+
+2. Trong quá trình tổng hợp quyết toán ngân sách nhà nước, trường hợp phát hiện có sai sót, cơ quan tài chính yêu cầu đơn vị dự toán cấp I cùng cấp; Bộ Tài chính yêu cầu Ủy ban nhân dân cấp tỉnh trình Hội đồng nhân dân cùng cấp điều chỉnh quyết toán ngân sách địa phương; cơ quan tài chính cấp tỉnh yêu cầu Ủy ban nhân dân cấp xã trình Hội đồng nhân dân cùng cấp điều chỉnh quyết toán ngân sách cấp xã. ^d90-k2
+
+Trường hợp phát hiện sai phạm, đơn vị dự toán cấp trên, cơ quan tài chính xử lý theo thẩm quyền hoặc đề nghị cơ quan có thẩm quyền xử lý theo quy định của pháp luật.
+
+#### Điều 91. Thời hạn và trình tự quyết toán ngân sách địa phương
+
+1. Trên cơ sở kết quả xét duyệt, tổng hợp đối với quyết toán ngân sách của các đơn vị dự toán cấp I thuộc cấp mình và báo cáo quyết toán ngân sách cấp dưới đã được Hội đồng nhân dân phê chuẩn, cơ quan tài chính ở địa phương tổng hợp, lập quyết toán ngân sách địa phương trình Ủy ban nhân dân cùng cấp. ^d91-k1
+
+2. Ủy ban nhân dân báo cáo Thường trực Hội đồng nhân dân cùng cấp quyết toán ngân sách địa phương cho ý kiến để tiếp thu, hoàn chỉnh trình Hội đồng nhân dân. ^d91-k2
+
+3. Hội đồng nhân dân cấp xã xem xét, phê chuẩn báo cáo quyết toán ngân sách cấp mình trước ngày 31 tháng 3 năm sau, gửi Ủy ban nhân dân cấp tỉnh chậm nhất sau 05 ngày làm việc, kể từ ngày báo cáo quyết toán được phê chuẩn, Ủy ban nhân dân cấp tỉnh tổng hợp, lập quyết toán ngân sách địa phương, gửi Bộ Tài chính, Kiểm toán nhà nước trước ngày 01 tháng 5 năm sau, trình Hội đồng nhân dân cấp tỉnh để phê chuẩn quyết toán ngân sách địa phương trước ngày 10 tháng 7 năm sau. ^d91-k3
+
 %% trang 91 %%
+91
+
+4. Trong trường hợp quyết toán ngân sách các cấp ở địa phương chưa được Hội đồng nhân dân phê chuẩn, Ủy ban nhân dân cùng cấp tiếp tục làm rõ những nội dung Hội đồng nhân dân yêu cầu và trình lại vào thời gian do Hội đồng nhân dân quyết định, chậm nhất là sau 10 ngày làm việc. ^d91-k4
+
+#### Điều 92. Thời hạn và trình tự quyết toán ngân sách nhà nước
+
+1. Các đơn vị dự toán cấp I thuộc ngân sách trung ương lập báo cáo quyết toán thu, chi ngân sách thuộc phạm vi quản lý gửi về Bộ Tài chính, Kiểm toán nhà nước trước ngày 10 tháng 7 năm sau. ^d92-k1
+
+2. Ủy ban nhân dân cấp tỉnh gửi Bộ Tài chính, Kiểm toán nhà nước báo cáo quyết toán ngân sách địa phương đã được Hội đồng nhân dân cấp tỉnh phê chuẩn chậm nhất sau 03 ngày làm việc, kể từ ngày báo cáo quyết toán được phê chuẩn. ^d92-k2
+
+3. Bộ Tài chính tổng hợp, lập báo cáo quyết toán ngân sách nhà nước trình Chính phủ và gửi Kiểm toán nhà nước chậm nhất ngày 20 tháng 8 năm sau. ^d92-k3
+
+4. Tại kỳ họp thường lệ cuối năm của Quốc hội, Chính phủ trình Quốc hội phê chuẩn quyết toán ngân sách nhà nước. ^d92-k4
+
+5. Quốc hội xem xét, phê chuẩn quyết toán ngân sách nhà nước chậm nhất là 12 tháng sau khi kết thúc năm ngân sách. ^d92-k5
+
+6. Trình tự, thủ tục thẩm tra của các cơ quan của Quốc hội về phê chuẩn quyết toán ngân sách nhà nước do Ủy ban Thường vụ Quốc hội quy định. ^d92-k6
+
+7. Trong trường hợp quyết toán ngân sách nhà nước chưa được Quốc hội phê chuẩn thì Chính phủ trong phạm vi nhiệm vụ, quyền hạn của mình và cơ quan Kiểm toán nhà nước phải tiếp tục làm rõ những nội dung Quốc hội yêu cầu để trình Quốc hội vào thời gian do Quốc hội quyết định. ^d92-k7
+
+#### Điều 93. Kiểm toán báo cáo quyết toán ngân sách nhà nước, báo cáo quyết toán ngân sách địa phương
+
+1. Kiểm toán nhà nước thực hiện kiểm toán báo cáo quyết toán ngân sách nhà nước trước khi Chính phủ trình Quốc hội xem xét, phê chuẩn. ^d93-k1
+
+2. Kiểm toán nhà nước thực hiện kiểm toán báo cáo quyết toán ngân sách địa phương trước khi Ủy ban nhân dân trình Hội đồng nhân dân cấp tỉnh xem xét, phê chuẩn. ^d93-k2
+
+#### Điều 94. Xử lý kết dư ngân sách nhà nước
+
+1. Kết dư ngân sách trung ương, kết dư ngân sách cấp tỉnh được sử dụng để trả nợ gốc và chi trả lãi các khoản vay của ngân sách cấp mình; trường hợp còn dư thì trích 50% vào quỹ dự trữ tài chính cùng cấp và 50% còn lại vào thu ngân sách năm sau; trường hợp quỹ dự trữ tài chính đã đủ mức 25% dự toán chi ngân sách hằng năm thì số kết dư còn lại hạch toán vào thu ngân sách năm sau. Kết dư ngân sách cấp xã được hạch toán vào thu ngân sách năm sau. ^d94-k1
+
 %% trang 92 %%
+92
+
+2. Chính phủ quy định chi tiết Điều này. ^d94-k2
+
+#### Điều 95. Xử lý các khoản thu, chi ngân sách nhà nước không đúng quy định sau khi quyết toán ngân sách nhà nước được phê chuẩn
+
+Sau khi quyết toán ngân sách cấp tỉnh và ngân sách cấp xã đã được Hội đồng nhân dân phê chuẩn, quyết toán ngân sách nhà nước đã được Quốc hội phê chuẩn, trường hợp phát hiện thu, chi ngân sách không đúng quy định, bao gồm các kiến nghị thanh tra, kiểm toán thì thực hiện xử lý theo quy định tại khoản 8 Điều 87 của Luật này và được quyết toán vào ngân sách năm xử lý. ^d95
+
+## Chương IX – CÔNG KHAI, GIÁM SÁT NGÂN SÁCH NHÀ NƯỚC
+
+#### Điều 96. Công khai ngân sách nhà nước
+
+1. Dự toán ngân sách nhà nước trình Quốc hội, Hội đồng nhân dân; dự toán ngân sách nhà nước đã được cấp có thẩm quyền quyết định; báo cáo tình hình thực hiện ngân sách nhà nước; quyết toán ngân sách nhà nước được Quốc hội, Hội đồng nhân dân phê chuẩn; dự toán, tình hình thực hiện, quyết toán ngân sách của các đơn vị dự toán ngân sách, các tổ chức được ngân sách nhà nước hỗ trợ; kế hoạch tài chính, tình hình thực hiện kế hoạch tài chính và báo cáo tài chính của các quỹ tài chính nhà nước ngoài ngân sách được công khai theo quy định sau đây: ^d96-k1
+
+a) Nội dung công khai: ^d96-k1-a
+
+Các cấp ngân sách công khai số liệu và báo cáo thuyết minh các tài liệu ngân sách (trừ số liệu chi tiết, báo cáo thuyết minh thuộc lĩnh vực quốc phòng, an ninh, dự trữ quốc gia và các tài liệu, số liệu giao dự toán theo quy định của pháp luật về bảo vệ bí mật nhà nước) bao gồm: dự toán ngân sách nhà nước và phân bổ ngân sách, dự kiến kế hoạch tài chính năm của các quỹ tài chính nhà nước ngoài ngân sách trình Quốc hội, Hội đồng nhân dân; dự toán ngân sách nhà nước và phân bổ ngân sách đã được cấp có thẩm quyền quyết định theo quy định của Luật này; tình hình thực hiện ngân sách nhà nước (3 tháng, 6 tháng, 9 tháng, năm); quyết toán ngân sách nhà nước đã được Quốc hội, Hội đồng nhân dân phê chuẩn.
+
+Các đơn vị dự toán ngân sách, các tổ chức được ngân sách nhà nước hỗ trợ công khai dự toán thu, chi ngân sách nhà nước đã được cấp có thẩm quyền giao và nguồn kinh phí khác (nếu có); tình hình thực hiện dự toán ngân sách nhà nước (3 tháng, 6 tháng, 9 tháng, năm); quyết toán ngân sách nhà nước đã được cấp có thẩm quyền phê duyệt.
+
 %% trang 93 %%
+93
+
+Các quỹ tài chính nhà nước ngoài ngân sách công khai kế hoạch tài chính đã được cấp có thẩm quyền giao, tình hình thực hiện kế hoạch tài chính (6 tháng, năm) và báo cáo tài chính đã được cấp có thẩm quyền phê duyệt.
+
+Người đứng đầu cơ quan, tổ chức, đơn vị công khai chương trình, dự án, nhiệm vụ đầu tư công (trừ thông tin liên quan đến chương trình, dự án, nhiệm vụ đầu tư công có yêu cầu bảo vệ bí mật nhà nước theo quy định của pháp luật về bảo vệ bí mật nhà nước), bao gồm: nguyên tắc, tiêu chí và định mức phân bổ vốn đầu tư công; danh mục và mức vốn bố trí cho từng chương trình, dự án, nhiệm vụ; quy mô, tổng mức đầu tư, thời gian, địa điểm; báo cáo đánh giá tác động tổng thể của chương trình, dự án tới địa bàn đầu tư; tình hình thực hiện và kết quả giải ngân vốn; kết quả nghiệm thu, đánh giá chương trình, dự án, nhiệm vụ; quyết toán vốn đầu tư công; các nội dung đầu tư công phải công khai theo quy định của pháp luật;
+
+b) Hình thức công khai: công bố tại kỳ họp, niêm yết tại trụ sở làm việc của cơ quan, tổ chức, đơn vị; phát hành ấn phẩm; thông báo bằng văn bản đến các cơ quan, tổ chức, đơn vị, cá nhân có liên quan; đưa lên Cổng thông tin điện tử; thông báo trên các phương tiện thông tin đại chúng. Đối với các cơ quan, đơn vị có Cổng thông tin điện tử, yêu cầu bắt buộc phải công khai trên Cổng thông tin điện tử của cơ quan, đơn vị và kết nối, chia sẻ dữ liệu với nền tảng số dùng chung quốc gia theo quy định của Chính phủ. ^d96-k1-b
+
+2. Công khai thủ tục ngân sách nhà nước: ^d96-k2
+
+a) Đối tượng phải thực hiện công khai bao gồm cơ quan thu ngân sách, cơ quan tài chính và Kho bạc Nhà nước; ^d96-k2-a
+
+b) Nội dung công khai bao gồm các quy định về quy trình, thủ tục kê khai, thu, nộp, miễn, giảm, gia hạn, khoanh nợ, hoàn lại các khoản thu; tạm ứng, cấp phát, thanh toán ngân sách nhà nước; ^d96-k2-b
+
+c) Việc công khai được thực hiện bằng các hình thức niêm yết tại nơi giao dịch và công bố trên trang thông tin điện tử của cơ quan. ^d96-k2-c
+
+3. Nội dung công khai theo quy định tại khoản 1 Điều này phải bảo đảm đầy đủ theo các chỉ tiêu, biểu mẫu do Bộ Tài chính quy định. ^d96-k3
+
+4. Các đối tượng có trách nhiệm phải thực hiện công khai theo quy định tại các khoản 1, 2 và 3 Điều này, nếu không thực hiện công khai đầy đủ, đúng hạn thì sẽ bị xử lý theo quy định của pháp luật. ^d96-k4
+
+5. Chính phủ quy định chi tiết Điều này. ^d96-k5
+
+#### Điều 97. Giám sát ngân sách nhà nước của cộng đồng
+
+1. Ngân sách nhà nước được giám sát bởi cộng đồng. Ủy ban Mặt trận Tổ quốc Việt Nam các cấp chủ trì tổ chức việc giám sát ngân sách nhà nước của cộng đồng. Nội dung giám sát ngân sách nhà nước của cộng đồng bao gồm: ^d97-k1
+
 %% trang 94 %%
+94
+
+a) Việc chấp hành các quy định của pháp luật về ngân sách nhà nước; ^d97-k1-a
+
+b) Tình hình thực hiện dự toán ngân sách nhà nước hằng năm; ^d97-k1-b
+
+c) Việc thực hiện công khai ngân sách nhà nước theo quy định tại Điều 96 của Luật này. ^d97-k1-c
+
+2. Chính phủ quy định chi tiết Điều này. ^d97-k2
+
+#### Điều 98. Giám sát đầu tư công của cộng đồng
+
+1. Ủy ban Mặt trận Tổ quốc Việt Nam các cấp chủ trì, phối hợp với các cơ quan liên quan thực hiện các nội dung sau đây: ^d98-k1
+
+a) Lập kế hoạch giám sát đầu tư của cộng đồng đối với chương trình, dự án hằng năm trên địa bàn theo các nội dung quy định tại khoản 2 Điều này; ^d98-k1-a
+
+b) Thành lập Ban giám sát đầu tư của cộng đồng cho từng chương trình, dự án; ^d98-k1-b
+
+c) Thông báo cho chủ chương trình, chủ đầu tư và Ban quản lý chương trình, dự án về kế hoạch giám sát và thành phần Ban giám sát đầu tư của cộng đồng chậm nhất 45 ngày trước ngày thực hiện. ^d98-k1-c
+
+2. Các chương trình, dự án chịu sự giám sát của cộng đồng. Ủy ban Mặt trận Tổ quốc Việt Nam các cấp chủ trì tổ chức thực hiện giám sát đầu tư của cộng đồng và phản biện xã hội. Nội dung giám sát đối với chương trình, dự án đầu tư công của cộng đồng bao gồm: ^d98-k2
+
+a) Việc chấp hành quy định của pháp luật về đầu tư, xây dựng, đất đai, xử lý chất thải và bảo vệ môi trường; ^d98-k2-a
+
+b) Công tác bồi thường, hỗ trợ, tái định cư, giải phóng mặt bằng bảo đảm quyền lợi của Nhân dân; ^d98-k2-b
+
+c) Các chương trình, dự án sử dụng một phần vốn đóng góp của người dân; ^d98-k2-c
+
+d) Tình hình triển khai và tiến độ thực hiện các chương trình, dự án; ^d98-k2-d
+
+đ) Việc thực hiện công khai trong đầu tư công theo quy định tại khoản 1 Điều 96 của Luật này; ^d98-k2-dd
+
+e) Phát hiện những việc làm tổn hại đến lợi ích của cộng đồng; những tác động tiêu cực của dự án đến môi trường sinh sống của cộng đồng trong quá trình thực hiện đầu tư và vận hành dự án; những việc làm gây lãng phí, thất thoát vốn, tài sản thuộc dự án. ^d98-k2-e
+
+3. Cơ quan chủ quản tham khảo, giải trình, tiếp thu ý kiến cộng đồng dân cư nơi thực hiện dự án đối với việc quyết định đầu tư dự án quan trọng quốc gia, dự án nhóm A, dự án có quy mô di dân, tái định canh, định cư lớn, dự án có nguy cơ tác động lớn đến môi trường, dự án có ảnh hưởng trực tiếp tới đời sống kinh tế - xã hội của cộng đồng dân cư nơi thực hiện dự án về chủ trương, chính sách đầu tư, xây dựng, đất đai, xử lý chất thải và bảo vệ môi trường, bồi thường, hỗ trợ, tái định cư, giải phóng mặt bằng theo quy định của pháp luật. ^d98-k3
+
 %% trang 95 %%
+95
+
+4. Chủ chương trình, chủ đầu tư và Ban quản lý chương trình, dự án có trách nhiệm: ^d98-k4
+
+a) Cung cấp đầy đủ, trung thực, kịp thời tài liệu liên quan đến việc triển khai thực hiện chương trình, dự án quy định tại khoản 2 Điều này cho Ban giám sát đầu tư của cộng đồng; ^d98-k4-a
+
+b) Tạo điều kiện thuận lợi cho Ban giám sát đầu tư của cộng đồng thực hiện việc giám sát theo quy định của pháp luật; ^d98-k4-b
+
+c) Tiếp thu ý kiến giám sát và tăng cường các biện pháp thực hiện dự án. ^d98-k4-c
+
+5. Chính phủ quy định chi tiết Điều này. ^d98-k5
+
+## Chương X – ĐẦU TƯ TỪ NGUỒN THU HỢP PHÁP CỦA CƠ QUAN NHÀ NƯỚC, ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP
+
+#### Điều 99. Đầu tư các chương trình, dự án, nhiệm vụ từ nguồn thu hợp pháp của các cơ quan nhà nước, đơn vị sự nghiệp công lập dành để đầu tư
+
+1. Chương trình, dự án, nhiệm vụ sử dụng vốn từ nguồn thu hợp pháp của cơ quan nhà nước, đơn vị sự nghiệp công lập dành để đầu tư theo quy định của pháp luật bao gồm: ^d99-k1
+
+a) Chương trình, dự án đầu tư kết cấu hạ tầng kinh tế - xã hội; ^d99-k1-a
+
+b) Chương trình, dự án đầu tư phục vụ hoạt động của cơ quan nhà nước, đơn vị sự nghiệp công lập; ^d99-k1-b
+
+c) Dự án PPP có vốn từ nguồn thu hợp pháp tham gia theo quy định của pháp luật về đầu tư theo phương thức đối tác công tư; ^d99-k1-c
+
+d) Nhiệm vụ lập, công bố và điều chỉnh quy hoạch theo quy định của Luật Quy hoạch; ^d99-k1-d
+
+đ) Nhiệm vụ chuẩn bị đầu tư. ^d99-k1-dd
+
+2. Hoạt động đầu tư đối với chương trình, dự án, nhiệm vụ quy định tại khoản 1 Điều này thực hiện theo các quy định đối với hoạt động đầu tư công tại Luật này và quy định khác của pháp luật có liên quan, trừ các nội dung quy định tại khoản 4 Điều này. ^d99-k2
+
+3. Trường hợp chương trình, dự án, nhiệm vụ quy định tại khoản 1 Điều này có sử dụng vốn ngân sách nhà nước thì thẩm quyền, trình tự, thủ tục thực hiện theo quy định của Luật này đối với chương trình, dự án, nhiệm vụ sử dụng vốn ngân sách nhà nước. ^d99-k3
+
 %% trang 96 %%
+96
+
+4. Chính phủ quy định các nội dung sau đây, bảo đảm phù hợp với quyền tự chủ tài chính của cơ quan nhà nước, đơn vị sự nghiệp công lập: ^d99-k4
+
+a) Thẩm quyền, trình tự, thủ tục quyết định chủ trương đầu tư, quyết định đầu tư; thẩm định nguồn vốn và khả năng cân đối vốn; ^d99-k4-a
+
+b) Lập, thẩm định, phê duyệt, giao, điều chỉnh kế hoạch vốn đầu tư 05 năm và hằng năm; ^d99-k4-b
+
+c) Gia hạn thời gian bố trí vốn; chuyển nguồn, kéo dài thời gian thực hiện và giải ngân. ^d99-k4-c
+
+## Chương XI – ĐIỀU KHOẢN THI HÀNH
+
+#### Điều 100. Hiệu lực thi hành
+
+1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2027 và áp dụng từ năm ngân sách 2027, trừ quy định tại khoản 2 Điều này. ^d100-k1
+
+2. Một số nội dung quy định tại Luật này được thực hiện từ ngày 21 tháng 11 năm 2026 bao gồm: ^d100-k2
+
+a) Giao, phân bổ dự toán ngân sách nhà nước năm 2027 theo quy định tại các khoản 4, 5, 6 và 7 Điều 54 của Luật này; ^d100-k2-a
+
+b) Các quy định về dự án đầu tư công khẩn cấp tại khoản 2 Điều 101 và khoản 24 Điều 4 của Luật này; điều kiện dự án đầu tư công khẩn cấp được giao dự toán chi đầu tư công năm 2026 theo quy định tại điểm b khoản 2 Điều 60 của Luật này. ^d100-k2-b
+
+3. Luật Ngân sách nhà nước số 89/2025/QH15 đã được sửa đổi, bổ sung một số điều theo Luật số 145/2025/QH15, Luật Đầu tư công số 58/2024/QH15 đã được sửa đổi, bổ sung một số điều theo Luật số 90/2025/QH15 và Luật số 135/2025/QH15 hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành. ^d100-k3
+
+#### Điều 101. Sửa đổi, bổ sung một số điều của Luật Xây dựng số 135/2025/QH15 đã được sửa đổi, bổ sung một số điều theo Luật số 24/2026/QH16
+
+1. Sửa đổi, bổ sung điểm c khoản 1 Điều 17 như sau: ^d101-k1
+
+“c) Dự án sử dụng chi thường xuyên từ ngân sách nhà nước, vốn ngân sách nhà nước khác không phải là vốn đầu tư công, dự án sử dụng vốn từ nguồn thu hợp pháp của cơ quan nhà nước, đơn vị sự nghiệp công lập dành để đầu tư thực hiện theo các quy định đối với dự án đầu tư công tại Luật này;”.
+
+2. Sửa đổi, bổ sung khoản 1 Điều 70 như sau: ^d101-k2
+
+“1. Công trình xây dựng khẩn cấp được xây dựng mới hoặc sửa chữa, cải tạo và được xây dựng ngay sau khi người có thẩm quyền ban hành lệnh xây dựng công trình khẩn cấp nhằm kịp thời phòng, chống, khắc phục hậu quả thiên tai, thảm họa, dịch bệnh hoặc thực hiện nhiệm vụ đối ngoại, nhiệm vụ chính trị theo chỉ đạo của Bộ Chính trị, Ban Bí thư Trung ương Đảng.
+
 %% trang 97 %%
+97
+
+Cơ quan, tổ chức, cá nhân được giao quản lý thực hiện xây dựng công trình khẩn cấp được tự quyết định và giao tổ chức, cá nhân thực hiện khảo sát, thiết kế, thi công xây dựng phù hợp với yêu cầu về tình trạng khẩn cấp. Đối với dự án đầu tư công khẩn cấp, trình tự, thủ tục quyết định đầu tư được thực hiện theo quy định của pháp luật về đầu tư công.”.
+
+#### Điều 102. Điều khoản chuyển tiếp
+
+1. Đối với quyết toán ngân sách năm 2026 (bao gồm xử lý thu, chi cuối năm, yêu cầu lập, xét duyệt, tổng hợp, thời hạn và trình tự quyết toán, xử lý kết dư, xử lý các khoản thu, chi không đúng quy định sau khi quyết toán ngân sách nhà nước được phê chuẩn) và lập dự toán ngân sách năm 2027 áp dụng theo các quy định của Luật Ngân sách nhà nước số 89/2025/QH15 đã được sửa đổi, bổ sung một số điều theo Luật số 145/2025/QH15, Luật Đầu tư công số 58/2024/QH15 đã được sửa đổi, bổ sung một số điều theo Luật số 90/2025/QH15 và Luật số 135/2025/QH15. ^d102-k1
+
+2. Đối với Kế hoạch tài chính 05 năm giai đoạn 2026-2030, Kế hoạch đầu tư công trung hạn giai đoạn 2026-2030 đã được Quốc hội, Hội đồng nhân dân các cấp phê duyệt và cấp có thẩm quyền giao thì được tiếp tục thực hiện theo nghị quyết của Quốc hội, nghị quyết của Hội đồng nhân dân và quyết định giao của cấp có thẩm quyền, không phải thực hiện lại trình tự lập, báo cáo, phê duyệt và giao theo quy định của Luật này. Kế hoạch đầu tư trung hạn giai đoạn 2026-2030 vốn từ nguồn thu hợp pháp của cơ quan nhà nước, đơn vị sự nghiệp công lập dành để đầu tư đã được cấp có thẩm quyền phê duyệt, giao được tiếp tục thực hiện. ^d102-k2
+
+Việc giao, điều chỉnh, triển khai thực hiện, theo dõi, giám sát, kiểm tra, đánh giá Kế hoạch tài chính 05 năm giai đoạn 2026-2030 và Kế hoạch đầu tư công trung hạn giai đoạn 2026-2030 được thực hiện theo quy định đối với Kế hoạch tài chính 05 năm, danh mục và mức chi đầu tư công 05 năm tại Luật này. Kế hoạch đầu tư công trung hạn giai đoạn 2026-2030, kế hoạch đầu tư công năm 2026, năm 2027 nguồn ngân sách nhà nước đã được dẫn chiếu tại các văn bản quy phạm pháp luật hoặc được cơ quan, cấp có thẩm quyền quyết định, giao kế hoạch đầu tư công trước ngày Luật này có hiệu lực thi hành thì được xác định tương ứng là danh mục và mức chi đầu tư công 05 năm, dự toán chi đầu tư công hằng năm theo quy định của Luật này.
+
+3. Đối với việc xử lý tăng, giảm thu, chi ngân sách so với dự toán khi kết thúc năm ngân sách 2026 được thực hiện theo quy định của Luật Ngân sách nhà nước số 89/2025/QH15 đã được sửa đổi, bổ sung một số điều theo Luật số 145/2025/QH15. Phạm vi xác định các khoản thu phân chia (không bao gồm khoản thu tiền sử dụng đất, tiền thuê đất) để làm cơ sở thưởng vượt dự toán thu và mức thưởng vượt dự toán thu năm 2026 cho ngân sách cấp dưới được thực hiện theo quy định của Luật Ngân sách nhà nước số 83/2015/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 59/2020/QH14 và Luật số 56/2024/QH15. ^d102-k3
+
 %% trang 98 %%
+98
+
+4. Các chương trình, dự án, nhiệm vụ sử dụng vốn đầu tư công, vốn từ nguồn thu hợp pháp của cơ quan nhà nước, đơn vị sự nghiệp công lập dành để đầu tư đã được cấp có thẩm quyền quyết định, đang triển khai trước ngày Luật này có hiệu lực thi hành thì được tiếp tục thực hiện theo nghị quyết, quyết định đã ban hành; trường hợp phù hợp với quy định tại Luật này thì được chuyển sang thực hiện theo cơ chế, thẩm quyền quy định của Luật này mà không phải quyết định lại. ^d102-k4
+
+Đối với dự án đầu tư công nhóm C đã được quyết định chủ trương đầu tư trước ngày Luật này có hiệu lực thi hành, việc quyết định đầu tư không phải xin ý kiến thống nhất của cấp có thẩm quyền và thẩm định lại nguồn vốn, khả năng cân đối vốn; trường hợp điều chỉnh dự án, cấp có thẩm quyền quyết định đầu tư điều chỉnh quyết định đầu tư theo quy định của Luật này, không phải thực hiện điều chỉnh chủ trương đầu tư.
+
+5. Các nhiệm vụ chi quy định tại các điểm a, b và c khoản 3 Điều 6 của Luật này đã được cấp có thẩm quyền quyết định, bố trí dự toán chi thường xuyên trước ngày Luật này có hiệu lực thi hành thì được tiếp tục bố trí, quản lý, sử dụng và quyết toán theo nguồn vốn đã được quyết định, trừ các khoản dự toán năm 2026 không được chuyển nguồn theo quy định. ^d102-k5
+
+6. Đối với các dự án đã được cấp có thẩm quyền phê duyệt và nhà đầu tư thực tế đã ứng trước kinh phí để thực hiện bồi thường, hỗ trợ, tái định cư trước ngày 01 tháng 01 năm 2026, số tiền sử dụng đất và tiền thuê đất tương ứng với số kinh phí ứng trước đã được khấu trừ vào tiền sử dụng đất, tiền thuê đất phải nộp theo quy định của pháp luật về đất đai mà chưa hạch toán vào ngân sách nhà nước, thì được hạch toán vào thu ngân sách nhà nước và ngân sách địa phương hưởng 100%. ^d102-k6
+
+7. Các địa phương đang áp dụng cơ chế, chính sách tài chính - ngân sách đặc thù được tiếp tục thực hiện theo quy định tại các nghị quyết của Quốc hội và quy định của Chính phủ đến khi các văn bản này được sửa đổi, bổ sung hoặc thay thế. ^d102-k7
+
+8. Đối với các quy định của pháp luật tham chiếu, dẫn chiếu đến quy định của Luật Đầu tư công, pháp luật về đầu tư công, thì được tham chiếu, dẫn chiếu theo quy định của Luật Ngân sách nhà nước, pháp luật về ngân sách nhà nước, trừ quy định tại khoản 4 Điều này. ^d102-k8
+
+9. Đối với chương trình, dự án đầu tư công đã được cấp có thẩm quyền quyết định đầu tư trước ngày 01 tháng 01 năm 2015, đã được bố trí vốn nhưng chưa hoàn thành thì được tiếp tục thực hiện. Trường hợp điều chỉnh dự án thì thực hiện điều chỉnh dự án theo quy định của Luật này, không phải thực hiện việc quyết định hoặc điều chỉnh chủ trương đầu tư trước khi điều chỉnh dự án. ^d102-k9
+
 %% trang 99 %%
-%% trang 100 %%
+99
+
+Đối với dự án đầu tư sử dụng vốn ODA không hoàn lại đã được cấp có thẩm quyền quyết định chủ trương đầu tư trước ngày Luật này có hiệu lực thi hành, trường hợp điều chỉnh dự án, người đứng đầu Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương, Chủ tịch Ủy ban nhân dân cấp tỉnh có quyền và chịu trách nhiệm điều chỉnh quyết định đầu tư, không phải thực hiện điều chỉnh chủ trương đầu tư.
+
+10. Chỉ bố trí chi đầu tư công để thanh toán nợ đọng xây dựng cơ bản phát sinh trước ngày 01 tháng 01 năm 2015. ^d102-k10
+
+11. Đối với các trường hợp chuyển tiếp chưa quy định tại Luật này, thực hiện theo quy định của Chính phủ sau khi báo cáo Ủy ban Thường vụ Quốc hội cho ý kiến trước khi thực hiện. ^d102-k11
+
+#### Điều 103. Hướng dẫn thi hành đối với một số nội dung đặc thù và quy định chi tiết
+
+1. Thành phố Hà Nội áp dụng cơ chế, chính sách tài chính - ngân sách đặc thù theo quy định của Luật Thủ đô. ^d103-k1
+
+2. Thành phố Hồ Chí Minh áp dụng cơ chế, chính sách tài chính - ngân sách đặc thù theo quy định của Luật Phát triển đô thị. ^d103-k2
+
+3. Các thành phố, khu kinh tế đặc biệt được cấp có thẩm quyền cho phép áp dụng một số cơ chế, chính sách thúc đẩy phát triển đô thị quy định tại Luật Phát triển đô thị thì thực hiện theo quy định của Luật Phát triển đô thị. ^d103-k3
+
+4. Căn cứ vào quy định của Luật này, Chính phủ quy định về quản lý, sử dụng ngân sách đối với một số hoạt động của Đảng Cộng sản Việt Nam, một số hoạt động thuộc lĩnh vực quốc phòng, an ninh, đối ngoại, báo cáo Ủy ban Thường vụ Quốc hội cho ý kiến đối với các nội dung đặc thù trước khi thực hiện, báo cáo Quốc hội tại kỳ họp thường lệ gần nhất. ^d103-k4
+
+5. Chính phủ quy định chi tiết các điều, khoản được giao trong Luật này. ^d103-k5
+
+Luật này được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XVI, Kỳ họp thứ 2 thông qua ngày 21 tháng 11 năm 2026.
+
+CHỦ TỊCH QUỐC HỘI
+
+Trần Thanh Mẫn
