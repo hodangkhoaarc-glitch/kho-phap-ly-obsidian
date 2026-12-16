@@ -10,6 +10,14 @@ tags:
 
 # Nhật ký Ingest (`wiki-ingest`)
 
+## 2026-12-16 (bổ sung) – Sửa lỗi OCR Điều 1–17 Luật 59/2026/QH16
+
+- **[[Luat-59-2026-QH16-Dieu-khoan-ap-dung-som-hieu-luc-chung-01-01-2027|Luật 59/2026/QH16]]:** OCR lại trang 1–17 bằng Tesseract, so từng từ với thẻ, xem ảnh trang ở chỗ nghi ngờ. Sửa chữ "chỉ" thành "chi" theo nghĩa (nhiệm vụ chi, bội chi, chi đầu tư…; giữ "chỉ được", "chỉ đạo"), chữ lặp và dính chữ, QUỐC HỌI → QUỐC HỘI, khần → khẩn, điều chinh → điều chỉnh, Kết dự/kết du → Kết dư và các lỗi chính tả khác.
+- **Cấu trúc:** tách 3 khoản Điều 2 (`^d2-k1`…`^d2-k3`), tách tiêu đề Điều 6, đổi ID điểm khoản 1 Điều 6 thành `^d6-k1-x`, bổ sung `^d4-k8`, `^d4-k45`, `^d6-k1`, `^d15`; ghép 4 đoạn bị ngắt qua trang 6, 9, 10, 14.
+- **Kiểm tra 2 vòng (lamsach, phần Điều 1–17):** vòng 1 đạt (giữ 99,9% số từ của lớp chữ trang 1–17, độ chính xác 99,5%, đủ số liệu); soát độc lập PASS. Cập nhật `do_tin_cay`.
+
+---
+
 ## 2026-12-16 – Bổ sung toàn văn Điều 18–103 Luật Ngân sách nhà nước số 59/2026/QH16
 
 - **[[Luat-59-2026-QH16-Dieu-khoan-ap-dung-som-hieu-luc-chung-01-01-2027|Luật 59/2026/QH16]]:** thẻ chỉ có Điều 1–18 (trang 1–17), phần sau là các mốc trang rỗng 18–100. Trang 18–99 của PDF tại `duong_dan_goc` là ảnh quét không có lớp chữ: dựng ảnh 300 dpi bằng PyMuPDF, OCR Tesseract (vie), sửa dấu, rồi đối chiếu ảnh từng trang. Bổ sung phần còn lại của Điều 18 và Điều 19–103, Chương III–XI, Mục 1–2 của Chương VII, dòng thông qua (khóa XVI, Kỳ họp thứ 2, ngày 21/11/2026) và chữ ký Chủ tịch Quốc hội Trần Thanh Mẫn. Bỏ mốc `%% trang 100 %%` (PDF chỉ có 99 trang). Tách tiêu đề Điều 18 khỏi khoản 1, sửa "TỎ CHỨC" thành "TỔ CHỨC" ở tiêu đề Chương II; bổ sung Chương III–XI vào mục lục; `so_dieu: 103`; cập nhật `do_tin_cay` và dòng Độ tin cậy.
