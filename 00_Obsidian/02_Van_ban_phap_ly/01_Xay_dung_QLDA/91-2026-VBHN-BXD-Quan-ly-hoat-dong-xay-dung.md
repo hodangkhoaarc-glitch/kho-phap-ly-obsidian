@@ -2,8 +2,8 @@
 title: "Văn bản hợp nhất 91/2026/VBHN-NĐ-BXD – Số: 91 /2026/VBHN-NĐ-BXD"
 so_hieu: "91/2026/VBHN-NĐ-BXD"
 loai_van_ban: "Văn bản hợp nhất (NĐ)"
-ngay_ban_hanh: 2025-06-19
-nam: 2025
+ngay_ban_hanh: 2026-09-25
+nam: 2026
 cap_bac: "2 - Nghị định"
 linh_vuc: "Xây dựng – Quản lý dự án đầu tư công"
 nhom_con: "01 · Luật, nghị định, thông tư"
@@ -12,11 +12,11 @@ co_phu_luc: false
 loai_ghi_chu: van-ban-phap-ly
 van_ban_cap_tren: "[[Luat-135-2025-QH15]]"
 nguon: "PDF ký số Cổng TTĐT Chính phủ"
-do_tin_cay: "Văn bản gốc – PDF có lớp chữ (bản lưu máy)"
+do_tin_cay: "Văn bản gốc – PDF có lớp chữ (bản lưu máy). Bản gốc ghi Nghị định 217/2026/NĐ-CP 'ngày 19 tháng 6 năm 2025' ở phần đầu là lỗi gõ năm của văn bản; đúng là 19/6/2026"
 so_dieu: 89
 ten_file_pdf: "91-2026-VBHN-BXD-Quan-ly-hoat-dong-xay-dung.pdf"
 duong_dan_goc: "01. Xây dựng – Quản lý dự án đầu tư công\\01 · Luật, nghị định, thông tư\\91-2026-VBHN-BXD-Quan-ly-hoat-dong-xay-dung.pdf"
-ngay_cap_nhat: 2026-12-14
+ngay_cap_nhat: 2026-12-16
 ngay_hieu_luc: "2026-07-01"
 thay_the: "NĐ 15/2021/NĐ-CP, NĐ 35/2023/NĐ-CP"
 bi_sua_doi_boi: "[[ND-347-2026-PCCC-kem-phu-luc-Ban-tra-cuu]] (đã hợp nhất; bãi bỏ Đ74)"
@@ -34,7 +34,7 @@ tags:
   - phap-ly/xay-dung-qlda
   - cap/2-nghi-dinh
   - loai/vanbanhopnhat
-  - nam/y2025
+  - nam/y2026
   - nguon/pdf-ban-luu
 aliases:
   - "217/2026/NĐ-CP"
@@ -47,6 +47,7 @@ aliases:
 > - **Văn bản cấp trên:** [[Luat-135-2025-QH15]]
 > - **PDF gốc (máy):** [91-2026-VBHN-BXD-Quan-ly-hoat-dong-xay-dung.pdf](file:///H:/My%20Drive/Th%C6%B0%20vi%E1%BB%87n%20ph%C3%A1p%20l%C3%BD/01.%20X%C3%A2y%20d%E1%BB%B1ng%20%E2%80%93%20Qu%E1%BA%A3n%20l%C3%BD%20d%E1%BB%B1%20%C3%A1n%20%C4%91%E1%BA%A7u%20t%C6%B0%20c%C3%B4ng/01%20%C2%B7%20Lu%E1%BA%ADt%2C%20ngh%E1%BB%8B%20%C4%91%E1%BB%8Bnh%2C%20th%C3%B4ng%20t%C6%B0/91-2026-VBHN-BXD-Quan-ly-hoat-dong-xay-dung.pdf)
 > - **Độ tin cậy:** Văn bản gốc – PDF có lớp chữ (bản lưu máy)
+> - **Lưu ý:** văn bản hợp nhất ký ngày 25/9/2026. Phần đầu bản gốc ghi "Nghị định số 217/2026/NĐ-CP ngày 19 tháng 6 năm 2025" là lỗi gõ năm của chính văn bản; Nghị định 217/2026/NĐ-CP ban hành ngày 19/6/2026 (các phụ lục cùng văn bản ghi đúng). Nội dung dưới đây giữ nguyên văn bản gốc.
 > - **Tra nhanh:** `[[91-2026-VBHN-BXD-Quan-ly-hoat-dong-xay-dung#^d1-k1]]` = khoản 1 Điều 1 · nhúng nguyên khoản: `![[91-2026-VBHN-BXD-Quan-ly-hoat-dong-xay-dung#^d1-k1]]`
 > - **Hiệu lực / Chuyển tiếp:** Hiệu lực: `2026-07-01` · Chuyển tiếp: `Điều 75–76` · Thay thế: NĐ 15/2021/NĐ-CP, NĐ 35/2023/NĐ-CP · Sửa đổi/Cập nhật: [[ND-347-2026-PCCC-kem-phu-luc-Ban-tra-cuu]] (đã hợp nhất; bãi bỏ Đ74)
 > - **Quy chuẩn / Tiêu chuẩn liên quan:** [[QCVN-01-2021-Quy-hoach-xay-dung]] · [[QCVN-03-2022-Phan-cap-phuc-vu-thiet-ke]] · [[QCVN-10-2024-Tiep-can-su-dung]]

@@ -10,6 +10,13 @@ tags:
 
 # Nhật ký Ingest (`wiki-ingest`)
 
+## 2026-12-16 (bổ sung) – Sửa ngày ban hành thẻ VBHN 91/2026/VBHN-NĐ-BXD
+
+- **[[91-2026-VBHN-BXD-Quan-ly-hoat-dong-xay-dung|VBHN 91/2026/VBHN-NĐ-BXD]]:** trường ngày ban hành đang để 2025-06-19 (lấy theo dòng gõ nhầm năm trong bản gốc). Sửa thành 2026-09-25 theo ngày ký ghi trên trang 1 bản PDF; sửa `nam` và thẻ năm thành 2026.
+- **Lỗi gõ năm trong bản gốc:** phần đầu văn bản hợp nhất ghi "Nghị định số 217/2026/NĐ-CP ngày 19 tháng 6 năm 2025"; đúng là 19/6/2026 (các phụ lục cùng văn bản và VBHN 89/2026 ghi đúng). Giữ nguyên văn trong thân thẻ, ghi chú vào `do_tin_cay` và callout thông tin.
+
+---
+
 ## 2026-12-16 – Bổ sung phần thiếu NĐ 186/2025/NĐ-CP và QĐ 821/QĐ-KTNN
 
 - **[[ND-186-2025-ND-CP-kem-phu-luc|NĐ 186/2025/NĐ-CP]]:** thẻ dừng ở khoản 5 Điều 64 vì bản Công báo dùng làm thẻ chỉ là số đầu (phần sau ghi "Xem tiếp Công báo số 963 + 964"). PDF bản quét 139 trang tại `duong_dan_goc` có đủ toàn văn: tách trang 82–139, OCR Tesseract, sửa theo ảnh từng trang. Bổ sung Chương IV–XV (Điều 65–114), nơi nhận, chữ ký (TM. Chính phủ, KT. Thủ tướng, Phó Thủ tướng Hồ Đức Phớc) và Phụ lục 9 mẫu biểu (Mẫu số 01/TSC-XLTS đến 08b/TSC-QSDĐ). Bỏ trang bìa sau của Công báo. Điền `ngay_hieu_luc: 2025-07-01` (khoản 1 Điều 114), `so_dieu: 114`; cập nhật `do_tin_cay`, dòng Hiệu lực/Chuyển tiếp (bãi bỏ NĐ 151/2017, 114/2024, 50/2025, khoản 2 Điều 14 NĐ 125/2025, Điều 3 NĐ 127/2025) và mục lục Chương IV–XV, Phụ lục.
