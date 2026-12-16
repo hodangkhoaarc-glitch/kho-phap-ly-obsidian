@@ -1795,7 +1795,7 @@ def get_article(vault_path: str, van_ban: str, dieu_num: str, db_path: str = DEF
         print(f"Không tìm thấy Điều {dieu_num} trong '{van_ban}'")
         return
     for r in rows:
-        ocr_note = " [🟠 NGUỒN OCR - CẦN ĐỐI CHIẾU PDF GỐC]" if r["is_ocr"] else ""
+        ocr_note = " [NGUỒN OCR – kiểm bản Công báo trước khi ký ban hành]" if r["is_ocr"] else ""
         print(f"=== {r['card_name']} ({r['so_hieu']}) | {r['heading']} | dòng {r['start_line']}-{r['end_line']}{ocr_note} ===")
         print(r["content"])
 
@@ -1820,7 +1820,7 @@ def get_block(vault_path: str, card_query: str, block_id: str, db_path: str = DE
     if not row:
         print(f"Không tìm thấy block ^{clean_bid} trong '{card_query}'")
         return
-    ocr_note = " | 🟠 NGUỒN OCR - CẦN ĐỐI CHIẾU PDF GỐC" if row["is_ocr"] else ""
+    ocr_note = " | NGUỒN OCR – kiểm bản Công báo trước khi ký ban hành" if row["is_ocr"] else ""
     print(f"=== [[{row['card_name']}#^{row['block_id']}]] ({row['so_hieu']}) | {row['heading']} (dòng {row['start_line']}-{row['end_line']}){ocr_note} ===")
     if row["bi_sua_doi_boi"]:
         print(f"[Lưu ý sửa đổi]: {row['bi_sua_doi_boi']}")

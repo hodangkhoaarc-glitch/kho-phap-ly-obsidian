@@ -10,6 +10,15 @@ tags:
 
 # Nhật ký Ingest (`wiki-ingest`)
 
+## 2026-12-16 (bổ sung) – Khép kín kho: bỏ dẫn chiếu Drive/PDF trong cẩm nang
+
+- **11 cẩm nang, danh mục tại `01_Cam_nang_va_Danh_muc`:** đổi toàn bộ 117 liên kết Google Drive (96 tệp PDF, 21 thư mục) thành liên kết tới thẻ toàn văn tương ứng trong kho hoặc MOC của nhánh; đổi các câu "Xem PDF và bản tra cứu trong cùng nhánh", "đã có trong Drive", "Mở PDF và biểu mẫu trên Drive" thành dẫn tới thẻ, MOC.
+- **Liên kết cổng Chính phủ, Công báo:** 115 liên kết tới văn bản kho đã có thẻ được đổi thành liên kết thẻ. Giữ liên kết ngoài cho văn bản kho chưa có (TCVN tra tại VSQI, NĐ 67/2023, NĐ 106/2025, Luật 42/2026, QCVN 12:2014, QCVN 02:2020/BCA, QCVN 03:2023/BCA, dự thảo, văn bản địa phương lẻ) và nguồn xác thực Công báo.
+- **Công cụ tra cứu:** đổi nhãn "NGUỒN OCR - CẦN ĐỐI CHIẾU PDF GỐC" thành "NGUỒN OCR – kiểm bản Công báo trước khi ký ban hành".
+- Giữ trường `duong_dan_goc`, `ten_file_pdf` và dòng "PDF gốc (máy)" trên thẻ làm thông tin xuất xứ; không dùng để tra cứu.
+
+---
+
 ## 2026-12-16 (bổ sung) – Sửa lỗi OCR Điều 1–17 Luật 59/2026/QH16
 
 - **[[Luat-59-2026-QH16-Dieu-khoan-ap-dung-som-hieu-luc-chung-01-01-2027|Luật 59/2026/QH16]]:** OCR lại trang 1–17 bằng Tesseract, so từng từ với thẻ, xem ảnh trang ở chỗ nghi ngờ. Sửa chữ "chỉ" thành "chi" theo nghĩa (nhiệm vụ chi, bội chi, chi đầu tư…; giữ "chỉ được", "chỉ đạo"), chữ lặp và dính chữ, QUỐC HỌI → QUỐC HỘI, khần → khẩn, điều chinh → điều chỉnh, Kết dự/kết du → Kết dư và các lỗi chính tả khác.
