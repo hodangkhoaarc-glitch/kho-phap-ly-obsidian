@@ -1,7 +1,7 @@
 ---
 title: "LLM Wiki – Nhật ký Ingest & Provenance"
 loai_ghi_chu: wiki-log
-ngay_cap_nhat: 2026-12-15
+ngay_cap_nhat: 2026-12-16
 tags:
   - phap-ly
   - wiki
@@ -9,6 +9,16 @@ tags:
 ---
 
 # Nhật ký Ingest (`wiki-ingest`)
+
+## 2026-12-16 – Bổ sung phần thiếu NĐ 186/2025/NĐ-CP và QĐ 821/QĐ-KTNN
+
+- **[[ND-186-2025-ND-CP-kem-phu-luc|NĐ 186/2025/NĐ-CP]]:** thẻ dừng ở khoản 5 Điều 64 vì bản Công báo dùng làm thẻ chỉ là số đầu (phần sau ghi "Xem tiếp Công báo số 963 + 964"). PDF bản quét 139 trang tại `duong_dan_goc` có đủ toàn văn: tách trang 82–139, OCR Tesseract, sửa theo ảnh từng trang. Bổ sung Chương IV–XV (Điều 65–114), nơi nhận, chữ ký (TM. Chính phủ, KT. Thủ tướng, Phó Thủ tướng Hồ Đức Phớc) và Phụ lục 9 mẫu biểu (Mẫu số 01/TSC-XLTS đến 08b/TSC-QSDĐ). Bỏ trang bìa sau của Công báo. Điền `ngay_hieu_luc: 2025-07-01` (khoản 1 Điều 114), `so_dieu: 114`; cập nhật `do_tin_cay`, dòng Hiệu lực/Chuyển tiếp (bãi bỏ NĐ 151/2017, 114/2024, 50/2025, khoản 2 Điều 14 NĐ 125/2025, Điều 3 NĐ 127/2025) và mục lục Chương IV–XV, Phụ lục.
+- **Kiểm tra 2 vòng (lamsach) NĐ 186:** vòng 1 đạt (giữ 97,3% từ nguồn, độ chính xác 97,9%, đủ số liệu sau khi sửa 4 số hiệu OCR đọc sai trong nguồn theo ảnh: 30% tại khoản 2 Điều 90, 02/TSC-BBGN hai chỗ, 08a/TSC-QSDĐ); soát độc lập đối chiếu 21 trang ảnh đạt; vòng 2 đạt. Các chỗ trông như lỗi nhưng đúng nguyên văn bản quét được giữ nguyên (ví dụ "khoản 6 Điều 91" tại điểm c khoản 4 Điều 92, "mua sắp tập trung" tại khoản 3 Điều 78, "tính trừ vào vào giá gói thầu" tại khoản 3 Điều 94).
+- **[[QD-821-2026-QD-KTNN-Kiem-toan-du-an-DTXD|QĐ 821/QĐ-KTNN]]:** bổ sung phần thân Quyết định từ PDF Phần 1 (bản quét sao y 1 trang): căn cứ, Điều 1–3 (block ID `^qd-d1` đến `^qd-d3`), nơi nhận, chữ ký Phó Tổng Kiểm toán nhà nước Trần Minh Khương. Điền `ngay_hieu_luc: 2026-07-13` (Điều 2: hiệu lực từ ngày ký, thay thế Quyết định số 47/QĐ-KTNN ngày 14/01/2021); kiểm tra 2 vòng đạt.
+- **Còn thiếu:** nội dung Phụ lục I–V (tham khảo một số sai sót) kèm Hướng dẫn của QĐ 821. PDF Phần 2 chỉ có danh mục tên 5 phụ lục; trang văn bản trên Cổng TTĐT Kiểm toán nhà nước chỉ đính kèm 2 tệp (Quyết định, Hướng dẫn). Đã ghi rõ trong `do_tin_cay` và callout cảnh báo trên thẻ; cần xin bản Phụ lục I–V từ Kiểm toán nhà nước.
+- **Chỉ mục:** dựng lại chỉ mục tra cứu (322 tệp, 29.463 đoạn); `--get-article` trả đúng Điều 114 NĐ 186 và Điều 2 QĐ 821; vault_doctor HEALTHY (0 liên kết hỏng, 0 block ID trùng).
+
+---
 
 ## 2026-12-15 (bổ sung) – Đối chiếu dấu so sánh trong phụ lục QĐ 81/2026/QĐ-UBND
 

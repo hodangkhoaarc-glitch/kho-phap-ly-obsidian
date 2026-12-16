@@ -5,6 +5,7 @@ loai_van_ban: "Quyết định Kiểm toán Nhà nước"
 co_quan_ban_hanh: "Kiểm toán Nhà nước"
 trich_yeu_nguyen_van: "Ban hành Hướng dẫn kiểm toán dự án đầu tư xây dựng của Kiểm toán nhà nước"
 ngay_ban_hanh: 2026-07-13
+ngay_hieu_luc: 2026-07-13
 nam: 2026
 cap_bac: "3 - Thông tư / QĐ"
 linh_vuc: "Quản lý nhà nước – Công vụ – Thanh tra"
@@ -17,11 +18,11 @@ loai_ghi_chu: van-ban-phap-ly
 van_ban_cap_tren: "[[Luat-84-2025-QH15-Thanh-tra]]"
 nguon: "Kiểm toán Nhà nước (PDF)"
 nguon_url: "https://sav.gov.vn/en/van-ban-dieu-hanh/c31f5763-f5ab-4999-4614-08dee6f9d0df"
-do_tin_cay: "Văn bản gốc – PDF Cổng TTĐT Kiểm toán Nhà nước"
+do_tin_cay: "Văn bản gốc – PDF Cổng TTĐT Kiểm toán Nhà nước (Phần 1: Quyết định, bản quét sao y, đọc theo ảnh, soát 2 vòng 15/12/2026; Phần 2: Hướng dẫn, lớp chữ gốc). Thiếu nội dung Phụ lục I–V: nguồn chỉ có danh mục tên phụ lục (trang 34 Phần 2), cần bổ sung bản phụ lục"
 so_dieu: 9
 ten_file_goc: "QD-821-2026-QD-KTNN-Kiem-toan-du-an-DTXD_Phan1.pdf"
 duong_dan_goc: "11. Quản lý nhà nước – Công vụ – Thanh tra\\QD-821-2026-QD-KTNN-Kiem-toan-du-an-DTXD_Phan1.pdf"
-ngay_cap_nhat: 2026-12-10
+ngay_cap_nhat: 2026-12-15
 tags:
   - phap-ly
   - van-ban-phap-ly
@@ -40,11 +41,14 @@ aliases:
 > - **Văn bản cấp trên:** [[Luat-84-2025-QH15-Thanh-tra]]
 > - **Bản thô gốc (máy):** [QD-821-2026-QD-KTNN-Kiem-toan-du-an-DTXD_Phan1.pdf](file:///H:/My%20Drive/Th%C6%B0%20vi%E1%BB%87n%20ph%C3%A1p%20l%C3%BD/11.%20Qu%E1%BA%A3n%20l%C3%BD%20nh%C3%A0%20n%C6%B0%E1%BB%9Bc%20%E2%80%93%20C%C3%B4ng%20v%E1%BB%A5%20%E2%80%93%20Thanh%20tra/QD-821-2026-QD-KTNN-Kiem-toan-du-an-DTXD_Phan1.pdf) · [QD-821-2026-QD-KTNN-Kiem-toan-du-an-DTXD_Phan2.pdf](file:///H:/My%20Drive/Th%C6%B0%20vi%E1%BB%87n%20ph%C3%A1p%20l%C3%BD/11.%20Qu%E1%BA%A3n%20l%C3%BD%20nh%C3%A0%20n%C6%B0%E1%BB%9Bc%20%E2%80%93%20C%C3%B4ng%20v%E1%BB%A5%20%E2%80%93%20Thanh%20tra/QD-821-2026-QD-KTNN-Kiem-toan-du-an-DTXD_Phan2.pdf)
 > - **Nguồn văn bản:** [Kiểm toán Nhà nước (PDF)](https://sav.gov.vn/en/van-ban-dieu-hanh/c31f5763-f5ab-4999-4614-08dee6f9d0df)
-> - **Độ tin cậy:** Văn bản gốc – PDF Cổng TTĐT Kiểm toán Nhà nước
+> - **Độ tin cậy:** Văn bản gốc – PDF Cổng TTĐT Kiểm toán Nhà nước (Phần 1: Quyết định, bản quét sao y, đọc theo ảnh, soát 2 vòng 15/12/2026; Phần 2: Hướng dẫn, lớp chữ gốc). Chưa có nội dung Phụ lục I–V.
+> - **Hiệu lực:** từ ngày ký 13/7/2026 ([[#^qd-d2|Điều 2 Quyết định]]), thay thế Quyết định số 47/QĐ-KTNN ngày 14/01/2021
 > - **Tra nhanh:** `[[QD-821-2026-QD-KTNN-Kiem-toan-du-an-DTXD#^d1-k1]]` = khoản 1 Điều 1 · nhúng nguyên khoản: `![[QD-821-2026-QD-KTNN-Kiem-toan-du-an-DTXD#^d1-k1]]`
 
 ## Mục lục
 
+- [[#Quyết định số 821/QĐ-KTNN|Quyết định số 821/QĐ-KTNN]]
+- [[#Hướng dẫn kiểm toán dự án đầu tư xây dựng của Kiểm toán nhà nước|Hướng dẫn kiểm toán dự án đầu tư xây dựng của Kiểm toán nhà nước]]
 - [[#Phụ lục – THAM KHẢO MỘT SỐ SAI SÓT KÈM THEO|Phụ lục – THAM KHẢO MỘT SỐ SAI SÓT KÈM THEO]]
 - [[#Phụ lục I – Tài liệu, căn cứ kiểm toán|Phụ lục I – Tài liệu, căn cứ kiểm toán]]
 - [[#Phụ lục II – Một số sai sót thường gặp|Phụ lục II – Một số sai sót thường gặp]]
@@ -53,6 +57,55 @@ aliases:
 - [[#Phụ lục V – Một số vấn đề cần lưu ý - Giai đoạn thi công, giám sát thi công và nghiệm thu công trình|Phụ lục V – Một số vấn đề cần lưu ý - Giai đoạn thi công, giám sát thi công và nghiệm thu công trình]]
 
 ---
+
+## Quyết định số 821/QĐ-KTNN
+
+%% trang 1 (Quyết định) %%
+SAO Y – KIỂM TOÁN NHÀ NƯỚC – Thời gian ký: 15/07/2026 14:28:40 +07:00
+
+KIỂM TOÁN NHÀ NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+
+Độc lập - Tự do - Hạnh phúc
+
+Số: 821/QĐ-KTNN Hà Nội, ngày 13 tháng 7 năm 2026
+
+QUYẾT ĐỊNH
+
+Ban hành Hướng dẫn kiểm toán dự án đầu tư xây dựng của Kiểm toán nhà nước
+
+TỔNG KIỂM TOÁN NHÀ NƯỚC
+
+*Căn cứ Luật Kiểm toán nhà nước ngày 24/6/2015 và Luật sửa đổi, bổ sung một số điều của Luật Kiểm toán nhà nước ngày 26/11/2019;*
+
+*Căn cứ Quyết định số 371/QĐ-KTNN ngày 23/3/2026 của Tổng Kiểm toán nhà nước Ban hành Quy chế xây dựng và tổ chức thi hành văn bản quy phạm pháp luật, văn bản quản lý của Kiểm toán nhà nước; định mức khoán chi cho công tác xây dựng văn bản quy phạm pháp luật và tổ chức thi hành pháp luật;*
+
+*Theo đề nghị của Kiểm toán trưởng Kiểm toán nhà nước chuyên ngành IV.*
+
+QUYẾT ĐỊNH:
+
+#### Điều 1
+
+Ban hành kèm theo Quyết định này Hướng dẫn kiểm toán dự án đầu tư xây dựng của Kiểm toán nhà nước. ^qd-d1
+
+#### Điều 2
+
+Quyết định này có hiệu lực thi hành kể từ ngày ký và thay thế Quyết định số 47/QĐ-KTNN ngày 14/01/2021 của Tổng Kiểm toán nhà nước ban hành Hướng dẫn kiểm toán dự án đầu tư xây dựng công trình của Kiểm toán nhà nước. ^qd-d2
+
+#### Điều 3
+
+Thủ trưởng các đơn vị trực thuộc Kiểm toán nhà nước, các tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./. ^qd-d3
+
+**Nơi nhận:**
+- Như Điều 3;
+- Lãnh đạo KTNN;
+- Lưu: VT.
+
+**KT. TỔNG KIỂM TOÁN NHÀ NƯỚC**
+**PHÓ TỔNG KIỂM TOÁN NHÀ NƯỚC**
+
+**Trần Minh Khương**
+
+## Hướng dẫn kiểm toán dự án đầu tư xây dựng của Kiểm toán nhà nước
 
 %% trang 1 %%
 KIỂM TOÁN NHÀ NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
@@ -752,6 +805,9 @@ Lưu ý: Đối với các dự án dở dang, chậm tiến độ hoặc tạm 
 %% trang 34 %%
 
 ## Phụ lục – THAM KHẢO MỘT SỐ SAI SÓT KÈM THEO
+
+> [!warning] Chưa có nội dung phụ lục
+> Bản PDF Hướng dẫn (Phần 2, trang 34) chỉ có danh mục tên 5 phụ lục dưới đây, không có nội dung. Trang văn bản trên Cổng TTĐT Kiểm toán Nhà nước (kiểm tra ngày 15/12/2026) chỉ đính kèm 2 tệp: Quyết định và Hướng dẫn, không có tệp phụ lục riêng. Cần bổ sung bản Phụ lục I–V kèm theo Quyết định 821/QĐ-KTNN từ Kiểm toán nhà nước rồi đưa vào các mục dưới đây.
 
 ## Phụ lục I – Tài liệu, căn cứ kiểm toán
 
