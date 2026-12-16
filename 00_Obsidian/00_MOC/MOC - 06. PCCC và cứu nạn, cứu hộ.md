@@ -34,6 +34,10 @@ tags:
 - [[Nghi-dinh-106-2025-ND-CP-Quy-dinh-xu-phat-vi-pham-hanh-chinh-trong-linh-vuc-phong-chay|NĐ 106/2025/NĐ-CP]] – xử phạt vi phạm hành chính trong lĩnh vực PCCC và CNCH
 - [[Nghi-dinh-69-2026-ND-CP-Sua-doi-bo-sung-mot-so-dieu-cua-Nghi-dinh-so-106-2025-ND-CP-ngay|NĐ 69/2026/NĐ-CP]] – sửa đổi, bổ sung NĐ 106/2025, hiệu lực 20/4/2026
 
+## Bảo hiểm cháy, nổ bắt buộc
+
+- [[Nghi-dinh-67-2023-ND-CP-Quy-dinh-ve-bao-hiem-bat-buoc-trach-nhiem-dan-su-cua-chu-xe-co|NĐ 67/2023/NĐ-CP]] – bảo hiểm cháy, nổ bắt buộc (Chương III, Phụ lục II); đã được sửa đổi bởi Điều 44 NĐ 105/2025 (Điều 44 sửa lại bởi NĐ 347/2026)
+
 ## Toàn bộ văn bản phân cấp trong lĩnh vực (Bảng lọc tự động)
 
 ```base

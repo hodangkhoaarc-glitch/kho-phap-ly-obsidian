@@ -45,6 +45,10 @@ tags:
 - [[Quy-chuan-Ky-thuat-quoc-gia-ve-he-thong-dien-cua-nha-o-va-nha-cong-cong|QCVN 12:2014/BXD — Hệ thống điện của nhà ở và nhà công cộng]]
 - [[Tieu-chuan-Quoc-gia-tcvn-9206-2012-dat-thiet-bi-dien-trong-nha-o-va-cong-trinh-cong-cong|TCVN 9206:2012 — Đặt thiết bị điện trong nhà ở và công trình công cộng, tiêu chuẩn thiết kế]]
 
+## Bảo hiểm bắt buộc trong đầu tư xây dựng
+
+- [[Nghi-dinh-67-2023-ND-CP-Quy-dinh-ve-bao-hiem-bat-buoc-trach-nhiem-dan-su-cua-chu-xe-co|NĐ 67/2023/NĐ-CP]] – bảo hiểm công trình trong thời gian xây dựng, trách nhiệm nghề nghiệp tư vấn, người lao động thi công (Chương IV, Phụ lục III–VII)
+
 ## Toàn bộ văn bản phân cấp trong lĩnh vực (Bảng lọc tự động)
 
 ```base

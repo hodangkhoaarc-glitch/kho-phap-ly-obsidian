@@ -10,6 +10,14 @@ tags:
 
 # Nhật ký Ingest (`wiki-ingest`)
 
+## 2026-12-16 (bổ sung) – Bổ sung NĐ 67/2023/NĐ-CP về bảo hiểm bắt buộc
+
+- **[[Nghi-dinh-67-2023-ND-CP-Quy-dinh-ve-bao-hiem-bat-buoc-trach-nhiem-dan-su-cua-chu-xe-co|NĐ 67/2023/NĐ-CP]]:** bản trên Drive và cổng Chính phủ chỉ là ảnh scan, nên lấy toàn văn từ Cơ sở dữ liệu quốc gia về pháp luật (vbpl.vn), chuyển qua Word rồi làm sạch bằng lamsach (78 Điều, Phụ lục I–X, đạt 2/2).
+- **Đối chiếu bản scan:** bảng phí Phụ lục I–VII khớp ảnh trang; sửa các lỗi gõ của bản vbpl theo bản scan (tiêu đề Điều 28, 40, 45, 52; "số chỗ", "Tổn thất", "nấm mốc"; ký hiệu điểm đ), e) tại Điều 10, 20, 25, 27, 43, 56, 60; dấu chấm phẩy dòng căn cứ; "Các bộ" ở Nơi nhận).
+- Ghi chú hiệu lực: đã được sửa đổi, bổ sung, bãi bỏ một số điều bởi Điều 44 NĐ 105/2025/NĐ-CP (thay Phụ lục II), Điều 44 này được sửa bởi Điều 28 NĐ 347/2026/NĐ-CP; thẻ là bản gốc. Gắn vào MOC 01, MOC 06; cẩm nang 06 trỏ về thẻ.
+
+---
+
 ## 2026-12-16 (bổ sung) – Bổ sung NĐ 106/2025, NĐ 69/2026, NĐ 96/2026; đổi thêm liên kết ngoài về thẻ
 
 - **Làm sạch và đưa vào `03_Tai_lieu_lam_sach` (lamsach, đạt 2/2):** [[Nghi-dinh-106-2025-ND-CP-Quy-dinh-xu-phat-vi-pham-hanh-chinh-trong-linh-vuc-phong-chay|NĐ 106/2025/NĐ-CP]] (PDF có lớp chữ; sửa điểm c khoản 1 Điều 10 bị dựng nhầm thành bảng, dòng số trang 60, tiêu đề Điều 38; giữ "mô trưởng" đúng bản gốc), [[Nghi-dinh-69-2026-ND-CP-Sua-doi-bo-sung-mot-so-dieu-cua-Nghi-dinh-so-106-2025-ND-CP-ngay|NĐ 69/2026/NĐ-CP]] (docx), [[Nghi-dinh-96-2026-ND-CP-Quy-dinh-chi-tiet-va-huong-dan-thi-hanh-mot-so-dieu-cua-Luat-Dau|NĐ 96/2026/NĐ-CP]] (docx; hiệu lực từ ngày ký 31/3/2026, Điều 11, 12 từ 01/7/2026). Gắn vào MOC 04, MOC 06.
