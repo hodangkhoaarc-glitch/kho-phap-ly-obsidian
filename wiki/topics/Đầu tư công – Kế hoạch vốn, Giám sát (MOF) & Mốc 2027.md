@@ -1,5 +1,9 @@
 ---
 title: "Đầu tư công – Kế hoạch vốn, Giám sát (MOF) & Mốc 2027"
+type: topic
+status: active
+created: 2026-12-10
+updated: 2026-12-10
 loai_ghi_chu: wiki-topic
 linh_vuc: "Đầu tư công – Ngân sách"
 ngay_cap_nhat: 2026-12-10

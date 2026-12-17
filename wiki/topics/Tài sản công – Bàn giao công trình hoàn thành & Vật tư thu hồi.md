@@ -1,5 +1,9 @@
 ---
 title: "Tài sản công – Bàn giao công trình hoàn thành & Vật tư thu hồi"
+type: topic
+status: active
+created: 2026-12-07
+updated: 2026-12-07
 loai_ghi_chu: wiki-topic
 linh_vuc: "Tài sản công và bàn giao công trình"
 ngay_cap_nhat: 2026-12-07

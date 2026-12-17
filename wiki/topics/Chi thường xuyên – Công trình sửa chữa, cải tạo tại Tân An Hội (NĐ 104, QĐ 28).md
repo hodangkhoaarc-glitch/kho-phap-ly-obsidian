@@ -1,5 +1,9 @@
 ---
 title: "Chi thường xuyên – Công trình sửa chữa, cải tạo tại Tân An Hội (NĐ 104, QĐ 28)"
+type: topic
+status: active
+created: 2026-12-07
+updated: 2026-12-07
 loai_ghi_chu: wiki-topic
 linh_vuc: "Đầu tư công – Ngân sách"
 ngay_cap_nhat: 2026-12-07

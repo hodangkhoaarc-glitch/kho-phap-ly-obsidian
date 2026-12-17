@@ -1,5 +1,9 @@
 ---
 title: "Cross-Link 01 · Phân cấp & Công trình ảnh hưởng lớn đến cộng đồng"
+type: cross-link
+status: active
+created: 2026-12-09
+updated: 2026-12-09
 loai_ghi_chu: wiki-cross-link
 linh_vuc: "Xây dựng – Quản lý dự án đầu tư công"
 ngay_cap_nhat: 2026-12-09

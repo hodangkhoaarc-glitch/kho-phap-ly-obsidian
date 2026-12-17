@@ -1,5 +1,9 @@
 ---
 title: "Cross-Link 04 · PCCC Trường học & Công trình công"
+type: cross-link
+status: active
+created: 2026-12-09
+updated: 2026-12-09
 loai_ghi_chu: wiki-cross-link
 linh_vuc: "PCCC và cứu nạn, cứu hộ"
 ngay_cap_nhat: 2026-12-09

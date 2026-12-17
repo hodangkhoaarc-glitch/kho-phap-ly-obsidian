@@ -1,5 +1,9 @@
 ---
 title: "Đất đai – Bồi thường, Giá đất & Thủ tục TP.HCM"
+type: topic
+status: active
+created: 2026-12-07
+updated: 2026-12-07
 loai_ghi_chu: wiki-topic
 linh_vuc: "Quy hoạch – Đất đai"
 ngay_cap_nhat: 2026-12-07

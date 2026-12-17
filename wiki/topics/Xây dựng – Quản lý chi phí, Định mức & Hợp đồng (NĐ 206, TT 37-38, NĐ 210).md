@@ -1,5 +1,9 @@
 ---
 title: "Xây dựng – Quản lý chi phí, Định mức & Hợp đồng (NĐ 206, TT 37-38, NĐ 210)"
+type: topic
+status: active
+created: 2026-12-11
+updated: 2026-12-11
 loai_ghi_chu: wiki-topic
 linh_vuc: "Xây dựng – Quản lý dự án đầu tư công"
 ngay_cap_nhat: 2026-12-11

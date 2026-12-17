@@ -1,5 +1,9 @@
 ---
 title: "Môi trường – Thủ tục ĐTM, Phế thải xây dựng & Tiếng ồn, Độ rung"
+type: topic
+status: active
+created: 2026-12-10
+updated: 2026-12-10
 loai_ghi_chu: wiki-topic
 linh_vuc: "Môi trường công trình"
 ngay_cap_nhat: 2026-12-10

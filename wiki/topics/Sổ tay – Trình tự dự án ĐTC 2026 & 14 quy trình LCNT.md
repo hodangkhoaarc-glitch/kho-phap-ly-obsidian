@@ -1,5 +1,9 @@
 ---
 title: "Sổ tay – Trình tự dự án ĐTC 2026 & 14 quy trình LCNT"
+type: topic
+status: active
+created: 2026-12-07
+updated: 2026-12-07
 loai_ghi_chu: wiki-topic
 linh_vuc: "Đầu tư công – Ngân sách"
 ngay_cap_nhat: 2026-12-07

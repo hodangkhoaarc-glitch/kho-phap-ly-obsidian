@@ -1,5 +1,9 @@
 ---
 title: "Xây dựng – Quy chuẩn QCVN & Tiêu chuẩn Trường học, Công viên"
+type: topic
+status: active
+created: 2026-12-07
+updated: 2026-12-07
 loai_ghi_chu: wiki-topic
 linh_vuc: "Xây dựng – Quản lý dự án đầu tư công"
 ngay_cap_nhat: 2026-12-07

@@ -1,5 +1,9 @@
 ---
 title: "PCCC & CNCH – Quy trình 5 bước Chủ đầu tư tự nghiệm thu PCCC (CV 3038/C07)"
+type: topic
+status: active
+created: 2026-12-09
+updated: 2026-12-09
 loai_ghi_chu: wiki-topic
 linh_vuc: "PCCC và cứu nạn, cứu hộ"
 ngay_cap_nhat: 2026-12-09

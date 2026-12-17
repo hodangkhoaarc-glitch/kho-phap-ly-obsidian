@@ -1,5 +1,9 @@
 ---
 title: "Cross-Link 03 · Đấu thầu, Hạn mức & Lớp sửa đổi E-HSMT"
+type: cross-link
+status: active
+created: 2026-12-09
+updated: 2026-12-09
 loai_ghi_chu: wiki-cross-link
 linh_vuc: "Đấu thầu"
 ngay_cap_nhat: 2026-12-09

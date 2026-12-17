@@ -1,5 +1,9 @@
 ---
 title: "LLM Wiki – Mục lục Tri thức Nghiệp vụ QLDA"
+type: index
+status: active
+created: 2026-12-10
+updated: 2026-12-10
 loai_ghi_chu: wiki-index
 ngay_cap_nhat: 2026-12-10
 tags:

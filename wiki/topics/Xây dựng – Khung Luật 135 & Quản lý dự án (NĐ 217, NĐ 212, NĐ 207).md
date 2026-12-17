@@ -1,5 +1,9 @@
 ---
 title: "Xây dựng – Khung Luật 135 & Quản lý dự án (NĐ 217, NĐ 212, NĐ 207)"
+type: topic
+status: active
+created: 2026-12-10
+updated: 2026-12-10
 loai_ghi_chu: wiki-topic
 linh_vuc: "Xây dựng – Quản lý dự án đầu tư công"
 ngay_cap_nhat: 2026-12-10

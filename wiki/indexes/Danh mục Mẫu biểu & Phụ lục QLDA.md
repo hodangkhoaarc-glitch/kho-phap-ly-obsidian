@@ -1,5 +1,9 @@
 ---
 title: "Danh mục Mẫu biểu & Phụ lục QLDA (Tra cứu 1-click)"
+type: index
+status: active
+created: 2026-12-09
+updated: 2026-12-09
 loai_ghi_chu: wiki-index
 ngay_cap_nhat: 2026-12-09
 tags:

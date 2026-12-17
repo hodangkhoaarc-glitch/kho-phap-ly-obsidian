@@ -1,5 +1,9 @@
 ---
 title: "Đấu thầu – 122 Tình huống thực tế (Sách Ki Wi Tập 2 - Tham khảo)"
+type: topic
+status: active
+created: 2026-12-07
+updated: 2026-12-07
 loai_ghi_chu: wiki-topic
 linh_vuc: "Đấu thầu"
 ngay_cap_nhat: 2026-12-07

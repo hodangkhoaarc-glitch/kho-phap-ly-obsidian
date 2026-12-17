@@ -1,5 +1,9 @@
 ---
 title: "Đấu thầu – Hình thức LCNT & Chọn bộ mẫu E-HSMT"
+type: topic
+status: active
+created: 2026-12-10
+updated: 2026-12-10
 loai_ghi_chu: wiki-topic
 linh_vuc: "Đấu thầu"
 ngay_cap_nhat: 2026-12-10

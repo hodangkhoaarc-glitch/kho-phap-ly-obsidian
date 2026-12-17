@@ -1,5 +1,9 @@
 ---
 title: "Quy hoạch – Khung pháp lý & Điều chỉnh cục bộ TP.HCM"
+type: topic
+status: active
+created: 2026-12-10
+updated: 2026-12-10
 loai_ghi_chu: wiki-topic
 linh_vuc: "Quy hoạch – Đất đai"
 ngay_cap_nhat: 2026-12-10

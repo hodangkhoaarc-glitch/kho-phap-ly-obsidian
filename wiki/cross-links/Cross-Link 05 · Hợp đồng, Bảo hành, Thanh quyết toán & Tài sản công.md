@@ -1,5 +1,9 @@
 ---
 title: "Cross-Link 05 · Hợp đồng, Bảo hành, Thanh quyết toán & Tài sản công"
+type: cross-link
+status: active
+created: 2026-12-09
+updated: 2026-12-09
 loai_ghi_chu: wiki-cross-link
 linh_vuc: "Đầu tư công – Ngân sách"
 ngay_cap_nhat: 2026-12-09
